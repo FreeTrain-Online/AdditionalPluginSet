@@ -283,7 +283,7 @@
 
 <!-- 公園(1x1) -->
 <contribution type="picture" id="{FreeTrain-Shika-picture-structure-amusement-park-001}">
-	<picture src = "campsite_001.bmp">
+	<picture src = "park_001spring.bmp">
 		<override when="spring" src="park_001spring.bmp">
 			<override when="night" src="park_001spring_night.bmp"/>
 		</override>
@@ -299,7 +299,7 @@
 	</picture>
 </contribution>
 <contribution type="picture" id="{FreeTrain-Shika-picture-structure-amusement-park-002}">
-	<picture src = "campsite_002.bmp">
+	<picture src = "park_002spring.bmp">
 		<override when="spring" src="park_002spring.bmp">
 			<override when="night" src="park_002spring_night.bmp"/>
 		</override>
@@ -315,7 +315,7 @@
 	</picture>
 </contribution>
 <contribution type="picture" id="{FreeTrain-Shika-picture-structure-amusement-park-003}">
-	<picture src = "campsite_003.bmp">
+	<picture src = "park_003spring.bmp">
 		<override when="spring" src="park_003spring.bmp">
 			<override when="night" src="park_003spring_night.bmp"/>
 		</override>

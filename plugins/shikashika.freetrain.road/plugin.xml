@@ -477,7 +477,7 @@
 <name>大街路/植栽/中央線/中央分離帯</name>
 <style name="street" sidewalk="none" lanes="2"/>
 <description>中央分離帯</description>
-<picture src="road_a002_pl_c_spring.bmp" size="32,32" offset="16">
+<picture src="road_a001_c_spring.bmp" size="32,32" offset="16">
 	<override when="spring" src="road_a001_c_spring.bmp">
             <override when="night" src="road_a001_c_spring_n.bmp"/>
         </override>
@@ -563,7 +563,7 @@
 <name>大街路/橋脚/中央線/中央分離帯</name>
 <style name="street" sidewalk="none" lanes="2"/>
 <description>中央分離帯</description>
-<picture src="road_a003_pl_c_spring.bmp" size="32,32" offset="16">
+<picture src="road_a003_c_spring.bmp" size="32,32" offset="16">
 	<override when="spring" src="road_a003_c_spring.bmp">
             <override when="night" src="road_a003_c_spring_n.bmp"/>
         </override>
