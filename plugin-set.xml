@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin-set schemaVersion="1" id="exav-additional-v2-nonfree" version="2.1.0.10" sourceRevision="55ac13e7d292b1d003cf6f97a63be1675d7202f4" profile="exav-v2">
+  <plugins root="plugins" discovery="immediate-children" encoding="utf-8" />
+  <credits defaultLocale="ja">
+    <locale lang="en">
+      <button>Additional plugin credits</button>
+      <title>AdditionalPluginSet credits</title>
+      <text>The original collection was assembled by りおりお and モガミ.
+
+Contributing authors and sites (in no particular order)
+
+◆暇 — FreeTrain総合車両所
+ http://suzukams.at.infoseek.co.jp/FreeTrain/
+◆綾瀬 — FreeTrainサポートサイト
+ http://www14.big.or.jp/~ayase/freetrain/
+◆ては — はぢめてのFreeTrain
+ http://park8.wakwak.com/~bast/freetrain/
+◆C477：FreeTrain 都市開発局
+ http://www.rocket.ne.jp/~nao/
+◆大不況 — FreeTrain大不況国際財閥
+ http://www63.tok2.com/home2/sinndokusaisya/daihukyou/FreeTrain/index.html
+◆Kei — FreeTrain 小物置き場(仮)
+ http://www.h2.dion.ne.jp/~kei_s/freetrain/
+◆qra_ra — FreeTrain‐想作館
+ http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/
+◆HEUER — FreeTrain建設コンサルタント(株)
+ http://freetrain.finito-web.com/
+◆いっちー — FreeTrainプラグイン置き場
+ http://www.geocities.jp/cyber_express_1703d/freetrain/
+◆たいふ～ん — FreeTrain用プラグイン倉庫
+ http://typhoon.s19.xrea.com/ft/index.html
+◆Altima — ZeroDimensions
+ http://zero-d.web.infoseek.co.jp/
+◆HINOTO — 涙のボス多客臨
+ http://www4.ocn.ne.jp/~presto/ft/
+◆しかしか — FreeTrain支線観光支援会社
+ http://shikashika.hp.infoseek.co.jp/
+◆なもー — 愛知県民営プラグイン製作所
+ http://www.medias.co.jp/~bell8528/freetrain/index.html
+◆竹内智紀 — 竹内智紀のホームページ
+ http://f4.aaa.livedoor.jp/~tomo/free_train/ft.html
+◆Horitake — JOURNEY TO THE TOKYO DISNEY RESORT
+ http://horitaketdr.cocolog-nifty.com/journeytdr/freetrain/index.html
+◆モガミ — 神風建設
+ http://www.geocities.jp/mogami00/Kamikazekensetu.html
+◆りおりお — りおりおのFreeTrain配布所
+ http://www.hiyohiyo.info/~riorio/freetrain/
+◆とある — とある都市のとある鉄道
+ http://monatomachi-ft.jpn.org/
+◆foobarbazer — foobarbazer
+ http://foobar.ifdef.jp/index.htm
+◆T.Umezawa — 自作ゲームの館
+ http://www.free.netgamers.jp/
+
+
+Authors whose work was listed in 暇’s rolling stock archive
+ 暇、川口耕介、Min、qra_ra(haru氏)、きがみ
+ TAKUROU、iwasaki、ては、綾瀬、ima、1500v、
+ 名無しさん@北海道、Ken、無名の人、はてな君、
+ 名無しさんの野望、masashi
+
+Authors who contributed through the original FreeTrain uploader
+ Kei、TAKUROU、Ken、ゆあ、佐倉西模型部、
+ 狼月楼夜、名無し、haru、しの、ななしさん、
+ て、ムー05、ななし、駅男、花菱、挑戦した人
+ 佐々木利恩音、こざてつ
+
+Authors who contributed through the ExAV wiki plugin repository
+ 白川郷の人、Noz、北の汽車屋、nanashi、
+ 花菱烈火、挑戦する人、白河
+
+Acknowledgments
+Thank you to all the authors of these plugins.</text>
+    </locale>
+    <locale lang="ja">
+      <button>追加プラグインのクレジット</button>
+      <title>追加プラグインセットのクレジット</title>
+      <text>原版をまとめた方々　りおりお、モガミ
+
+ご協力いただいた作者様/サイト（順不同）
+
+◆暇氏：FreeTrain総合車両所
+ http://suzukams.at.infoseek.co.jp/FreeTrain/
+◆綾瀬氏：FreeTrainサポートサイト
+ http://www14.big.or.jp/~ayase/freetrain/
+◆ては氏：はぢめてのFreeTrain
+ http://park8.wakwak.com/~bast/freetrain/
+◆C477：FreeTrain 都市開発局
+ http://www.rocket.ne.jp/~nao/
+◆大不況氏：FreeTrain大不況国際財閥
+ http://www63.tok2.com/home2/sinndokusaisya/daihukyou/FreeTrain/index.html
+◆Kei氏：FreeTrain 小物置き場(仮)
+ http://www.h2.dion.ne.jp/~kei_s/freetrain/
+◆qra_ra氏：FreeTrain‐想作館
+ http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/
+◆HEUER氏：FreeTrain建設コンサルタント(株)
+ http://freetrain.finito-web.com/
+◆いっちー氏：FreeTrainプラグイン置き場
+ http://www.geocities.jp/cyber_express_1703d/freetrain/
+◆たいふ～ん氏：FreeTrain用プラグイン倉庫
+ http://typhoon.s19.xrea.com/ft/index.html
+◆Altima氏：ZeroDimensions
+ http://zero-d.web.infoseek.co.jp/
+◆HINOTO氏：涙のボス多客臨
+ http://www4.ocn.ne.jp/~presto/ft/
+◆しかしか氏：FreeTrain支線観光支援会社
+ http://shikashika.hp.infoseek.co.jp/
+◆なもー氏：愛知県民営プラグイン製作所
+ http://www.medias.co.jp/~bell8528/freetrain/index.html
+◆竹内智紀氏：竹内智紀のホームページ
+ http://f4.aaa.livedoor.jp/~tomo/free_train/ft.html
+◆Horitake氏：JOURNEY TO THE TOKYO DISNEY RESORT
+ http://horitaketdr.cocolog-nifty.com/journeytdr/freetrain/index.html
+◆モガミ氏：神風建設
+ http://www.geocities.jp/mogami00/Kamikazekensetu.html
+◆りおりお氏：りおりおのFreeTrain配布所
+ http://www.hiyohiyo.info/~riorio/freetrain/
+◆とある氏：とある都市のとある鉄道
+ http://monatomachi-ft.jpn.org/
+◆foobarbazer氏：foobarbazer
+ http://foobar.ifdef.jp/index.htm
+◆T.Umezawa氏：自作ゲームの館
+ http://www.free.netgamers.jp/
+
+
+◆暇氏の車両保管庫に登録された作者の皆様
+ 暇氏、川口耕介氏、Min氏、qra_ra(haru氏)、きがみ氏
+ TAKUROU氏、iwasaki氏、ては氏、綾瀬氏、ima氏、1500v氏、
+ 名無しさん@北海道氏、Ken氏、無名の人氏、はてな君氏、
+ 名無しさんの野望氏、masashi氏
+
+◆本家アップローダに投稿された作者の皆様
+ Kei氏、TAKUROU氏、Ken氏、ゆあ氏、佐倉西模型部氏、
+ 狼月楼夜氏、名無し氏、haru氏、しの氏、ななしさん氏、
+ て氏、ムー05氏、ななし氏、駅男氏、花菱氏、挑戦した人氏
+ 佐々木利恩音氏、こざてつ氏
+※収録にあたって、No.450, No.633を花菱氏のプラグインを
+　置き換えないように修正しました。
+※花菱氏のプラグインフォルダ名を変更させていただきました。
+ jp.big.ayase.freetrain.* → org.kosuke.freetrain.*
+
+◆EX-Av wikiプラグイン置き場に投稿された作者の皆様
+ 白川郷の人氏、Noz氏、北の汽車屋氏、nanashi氏、
+ 花菱烈火氏、挑戦する人氏、白河氏
+
+■謝辞
+上記各プラグインの作者の皆様に感謝いたします。
+
+※本家アップローダや暇氏の車両保管庫にあるプラグインの作者様で
+　本パッケージに同梱されることに不都合がある方がいらっしゃれば
+　スレに連絡いただければ対応させていただきます。</text>
+    </locale>
+  </credits>
+  <notice path="changelog.txt" />
+  <notice path="plugins/FreeTrain.mono.roed.plgin.shino/メッセージ.txt" />
+  <notice path="plugins/FreeTrain.structure.piugin.1.shino/メッセージ.txt" />
+  <notice path="plugins/FreeTrain.structure.piugin.2.shino/メッセージ.txt" />
+  <notice path="plugins/FreeTrain.structure.piugin.3.shino/メッセージ.txt" />
+  <notice path="plugins/FreeTrain.structure.piugin.4.shino/メッセージ.txt" />
+  <notice path="plugins/FreeTrain.structure.piugin.5.shino/メッセージ.txt" />
+  <notice path="plugins/FreeTrain.structure.piugin.6.shino/メッセージ.txt" />
+  <notice path="plugins/FreeTrain.structure.piugin.7.shino/メッセージ.txt" />
+  <notice path="plugins/FreeTrain.structure.piugin.8.shino/メッセージ.txt" />
+  <notice path="plugins/JRcentral.tokaiface series.hermes/read me.txt" />
+  <notice path="plugins/Train's plugin Office0002/read me.txt" />
+  <notice path="plugins/aichi.loopline.hermes/read me.txt" />
+  <notice path="plugins/gassho.Hermes/read�@me.txt" />
+  <notice path="plugins/hinisu.baseballstadium/readme.txt" />
+  <notice path="plugins/info.hiyohiyo.riorio.freetrain.rail.structure.horitake/メモ.txt" />
+  <notice path="plugins/jp.big.ayase.freetrain.road/readme.txt" />
+  <notice path="plugins/jp.co.hotmail.kitapoppoya.TokyoSub01/01・02系用プラグイン.txt" />
+  <notice path="plugins/jp.co.hotmail.kitapoppoya.TokyoSub01/たいふーん氏8000系差し替えの使い方.txt" />
+  <notice path="plugins/jp.co.infoseek.hp.t-tomonori.land1/read_me.txt" />
+  <notice path="plugins/jp.co.infoseek.hp.t-tomonori.land2/read_me.txt" />
+  <notice path="plugins/jp.co.infoseek.hp.t-tomonori.road1/read_me.txt" />
+  <notice path="plugins/jp.co.infoseek.hp.t-tomonori.sanyo/read_me.txt" />
+  <notice path="plugins/jp.co.infoseek.hp.t-tomonori.trains.noto/read_me.txt" />
+  <notice path="plugins/jp.co.infoseek.hp.t-tomonori.trains.tenryu/read_me.txt" />
+  <notice path="plugins/jp.geocities.freetrain_ft.mapCapture/memo.txt" />
+  <notice path="plugins/jp.geocities.freetrain_ft.mapCapture/ژسژ«.txt" />
+  <notice path="plugins/kozatetsu.keirin/説明的な.txt" />
+  <notice path="plugins/org.kohsuke.freetrain.structure.teha/readme.txt" />
+  <notice path="plugins/type1500/お読みください.txt" />
+  <notice path="readmeV2.txt" />
+  <xml-include manifest="plugins/1703d.E233_keiyo/plugin.xml" entity="E233keiyo" path="plugins/1703d.E233_keiyo/E233/E233keiyo.xml" />
+  <xml-include manifest="plugins/1703d.E233_keiyo/plugin.xml" entity="E233keiyo2" path="plugins/1703d.E233_keiyo/E233/E233keiyo2.xml" />
+  <xml-include manifest="plugins/1703d.E233_keiyo/plugin.xml" entity="e209keiyo" path="plugins/1703d.E233_keiyo/209/209keiyo.xml" />
+  <xml-include manifest="plugins/1703d.E233_keiyo/plugin.xml" entity="e209sobu" path="plugins/1703d.E233_keiyo/209/209sobu.xml" />
+  <xml-include manifest="plugins/1703d.E233_keiyo/plugin.xml" entity="e209kt" path="plugins/1703d.E233_keiyo/209/209kt.xml" />
+  <xml-include manifest="plugins/1703d.keisei.AE/plugin.xml" entity="AE" path="plugins/1703d.keisei.AE/AE/AE.xml" />
+</plugin-set>
