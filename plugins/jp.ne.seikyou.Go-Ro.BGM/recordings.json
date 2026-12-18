@@ -1,0 +1,69 @@
+{
+  "sampleRate": 48000,
+  "tailSeconds": 6,
+  "opusBitrate": "96k",
+  "targetLufs": -23,
+  "ffmpeg": "ffmpeg version 9.1",
+  "tracks": [
+    {
+      "id": "{445_FT-bgm-C000-0000-4C8B212Dharu}",
+      "name": "VALLEY TRAIN",
+      "author": "haru",
+      "source": "445_FT.mid",
+      "sourceBytes": 47785,
+      "sourceSha256": "3de29f6624b45b1ba1ccf46eecb51bf57267f48a2d66820378a96a7aac5e0ed5",
+      "renderer": "FluidSynth",
+      "rendererVersion": "2.6.4",
+      "bank": "MuseScore_General.sf3",
+      "bankSha256": "5b85b6c2c61d10b2b91cddd41efcce7b25cd31c8271d511c73afafbef20b6fa3",
+      "rendererSettings": {
+        "reverb": true,
+        "chorus": true,
+        "renderGain": 0.2
+      },
+      "endOfTrackTicks": 159750,
+      "ticksPerQuarter": 480,
+      "recording": "445_FT.opus",
+      "periodFrames": 9518745,
+      "marginFrames": 4800,
+      "sha256": "97343080f276dc54f957a7a5dd800652a9bf8384d076607a8a33be998120f15f",
+      "bytes": 2885936,
+      "master": "445_FT.flac",
+      "masterSha256": "2e8a031a6cd257fc5ae76c6aaf6f6626781d79bd705df6ae8fc4e8a34f1789c8",
+      "masterBytes": 40970290,
+      "gainDb": 4.4,
+      "lufs": -23.0,
+      "truePeakDb": -6.4
+    },
+    {
+      "id": "{473_FT-bgm-C000-0000-4C8B212Dharu}",
+      "name": "摩天楼",
+      "author": "haru",
+      "source": "473_FT.mid",
+      "sourceBytes": 53613,
+      "sourceSha256": "09e524a9630c3ba8a9c567834ca58196ee251d3627df0c2ec50819b947ecd60d",
+      "renderer": "FluidSynth",
+      "rendererVersion": "2.6.4",
+      "bank": "FluidR3_GM.sf2",
+      "bankSha256": "2ae766ab5c5deb6f7fffacd6316ec9f3699998cce821df3163e7b10a78a64066",
+      "rendererSettings": {
+        "reverb": true,
+        "chorus": true,
+        "renderGain": 0.2
+      },
+      "endOfTrackTicks": 140620,
+      "ticksPerQuarter": 480,
+      "recording": "473_FT.opus",
+      "periodFrames": 10166754,
+      "marginFrames": 4800,
+      "sha256": "7746f91a687ca64b5817ab2960e6986ea867c4233e3d23e80ec83912b205e8c8",
+      "bytes": 2944322,
+      "master": "473_FT.flac",
+      "masterSha256": "d3a997550d55a5a100cc53b9ed2d54766662de279401648485885c3b4bda96da",
+      "masterBytes": 40108031,
+      "gainDb": 4.6,
+      "lufs": -23.0,
+      "truePeakDb": -6.5
+    }
+  ]
+}
