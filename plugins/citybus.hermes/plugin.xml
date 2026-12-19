@@ -8,7 +8,6 @@
 	<title>公営バスセット</title>
 	<author>Hermes</author>
 	<homepage>nothing</homepage>	
-	<depend on="jp.co.tripod.chiname.lib" />
 
 	<contribution type="picture" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1Y001}">
 		<picture src="ycbus.bmp"/>

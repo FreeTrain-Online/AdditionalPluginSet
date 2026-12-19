@@ -86,7 +86,6 @@
 	<title>自動車　コンテナトレーラ</title>
 	<author>りおりお書換←C477@2両目</author>
 	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>	
-	<depend on="jp.co.tripod.chiname.lib" />	
 	
 	<contribution type="picture" id="{riorio-cars-4295-C477-FA9010ACD1B9}">
 		<picture src="cars_container.bmp"/>
