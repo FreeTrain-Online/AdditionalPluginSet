@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<plugin-set schemaVersion="1" id="exav-additional-v2-nonfree" version="2.1.0.10" sourceRevision="55ac13e7d292b1d003cf6f97a63be1675d7202f4" profile="exav-v2">
-  <plugins root="plugins" discovery="immediate-children" encoding="utf-8" />
+<!-- Original ExAV V2 source revision: 55ac13e7d292b1d003cf6f97a63be1675d7202f4 -->
+<plugin-set schemaVersion="1" id="exav-additional-v2-nonfree" version="2.1.0.10">
+  <plugins root="plugins" discovery="immediate-children" />
+  <exclude plugin="jp.geocities.freetrain_ft.mapCapture" reason="Requires the original Windows desktop map-capture extension." />
   <credits defaultLocale="ja">
     <locale lang="en">
       <button>Additional plugin credits</button>
