@@ -19,7 +19,6 @@
 	<title>半ボクセル住宅</title>
 	<author>C477@2両目</author>
 	<homepage>http://www.rocket.ne.jp/~nao/</homepage>	
-	<depend on="jp.co.tripod.chiname.lib.halfvoxel" />	
 	
 	<contribution type="picture" id="{4C6004F7-F92F-40B7-C477-EEF24FD4231E}">
 		<picture src="smallhouses3.bmp"/>
