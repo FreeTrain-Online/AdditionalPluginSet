@@ -1,6 +1,6 @@
 # AdditionalPluginSet
 
-This is a suite of plugins for FreeTrain with rolling stock, stations, railway and road infrastructure, buildings, scenery, background music, and tools such as full-map capture. Each plugin lives under `plugins/` with a `plugin.xml` manifest and any assets or binaries it uses.
+This is a suite of plugins for FreeTrain with rolling stock, stations, railway and road infrastructure, buildings, scenery, and background music. Each plugin lives under `plugins/` with a `plugin.xml` manifest and any assets or binaries it uses.
 
 ## Provenance
 
@@ -10,7 +10,7 @@ This package comes from the **FreeTrain EX A-version** project. The upstream V2 
 
 **りおりお (Riorio)** and **モガミ (Mogami)** assembled the original collection with contributions from individual plugin authors and sites, 暇’s rolling stock archive, the original FreeTrain uploader, and the EX Av wiki. [Original  credits](readmeV2.txt).
 
-The plugin manifests record the original titles and, where supplied, author names and homepage URLs. The map capture plugin also includes [nanashi’s acknowledgments](plugins/jp.geocities.freetrain_ft.mapCapture/謝辞.txt).
+The plugin manifests record the original titles and, where supplied, author names and homepage URLs.
 
 ## Redistribution
 

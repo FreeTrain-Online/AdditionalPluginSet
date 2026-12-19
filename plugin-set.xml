@@ -2,7 +2,6 @@
 <!-- Original ExAV V2 source revision: 55ac13e7d292b1d003cf6f97a63be1675d7202f4 -->
 <plugin-set schemaVersion="1" id="exav-additional-v2-nonfree" version="2.1.0.10">
   <plugins root="plugins" discovery="immediate-children" />
-  <exclude plugin="jp.geocities.freetrain_ft.mapCapture" reason="Requires the original Windows desktop map-capture extension." />
   <credits defaultLocale="ja">
     <locale lang="en">
       <button>Additional plugin credits</button>
@@ -178,8 +177,6 @@ Thank you to all the authors of these plugins.</text>
   <notice path="plugins/jp.co.infoseek.hp.t-tomonori.sanyo/read_me.txt" />
   <notice path="plugins/jp.co.infoseek.hp.t-tomonori.trains.noto/read_me.txt" />
   <notice path="plugins/jp.co.infoseek.hp.t-tomonori.trains.tenryu/read_me.txt" />
-  <notice path="plugins/jp.geocities.freetrain_ft.mapCapture/memo.txt" />
-  <notice path="plugins/jp.geocities.freetrain_ft.mapCapture/謝辞.txt" />
   <notice path="plugins/kozatetsu.keirin/説明的な.txt" />
   <notice path="plugins/org.kohsuke.freetrain.structure.teha/readme.txt" />
   <notice path="plugins/type1500/お読みください.txt" />
