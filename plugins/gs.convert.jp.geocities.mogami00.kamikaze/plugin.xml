@@ -1,24 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
- <plug-in>
-  <title>建物総合コンバート　モガミ</title>
-  <author>りおりお</author>
-  <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-  <depend on="jp.geocities.mogami00.kamikaze" />
-
-  <contribution type="GenericStructure" id="{8753CB0B-6B55-4508-8A01-14763E0C38D5}-gs" >
-   <group>神風財閥ビル</group>
-   <price>550000000</price>
-   <size>5,3</size>
-   <structure>
-    <category byname="貸事務所"/> 
-   </structure>
-   <height>12</height>
-   <population>
-    <class name="freetrain.contributions.population.OfficePopulation"/>
-    <base>4000</base>
-   </population>
-   <sprite origin="0,0" offset="201">
-    <picture ref="{0EA559E2-57A4-4D7F-BCFF-27CE13BAF090}"/>
-   </sprite>
-  </contribution>
- </plug-in>
+<?xml version="1.0" encoding="utf-8"?>
+<plug-in>
+    <title>建物総合コンバート　モガミ</title>
+    <author>Riorio</author>
+    <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
+    <depend on="jp.geocities.mogami00.kamikaze" />
+    <contribution type="GenericStructure" id="{8753CB0B-6B55-4508-8A01-14763E0C38D5}-gs">
+      <group>神風財閥ビル</group>
+      <price>550000000</price>
+      <size>5,3</size>
+      <structure>
+        <category byid="1101" />
+      </structure>
+      <height>12</height>
+      <population>
+        <class name="freetrain.contributions.population.OfficePopulation" />
+        <base>4000</base>
+      </population>
+      <sprite origin="0,0" offset="201">
+        <picture ref="{0EA559E2-57A4-4D7F-BCFF-27CE13BAF090}" />
+      </sprite>
+      <category byid="1101" />
+    </contribution>
+    <localizations schemaVersion="1" sourceLocale="en">
+      <locale lang="ja">
+        <text field="author" source="Riorio">りおりお</text>
+      </locale>
+    </localizations>
+  </plug-in>

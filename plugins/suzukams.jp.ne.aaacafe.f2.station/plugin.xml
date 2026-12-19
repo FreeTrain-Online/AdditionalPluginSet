@@ -1,50 +1,55 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>HIMA駅舎</title>
-	<author>暇</author>
-	<homepage></homepage>
-	
-	<contribution type="station" id="{0405292143}l3574341">
-		<name>小駅用駅舎01</name>
-		<price>7000000</price>
-		<operationCost>120000</operationCost>
-		<size>1,1</size>
-		<height>1</height>
-		<sprite origin="0,0" offset="8">
-			<picture src="Small01.bmp"/>
-		</sprite>
-	</contribution>
-
-	<contribution type="station" id="{0405292143}u373241">
-		<name>小駅用駅舎01</name>
-		<price>7000000</price>
-		<operationCost>120000</operationCost>
-		<size>1,1</size>
-		<height>1</height>
-		<sprite origin="32,0" offset="8">
-			<picture src="Small01.bmp"/>
-		</sprite>
-	</contribution>
-
-	<contribution type="station" id="{0405292143}r6732421">
-		<name>小駅用駅舎01</name>
-		<price>7000000</price>
-		<operationCost>120000</operationCost>
-		<size>1,1</size>
-		<height>1</height>
-		<sprite origin="64,0" offset="8">
-			<picture src="Small01.bmp"/>
-		</sprite>
-	</contribution>
-
-	<contribution type="station" id="{0405292143}w57341">
-		<name>小駅用駅舎01</name>
-		<price>7000000</price>
-		<operationCost>120000</operationCost>
-		<size>1,1</size>
-		<height>1</height>
-		<sprite origin="96,0" offset="8">
-			<picture src="Small01.bmp"/>
-		</sprite>
-	</contribution>
-</plug-in>
+		<title>HIMA駅舎</title>
+		<author>Hima</author>
+		<homepage />
+		<contribution type="station" id="{0405292143}l3574341">
+			<name>小駅用駅舎01</name>
+			<price>7000000</price>
+			<operationCost>120000</operationCost>
+			<size>1,1</size>
+			<height>1</height>
+			<sprite origin="0,0" offset="8">
+				<picture src="Small01.png" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{0405292143}u373241">
+			<name>小駅用駅舎01</name>
+			<price>7000000</price>
+			<operationCost>120000</operationCost>
+			<size>1,1</size>
+			<height>1</height>
+			<sprite origin="32,0" offset="8">
+				<picture src="Small01.png" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{0405292143}r6732421">
+			<name>小駅用駅舎01</name>
+			<price>7000000</price>
+			<operationCost>120000</operationCost>
+			<size>1,1</size>
+			<height>1</height>
+			<sprite origin="64,0" offset="8">
+				<picture src="Small01.png" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{0405292143}w57341">
+			<name>小駅用駅舎01</name>
+			<price>7000000</price>
+			<operationCost>120000</operationCost>
+			<size>1,1</size>
+			<height>1</height>
+			<sprite origin="96,0" offset="8">
+				<picture src="Small01.png" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="Hima">暇</text>
+			</locale>
+		</localizations>
+	</plug-in>

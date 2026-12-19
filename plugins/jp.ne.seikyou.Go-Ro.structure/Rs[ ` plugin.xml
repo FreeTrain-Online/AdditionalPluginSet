@@ -298,17 +298,17 @@
 
 
 	<contribution type="picture" id="{CfeS_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="CfeS_001.bmp"/>
+		<picture src="CfeS_001.png"/>
 	</contribution>
 
 	
 	<contribution type="picture" id="{vhbi_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="vhbi_001.bmp"/>
+		<picture src="vhbi_001.png"/>
 	</contribution>
 
 
 	<contribution type="picture" id="{home_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="home_001.bmp"/>
+		<picture src="home_001.png"/>
 	</contribution>
 
 			
@@ -610,7 +610,7 @@
 	
 
 	<contribution type="picture" id="{885A55E5-F548-1276-83FD-001854178F24}">
-		<picture src="taiyo.bmp"/>
+		<picture src="taiyo.png"/>
 	</contribution>
 
 
@@ -644,8 +644,8 @@
 	<!-- 二車線道路用勾配 -->
 
 	<contribution type="picture" id="{slope_a3road_d-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="slope_a3road_d.bmp">
-			<override when="night" src="slope_a3road_n.bmp" />
+		<picture src="slope_a3road_d.png">
+			<override when="night" src="slope_a3road_n.png" />
 		</picture>
 	</contribution>
 	
@@ -685,7 +685,7 @@
 
 
 	<contribution type="picture" id="{Apartment_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="Apartment_001.bmp"/>
+		<picture src="Apartment_001.png"/>
 	</contribution>
 
 
@@ -769,13 +769,13 @@
 
 
 	<contribution type="picture" id="{factory_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="factory_001.bmp">
-			<override when="night" src="factory_001n.bmp" />
+		<picture src="factory_001.png">
+			<override when="night" src="factory_001n.png" />
 		</picture>
 	</contribution>
 
 	<contribution type="picture" id="{warehouse_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="warehouse_001.bmp"/>
+		<picture src="warehouse_001.png"/>
 	</contribution>
 
 
@@ -853,20 +853,20 @@
 
 
 	<contribution type="picture" id="{FarmStr_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="FarmStr_001.bmp"/>
+		<picture src="FarmStr_001.png"/>
 	</contribution>
 
 	<contribution type="picture" id="{FarmStr_002-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="FarmStr_002.bmp">
-			<override when="autumn" src="FarmStr_002AUT.bmp" />
-			<override when="winter" src="FarmStr_002WIN.bmp" />
+		<picture src="FarmStr_002.png">
+			<override when="autumn" src="FarmStr_002AUT.png" />
+			<override when="winter" src="FarmStr_002WIN.png" />
 		</picture>
 	</contribution>
 
 	<contribution type="picture" id="{FarmStr_003-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="FarmStr_003.bmp">
-			<override when="autumn" src="FarmStr_003AUT.bmp" />
-			<override when="winter" src="FarmStr_003WIN.bmp" />
+		<picture src="FarmStr_003.png">
+			<override when="autumn" src="FarmStr_003AUT.png" />
+			<override when="winter" src="FarmStr_003WIN.png" />
 		</picture>
 	</contribution>
 
@@ -937,8 +937,8 @@
 
 
 	<contribution type="picture" id="{vhbi_005-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="vhbi_005.bmp">
-			<override when="night" src="vhbi_005n.bmp" />
+		<picture src="vhbi_005.png">
+			<override when="night" src="vhbi_005n.png" />
 		</picture>
 	</contribution>
 
@@ -1065,8 +1065,8 @@
 			
 
 	<contribution type="picture" id="{RentalVideoShop_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="RentalVideoShop_001.bmp">
-			<override when="night" src="RentalVideoShop_001n.bmp" />
+		<picture src="RentalVideoShop_001.png">
+			<override when="night" src="RentalVideoShop_001n.png" />
 		</picture>
 	</contribution>
 
@@ -1122,8 +1122,8 @@
 
 
 	<contribution type="picture" id="{CreditA_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="CreditA_001.bmp">
-			<override when="night" src="CreditA_001n.bmp" />
+		<picture src="CreditA_001.png">
+			<override when="night" src="CreditA_001n.png" />
 		</picture>
 	</contribution>
 
@@ -1179,8 +1179,8 @@
 
 
 	<contribution type="picture" id="{MensWearShop_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="MensWearShop_001.bmp">
-			<override when="night" src="MensWearShop_001n.bmp" />
+		<picture src="MensWearShop_001.png">
+			<override when="night" src="MensWearShop_001n.png" />
 		</picture>
 	</contribution>
 
@@ -1236,8 +1236,8 @@
 
 
 	<contribution type="picture" id="{supermarket_001-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="supermarket_001.bmp">
-			<override when="night" src="supermarket_001n.bmp" />
+		<picture src="supermarket_001.png">
+			<override when="night" src="supermarket_001n.png" />
 		</picture>
 	</contribution>
 
@@ -1367,7 +1367,7 @@
 	
 
 	<contribution type="picture" id="{home_002-pcon-C000-0000-4C8B212DD67q}">
-		<picture src="home_002.bmp">
+		<picture src="home_002.png">
 		</picture>
 	</contribution>
 

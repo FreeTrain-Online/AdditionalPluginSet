@@ -1,124 +1,153 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<!DOCTYPE plug-in [
-<!ENTITY housePopulation3 '
-	<population>
-		<class name="freetrain.contributions.population.ResidentialPopulation"/>
-		<base>3</base>
-	</population>
-'>
-<!ENTITY housePopulation6 '
-	<population>
-		<class name="freetrain.contributions.population.ResidentialPopulation"/>
-		<base>6</base>
-	</population>
-'>
-
-]>
-
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>半ボクセル住宅</title>
-	<author>C477@2両目</author>
-	<homepage>http://www.rocket.ne.jp/~nao/</homepage>	
-	
-	<contribution type="picture" id="{4651FD66-5C38-4801-C477-A2DACDE416DF}">
-		<picture src="smallhouses2.bmp"/>
-	</contribution>
-
-	<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-0">
-		<group>半ボクセル建築</group>
-		<subgroup>スレート葺き住宅</subgroup>
-		<name>切妻三階建てA</name>
-		<price>5500000</price>
-		<height>1</height>
-		&housePopulation3;
-		<sprite>
-			<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}"/>
-			<map from="0,*,0" to="{COLORLIB-PASTEL}"/>
-			<pattern direction="west" side="either" origin="0,0"/>
-			<pattern direction="south" side="either" origin="24,0"/>
-			<pattern direction="east" side="either" origin="48,0"/>
-			<pattern direction="north" side="either" origin="72,0"/>
-		</sprite>
-	</contribution>
-	<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-1">
-		<group>半ボクセル建築</group>
-		<subgroup>スレート葺き住宅</subgroup>
-		<name>切妻三階建てB</name>
-		<price>5500000</price>
-		<height>1</height>
-		&housePopulation3;
-		<sprite>
-			<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}"/>
-			<map from="0,*,0" to="{COLORLIB-PASTEL}"/>
-			<pattern direction="west" side="either" origin="0,24"/>
-			<pattern direction="south" side="either" origin="24,24"/>
-			<pattern direction="east" side="either" origin="48,24"/>
-			<pattern direction="north" side="either" origin="72,24"/>
-		</sprite>
-	</contribution>
-	<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-2">
-		<group>半ボクセル建築</group>
-		<subgroup>スレート葺き住宅</subgroup>
-		<name>車庫付切妻三階建てA</name>
-		<price>5500000</price>
-		<height>1</height>
-		&housePopulation3;
-		<sprite>
-			<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}"/>
-			<map from="0,*,0" to="{COLORLIB-PASTEL}"/>
-			<pattern direction="west" side="either" origin="0,48"/>
-			<pattern direction="south" side="either" origin="24,48"/>
-			<pattern direction="east" side="either" origin="48,48"/>
-			<pattern direction="north" side="either" origin="72,48"/>
-		</sprite>
-	</contribution>
-	<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-3">
-		<group>半ボクセル建築</group>
-		<subgroup>スレート葺き住宅</subgroup>
-		<name>車庫付切妻三階建てB</name>
-		<price>5500000</price>
-		<height>1</height>
-		&housePopulation3;
-		<sprite>
-			<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}"/>
-			<map from="0,*,0" to="{COLORLIB-PASTEL}"/>
-			<pattern direction="west" side="either" origin="0,72"/>
-			<pattern direction="south" side="either" origin="24,72"/>
-			<pattern direction="east" side="either" origin="48,72"/>
-			<pattern direction="north" side="either" origin="72,72"/>
-		</sprite>
-	</contribution>
-	<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-4">
-		<group>半ボクセル建築</group>
-		<subgroup>スレート葺き住宅</subgroup>
-		<name>車庫付切妻三階建てC</name>
-		<price>6000000</price>
-		<height>1</height>
-		&housePopulation6;
-		<sprite>
-			<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}"/>
-			<map from="0,*,0" to="{COLORLIB-PASTEL}"/>
-			<pattern direction="west" side="either" origin="0,96"/>
-			<pattern direction="south" side="either" origin="24,96"/>
-			<pattern direction="east" side="either" origin="48,96"/>
-			<pattern direction="north" side="either" origin="72,96"/>
-		</sprite>
-	</contribution>
-	<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-5">
-		<group>半ボクセル建築</group>
-		<subgroup>スレート葺き住宅</subgroup>
-		<name>寄棟三階建て</name>
-		<price>6000000</price>
-		<height>1</height>
-		&housePopulation6;
-		<sprite>
-			<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}"/>
-			<map from="0,*,0" to="{COLORLIB-PASTEL}"/>
-			<pattern direction="west" side="either" origin="0,121"/>
-			<pattern direction="south" side="either" origin="24,121"/>
-			<pattern direction="east" side="either" origin="48,121"/>
-			<pattern direction="north" side="either" origin="72,121"/>
-		</sprite>
-	</contribution>
-
-</plug-in>
+		<title>Half-voxel Houses</title>
+		<author>C477@2-ryome</author>
+		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<contribution type="picture" id="{4651FD66-5C38-4801-C477-A2DACDE416DF}">
+			<picture src="smallhouses2.png" />
+		</contribution>
+		<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-0">
+			<group>Half-voxel buildings</group>
+			<subgroup>Slate-roofed houses</subgroup>
+			<name>Three-story gabled house A</name>
+			<price>5500000</price>
+			<height>1</height>
+			<population>
+				<class name="freetrain.contributions.population.ResidentialPopulation" />
+				<base>3</base>
+			</population>
+			<sprite>
+				<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}" />
+				<map from="0,*,0" to="{COLORLIB-PASTEL}" />
+				<pattern direction="west" side="either" origin="0,0" />
+				<pattern direction="south" side="either" origin="24,0" />
+				<pattern direction="east" side="either" origin="48,0" />
+				<pattern direction="north" side="either" origin="72,0" />
+			</sprite>
+			<category byid="0101" />
+		</contribution>
+		<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-1">
+			<group>Half-voxel buildings</group>
+			<subgroup>Slate-roofed houses</subgroup>
+			<name>Three-story gabled house B</name>
+			<price>5500000</price>
+			<height>1</height>
+			<population>
+				<class name="freetrain.contributions.population.ResidentialPopulation" />
+				<base>3</base>
+			</population>
+			<sprite>
+				<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}" />
+				<map from="0,*,0" to="{COLORLIB-PASTEL}" />
+				<pattern direction="west" side="either" origin="0,24" />
+				<pattern direction="south" side="either" origin="24,24" />
+				<pattern direction="east" side="either" origin="48,24" />
+				<pattern direction="north" side="either" origin="72,24" />
+			</sprite>
+			<category byid="0101" />
+		</contribution>
+		<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-2">
+			<group>Half-voxel buildings</group>
+			<subgroup>Slate-roofed houses</subgroup>
+			<name>Three-story gabled house with garage A</name>
+			<price>5500000</price>
+			<height>1</height>
+			<population>
+				<class name="freetrain.contributions.population.ResidentialPopulation" />
+				<base>3</base>
+			</population>
+			<sprite>
+				<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}" />
+				<map from="0,*,0" to="{COLORLIB-PASTEL}" />
+				<pattern direction="west" side="either" origin="0,48" />
+				<pattern direction="south" side="either" origin="24,48" />
+				<pattern direction="east" side="either" origin="48,48" />
+				<pattern direction="north" side="either" origin="72,48" />
+			</sprite>
+			<category byid="0101" />
+		</contribution>
+		<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-3">
+			<group>Half-voxel buildings</group>
+			<subgroup>Slate-roofed houses</subgroup>
+			<name>Three-story gabled house with garage B</name>
+			<price>5500000</price>
+			<height>1</height>
+			<population>
+				<class name="freetrain.contributions.population.ResidentialPopulation" />
+				<base>3</base>
+			</population>
+			<sprite>
+				<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}" />
+				<map from="0,*,0" to="{COLORLIB-PASTEL}" />
+				<pattern direction="west" side="either" origin="0,72" />
+				<pattern direction="south" side="either" origin="24,72" />
+				<pattern direction="east" side="either" origin="48,72" />
+				<pattern direction="north" side="either" origin="72,72" />
+			</sprite>
+			<category byid="0101" />
+		</contribution>
+		<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-4">
+			<group>Half-voxel buildings</group>
+			<subgroup>Slate-roofed houses</subgroup>
+			<name>Three-story gabled house with garage C</name>
+			<price>6000000</price>
+			<height>1</height>
+			<population>
+				<class name="freetrain.contributions.population.ResidentialPopulation" />
+				<base>6</base>
+			</population>
+			<sprite>
+				<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}" />
+				<map from="0,*,0" to="{COLORLIB-PASTEL}" />
+				<pattern direction="west" side="either" origin="0,96" />
+				<pattern direction="south" side="either" origin="24,96" />
+				<pattern direction="east" side="either" origin="48,96" />
+				<pattern direction="north" side="either" origin="72,96" />
+			</sprite>
+			<category byid="0101" />
+		</contribution>
+		<contribution type="HalfVoxelStructure" id="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-5">
+			<group>Half-voxel buildings</group>
+			<subgroup>Slate-roofed houses</subgroup>
+			<name>Three-story hip-roofed house</name>
+			<price>6000000</price>
+			<height>1</height>
+			<population>
+				<class name="freetrain.contributions.population.ResidentialPopulation" />
+				<base>6</base>
+			</population>
+			<sprite>
+				<picture ref="{4651FD66-5C38-4801-C477-A2DACDE416DF}" />
+				<map from="0,*,0" to="{COLORLIB-PASTEL}" />
+				<pattern direction="west" side="either" origin="0,121" />
+				<pattern direction="south" side="either" origin="24,121" />
+				<pattern direction="east" side="either" origin="48,121" />
+				<pattern direction="north" side="either" origin="72,121" />
+			</sprite>
+			<category byid="0101" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Half-voxel Houses">半ボクセル住宅</text>
+				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-0" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-0" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-0" field="name" source="Three-story gabled house A">切妻三階建てA</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-1" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-1" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-1" field="name" source="Three-story gabled house B">切妻三階建てB</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-2" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-2" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-2" field="name" source="Three-story gabled house with garage A">車庫付切妻三階建てA</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-3" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-3" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-3" field="name" source="Three-story gabled house with garage B">車庫付切妻三階建てB</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-4" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-4" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-4" field="name" source="Three-story gabled house with garage C">車庫付切妻三階建てC</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-5" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-5" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
+				<text contribution="{2A8208CD-67C7-46A6-C477-830F25C8F3D2}-5" field="name" source="Three-story hip-roofed house">寄棟三階建て</text>
+			</locale>
+		</localizations>
+	</plug-in>

@@ -1,21 +1,26 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>鉄道施設プラグイン</title>
-	<author>綾瀬ヒロ</author>
-	<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
-
-	<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RailStructureImg-TurnTable}">
-		<picture src="ttable.bmp"/>
-	</contribution>
-
-	<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-TurnTable-1}">
-		<group>転車台</group>
-		<price>5000000</price>
-		<size>3,3</size>
-		<height>1</height>
-		<sprite origin="0,0" offset="32">
-			<picture ref="{FreeTrain-AYASE-Hiro-RailStructureImg-TurnTable}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-</plug-in>
+		<title>Railway Facilities</title>
+		<author>Hiro Ayase</author>
+		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RailStructureImg-TurnTable}">
+			<picture src="ttable.png" />
+		</contribution>
+		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-TurnTable-1}">
+			<group>転車台</group>
+			<price>5000000</price>
+			<size>3,3</size>
+			<height>1</height>
+			<sprite origin="0,0" offset="32">
+				<picture ref="{FreeTrain-AYASE-Hiro-RailStructureImg-TurnTable}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Railway Facilities">鉄道施設プラグイン</text>
+				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+			</locale>
+		</localizations>
+	</plug-in>

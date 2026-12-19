@@ -1,144 +1,155 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<!DOCTYPE plug-in [
-<!ENTITY hangar_L '
-		<price>160000000</price>
-		<size>6,6</size>
-		<height>2</height>
-		<structure>
-			<category byname="格納庫"/>
-		</structure>	
-		<computerCannotBuild/>
-'>
-<!ENTITY hangar_M '
-		<price>120000000</price>
-		<height>2</height>
-		<structure>
-			<category byname="格納庫"/>
-		</structure>	
-		<computerCannotBuild/>
-'>
-<!ENTITY crWhite '
-	<spriteType name="hueTransform">
-		<map from="0,*,0" to="255,255,255"/>
-	</spriteType>	
-'>
-<!ENTITY crLtBlue '
-	<spriteType name="hueTransform">
-		<map from="0,*,0" to="60,130,250"/>
-	</spriteType>	
-'>
-<!ENTITY crSkyBlue '
-	<spriteType name="hueTransform">
-		<map from="0,*,0" to="0,180,230"/>
-	</spriteType>	
-'>
-<!ENTITY crDkGreen '
-	<spriteType name="hueTransform">
-		<map from="0,*,0" to="0,190,60"/>
-	</spriteType>	
-'>
-
-]>
-
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>旅客機格納庫</title>
-	<author>C477@2両目</author>
-	<homepage>http://www.rocket.ne.jp/~nao/</homepage>
-
-	<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01">
-		<picture src="airport_hangarL1.bmp"/>
-	</contribution>
-	<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02">
-		<picture src="airport_hangarL2.bmp"/>
-	</contribution>
-	<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03">
-		<picture src="airport_hangarM1.bmp"/>
-	</contribution>
-	<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04">
-		<picture src="airport_hangarM2.bmp"/>
-	</contribution>
-		
-	<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l1">
-		<group>旅客機格納庫</group>
-		<design>大Ａ</design>
-		&hangar_L;
-		&crLtBlue;
-		&crSkyBlue;
-		&crWhite;
-		<sprite origin="0,128" offset="72">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01"/>
-		</sprite>		
-		<sprite origin="192,128" offset="72">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01"/>
-		</sprite>		
-		<sprite origin="0,0" offset="72">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01"/>
-		</sprite>		
-		<sprite origin="192,0" offset="72">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01"/>
-		</sprite>		
-	</contribution>
-	<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l2">
-		<group>旅客機格納庫</group>
-		<design>大Ｂ</design>
-		&hangar_L;
-		&crLtBlue;
-		&crSkyBlue;
-		&crWhite;
-		<sprite origin="0,128" offset="72">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02"/>
-		</sprite>		
-		<sprite origin="192,128" offset="72">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02"/>
-		</sprite>		
-		<sprite origin="0,0" offset="72">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02"/>
-		</sprite>		
-		<sprite origin="192,0" offset="72">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02"/>
-		</sprite>		
-	</contribution>
-	<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m1">
-		<group>旅客機格納庫</group>
-		<design>中Ａ</design>
-		&hangar_M;
-		&crLtBlue;
-		&crSkyBlue;
-		&crDkGreen;
-		<size>5,4</size>
-		<sprite origin="0,112" offset="64">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03"/>
-		</sprite>		
-		<sprite origin="144,112" offset="56" opposite="true">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03"/>
-		</sprite>		
-		<sprite origin="0,0" offset="64">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03"/>
-		</sprite>		
-		<sprite origin="144,0" offset="56" opposite="true">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03"/>
-		</sprite>		
-	</contribution>
-	<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m2">
-		<group>旅客機格納庫</group>
-		<design>中Ｂ</design>
-		&hangar_M;
-		<size>5,5</size>
-		&crLtBlue;
-		&crSkyBlue;
-		&crDkGreen;
-		<sprite origin="0,112" offset="64">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04"/>
-		</sprite>		
-		<sprite origin="160,112" offset="64">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04"/>
-		</sprite>		
-		<sprite origin="0,0" offset="64">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04"/>
-		</sprite>		
-		<sprite origin="160,0" offset="64">
-			<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04"/>
-		</sprite>		
-	</contribution>
-	
-</plug-in>
+		<title>旅客機格納庫</title>
+		<author>C477@2-ryome</author>
+		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01">
+			<picture src="airport_hangarL1.png" />
+		</contribution>
+		<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02">
+			<picture src="airport_hangarL2.png" />
+		</contribution>
+		<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03">
+			<picture src="airport_hangarM1.png" />
+		</contribution>
+		<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04">
+			<picture src="airport_hangarM2.png" />
+		</contribution>
+		<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l1">
+			<group>旅客機格納庫</group>
+			<design>大Ａ</design>
+			<price>160000000</price>
+			<size>6,6</size>
+			<height>2</height>
+			<structure>
+				<category byid="270170" />
+			</structure>
+			<computerCannotBuild />
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="60,130,250" />
+			</spriteType>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="0,180,230" />
+			</spriteType>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="255,255,255" />
+			</spriteType>
+			<sprite origin="0,128" offset="72">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01" />
+			</sprite>
+			<sprite origin="192,128" offset="72">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01" />
+			</sprite>
+			<sprite origin="0,0" offset="72">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01" />
+			</sprite>
+			<sprite origin="192,0" offset="72">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01" />
+			</sprite>
+			<category byid="270170" />
+		</contribution>
+		<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l2">
+			<group>旅客機格納庫</group>
+			<design>大Ｂ</design>
+			<price>160000000</price>
+			<size>6,6</size>
+			<height>2</height>
+			<structure>
+				<category byid="270170" />
+			</structure>
+			<computerCannotBuild />
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="60,130,250" />
+			</spriteType>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="0,180,230" />
+			</spriteType>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="255,255,255" />
+			</spriteType>
+			<sprite origin="0,128" offset="72">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02" />
+			</sprite>
+			<sprite origin="192,128" offset="72">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02" />
+			</sprite>
+			<sprite origin="0,0" offset="72">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02" />
+			</sprite>
+			<sprite origin="192,0" offset="72">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-02" />
+			</sprite>
+			<category byid="270170" />
+		</contribution>
+		<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m1">
+			<group>旅客機格納庫</group>
+			<design>中Ａ</design>
+			<price>120000000</price>
+			<height>2</height>
+			<structure>
+				<category byid="270170" />
+			</structure>
+			<computerCannotBuild />
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="60,130,250" />
+			</spriteType>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="0,180,230" />
+			</spriteType>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="0,190,60" />
+			</spriteType>
+			<size>5,4</size>
+			<sprite origin="0,112" offset="64">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03" />
+			</sprite>
+			<sprite origin="144,112" offset="56" opposite="true">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03" />
+			</sprite>
+			<sprite origin="0,0" offset="64">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03" />
+			</sprite>
+			<sprite origin="144,0" offset="56" opposite="true">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-03" />
+			</sprite>
+			<category byid="270170" />
+		</contribution>
+		<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m2">
+			<group>旅客機格納庫</group>
+			<design>中Ｂ</design>
+			<price>120000000</price>
+			<height>2</height>
+			<structure>
+				<category byid="270170" />
+			</structure>
+			<computerCannotBuild />
+			<size>5,5</size>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="60,130,250" />
+			</spriteType>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="0,180,230" />
+			</spriteType>
+			<spriteType name="hueTransform">
+				<map from="0,*,0" to="0,190,60" />
+			</spriteType>
+			<sprite origin="0,112" offset="64">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04" />
+			</sprite>
+			<sprite origin="160,112" offset="64">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04" />
+			</sprite>
+			<sprite origin="0,0" offset="64">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04" />
+			</sprite>
+			<sprite origin="160,0" offset="64">
+				<picture ref="{6B576D34-4544-4FB9-C477-6FA7DA640201}-04" />
+			</sprite>
+			<category byid="270170" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="C477@2-ryome">C477@2両目</text>
+			</locale>
+		</localizations>
+	</plug-in>

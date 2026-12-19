@@ -1,193 +1,187 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<!DOCTYPE plug-in [
-<!ENTITY towerparking '
-	<group>タワーパーキング</group>
-	<price>2500000</price>
-	<size>1,1</size>
-	<minHeight>3</minHeight>
-	<maxHeight>5</maxHeight>
-	<population>
-		<class name="freetrain.contributions.population.OfficePopulation"/>
-		<base>1</base>
-	</population>
-'>
-]>
-
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-
-	<title>タワーパーキング</title>
-	<author>ジャガイモ</author>
-	<homepage>http://homepage1.nifty.com/jagaimo/west_necom/</homepage>
-
-	<contribution type="picture" id="{jagaimo-structure-towerparking-a}">
-		<picture src="towerparking.bmp">
-			<!--<override when="night" src="bldg_s01cv_n.bmp" />-->
-		</picture>
-	</contribution>
-
-	<contribution type="picture" id="{jagaimo-structure-towerparking-b}">
-		<picture src="towerparking_big.bmp">
-			<!--<override when="night" src="bldg_s01cv_n.bmp" />-->
-		</picture>
-	</contribution>
-
-
-
-
-	
-	<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-1">
-		
-		&towerparking;
-
-		<design>タイプA</design>
-		<structure>
-			<category byname="駐車場"/>
-		</structure>
-		<pictures>
-			<top origin=" 0, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin=" 0, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-		<pictures>
-			<top origin=" 0, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin="32, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-		<pictures>
-			<top origin=" 0, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin="64, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-
-	</contribution>
-	
-	<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-2">
-		
-		&towerparking;
-
-		<design>タイプB</design>
-		<structure>
-			<category byname="駐車場"/>
-		</structure>
-		<pictures>
-			<top origin=" 32, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin=" 0, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-		<pictures>
-			<top origin=" 32, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin="32, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-		<pictures>
-			<top origin=" 32, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin="64, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-
-	</contribution>
-	
-	<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-3">
-		
-		&towerparking;
-
-		<design>タイプC</design>
-		<structure>
-			<category byname="駐車場"/>
-		</structure>
-		<pictures>
-			<top origin=" 64, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin=" 0, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-		<pictures>
-			<top origin=" 64, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin="32, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-		<pictures>
-			<top origin=" 64, 14" offset="2">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</top>
-			<middle origin=" 0, 40" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</middle>
-			<bottom origin="64, 72" offset="8">
-				<picture ref="{jagaimo-structure-towerparking-a}" />
-			</bottom>
-		</pictures>
-
-	</contribution>
-
-
-	<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-b}-1">
-			
-		<group>タワーパーキング</group>
-		<name>タワーパーキング</name>
-		<price>3500000</price>
-		<size>1,2</size>
-		<height>3</height>
-		<population>
-			<class name="freetrain.contributions.population.OfficePopulation"/>
-			<base>1</base>
-		</population>
-
-		<design>連結タイプ</design>
-		<structure>
-			<category byname="駐車場"/>
-		</structure>
-		<sprite origin="0,89" offset="37">
-			<picture ref="{jagaimo-structure-towerparking-b}" />
-		</sprite>
-
-	</contribution>
-
-</plug-in>
+		<title>タワーパーキング</title>
+		<author>Jagaimo</author>
+		<homepage>http://homepage1.nifty.com/jagaimo/west_necom/</homepage>
+		<contribution type="picture" id="{jagaimo-structure-towerparking-a}">
+			<picture src="towerparking.png">
+				<!--<override when="night" src="bldg_s01cv_n.bmp" />-->
+			</picture>
+		</contribution>
+		<contribution type="picture" id="{jagaimo-structure-towerparking-b}">
+			<picture src="towerparking_big.png">
+				<!--<override when="night" src="bldg_s01cv_n.bmp" />-->
+			</picture>
+		</contribution>
+		<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-1">
+			<group>タワーパーキング</group>
+			<price>2500000</price>
+			<size>1,1</size>
+			<minHeight>3</minHeight>
+			<maxHeight>5</maxHeight>
+			<population>
+				<class name="freetrain.contributions.population.OfficePopulation" />
+				<base>1</base>
+			</population>
+			<design>タイプA</design>
+			<structure>
+				<category byid="8101" />
+			</structure>
+			<pictures>
+				<top origin=" 0, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin=" 0, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<pictures>
+				<top origin=" 0, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin="32, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<pictures>
+				<top origin=" 0, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin="64, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<category byid="8101" />
+		</contribution>
+		<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-2">
+			<group>タワーパーキング</group>
+			<price>2500000</price>
+			<size>1,1</size>
+			<minHeight>3</minHeight>
+			<maxHeight>5</maxHeight>
+			<population>
+				<class name="freetrain.contributions.population.OfficePopulation" />
+				<base>1</base>
+			</population>
+			<design>タイプB</design>
+			<structure>
+				<category byid="8101" />
+			</structure>
+			<pictures>
+				<top origin=" 32, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin=" 0, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<pictures>
+				<top origin=" 32, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin="32, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<pictures>
+				<top origin=" 32, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin="64, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<category byid="8101" />
+		</contribution>
+		<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-3">
+			<group>タワーパーキング</group>
+			<price>2500000</price>
+			<size>1,1</size>
+			<minHeight>3</minHeight>
+			<maxHeight>5</maxHeight>
+			<population>
+				<class name="freetrain.contributions.population.OfficePopulation" />
+				<base>1</base>
+			</population>
+			<design>タイプC</design>
+			<structure>
+				<category byid="8101" />
+			</structure>
+			<pictures>
+				<top origin=" 64, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin=" 0, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<pictures>
+				<top origin=" 64, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin="32, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<pictures>
+				<top origin=" 64, 14" offset="2">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</top>
+				<middle origin=" 0, 40" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</middle>
+				<bottom origin="64, 72" offset="8">
+					<picture ref="{jagaimo-structure-towerparking-a}" />
+				</bottom>
+			</pictures>
+			<category byid="8101" />
+		</contribution>
+		<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-b}-1">
+			<group>タワーパーキング</group>
+			<name>タワーパーキング</name>
+			<price>3500000</price>
+			<size>1,2</size>
+			<height>3</height>
+			<population>
+				<class name="freetrain.contributions.population.OfficePopulation" />
+				<base>1</base>
+			</population>
+			<design>連結タイプ</design>
+			<structure>
+				<category byid="8101" />
+			</structure>
+			<sprite origin="0,89" offset="37">
+				<picture ref="{jagaimo-structure-towerparking-b}" />
+			</sprite>
+			<category byid="8101" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="Jagaimo">ジャガイモ</text>
+			</locale>
+		</localizations>
+	</plug-in>

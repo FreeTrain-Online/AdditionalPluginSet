@@ -1,100 +1,131 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<!DOCTYPE plug-in [
-	<!ENTITY RBStationA "
-		<group>赤煉瓦の駅舎A</group>
-		<size>1,1</size>
-		<price>70000000</price>
-		<height>1</height>
-		<operationCost>1500000</operationCost>
-	">
-	<!ENTITY RBStationB "
-		<group>赤煉瓦の駅舎B</group>
-		<size>1,1</size>
-		<price>40000000</price>
-		<height>1</height>
-		<operationCost>800000</operationCost>
-	">
-	
-	<!ENTITY RBrenraku "
-		<group>赤煉瓦の跨線橋</group>
-		<price>20000000</price>
-		<size>1,1</size>
-		<height>1</height>
-		<operationCost>600000</operationCost>
-	">	
-]>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>赤煉瓦の駅舎</title>
-	<author>C477@2両目</author>
-	<homepage>http://www.rocket.ne.jp/~nao/</homepage>
-	<!--<depend on="org.kohsuke.freetrain.rail.electricPole"/>-->
-		
-	<contribution type="picture" id="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}">
-		<picture src="stationRB.bmp">
-			<override when="night" src="stationRB_n.bmp"/>
-		</picture>
-	</contribution>
-	<contribution type="picture" id="{DFFFD982-F2F5-4200-C477-60AB854A43C3}">
-		<picture src="renrakuRB.bmp">
-			<override when="night" src="renrakuRB_n.bmp"/>
-		</picture>
-	</contribution>
-
-	
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-0">
-		&RBStationA;
-		<sprite origin=" 0, 0" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-1">
-		&RBStationA;
-		<sprite origin="32, 0" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-2">
-		&RBStationA;
-		<sprite origin="64, 0" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-3">
-		&RBStationA;
-		<sprite origin="96, 0" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-4">
-		&RBStationA;
-		<sprite origin="128, 0" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-5">
-		&RBStationB;
-		<sprite origin=" 0,32" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-6">
-		&RBStationB;
-		<sprite origin="32,32" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-7">
-		&RBStationB;
-		<sprite origin="64,32" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-	<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-8">
-		&RBStationB;
-		<sprite origin="96,32" offset="16">
-			<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
-		</sprite>
-	</contribution>
-
-</plug-in>
+		<title>Red-brick station building</title>
+		<author>C477@2-ryome</author>
+		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<!--<depend on="org.kohsuke.freetrain.rail.electricPole"/>-->
+		<contribution type="picture" id="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}">
+			<picture src="stationRB.png">
+				<override when="night" src="stationRB_n.png" />
+			</picture>
+		</contribution>
+		<contribution type="picture" id="{DFFFD982-F2F5-4200-C477-60AB854A43C3}">
+			<picture src="renrakuRB.png">
+				<override when="night" src="renrakuRB_n.png" />
+			</picture>
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-0">
+			<group>Red-brick station building A</group>
+			<size>1,1</size>
+			<price>70000000</price>
+			<height>1</height>
+			<operationCost>1500000</operationCost>
+			<sprite origin=" 0, 0" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-1">
+			<group>Red-brick station building A</group>
+			<size>1,1</size>
+			<price>70000000</price>
+			<height>1</height>
+			<operationCost>1500000</operationCost>
+			<sprite origin="32, 0" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-2">
+			<group>Red-brick station building A</group>
+			<size>1,1</size>
+			<price>70000000</price>
+			<height>1</height>
+			<operationCost>1500000</operationCost>
+			<sprite origin="64, 0" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-3">
+			<group>Red-brick station building A</group>
+			<size>1,1</size>
+			<price>70000000</price>
+			<height>1</height>
+			<operationCost>1500000</operationCost>
+			<sprite origin="96, 0" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-4">
+			<group>Red-brick station building A</group>
+			<size>1,1</size>
+			<price>70000000</price>
+			<height>1</height>
+			<operationCost>1500000</operationCost>
+			<sprite origin="128, 0" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-5">
+			<group>Red-brick station building B</group>
+			<size>1,1</size>
+			<price>40000000</price>
+			<height>1</height>
+			<operationCost>800000</operationCost>
+			<sprite origin=" 0,32" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-6">
+			<group>Red-brick station building B</group>
+			<size>1,1</size>
+			<price>40000000</price>
+			<height>1</height>
+			<operationCost>800000</operationCost>
+			<sprite origin="32,32" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-7">
+			<group>Red-brick station building B</group>
+			<size>1,1</size>
+			<price>40000000</price>
+			<height>1</height>
+			<operationCost>800000</operationCost>
+			<sprite origin="64,32" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-8">
+			<group>Red-brick station building B</group>
+			<size>1,1</size>
+			<price>40000000</price>
+			<height>1</height>
+			<operationCost>800000</operationCost>
+			<sprite origin="96,32" offset="16">
+				<picture ref="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Red-brick station building">赤煉瓦の駅舎</text>
+				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-0" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-1" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-2" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-3" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-4" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-5" field="group" source="Red-brick station building B">赤煉瓦の駅舎B</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-6" field="group" source="Red-brick station building B">赤煉瓦の駅舎B</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-7" field="group" source="Red-brick station building B">赤煉瓦の駅舎B</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-8" field="group" source="Red-brick station building B">赤煉瓦の駅舎B</text>
+			</locale>
+		</localizations>
+	</plug-in>

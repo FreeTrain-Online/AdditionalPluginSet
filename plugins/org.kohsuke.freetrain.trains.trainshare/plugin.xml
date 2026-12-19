@@ -1,155 +1,135 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>車両画像共有</title>
-	<author>暇</author>
-	<homepage>http://suzukams.tripod.co.jp/FreeTrain/index.htm</homepage>
-
-	<contribution type="picture" id="Train100a">
-		<picture src="Train100a.bmp">
+		<title>車両画像共有</title>
+		<author>Hima</author>
+		<homepage>http://suzukams.tripod.co.jp/FreeTrain/index.htm</homepage>
+		<contribution type="picture" id="Train100a">
+			<picture src="Train100a.png">
 		</picture>
-	</contribution>
-	<contribution type="picture" id="Train100b">
-		<picture src="Train100b.bmp">
+		</contribution>
+		<contribution type="picture" id="Train100b">
+			<picture src="Train100b.png">
 		</picture>
-	</contribution>
-	<contribution type="picture" id="Train100c">
-		<picture src="Train100c.bmp">
+		</contribution>
+		<contribution type="picture" id="Train100c">
+			<picture src="Train100c.png">
 		</picture>
-	</contribution>
-	<contribution type="picture" id="Train100d">
-		<picture src="Train100d.bmp">
+		</contribution>
+		<contribution type="picture" id="Train100d">
+			<picture src="Train100d.png">
 		</picture>
-	</contribution>
-	<contribution type="picture" id="Train100e">
-		<picture src="Train100e.bmp">
+		</contribution>
+		<contribution type="picture" id="Train100e">
+			<picture src="Train100e.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="Train100a200">
-		<picture src="Train100a200.bmp">
+		</contribution>
+		<contribution type="picture" id="Train100a200">
+			<picture src="Train100a200.png">
 		</picture>
-	</contribution>
-	<contribution type="picture" id="Train100b200">
-		<picture src="Train100b200.bmp">
+		</contribution>
+		<contribution type="picture" id="Train100b200">
+			<picture src="Train100b200.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="113sho">
-		<picture src="113sho.bmp">
+		</contribution>
+		<contribution type="picture" id="113sho">
+			<picture src="113sho.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="165sho">
-		<picture src="165sho.bmp">
+		</contribution>
+		<contribution type="picture" id="165sho">
+			<picture src="165sho.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="103">
-		<picture src="103.bmp">
+		</contribution>
+		<contribution type="picture" id="103">
+			<picture src="103.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="103_L">
-		<picture src="103_L.bmp">
+		</contribution>
+		<contribution type="picture" id="103_L">
+			<picture src="103_L.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="103_h">
-		<picture src="103_h.bmp">
+		</contribution>
+		<contribution type="picture" id="103_h">
+			<picture src="103_h.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="103_Lh">
-		<picture src="103_Lh.bmp">
+		</contribution>
+		<contribution type="picture" id="103_Lh">
+			<picture src="103_Lh.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="n103">
-		<picture src="n103.bmp">
+		</contribution>
+		<contribution type="picture" id="n103">
+			<picture src="n103.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="n103_h">
-		<picture src="n103_h.bmp">
+		</contribution>
+		<contribution type="picture" id="n103_h">
+			<picture src="n103_h.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="415a">
-		<picture src="415a.bmp">
+		</contribution>
+		<contribution type="picture" id="415a">
+			<picture src="415a.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="415b">
-		<picture src="415b.bmp">
+		</contribution>
+		<contribution type="picture" id="415b">
+			<picture src="415b.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="485a">
-		<picture src="485a.bmp">
+		</contribution>
+		<contribution type="picture" id="485a">
+			<picture src="485a.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="485b">
-		<picture src="485b.bmp">
+		</contribution>
+		<contribution type="picture" id="485b">
+			<picture src="485b.png">
 		</picture>
-	</contribution>
-	<contribution type="picture" id="583a">
-		<picture src="583a.bmp">
+		</contribution>
+		<contribution type="picture" id="583a">
+			<picture src="583a.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="583b">
-		<picture src="583b.bmp">
+		</contribution>
+		<contribution type="picture" id="583b">
+			<picture src="583b.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="500a">
-		<picture src="500a.bmp">
+		</contribution>
+		<contribution type="picture" id="500a">
+			<picture src="500a.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="500b">
-		<picture src="500b.bmp">
+		</contribution>
+		<contribution type="picture" id="500b">
+			<picture src="500b.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="Train200a">
-		<picture src="Train200a.bmp">
+		</contribution>
+		<contribution type="picture" id="Train200a">
+			<picture src="Train200a.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="Train200b">
-		<picture src="Train200b.bmp">
+		</contribution>
+		<contribution type="picture" id="Train200b">
+			<picture src="Train200b.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="Train200Sa">
-		<picture src="Train200Sa.bmp">
+		</contribution>
+		<contribution type="picture" id="Train200Sa">
+			<picture src="Train200Sa.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="Train200Sb">
-		<picture src="Train200Sb.bmp">
+		</contribution>
+		<contribution type="picture" id="Train200Sb">
+			<picture src="Train200Sb.png">
 		</picture>
-	</contribution>
-	<contribution type="picture" id="Train500a">
-		<picture src="Train500a.bmp">
+		</contribution>
+		<contribution type="picture" id="Train500a">
+			<picture src="Train500a.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="Train500b">
-		<picture src="Train500b.bmp">
+		</contribution>
+		<contribution type="picture" id="Train500b">
+			<picture src="Train500b.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="shink700a">
-		<picture src="shink700a.bmp">
+		</contribution>
+		<contribution type="picture" id="shink700a">
+			<picture src="shink700a.png">
 		</picture>
-	</contribution>
-
-	<contribution type="picture" id="shink700b">
-		<picture src="shink700b.bmp">
+		</contribution>
+		<contribution type="picture" id="shink700b">
+			<picture src="shink700b.png">
 		</picture>
-	</contribution>
-
-</plug-in>
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="Hima">暇</text>
+			</locale>
+		</localizations>
+	</plug-in>

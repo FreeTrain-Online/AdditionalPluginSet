@@ -1,32 +1,37 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>鉄道施設プラグイン</title>
-	<author>綾瀬ヒロ</author>
-	<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
-
-	<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RailStructureImg-Light}">
-		<picture src="light.bmp"/>
-	</contribution>
-
-	<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Light-1}">
-		<group>投光台</group>
-		<price>1000000</price>
-		<size>1,1</size>
-		<height>4</height>
-		<sprite origin="0,0" offset="48">
-			<picture ref="{FreeTrain-AYASE-Hiro-RailStructureImg-Light}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-
-	<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Light-2}">
-		<group>投光台</group>
-		<price>1000000</price>
-		<size>1,1</size>
-		<height>4</height>
-		<sprite origin="32,0" offset="48">
-			<picture ref="{FreeTrain-AYASE-Hiro-RailStructureImg-Light}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-</plug-in>
+		<title>Railway Facilities</title>
+		<author>Hiro Ayase</author>
+		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RailStructureImg-Light}">
+			<picture src="light.png" />
+		</contribution>
+		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Light-1}">
+			<group>投光台</group>
+			<price>1000000</price>
+			<size>1,1</size>
+			<height>4</height>
+			<sprite origin="0,0" offset="48">
+				<picture ref="{FreeTrain-AYASE-Hiro-RailStructureImg-Light}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="80" />
+		</contribution>
+		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Light-2}">
+			<group>投光台</group>
+			<price>1000000</price>
+			<size>1,1</size>
+			<height>4</height>
+			<sprite origin="32,0" offset="48">
+				<picture ref="{FreeTrain-AYASE-Hiro-RailStructureImg-Light}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Railway Facilities">鉄道施設プラグイン</text>
+				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+			</locale>
+		</localizations>
+	</plug-in>

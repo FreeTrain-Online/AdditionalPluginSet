@@ -1,19 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>大型駅ビル</title>
-   	<author>TKZ</author>
-	<homepage></homepage>
-
-	<contribution type="station" id="{555F21B3-142D-40FD-B690-0C67B68BC32F}">
+		<title>大型駅ビル</title>
+		<author>TKZ</author>
+		<homepage />
+		<contribution type="station" id="{555F21B3-142D-40FD-B690-0C67B68BC32F}">
 　		<name>駅ビル</name>
 　		<price>300000000</price>
 　		<size>4,5</size>
 　		<height>2</height>
 　		<operationCost>1000000</operationCost>
 　		<sprite origin="0,0" offset="55">
-　　			<picture src="station.bmp" origin="0,0" offset="55">
-　			<override when="night" src="station_n.bmp" />
-			</picture>
+　　			<picture src="station.png" origin="0,0" offset="55">
+　			<override when="night" src="station_n.png" />
+				</picture>
 　		</sprite>
-	</contribution>
-</plug-in>
+			<category byid="80" />
+		</contribution>
+	</plug-in>

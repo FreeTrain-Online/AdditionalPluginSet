@@ -1,76 +1,84 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>建物総合コンバート　綾瀬ヒロ</title>
-	<author>りおりお</author>
-	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-	<depend on="jp.big.ayase.freetrain.structure.roadbridge" />
-	
-	
-	<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01a}-gs">
-		<group>道路橋</group>
-		<price>1000000</price>
-		<height>2</height>
-		<size>4,3</size>
-		<structure>
-			<category byname="道路関連物" />
-		</structure>
-		<sprite origin="0,0" offset="24">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-01}"/>
-		</sprite>
-		<sprite origin="112,0" offset="16" opposite="true">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-01}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-
-	<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02a}-gs">
-		<group>道路橋</group>
-		<price>1000000</price>
-		<height>2</height>
-		<size>4,3</size>
-		<structure>
-			<category byname="道路関連物" />
-		</structure>
-		<sprite origin="0,0" offset="24">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-02}"/>
-		</sprite>
-		<sprite origin="112,0" offset="16" opposite="true">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-02}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-
-	<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03a}-gs">
-		<group>道路橋</group>
-		<price>1000000</price>
-		<height>2</height>
-		<size>4,3</size>
-		<structure>
-			<category byname="道路関連物" />
-		</structure>
-		<sprite origin="0,0" offset="24">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-03}"/>
-		</sprite>
-		<sprite origin="112,0" offset="16" opposite="true">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-03}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-
-	<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04a}-gs">
-		<group>道路橋</group>
-		<price>1000000</price>
-		<height>2</height>
-		<size>4,3</size>
-		<structure>
-			<category byname="道路関連物" />
-		</structure>
-		<sprite origin="0,0" offset="24">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-04}"/>
-		</sprite>
-		<sprite origin="112,0" offset="16" opposite="true">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-04}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-</plug-in>
+		<title>建物総合コンバート　綾瀬ヒロ</title>
+		<author>Riorio</author>
+		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
+		<depend on="jp.big.ayase.freetrain.structure.roadbridge" />
+		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01a}-gs">
+			<group>Road bridges</group>
+			<price>1000000</price>
+			<height>2</height>
+			<size>4,3</size>
+			<structure>
+				<category byid="81" />
+			</structure>
+			<sprite origin="0,0" offset="24">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-01}" />
+			</sprite>
+			<sprite origin="112,0" offset="16" opposite="true">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-01}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="81" />
+		</contribution>
+		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02a}-gs">
+			<group>Road bridges</group>
+			<price>1000000</price>
+			<height>2</height>
+			<size>4,3</size>
+			<structure>
+				<category byid="81" />
+			</structure>
+			<sprite origin="0,0" offset="24">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-02}" />
+			</sprite>
+			<sprite origin="112,0" offset="16" opposite="true">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-02}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="81" />
+		</contribution>
+		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03a}-gs">
+			<group>Road bridges</group>
+			<price>1000000</price>
+			<height>2</height>
+			<size>4,3</size>
+			<structure>
+				<category byid="81" />
+			</structure>
+			<sprite origin="0,0" offset="24">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-03}" />
+			</sprite>
+			<sprite origin="112,0" offset="16" opposite="true">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-03}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="81" />
+		</contribution>
+		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04a}-gs">
+			<group>Road bridges</group>
+			<price>1000000</price>
+			<height>2</height>
+			<size>4,3</size>
+			<structure>
+				<category byid="81" />
+			</structure>
+			<sprite origin="0,0" offset="24">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-04}" />
+			</sprite>
+			<sprite origin="112,0" offset="16" opposite="true">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-04}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="81" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="Riorio">りおりお</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01a}-gs" field="group" source="Road bridges">道路橋</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02a}-gs" field="group" source="Road bridges">道路橋</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03a}-gs" field="group" source="Road bridges">道路橋</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04a}-gs" field="group" source="Road bridges">道路橋</text>
+			</locale>
+		</localizations>
+	</plug-in>

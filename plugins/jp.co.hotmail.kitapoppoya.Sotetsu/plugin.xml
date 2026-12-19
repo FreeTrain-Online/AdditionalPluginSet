@@ -1,179 +1,195 @@
-<?xml version="1.0" encoding="UTF-8" ?> 
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-  <title>相鉄パック</title> 
-  <author>北の汽車屋</author> 
-  <homepage>http://www.geocities.jp/kitapoppoya/</homepage> 
-<!-- 新7000先頭車 --> 
+    <title>相鉄パック</title>
+    <author>Kita no Kisha-ya</author>
+    <homepage>http://www.geocities.jp/kitapoppoya/</homepage>
+    <!-- 新7000先頭車 -->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-A}">
 　<class name="freetrain.contributions.train.AsymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="SotetsuN7000_a.bmp" /> 
-  </sprite>
-  <capacity>150</capacity>
-    <seatedcapacity>48</seatedcapacity> 
-  </contribution>
-<!-- 新7000最後尾車 -->
+        <picture src="SotetsuN7000_a.png" />
+      </sprite>
+      <capacity>150</capacity>
+      <seatedcapacity>48</seatedcapacity>
+    </contribution>
+    <!-- 新7000最後尾車 -->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-B}">
 　<class name="freetrain.contributions.train.ReverseTrainCarImpl" />
-  <base carRef="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-A}"/> 
-  <capacity>150</capacity>
-    <seatedcapacity>54</seatedcapacity> 
-  </contribution> 
-<!-- 新7000中間車-->
+      <base carRef="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-A}" />
+      <capacity>150</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 新7000中間車-->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-C}">
 　<class name="freetrain.contributions.train.SymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="SotetsuN7000_b.bmp" /> 
-  </sprite>
-  <capacity>162</capacity>
-    <seatedcapacity>54</seatedcapacity> 
-  </contribution>
-<!-- 9000先頭車 --> 
+        <picture src="SotetsuN7000_b.png" />
+      </sprite>
+      <capacity>162</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 9000先頭車 -->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-A}">
 　<class name="freetrain.contributions.train.AsymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="Sotetsu9000_a.bmp" /> 
-  </sprite>
-  <capacity>150</capacity>
-    <seatedcapacity>48</seatedcapacity> 
-  </contribution>
-<!-- 9000最後尾車 -->
+        <picture src="Sotetsu9000_a.png" />
+      </sprite>
+      <capacity>150</capacity>
+      <seatedcapacity>48</seatedcapacity>
+    </contribution>
+    <!-- 9000最後尾車 -->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-B}">
 　<class name="freetrain.contributions.train.ReverseTrainCarImpl" />
-  <base carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-A}"/> 
-  <capacity>150</capacity>
-    <seatedcapacity>48</seatedcapacity> 
-  </contribution> 
-<!-- 9000中間車-->
+      <base carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-A}" />
+      <capacity>150</capacity>
+      <seatedcapacity>48</seatedcapacity>
+    </contribution>
+    <!-- 9000中間車-->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-C}">
 　<class name="freetrain.contributions.train.SymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="Sotetsu9000_b.bmp" /> 
-  </sprite>
-  <capacity>162</capacity>
-    <seatedcapacity>54</seatedcapacity> 
-  </contribution>
-<!-- 10000先頭車 --> 
+        <picture src="Sotetsu9000_b.png" />
+      </sprite>
+      <capacity>162</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 10000先頭車 -->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-A}">
 　<class name="freetrain.contributions.train.AsymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="Sotetsu10000_a.bmp" /> 
-  </sprite>
-  <capacity>146</capacity>
-    <seatedcapacity>54</seatedcapacity> 
-  </contribution>
-<!-- 10000最後尾車 -->
+        <picture src="Sotetsu10000_a.png" />
+      </sprite>
+      <capacity>146</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 10000最後尾車 -->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-B}">
 　<class name="freetrain.contributions.train.ReverseTrainCarImpl" />
-  <base carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-A}"/> 
-  <capacity>146</capacity>
-    <seatedcapacity>54</seatedcapacity> 
-  </contribution> 
-<!-- 10000中間車-->
+      <base carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-A}" />
+      <capacity>146</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 10000中間車-->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-C}">
 　<class name="freetrain.contributions.train.SymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="Sotetsu10000_11000_b.bmp" /> 
-  </sprite>
-  <capacity>152</capacity>
-    <seatedcapacity>58</seatedcapacity> 
-  </contribution>
-<!-- 11000先頭車 --> 
+        <picture src="Sotetsu10000_11000_b.png" />
+      </sprite>
+      <capacity>152</capacity>
+      <seatedcapacity>58</seatedcapacity>
+    </contribution>
+    <!-- 11000先頭車 -->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAFD-ST11000-A}">
 　<class name="freetrain.contributions.train.AsymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="Sotetsu11000_a.bmp" /> 
-  </sprite>
-  <capacity>146</capacity>
-    <seatedcapacity>54</seatedcapacity> 
-  </contribution>
-<!-- 11000最後尾車 -->
+        <picture src="Sotetsu11000_a.png" />
+      </sprite>
+      <capacity>146</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 11000最後尾車 -->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAFD-ST11000-B}">
 　<class name="freetrain.contributions.train.ReverseTrainCarImpl" />
-  <base carRef="{5ACFD81E-6A4E-4981-AEAFD-ST11000-A}"/> 
-  <capacity>146</capacity>
-    <seatedcapacity>54</seatedcapacity> 
-  </contribution> 
-<!-- 11000中間車-->
+      <base carRef="{5ACFD81E-6A4E-4981-AEAFD-ST11000-A}" />
+      <capacity>146</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 11000中間車-->
 　<contribution type="trainCar" id="{5ACFD81E-6A4E-4981-AEAFD-ST11000-C}">
 　<class name="freetrain.contributions.train.SymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="Sotetsu10000_11000_b.bmp" /> 
-  </sprite>
-  <capacity>152</capacity>   
-    <seatedcapacity>58</seatedcapacity>
-  </contribution>
-
-  <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-STN7000}">
-<company>相模鉄道</company>
-<type>7000系</type>
-<name>新7000系</name>
-<author>北の汽車屋</author>
-<description>
+        <picture src="Sotetsu10000_11000_b.png" />
+      </sprite>
+      <capacity>152</capacity>
+      <seatedcapacity>58</seatedcapacity>
+    </contribution>
+    <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-STN7000}">
+      <company>Sagami Railway</company>
+      <type>7000 series</type>
+      <name>新7000系</name>
+      <author>Kita no Kisha-ya</author>
+      <description>
 </description>
-<fare>520</fare>
-<price>8000000</price>
-	<amenity>100</amenity>
-<speed>medium</speed>
- <class name="freetrain.contributions.train.ParamTrainImpl"/>
- <composition>
-   <head carRef="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-A}"/>
-   <body carRef="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-C}"/>
-   <tail carRef="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-B}"/>
- </composition>
-</contribution>
-  <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-ST9000}">
-<company>相模鉄道</company>
-<type>9000系</type>
-<name></name>
-<author>北の汽車屋</author>
-<description>
+      <fare>520</fare>
+      <price>8000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.ParamTrainImpl" />
+      <composition>
+        <head carRef="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-A}" />
+        <body carRef="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-C}" />
+        <tail carRef="{5ACFD81E-6A4E-4981-AEAF-D-STN7000-B}" />
+      </composition>
+    </contribution>
+    <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-ST9000}">
+      <company>Sagami Railway</company>
+      <type>9000 series</type>
+      <name />
+      <author>Kita no Kisha-ya</author>
+      <description>
 </description>
-<fare>520</fare>
-<price>8000000</price>
-	<amenity>100</amenity>
-<speed>medium</speed>
- <class name="freetrain.contributions.train.ParamTrainImpl"/>
- <composition>
-   <head carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-A}"/>
-   <body carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-C}"/>
-   <tail carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-B}"/>
- </composition>
-</contribution>
- <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-ST10000}">
-<company>相模鉄道</company>
-<type>10000系</type>
-<name></name>
-<author>北の汽車屋</author>
-<description>
+      <fare>520</fare>
+      <price>8000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.ParamTrainImpl" />
+      <composition>
+        <head carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-A}" />
+        <body carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-C}" />
+        <tail carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST9000-B}" />
+      </composition>
+    </contribution>
+    <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-ST10000}">
+      <company>Sagami Railway</company>
+      <type>10000 series</type>
+      <name />
+      <author>Kita no Kisha-ya</author>
+      <description>
 </description>
-<fare>540</fare>
-<price>10000000</price>
-	<amenity>100</amenity>
-<speed>medium</speed>
- <class name="freetrain.contributions.train.ParamTrainImpl"/>
- <composition>
-   <head carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-A}"/>
-   <body carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-C}"/>
-   <tail carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-B}"/>
- </composition>
-</contribution>
- <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-ST11000}">
-<company>相模鉄道</company>
-<type>11000系</type>
-<name></name>
-<author>北の汽車屋</author>
-<description>
+      <fare>540</fare>
+      <price>10000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.ParamTrainImpl" />
+      <composition>
+        <head carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-A}" />
+        <body carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-C}" />
+        <tail carRef="{5ACFD81E-6A4E-4981-AEAF-D-ST10000-B}" />
+      </composition>
+    </contribution>
+    <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-ST11000}">
+      <company>Sagami Railway</company>
+      <type>11000 series</type>
+      <name />
+      <author>Kita no Kisha-ya</author>
+      <description>
 </description>
-<fare>540</fare>
-<price>10000000</price>
-	<amenity>100</amenity>
-<speed>medium</speed>
- <class name="freetrain.contributions.train.ParamTrainImpl"/>
- <composition>
-   <head carRef="{5ACFD81E-6A4E-4981-AEAFD-ST11000-A}"/>
-   <body carRef="{5ACFD81E-6A4E-4981-AEAFD-ST11000-C}"/>
-   <tail carRef="{5ACFD81E-6A4E-4981-AEAFD-ST11000-B}"/>
- </composition>
-</contribution>
-</plug-in>
+      <fare>540</fare>
+      <price>10000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.ParamTrainImpl" />
+      <composition>
+        <head carRef="{5ACFD81E-6A4E-4981-AEAFD-ST11000-A}" />
+        <body carRef="{5ACFD81E-6A4E-4981-AEAFD-ST11000-C}" />
+        <tail carRef="{5ACFD81E-6A4E-4981-AEAFD-ST11000-B}" />
+      </composition>
+    </contribution>
+    <localizations schemaVersion="1" sourceLocale="en">
+      <locale lang="ja">
+        <text field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-STN7000}" field="company" source="Sagami Railway">相模鉄道</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-STN7000}" field="type" source="7000 series">7000系</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-STN7000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST9000}" field="company" source="Sagami Railway">相模鉄道</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST9000}" field="type" source="9000 series">9000系</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST9000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST10000}" field="company" source="Sagami Railway">相模鉄道</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST10000}" field="type" source="10000 series">10000系</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST10000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST11000}" field="company" source="Sagami Railway">相模鉄道</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST11000}" field="type" source="11000 series">11000系</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST11000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+      </locale>
+    </localizations>
+  </plug-in>

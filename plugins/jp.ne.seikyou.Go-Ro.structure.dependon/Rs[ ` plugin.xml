@@ -63,15 +63,15 @@
 
 
 	<contribution type="picture" id="{0E9F632F-78F8-4B61-8B5B-450D85850002}">
-		<picture src="bldgVH02h2.bmp"/>
+		<picture src="bldgVH02h2.png"/>
 	</contribution>
 
 	<contribution type="picture" id="{0E9F632F-78F8-4B61-8B5B-450D85850003}">
-		<picture src="bldgVH02h3.bmp"/>
+		<picture src="bldgVH02h3.png"/>
 	</contribution>
 
 	<contribution type="picture" id="{0E9F632F-78F8-4B61-8B5B-450D85850004}">
-		<picture src="bldgVH02M-B.bmp"/>
+		<picture src="bldgVH02M-B.png"/>
 	</contribution>
 	
 

@@ -1,20 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?>
- <plug-in>
-  <title>建物総合コンバート　モガミ</title>
-  <author>りおりお</author>
-  <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-  <depend on="jp.geocities.mogami00.tank" />
-
-  <contribution type="GenericStructure" id="{FE61055B-ACE7-4E6D-B10F-C73DDA698A2B}-gs" >
-   <group>戦車</group>
-   <price>10000000</price>
-   <size>1,1</size>
-   <structure>
-    <category byname="軍事施設"/> 
-   </structure>
-   <height>1</height>
-   <sprite origin="0,0" offset="5">
-    <picture ref="{7A1D7E15-8345-43EB-8D31-F9D26ECCBFBB}"/>
-   </sprite>
-  </contribution>
- </plug-in>
+<?xml version="1.0" encoding="utf-8"?>
+<plug-in>
+    <title>建物総合コンバート　モガミ</title>
+    <author>Riorio</author>
+    <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
+    <depend on="jp.geocities.mogami00.tank" />
+    <contribution type="GenericStructure" id="{FE61055B-ACE7-4E6D-B10F-C73DDA698A2B}-gs">
+      <group>戦車</group>
+      <price>10000000</price>
+      <size>1,1</size>
+      <structure>
+        <category byid="9910" />
+      </structure>
+      <height>1</height>
+      <sprite origin="0,0" offset="5">
+        <picture ref="{7A1D7E15-8345-43EB-8D31-F9D26ECCBFBB}" />
+      </sprite>
+      <category byid="9910" />
+    </contribution>
+    <localizations schemaVersion="1" sourceLocale="en">
+      <locale lang="ja">
+        <text field="author" source="Riorio">りおりお</text>
+      </locale>
+    </localizations>
+  </plug-in>

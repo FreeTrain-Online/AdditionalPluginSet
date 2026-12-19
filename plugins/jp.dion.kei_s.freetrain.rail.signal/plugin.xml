@@ -1,19 +1,24 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>鉄道用信号機</title>
-	<author>Kei</author>
-	<homepage></homepage>
-	
-	<depend on="org.kohsuke.freetrain.rail.signal"/>	
-
-	<contribution type="railSignal" id="{D73E8459-D03E-4080-8147-CC76CD851C29}">
-		<name>腕木式停車信号機</name>
-		<side>left</side>
-		<picture src="RailSignal.bmp"/>
-	</contribution>
-	<contribution type="railSignal" id="{BC140A67-69E6-430E-A012-85D60577C7F5}">
-		<name>腕木式通過信号機</name>
-		<side>left</side>
-		<picture src="RailSignal2.bmp"/>
-	</contribution>
-</plug-in>
+		<title>Railway signals</title>
+		<author>Kei</author>
+		<homepage />
+		<depend on="org.kohsuke.freetrain.rail.signal" />
+		<contribution type="railSignal" id="{D73E8459-D03E-4080-8147-CC76CD851C29}">
+			<name>腕木式停車信号機</name>
+			<side>left</side>
+			<picture src="RailSignal.png" />
+			<category byid="80" />
+		</contribution>
+		<contribution type="railSignal" id="{BC140A67-69E6-430E-A012-85D60577C7F5}">
+			<name>腕木式通過信号機</name>
+			<side>left</side>
+			<picture src="RailSignal2.png" />
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Railway signals">鉄道用信号機</text>
+			</locale>
+		</localizations>
+	</plug-in>

@@ -1,21 +1,22 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>BGM(FreeTrain-想作館)</title>
-	<author>haru</author>
-	<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
-
-	
-	<contribution type="bgm" id="{445_FT-bgm-C000-0000-4C8B212Dharu}">
-		<name>VALLEY TRAIN</name>
+		<title>Background Music (FreeTrain Sōsakukan)</title>
 		<author>haru</author>
-		<href>445_FT.mid</href>
-	</contribution>
-	
-	
-	<contribution type="bgm" id="{473_FT-bgm-C000-0000-4C8B212Dharu}">
-		<name>摩天楼</name>
-		<author>haru</author>
-		<href>473_FT.mid</href>
-	</contribution>
-	
-</plug-in>
+		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
+		<contribution type="bgm" id="{445_FT-bgm-C000-0000-4C8B212Dharu}">
+			<name>VALLEY TRAIN</name>
+			<author>haru</author>
+			<href>445_FT.mid</href>
+		</contribution>
+		<contribution type="bgm" id="{473_FT-bgm-C000-0000-4C8B212Dharu}">
+			<name>Skyscrapers</name>
+			<author>haru</author>
+			<href>473_FT.mid</href>
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Background Music (FreeTrain Sōsakukan)">BGM(FreeTrain-想作館)</text>
+				<text contribution="{473_FT-bgm-C000-0000-4C8B212Dharu}" field="name" source="Skyscrapers">摩天楼</text>
+			</locale>
+		</localizations>
+	</plug-in>

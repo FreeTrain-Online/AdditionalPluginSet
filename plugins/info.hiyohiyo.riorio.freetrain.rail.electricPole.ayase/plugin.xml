@@ -1,21 +1,25 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>架線柱</title>
-	<author>りおりお入換←綾瀬ヒロ</author>
-	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-	
-	
-	<contribution type="electricPole" id="{riorio-ayasehiro-4ba7-BFE8-ABFBDF5DFA0A}">
-		<name>片柱(1)'</name>
-		<sprite>
-			<picture src="kasen4b.bmp"/>
-		</sprite>
-	</contribution>
-	
-	<contribution type="electricPole" id="{riorio-ayasehiro-41af-9185-4891B983E2A4}">
-		<name>片柱(2)'</name>
-		<sprite>
-			<picture src="kasen3b.bmp"/>
-		</sprite>
-	</contribution>
-</plug-in>
+		<title>Overhead line poles</title>
+		<author>りおりお入換←綾瀬ヒロ</author>
+		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
+		<contribution type="electricPole" id="{riorio-ayasehiro-4ba7-BFE8-ABFBDF5DFA0A}">
+			<name>片柱(1)'</name>
+			<sprite>
+				<picture src="kasen4b.png" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="electricPole" id="{riorio-ayasehiro-41af-9185-4891B983E2A4}">
+			<name>片柱(2)'</name>
+			<sprite>
+				<picture src="kasen3b.png" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Overhead line poles">架線柱</text>
+			</locale>
+		</localizations>
+	</plug-in>

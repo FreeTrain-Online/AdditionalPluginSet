@@ -1,35 +1,39 @@
-<?xml version="1.0" encoding="UTF-8" ?> 
-
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>駅舎プラグイン</title> 
-	<author>花菱さん</author> 
-	<homepage></homepage> 
-	<contribution type="picture" id="{474B8BFD-2500-1010-8800-D0EA1049D28D}">
-		<picture src="to_eki.bmp" origin="0,0" offset="16" >
-			<override when="night" src="to_eki1.bmp" /> 
-  		</picture> 
-	</contribution>
-
-	<contribution type="station" id="{474B8BFD-2501-1010-8800-D0EA1049D28D}">
-	<group>高架下駅舎(tomix)</group> 
-	<price>20000000</price> 
-	<height>1</height> 
-	<operationCost>100000</operationCost> 
-	<size>1,2</size> 
-	<sprite origin="0,0" offset="16">
-		<picture ref="{474B8BFD-2500-1010-8800-D0EA1049D28D}" /> 
-	</sprite>
-	</contribution>
-
-	<contribution type="station" id="{474B8BFD-2502-1010-8800-D0EA1049D28D}">
-	<group>高架下駅舎(tomix)</group> 
-	<price>20000000</price> 
-	<height>1</height> 
-	<operationCost>100000</operationCost> 
-	<size>2,1</size> 
-	<sprite origin="48,0" offset="24">
-		<picture ref="{474B8BFD-2500-1010-8800-D0EA1049D28D}" /> 
-	</sprite>
-	</contribution>
-
-</plug-in>
+		<title>Station Buildings</title>
+		<author>Hanabishi</author>
+		<homepage />
+		<contribution type="picture" id="{474B8BFD-2500-1010-8800-D0EA1049D28D}">
+			<picture src="to_eki.png" origin="0,0" offset="16">
+				<override when="night" src="to_eki1.png" />
+			</picture>
+		</contribution>
+		<contribution type="station" id="{474B8BFD-2501-1010-8800-D0EA1049D28D}">
+			<group>高架下駅舎(tomix)</group>
+			<price>20000000</price>
+			<height>1</height>
+			<operationCost>100000</operationCost>
+			<size>1,2</size>
+			<sprite origin="0,0" offset="16">
+				<picture ref="{474B8BFD-2500-1010-8800-D0EA1049D28D}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{474B8BFD-2502-1010-8800-D0EA1049D28D}">
+			<group>高架下駅舎(tomix)</group>
+			<price>20000000</price>
+			<height>1</height>
+			<operationCost>100000</operationCost>
+			<size>2,1</size>
+			<sprite origin="48,0" offset="24">
+				<picture ref="{474B8BFD-2500-1010-8800-D0EA1049D28D}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Station Buildings">駅舎プラグイン</text>
+				<text field="author" source="Hanabishi">花菱さん</text>
+			</locale>
+		</localizations>
+	</plug-in>

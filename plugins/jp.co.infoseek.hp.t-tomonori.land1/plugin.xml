@@ -1,30 +1,34 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>水</title>
-	<author>竹内 智紀</author>
-	<homepage>http://t-tomonori.hp.infoseek.co.jp</homepage>
-
-	<contribution type="land" id="{tomonori-water-land-8D86-7FD3B9B26994}">
-		<group>水</group>
-		<name>水</name>
-		<price>10</price>
-		<class name="freetrain.contributions.land.StaticLandBuilder"/>
-		<sprite origin="0,0" offset="16" size="32,32">
-			<picture src="water.bmp">
+		<title>水</title>
+		<author>Tomonori Takeuchi</author>
+		<homepage>http://t-tomonori.hp.infoseek.co.jp</homepage>
+		<contribution type="land" id="{tomonori-water-land-8D86-7FD3B9B26994}">
+			<group>水</group>
+			<name>水</name>
+			<price>10</price>
+			<class name="freetrain.contributions.land.StaticLandBuilder" />
+			<sprite origin="0,0" offset="16" size="32,32">
+				<picture src="water.png">
 			</picture>
-		</sprite>
-	<computerCannotBuild />
-	</contribution>
-
-	<contribution type="land" id="{tomonori-asfa-land-8D86-7FD3B9B26994}">
-		<group>アスファルト</group>
-		<name>アスファルト</name>
-		<price>10000</price>
-		<class name="freetrain.contributions.land.StaticLandBuilder"/>
-		<sprite origin="0,0" offset="16" size="32,32">
-			<picture src="asfa.bmp" />
-		</sprite>
-	<computerCannotBuild />
-	</contribution>
-
-</plug-in>
+			</sprite>
+			<computerCannotBuild />
+			<category byid="00" />
+		</contribution>
+		<contribution type="land" id="{tomonori-asfa-land-8D86-7FD3B9B26994}">
+			<group>アスファルト</group>
+			<name>アスファルト</name>
+			<price>10000</price>
+			<class name="freetrain.contributions.land.StaticLandBuilder" />
+			<sprite origin="0,0" offset="16" size="32,32">
+				<picture src="asfa.png" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="00" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="Tomonori Takeuchi">竹内 智紀</text>
+			</locale>
+		</localizations>
+	</plug-in>

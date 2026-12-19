@@ -1,25 +1,28 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>建物セット</title>
-	<author>ワールド建設</author>
-	<homepage></homepage>
-	
-
-	<contribution type="commercial" id="{D50BA778-25F4-465B-8A73-4\6C15F-building0002}">
-		<name>中－小規模オフィスビル</name>
-		<price>20000000</price>
-		<size>2,1</size>
-		<height>3</height>
-		<sprite origin="0,0" offset="42">
-                        <picture src="欧米風　レトロビル0002-0.bmp">
-                                 <override when="night" src="欧米風　レトロビル0002-0_n.bmp" />
-                        </picture>
-		</sprite>
-                <population>
-                        <class name="freetrain.contributions.population.ResidentialPopulation"/>
-                        <base>600</base>
-                </population>
-	</contribution>
-
-
-</plug-in>
+		<title>Building Set</title>
+		<author>World Construction</author>
+		<homepage />
+		<contribution type="commercial" id="{D50BA778-25F4-465B-8A73-4\6C15F-building0002}">
+			<name>中－小規模オフィスビル</name>
+			<price>20000000</price>
+			<size>2,1</size>
+			<height>3</height>
+			<sprite origin="0,0" offset="42">
+				<picture src="欧米風　レトロビル0002-0.png">
+					<override when="night" src="欧米風　レトロビル0002-0_n.png" />
+				</picture>
+			</sprite>
+			<population>
+				<class name="freetrain.contributions.population.ResidentialPopulation" />
+				<base>600</base>
+			</population>
+			<category byid="00" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Building Set">建物セット</text>
+				<text field="author" source="World Construction">ワールド建設</text>
+			</locale>
+		</localizations>
+	</plug-in>

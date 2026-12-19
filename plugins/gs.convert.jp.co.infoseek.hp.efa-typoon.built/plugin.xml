@@ -1,40 +1,45 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>建物総合コンバート　たいふ～ん</title>
-	<author>りおりお</author>
-	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-	<depend on="jp.co.infoseek.hp.efa-typoon.built" />
-	
-
-	<contribution type="GenericStructure" id="{TYPHOON-SUPERL-YOKADO-7567171D3CEF}-gs">
-		<group>超大型スーパー</group>
-		<price>30000000</price>
-		<height>3</height>
-		<size>8,8</size>
-		<structure>
-			<category byname="スーパー" />
-			<category byname="一般飲食店" hide="true" />
-			<category byname="ファーストフード" hide="true" />
-		</structure>
-	<population>
-		<class name="freetrain.contributions.population.CombinationPopulation"/>
-		<population>
-			<class name="freetrain.contributions.population.ShopperPopulation"/>
-			<base>1500</base>
-		</population>
-		<population>
-			<class name="freetrain.contributions.population.OfficePopulation"/>
-			<base>60</base>
-		</population>
-	<population>
-			<class name="freetrain.contributions.population.RestaurantPopulation"/>
-			<base>150</base>
-	</population>
-	</population>
-		<sprite origin="0,0" offset="112">
-			<picture ref="{TYPHOON-GAZOU-SUPERL-YOKADO-7567171D3CEF}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-
-</plug-in>
+		<title>建物総合コンバート　たいふ～ん</title>
+		<author>Riorio</author>
+		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
+		<depend on="jp.co.infoseek.hp.efa-typoon.built" />
+		<contribution type="GenericStructure" id="{TYPHOON-SUPERL-YOKADO-7567171D3CEF}-gs">
+			<group>超大型スーパー</group>
+			<price>30000000</price>
+			<height>3</height>
+			<size>8,8</size>
+			<structure>
+				<category byid="1020" />
+				<category hide="true" byid="4001" />
+				<category hide="true" byid="401101" />
+			</structure>
+			<population>
+				<class name="freetrain.contributions.population.CombinationPopulation" />
+				<population>
+					<class name="freetrain.contributions.population.ShopperPopulation" />
+					<base>1500</base>
+				</population>
+				<population>
+					<class name="freetrain.contributions.population.OfficePopulation" />
+					<base>60</base>
+				</population>
+				<population>
+					<class name="freetrain.contributions.population.RestaurantPopulation" />
+					<base>150</base>
+				</population>
+			</population>
+			<sprite origin="0,0" offset="112">
+				<picture ref="{TYPHOON-GAZOU-SUPERL-YOKADO-7567171D3CEF}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="1020" />
+			<category byid="4001" hide="true" />
+			<category byid="401101" hide="true" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="Riorio">りおりお</text>
+			</locale>
+		</localizations>
+	</plug-in>

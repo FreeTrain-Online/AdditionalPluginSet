@@ -1,27 +1,31 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>建物総合コンバート　しの</title>
-	<author>りおりお</author>
-	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-	<depend on="FreeTrain.structure.piugin.1.shino" />
-
-	<contribution type="picture" id="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-pict">
-		<picture src="../FreeTrain.structure.piugin.1.shino/kokusai.bmp" />
-	</contribution>
-
-	
-	<contribution type="GenericStructure" id="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-gs">
-		<group>国際展示場</group>
-		<price>50000000</price>
-		<size>4,7</size>
-		<height>2</height>
-		<sprite origin="0,0" offset="37">
-		<picture ref="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-pict" />
-		</sprite>
-		<structure>
-			<category byname="イベント会場" />
-			<category byname="展示場" />
-		</structure>
-		<computerCannotBuild/>
-	</contribution>
-</plug-in>
+		<title>建物総合コンバート　しの</title>
+		<author>Riorio</author>
+		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
+		<depend on="FreeTrain.structure.piugin.1.shino" />
+		<contribution type="picture" id="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-pict">
+			<picture src="shared/FreeTrain.structure.piugin.1.shino/kokusai.png" />
+		</contribution>
+		<contribution type="GenericStructure" id="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-gs">
+			<group>国際展示場</group>
+			<price>50000000</price>
+			<size>4,7</size>
+			<height>2</height>
+			<sprite origin="0,0" offset="37">
+				<picture ref="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-pict" />
+			</sprite>
+			<structure>
+				<category byid="5035" />
+				<category byid="1070" />
+			</structure>
+			<computerCannotBuild />
+			<category byid="1070" />
+			<category byid="5035" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="Riorio">りおりお</text>
+			</locale>
+		</localizations>
+	</plug-in>

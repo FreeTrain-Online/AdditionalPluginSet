@@ -1,61 +1,64 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>建物セット</title>
-	<author>烈火</author>
-	<homepage></homepage>
-
-	<contribution type="picture" id="{rk-tateya-009-cg-001-te}">
-		<picture src="makudo01a.bmp">
-			<override when="night" src="makudo01b.bmp"/>
-		</picture>
-	</contribution>
-	<contribution type="picture" id="{rk-tateya-009-cg-001}">
-		<picture src="makudo01a.bmp">
-			<override when="night" src="makudo01b.bmp"/>
-		</picture>
-	</contribution>
-
-	<contribution type="GenericStructure" id="{rk-tateya-009-001}">
-		<name>ハンバーガー店</name>
-		<price>3600000</price>
-		<size>2,2</size>
-		<height>1</height>
-		<population>
-			<class name="freetrain.contributions.population.ShopperPopulation"/>
-			<base>90</base>
-		</population>
-		<design>音楽ホール</design>
-		<structure>
-			<category  byname="ファーストフード"/>
-		</structure>
-		<sprite origin="0,0" offset="16">
-			<picture ref="{rk-tateya-009-cg-001}"/>
-		</sprite>
-		<sprite origin="64,0" offset="16">
-			<picture ref="{rk-tateya-009-cg-001}"/>
-		</sprite>
-	</contribution>
-
-	<contribution type="GenericStructure" id="{rk-tateya-009-002}">
-		<name>ハンバーガー店</name>
-		<price>3600000</price>
-		<size>2,2</size>
-		<height>1</height>
-		<population>
-			<class name="freetrain.contributions.population.ShopperPopulation"/>
-			<base>90</base>
-		</population>
-		<design>音楽ホール</design>
-		<structure>
-			<category  byname="ファーストフード"/>
-		</structure>
-		<sprite origin="128,0" offset="16">
-			<picture ref="{rk-tateya-009-cg-001}"/>
-		</sprite>
-		<sprite origin="192,0" offset="16">
-			<picture ref="{rk-tateya-009-cg-001}"/>
-		</sprite>
-	</contribution>
-
-</plug-in>
+		<title>Building Set</title>
+		<author>Rekka</author>
+		<homepage />
+		<contribution type="picture" id="{rk-tateya-009-cg-001-te}">
+			<picture src="makudo01a.png">
+				<override when="night" src="makudo01b.png" />
+			</picture>
+		</contribution>
+		<contribution type="picture" id="{rk-tateya-009-cg-001}">
+			<picture src="makudo01a.png">
+				<override when="night" src="makudo01b.png" />
+			</picture>
+		</contribution>
+		<contribution type="GenericStructure" id="{rk-tateya-009-001}">
+			<name>ハンバーガー店</name>
+			<price>3600000</price>
+			<size>2,2</size>
+			<height>1</height>
+			<population>
+				<class name="freetrain.contributions.population.ShopperPopulation" />
+				<base>90</base>
+			</population>
+			<design>音楽ホール</design>
+			<structure>
+				<category byid="401101" />
+			</structure>
+			<sprite origin="0,0" offset="16">
+				<picture ref="{rk-tateya-009-cg-001}" />
+			</sprite>
+			<sprite origin="64,0" offset="16">
+				<picture ref="{rk-tateya-009-cg-001}" />
+			</sprite>
+			<category byid="401101" />
+		</contribution>
+		<contribution type="GenericStructure" id="{rk-tateya-009-002}">
+			<name>ハンバーガー店</name>
+			<price>3600000</price>
+			<size>2,2</size>
+			<height>1</height>
+			<population>
+				<class name="freetrain.contributions.population.ShopperPopulation" />
+				<base>90</base>
+			</population>
+			<design>音楽ホール</design>
+			<structure>
+				<category byid="401101" />
+			</structure>
+			<sprite origin="128,0" offset="16">
+				<picture ref="{rk-tateya-009-cg-001}" />
+			</sprite>
+			<sprite origin="192,0" offset="16">
+				<picture ref="{rk-tateya-009-cg-001}" />
+			</sprite>
+			<category byid="401101" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Building Set">建物セット</text>
+				<text field="author" source="Rekka">烈火</text>
+			</locale>
+		</localizations>
+	</plug-in>

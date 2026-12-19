@@ -1,129 +1,121 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<!DOCTYPE plug-in [
-	<!ENTITY unmannedStation1 "
-		<group>下松駅1</group>
-		<price>10000000</price>
-		<height>1</height>
-		<operationCost>200000</operationCost>
-	">
-
-	<!ENTITY unmannedStation2 "
-		<group>下松駅2</group>
-		<price>10000000</price>
-		<height>1</height>
-		<operationCost>200000</operationCost>
-	">
-]>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>架線柱</title>
-	<author>花菱烈火</author>
-	<homepage></homepage>
-	
-	<depends on="org.kohsuke.freetrain.rail.electricPole" />
-
-	<contribution type="picture" id="{10000000-1000-2000-9C5A-D0EA1049D28D}">
-		<picture src="JRW-Simomatu3.bmp" />
-	</contribution>
-	<contribution type="picture" id="{10000000-1000-2001-9C5A-D0EA1049D28D}">
-		<picture src="JRW-Simomatu4.bmp" />
-	</contribution>
-	<contribution type="picture" id="{10000000-1000-2002-9C5A-D0EA1049D28D}">
-		<picture src="JRW-Simomatu5.bmp" />
-	</contribution>
-	<contribution type="picture" id="{10000000-1000-2003-9C5A-D0EA1049D28D}">
-		<picture src="JRW-Simomatu3-b.bmp" />
-	</contribution>
-
-	<contribution type="electricPole" id="{10000000-1000-2004-9C5A-D0EA1049D28D}">
-		<name>下松駅駅（左階段奥）</name>
-		<sprite>
-			<picture src="JRW-Simomatu6.bmp"/>
-		</sprite>
-	</contribution>
-
-	<contribution type="electricPole" id="{10000000-1000-2005-9C5A-D0EA1049D28D}">
-		<name>下松駅駅（右階段奥）</name>
-		<sprite>
-			<picture src="JRW-Simomatu7.bmp"/>
-		</sprite>
-	</contribution>
-
-
-	
-	<contribution type="electricPole" id="{200000000-1000-3001-9C5A-D0EA1049D28D}">
-		<name>下松駅駅舎Ａ0</name>
-		<sprite>
-			<picture ref="{10000000-1000-2000-9C5A-D0EA1049D28D}"/>
-		</sprite>
-	</contribution>
-
-	<contribution type="electricPole" id="{200000000-1001-3001-9C5A-D0EA1049D28D}">
-		<name>下松駅駅舎Ｂ</name>
-		<sprite>
-			<picture ref="{10000000-1000-2001-9C5A-D0EA1049D28D}"/>
-		</sprite>
-	</contribution>
-
-	<contribution type="electricPole" id="{200000000-1002-3001-9C5A-D0EA1049D28D}">
-		<name>下松駅駅舎Ｃ</name>
-		<sprite>
-			<picture ref="{10000000-1000-2002-9C5A-D0EA1049D28D}"/>
-		</sprite>
-	</contribution>
-
-	<contribution type="electricPole" id="{200000000-1003-3001-9C5A-D0EA1049D28D}">
-		<name>下松駅駅舎Ａ0</name>
-		<sprite>
-			<picture ref="{10000000-1000-2003-9C5A-D0EA1049D28D}"/>
-		</sprite>
-	</contribution>
-
-
-	<contribution type="picture" id="{s0000100-0001-1000-b400-123000000001}">
-		<picture src="JRW-Simomatu1.bmp" >
-			<override when="night" src="JRW-Simomatu1-n.bmp" /> 
-  		</picture>
-	</contribution>
-	<contribution type="picture" id="{s0000100-0002-1001-b400-123000000001}">
-		<picture src="JRW-Simomatu2.bmp" >
-			<override when="night" src="JRW-Simomatu2-n.bmp" /> 
-  		</picture>
-	</contribution>
-
-	
-	<contribution type="station" id="{s0000100-0001-1000-b400-12300000000A}">
-		&unmannedStation1;
-		<size>1,4</size>
-		<sprite origin="0,0" offset="11">
-			<picture ref="{s0000100-0001-1000-b400-123000000001}"/>
-		</sprite>
-	</contribution>
-	
-	<contribution type="station" id="{s0000100-0001-1000-b400-12300000000B}">
-		&unmannedStation1;
-		<size>4,1</size>
-		<sprite origin="80,0" offset="35">
-			<picture ref="{s0000100-0001-1000-b400-123000000001}"/>
-		</sprite>
-	</contribution>
-
-
-	<contribution type="station" id="{s0000100-0001-2202-b400-12300000000A}">
-		&unmannedStation2;
-		<size>1,4</size>
-		<sprite origin="0,0" offset="11">
-			<picture ref="{s0000100-0002-1001-b400-123000000001}"/>
-		</sprite>
-	</contribution>
-	
-	<contribution type="station" id="{s0000100-0001-2202-b400-12300000000B}">
-		&unmannedStation2;
-		<size>4,1</size>
-		<sprite origin="80,0" offset="35">
-			<picture ref="{s0000100-0002-1001-b400-123000000001}"/>
-		</sprite>
-	</contribution>
-
-
-
-</plug-in>
+		<title>Overhead line poles</title>
+		<author>Rekka Hanabishi</author>
+		<homepage />
+		<depends on="org.kohsuke.freetrain.rail.electricPole" />
+		<contribution type="picture" id="{10000000-1000-2000-9C5A-D0EA1049D28D}">
+			<picture src="JRW-Simomatu3.png" />
+		</contribution>
+		<contribution type="picture" id="{10000000-1000-2001-9C5A-D0EA1049D28D}">
+			<picture src="JRW-Simomatu4.png" />
+		</contribution>
+		<contribution type="picture" id="{10000000-1000-2002-9C5A-D0EA1049D28D}">
+			<picture src="JRW-Simomatu5.png" />
+		</contribution>
+		<contribution type="picture" id="{10000000-1000-2003-9C5A-D0EA1049D28D}">
+			<picture src="JRW-Simomatu3-b.png" />
+		</contribution>
+		<contribution type="electricPole" id="{10000000-1000-2004-9C5A-D0EA1049D28D}">
+			<name>下松駅駅（左階段奥）</name>
+			<sprite>
+				<picture src="JRW-Simomatu6.png" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="electricPole" id="{10000000-1000-2005-9C5A-D0EA1049D28D}">
+			<name>下松駅駅（右階段奥）</name>
+			<sprite>
+				<picture src="JRW-Simomatu7.png" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="electricPole" id="{200000000-1000-3001-9C5A-D0EA1049D28D}">
+			<name>下松駅駅舎Ａ0</name>
+			<sprite>
+				<picture ref="{10000000-1000-2000-9C5A-D0EA1049D28D}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="electricPole" id="{200000000-1001-3001-9C5A-D0EA1049D28D}">
+			<name>下松駅駅舎Ｂ</name>
+			<sprite>
+				<picture ref="{10000000-1000-2001-9C5A-D0EA1049D28D}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="electricPole" id="{200000000-1002-3001-9C5A-D0EA1049D28D}">
+			<name>下松駅駅舎Ｃ</name>
+			<sprite>
+				<picture ref="{10000000-1000-2002-9C5A-D0EA1049D28D}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="electricPole" id="{200000000-1003-3001-9C5A-D0EA1049D28D}">
+			<name>下松駅駅舎Ａ0</name>
+			<sprite>
+				<picture ref="{10000000-1000-2003-9C5A-D0EA1049D28D}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="picture" id="{s0000100-0001-1000-b400-123000000001}">
+			<picture src="JRW-Simomatu1.png">
+				<override when="night" src="JRW-Simomatu1-n.png" />
+			</picture>
+		</contribution>
+		<contribution type="picture" id="{s0000100-0002-1001-b400-123000000001}">
+			<picture src="JRW-Simomatu2.png">
+				<override when="night" src="JRW-Simomatu2-n.png" />
+			</picture>
+		</contribution>
+		<contribution type="station" id="{s0000100-0001-1000-b400-12300000000A}">
+			<group>下松駅1</group>
+			<price>10000000</price>
+			<height>1</height>
+			<operationCost>200000</operationCost>
+			<size>1,4</size>
+			<sprite origin="0,0" offset="11">
+				<picture ref="{s0000100-0001-1000-b400-123000000001}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{s0000100-0001-1000-b400-12300000000B}">
+			<group>下松駅1</group>
+			<price>10000000</price>
+			<height>1</height>
+			<operationCost>200000</operationCost>
+			<size>4,1</size>
+			<sprite origin="80,0" offset="35">
+				<picture ref="{s0000100-0001-1000-b400-123000000001}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{s0000100-0001-2202-b400-12300000000A}">
+			<group>下松駅2</group>
+			<price>10000000</price>
+			<height>1</height>
+			<operationCost>200000</operationCost>
+			<size>1,4</size>
+			<sprite origin="0,0" offset="11">
+				<picture ref="{s0000100-0002-1001-b400-123000000001}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="station" id="{s0000100-0001-2202-b400-12300000000B}">
+			<group>下松駅2</group>
+			<price>10000000</price>
+			<height>1</height>
+			<operationCost>200000</operationCost>
+			<size>4,1</size>
+			<sprite origin="80,0" offset="35">
+				<picture ref="{s0000100-0002-1001-b400-123000000001}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Overhead line poles">架線柱</text>
+				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+			</locale>
+		</localizations>
+	</plug-in>

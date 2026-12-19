@@ -1,30 +1,32 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>架線柱タイプレンガ橋脚</title>
-	<author>りおりお改造←綾瀬ヒロ</author>
-	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-	
-	<depends on="org.kohsuke.freetrain.rail.electricPole" />
-
-	<contribution type="picture" id="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Right}">
-		<picture src="tras_s.bmp" />
-	</contribution>
-	<contribution type="picture" id="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Left}">
-		<picture src="tras_e.bmp" />
-	</contribution>
-	
-	
-	<contribution type="electricPole" id="{riorio-FreeTrain-RailStructureImpl-Base-Left}">
-		<name>鉄橋(橋脚, 左)</name>
-		<sprite>
-			<picture ref="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Left}"/>
-		</sprite>
-	</contribution>
-	<contribution type="electricPole" id="{riorio-FreeTrain-AYASE-Hiro-RailStructureImpl-Base-Right-Red}">
-		<name>鉄橋(橋脚, 右)</name>
-		<sprite>
-			<picture ref="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Right}"/>
-		</sprite>
-	</contribution>
-
-</plug-in>
+		<title>架線柱タイプレンガ橋脚</title>
+		<author>Riorio (modifications) ← Hiro Ayase</author>
+		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
+		<depends on="org.kohsuke.freetrain.rail.electricPole" />
+		<contribution type="picture" id="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Right}">
+			<picture src="tras_s.png" />
+		</contribution>
+		<contribution type="picture" id="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Left}">
+			<picture src="tras_e.png" />
+		</contribution>
+		<contribution type="electricPole" id="{riorio-FreeTrain-RailStructureImpl-Base-Left}">
+			<name>鉄橋(橋脚, 左)</name>
+			<sprite>
+				<picture ref="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Left}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<contribution type="electricPole" id="{riorio-FreeTrain-AYASE-Hiro-RailStructureImpl-Base-Right-Red}">
+			<name>鉄橋(橋脚, 右)</name>
+			<sprite>
+				<picture ref="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Right}" />
+			</sprite>
+			<category byid="80" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="author" source="Riorio (modifications) ← Hiro Ayase">りおりお改造←綾瀬ヒロ</text>
+			</locale>
+		</localizations>
+	</plug-in>

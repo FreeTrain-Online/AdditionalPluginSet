@@ -1,32 +1,37 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>建物プラグイン</title>
-	<author>綾瀬ヒロ</author>
-	<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
-	
-	<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImg-Patlabor01}">
-		<picture src="patlabor.bmp"/>
-	</contribution>
-	
-	<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-Patlabor01a}">
-		<group>特車２課棟</group>
-		<price>3000000</price>
-		<size>3,3</size>
-		<height>2</height>
-		<sprite origin="0,0" offset="32">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImg-Patlabor01}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-
-	<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-Patlabor01b}">
-		<group>特車２課棟</group>
-		<price>3000000</price>
-		<size>3,3</size>
-		<height>2</height>
-		<sprite origin="96,0" offset="32">
-			<picture ref="{FreeTrain-AYASE-Hiro-StructureImg-Patlabor01}"/>
-		</sprite>
-		<computerCannotBuild/>
-	</contribution>
-</plug-in>
+		<title>Buildings</title>
+		<author>Hiro Ayase</author>
+		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImg-Patlabor01}">
+			<picture src="patlabor.png" />
+		</contribution>
+		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-Patlabor01a}">
+			<group>特車２課棟</group>
+			<price>3000000</price>
+			<size>3,3</size>
+			<height>2</height>
+			<sprite origin="0,0" offset="32">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImg-Patlabor01}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="00" />
+		</contribution>
+		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-Patlabor01b}">
+			<group>特車２課棟</group>
+			<price>3000000</price>
+			<size>3,3</size>
+			<height>2</height>
+			<sprite origin="96,0" offset="32">
+				<picture ref="{FreeTrain-AYASE-Hiro-StructureImg-Patlabor01}" />
+			</sprite>
+			<computerCannotBuild />
+			<category byid="00" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Buildings">建物プラグイン</text>
+				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+			</locale>
+		</localizations>
+	</plug-in>

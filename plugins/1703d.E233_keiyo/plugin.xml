@@ -1,59 +1,227 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<!DOCTYPE plugin [
-
-<!ELEMENT contribution (class,sprite,capacity,seatedcapacity,company,type,name,author,description,fare,price,amenity,speed,composition,head,body,tail)>
-<!-- プラグイン内に登場するすべてのcontribution配下の要素を漏れなく記述する必要あり -->
-
-<!-- 車両 -->
-<!ELEMENT class (#PCDATA)>
-<!ELEMENT sprite (#PCDATA)>
-<!ELEMENT capacity (#PCDATA)>
-<!ELEMENT seatedcapacity (#PCDATA)>
-<!ATTLIST  contribution type CDATA #REQUIRED>
-<!ATTLIST  contribution id CDATA #REQUIRED>
-<!ATTLIST  class name CDATA #REQUIRED>
-<!ATTLIST  sprite origin CDATA #REQUIRED>
-
-<!-- 列車 -->
-<!ELEMENT company (#PCDATA)>
-<!ELEMENT type (#PCDATA)>
-<!ELEMENT name (#PCDATA)>
-<!ELEMENT author (#PCDATA)>
-<!ELEMENT description (#PCDATA)>
-<!ELEMENT fare (#PCDATA)>
-<!ELEMENT price (#PCDATA)>
-<!ELEMENT speed (#PCDATA)>
-<!ELEMENT amenity (#PCDATA)>
-
-<!-- 編成 -->
-<!ELEMENT composition (#PCDATA)>
-<!ELEMENT head (#PCDATA)>
-<!ELEMENT body (#PCDATA)>
-<!ELEMENT tail (#PCDATA)>
-<!ATTLIST head carRef CDATA #REQUIRED>
-<!ATTLIST body carRef CDATA #REQUIRED>
-<!ATTLIST tail carRef CDATA #REQUIRED>
-
-<!ENTITY E233keiyo SYSTEM "E233/E233keiyo.xml">
-<!ENTITY E233keiyo2 SYSTEM "E233/E233keiyo2.xml">
-<!ENTITY e209keiyo SYSTEM "209/209keiyo.xml">
-<!ENTITY e209sobu SYSTEM "209/209sobu.xml">
-<!ENTITY e209kt SYSTEM "209/209kt.xml">
-
-]>
-
+<?xml version="1.0" encoding="utf-8"?>
 <plugin>
-     <title>京葉線233系＋209系500番代</title>
-     <author>いっちー</author>
-     <homepage></homepage>
-
-<!-- E233系5000番代 -->
-	&E233keiyo;
-	&E233keiyo2;
-
-<!-- 209系500番代 -->
-	&e209keiyo;
-	&e209sobu;
-	&e209kt;
-
-</plugin>
+    <title>Keiyō Line 233 Series and 209-500 Series</title>
+    <author>Ichii</author>
+    <homepage />
+    <!-- E233系5000番代 -->
+    <!-- E233系京葉線先頭車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-E233-Keiyo}-h">
+      <class name="freetrain.contributions.train.AsymTrainCarImpl" />
+      <sprite origin="0,0">
+        <picture src="E233/E233Keiyo_a.png" />
+      </sprite>
+      <capacity>142</capacity>
+      <seatedcapacity>43</seatedcapacity>
+    </contribution>
+    <!-- E233系京葉線中間車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-E233-Keiyo}-m">
+      <class name="freetrain.contributions.train.SymTrainCarImpl" />
+      <sprite origin="0,0">
+        <picture src="E233/E233Keiyo_b.png" />
+      </sprite>
+      <capacity>160</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- E233系京葉線後尾車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-E233-Keiyo}-t">
+      <class name="freetrain.contributions.train.ReverseTrainCarImpl" />
+      <base carRef="{CyberExpress1703d-E233-Keiyo}-h" />
+    </contribution>
+    <!-- E233系京葉線 -->
+    <contribution type="train" id="{CyberExpress1703d-E233-Keiyo}">
+      <company>JR East</company>
+      <type>E233 series</type>
+      <name>京葉線</name>
+      <author>Ichii</author>
+      <description>東京～蘇我間の京葉線と、内房線の上総湊・外房線の上総一ノ宮までを走るE233系です。</description>
+      <fare>400</fare>
+      <price>28000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.ParamTrainImpl" />
+      <composition>
+        <head carRef="{CyberExpress1703d-E233-Keiyo}-h" />
+        <body carRef="{CyberExpress1703d-E233-Keiyo}-m" />
+        <tail carRef="{CyberExpress1703d-E233-Keiyo}-t" />
+      </composition>
+    </contribution>
+    <!-- E233系京葉線分割編成 -->
+    <contribution type="train" id="{CyberExpress1703d-E233-Keiyo}-2">
+      <company>JR East</company>
+      <type>E233 series</type>
+      <name>京葉線(分割編成)</name>
+      <author>Ichii</author>
+      <description>※8・10・12両編成のみ。東金線運用に就くため、201系と同様4+6両の分割編成があります。</description>
+      <fare>400</fare>
+      <price>28000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.PatternTrainImpl" />
+      <config>
+        <car char="A" ref="{CyberExpress1703d-E233-Keiyo}-h" />
+        <car char="B" ref="{CyberExpress1703d-E233-Keiyo}-m" />
+        <car char="C" ref="{CyberExpress1703d-E233-Keiyo}-t" />
+        <composition>ABCAC</composition>
+        <composition>ABBCABBC</composition>
+        <composition>ABBCABBBBC</composition>
+        <composition>ABBBBCABBBBC</composition>
+      </config>
+    </contribution>
+    <!-- 209系500番代 -->
+    <!-- 209系500番台京葉線先頭車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-Keiyo}-h">
+      <class name="freetrain.contributions.train.AsymTrainCarImpl" />
+      <sprite origin="0,0">
+        <picture src="209/209-500_Keiyo_a.png" />
+      </sprite>
+      <capacity>142</capacity>
+      <seatedcapacity>43</seatedcapacity>
+    </contribution>
+    <!-- 209系500番台京葉線中間車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-Keiyo}-m">
+      <class name="freetrain.contributions.train.SymTrainCarImpl" />
+      <sprite origin="0,0">
+        <picture src="209/209-500_Keiyo_b.png" />
+      </sprite>
+      <capacity>160</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 209系500番台京葉線後尾車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-Keiyo}-t">
+      <class name="freetrain.contributions.train.ReverseTrainCarImpl" />
+      <base carRef="{CyberExpress1703d-209-500-Keiyo}-h" />
+    </contribution>
+    <!-- 209系500番台京葉線 -->
+    <contribution type="train" id="{CyberExpress1703d-209-500-Keiyo}">
+      <company>JR East</company>
+      <type>209-500 series</type>
+      <name>京葉線</name>
+      <author>Ichii</author>
+      <description>東京～蘇我間の京葉線を走る幅広車体の209系です。</description>
+      <fare>400</fare>
+      <price>25000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.ParamTrainImpl" />
+      <composition>
+        <head carRef="{CyberExpress1703d-209-500-Keiyo}-h" />
+        <body carRef="{CyberExpress1703d-209-500-Keiyo}-m" />
+        <tail carRef="{CyberExpress1703d-209-500-Keiyo}-t" />
+      </composition>
+    </contribution>
+    <!-- 209系500番台総武線先頭車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-Sobu}-h">
+      <class name="freetrain.contributions.train.AsymTrainCarImpl" />
+      <sprite origin="0,0">
+        <spriteType name="colorMapped">
+          <map from="255,64,96" to="240,224,0" />
+        </spriteType>
+        <picture ref="{CyberExpress1703d-209-500-Keiyo}-h" />
+      </sprite>
+      <capacity>142</capacity>
+      <seatedcapacity>43</seatedcapacity>
+    </contribution>
+    <!-- 209系500番台総武線中間車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-Sobu}-m">
+      <class name="freetrain.contributions.train.SymTrainCarImpl" />
+      <sprite origin="0,0">
+        <spriteType name="colorMapped">
+          <map from="255,64,96" to="240,224,0" />
+        </spriteType>
+        <picture ref="{CyberExpress1703d-209-500-Keiyo}-m" />
+      </sprite>
+      <capacity>160</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 209系500番台総武線後尾車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-Sobu}-t">
+      <class name="freetrain.contributions.train.ReverseTrainCarImpl" />
+      <base carRef="{CyberExpress1703d-209-500-Sobu}-h" />
+    </contribution>
+    <!-- 209系500番台総武線 -->
+    <contribution type="train" id="{CyberExpress1703d-209-500-Sobu}">
+      <company>JR East</company>
+      <type>209-500 series</type>
+      <name>中央・総武線</name>
+      <author>Ichii</author>
+      <description>立川～千葉間の中央線・総武線を走る幅広車体の209系です。</description>
+      <fare>400</fare>
+      <price>25000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.ParamTrainImpl" />
+      <composition>
+        <head carRef="{CyberExpress1703d-209-500-Sobu}-h" />
+        <body carRef="{CyberExpress1703d-209-500-Sobu}-m" />
+        <tail carRef="{CyberExpress1703d-209-500-Sobu}-t" />
+      </composition>
+    </contribution>
+    <!-- 209系500番台京浜東北線先頭車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-KT}-h">
+      <class name="freetrain.contributions.train.AsymTrainCarImpl" />
+      <sprite origin="0,0">
+        <spriteType name="colorMapped">
+          <map from="255,64,96" to="0,128,192" />
+        </spriteType>
+        <picture ref="{CyberExpress1703d-209-500-Keiyo}-h" />
+      </sprite>
+      <capacity>142</capacity>
+      <seatedcapacity>43</seatedcapacity>
+    </contribution>
+    <!-- 209系500番台京浜東北線中間車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-KT}-m">
+      <class name="freetrain.contributions.train.SymTrainCarImpl" />
+      <sprite origin="0,0">
+        <spriteType name="colorMapped">
+          <map from="255,64,96" to="0,128,192" />
+        </spriteType>
+        <picture ref="{CyberExpress1703d-209-500-Keiyo}-m" />
+      </sprite>
+      <capacity>160</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- 209系500番台京浜東北線後尾車 -->
+    <contribution type="trainCar" id="{CyberExpress1703d-209-500-KT}-t">
+      <class name="freetrain.contributions.train.ReverseTrainCarImpl" />
+      <base carRef="{CyberExpress1703d-209-500-KT}-h" />
+    </contribution>
+    <!-- 209系500番台京浜東北線 -->
+    <contribution type="train" id="{CyberExpress1703d-209-500-KT}">
+      <company>JR East</company>
+      <type>209-500 series</type>
+      <name>京浜東北線</name>
+      <author>Ichii</author>
+      <description>大宮～大船間の京浜東北線を走る幅広車体の209系です。</description>
+      <fare>400</fare>
+      <price>25000000</price>
+      <amenity>100</amenity>
+      <speed>medium</speed>
+      <class name="freetrain.contributions.train.ParamTrainImpl" />
+      <composition>
+        <head carRef="{CyberExpress1703d-209-500-KT}-h" />
+        <body carRef="{CyberExpress1703d-209-500-KT}-m" />
+        <tail carRef="{CyberExpress1703d-209-500-KT}-t" />
+      </composition>
+    </contribution>
+    <localizations schemaVersion="1" sourceLocale="en">
+      <locale lang="ja">
+        <text field="title" source="Keiyō Line 233 Series and 209-500 Series">京葉線233系＋209系500番代</text>
+        <text field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}" field="company" source="JR East">JR東日本</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}" field="type" source="E233 series">E233系</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="company" source="JR East">JR東日本</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="type" source="E233 series">E233系</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="company" source="JR East">JR東日本</text>
+        <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="type" source="209-500 series">209系500番台</text>
+        <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-209-500-Sobu}" field="company" source="JR East">JR東日本</text>
+        <text contribution="{CyberExpress1703d-209-500-Sobu}" field="type" source="209-500 series">209系500番台</text>
+        <text contribution="{CyberExpress1703d-209-500-Sobu}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-209-500-KT}" field="company" source="JR East">JR東日本</text>
+        <text contribution="{CyberExpress1703d-209-500-KT}" field="type" source="209-500 series">209系500番台</text>
+        <text contribution="{CyberExpress1703d-209-500-KT}" field="author" source="Ichii">いっちー</text>
+      </locale>
+    </localizations>
+  </plugin>

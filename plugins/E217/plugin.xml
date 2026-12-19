@@ -1,69 +1,76 @@
-<?xml version="1.0" encoding="UTF-8" ?> 
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-  <title>E217系</title> 
-  <author>いっちー</author> 
-  <homepage>cyber_express_1703d@ybb.ne.jp</homepage> 
-<!-- E217先頭車 --> 
+    <title>E217系</title>
+    <author>Ichii</author>
+    <homepage>cyber_express_1703d@ybb.ne.jp</homepage>
+    <!-- E217先頭車 -->
 　<contribution type="trainCar" id="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-A">
 　<class name="freetrain.contributions.train.AsymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="E217a.bmp" /> 
-  </sprite>
-  <capacity>142</capacity> 
-  <seatedcapacity>54</seatedcapacity> 
-  </contribution>
-<!-- E217最後尾車 -->
+        <picture src="E217a.png" />
+      </sprite>
+      <capacity>142</capacity>
+      <seatedcapacity>54</seatedcapacity>
+    </contribution>
+    <!-- E217最後尾車 -->
 　<contribution type="trainCar" id="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-B">
 　<class name="freetrain.contributions.train.ReverseTrainCarImpl" />
-  <base carRef="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-A" />  
-  </contribution> 
-<!--E217中間車-->
+      <base carRef="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-A" />
+    </contribution>
+    <!--E217中間車-->
 　<contribution type="trainCar" id="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-C">
 　<class name="freetrain.contributions.train.SymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="E217b.bmp" /> 
-  </sprite>
-  <capacity>162</capacity> 
-  <seatedcapacity>64</seatedcapacity> 
-  </contribution>
-<!--E217G車-->
+        <picture src="E217b.png" />
+      </sprite>
+      <capacity>162</capacity>
+      <seatedcapacity>64</seatedcapacity>
+    </contribution>
+    <!--E217G車-->
 　<contribution type="trainCar" id="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-G">
 　<class name="freetrain.contributions.train.SymTrainCarImpl" /> 
 　<sprite origin="0,0">
-  <picture src="E217saro-w.bmp" /> 
-  </sprite>
-  <capacity>90</capacity> 
-  <seatedcapacity>90</seatedcapacity> 
-  </contribution>
-
-  <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}">
-<company>JR東日本</company>
-<type>E217系</type>
-<name>総武快速・横須賀線</name>
-<author>いっちー</author>
-<description>総武快速・横須賀線の混雑緩和、スピードアップを目的として登場した車両。
+        <picture src="E217saro-w.png" />
+      </sprite>
+      <capacity>90</capacity>
+      <seatedcapacity>90</seatedcapacity>
+    </contribution>
+    <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}">
+      <company>JR East</company>
+      <type>E217 series</type>
+      <name>総武快速・横須賀線</name>
+      <author>Ichii</author>
+      <description>総武快速・横須賀線の混雑緩和、スピードアップを目的として登場した車両。
 ＪＲ東日本の通勤路線として初めて120ｋｍ/ｈ運転を開始した。
 4ドア、ロングシート配列という209系のスタイルを踏襲しつつ、長距離客に配慮して3両のセミクロスシート車を連結。
 横須賀線ならではのグリーン車(２階建て)を2両連結している。
 現在は湘南新宿ラインとして新宿駅にも乗り入れしている。
 編成は4両、11両、15両の3種類に、4両編成を2・3編成連結した８・12両を用意しました。
 </description>
-<fare>550</fare>
-<price>38500000</price>
-<triprange>middle</triprange>
-<amenity>110</amenity>
-<speed>fast</speed>
-<class name="freetrain.contributions.train.PatternTrainImpl"/>
-<config>
-<car char="前" ref="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-A"/>
-<car char="中" ref="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-C"/>
-<car char="後" ref="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-B"/> 
-<car char="G" ref="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-G"/> 
-<composition>前中中後</composition>
-<composition>前中中後前中中後</composition>
-<composition>前中中GG中中中中中後</composition>
-<composition>前中中後前中中後前中中後</composition>
-<composition>前中中後前中中GG中中中中中後</composition>
-</config>
-</contribution>
-</plug-in>
+      <fare>550</fare>
+      <price>38500000</price>
+      <triprange>middle</triprange>
+      <amenity>110</amenity>
+      <speed>fast</speed>
+      <class name="freetrain.contributions.train.PatternTrainImpl" />
+      <config>
+        <car char="前" ref="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-A" />
+        <car char="中" ref="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-C" />
+        <car char="後" ref="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-B" />
+        <car char="G" ref="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-G" />
+        <composition>前中中後</composition>
+        <composition>前中中後前中中後</composition>
+        <composition>前中中GG中中中中中後</composition>
+        <composition>前中中後前中中後前中中後</composition>
+        <composition>前中中後前中中GG中中中中中後</composition>
+      </config>
+    </contribution>
+    <localizations schemaVersion="1" sourceLocale="en">
+      <locale lang="ja">
+        <text field="author" source="Ichii">いっちー</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="company" source="JR East">JR東日本</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="type" source="E217 series">E217系</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="author" source="Ichii">いっちー</text>
+      </locale>
+    </localizations>
+  </plug-in>

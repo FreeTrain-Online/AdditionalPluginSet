@@ -1,40 +1,44 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>建物プラグイン</title>
-	<author>柴山親方</author>
-	<homepage>http://www.geocities.co.jp/SiliconValley-Oakland/8444/</homepage>
-	
-        <contribution type="picture" id="{9FAB85B3-1232-4DAE-B833-BD2E5ADBDDD2}">
-                <picture src="image01.bmp" />
-              
-	</contribution>
-
-        <contribution type="commercial" id="{1EBA4A26-C35D-4209-9C71-AA9B1237C14C}">
-		<group>テクノガーデンビル</group>
-		<price>1000000000</price>
-		<size>2,4</size>
-		<height>10</height>
-		<sprite origin="0,0" offset="142">
-			<picture ref="{9FAB85B3-1232-4DAE-B833-BD2E5ADBDDD2}"/>
-		</sprite>
-                <population>
-			<class name="freetrain.contributions.population.OfficePopulation"/>
-			<base>2200</base>
-		</population>
-              </contribution>
- 
-   <contribution type="commercial" id="{1EBA4A26-C35D-4209-9C71-AA9B1237C14A}">
-     <group>テクノガーデンビル</group>
-     <price>10000000000</price>
-     <size>4,2</size>
-     <height>10</height>
-     <sprite origin="96,0" offset="159">
-       <picture ref="{9FAB85B3-1232-4DAE-B833-BD2E5ADBDDD2}" />
-     </sprite>
-     <population>
-       <class name="freetrain.contributions.population.OfficePopulation"/>
-       <base>2200</base>
-      </population>
-<computerCannotBuild/>
+    <title>Buildings</title>
+    <author>Shibayama Oyakata</author>
+    <homepage>http://www.geocities.co.jp/SiliconValley-Oakland/8444/</homepage>
+    <contribution type="picture" id="{9FAB85B3-1232-4DAE-B833-BD2E5ADBDDD2}">
+      <picture src="image01.png" />
     </contribution>
+    <contribution type="commercial" id="{1EBA4A26-C35D-4209-9C71-AA9B1237C14C}">
+      <group>テクノガーデンビル</group>
+      <price>1000000000</price>
+      <size>2,4</size>
+      <height>10</height>
+      <sprite origin="0,0" offset="142">
+        <picture ref="{9FAB85B3-1232-4DAE-B833-BD2E5ADBDDD2}" />
+      </sprite>
+      <population>
+        <class name="freetrain.contributions.population.OfficePopulation" />
+        <base>2200</base>
+      </population>
+      <category byid="00" />
+    </contribution>
+    <contribution type="commercial" id="{1EBA4A26-C35D-4209-9C71-AA9B1237C14A}">
+      <group>テクノガーデンビル</group>
+      <price>10000000000</price>
+      <size>4,2</size>
+      <height>10</height>
+      <sprite origin="96,0" offset="159">
+        <picture ref="{9FAB85B3-1232-4DAE-B833-BD2E5ADBDDD2}" />
+      </sprite>
+      <population>
+        <class name="freetrain.contributions.population.OfficePopulation" />
+        <base>2200</base>
+      </population>
+      <computerCannotBuild />
+      <category byid="00" />
+    </contribution>
+    <localizations schemaVersion="1" sourceLocale="en">
+      <locale lang="ja">
+        <text field="title" source="Buildings">建物プラグイン</text>
+        <text field="author" source="Shibayama Oyakata">柴山親方</text>
+      </locale>
+    </localizations>
   </plug-in>

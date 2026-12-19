@@ -1,30 +1,34 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<!DOCTYPE plug-in [
-]>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>野球場</title>
-	<author></author>
-	<homepage></homepage>
+		<title>Baseball stadium</title>
+		<author />
+		<homepage />
 		<contribution type="picture" id="{hinisu-build-baseballstadium-1-126BC68B908B}">
-		<picture src="baseballstadium.bmp">
-			<override when="night" src="baseballstadium_n.bmp" />
-		</picture>
-	</contribution>
-	
-	<contribution type="GenericStructure" id="{hinisu-build-baseballstadium-1-126BC73B58B}">
-		<name>野球場</name>
-		<structure>
-			<category byname="プロ野球場"/>
-		</structure>
-		<price>500000000</price>
-		<size>7,7</size>
-		<height>2</height>
-		<population>
-			<class name="freetrain.contributions.population.ShopperPopulation"/>
-			<base>20000</base>
-		</population>
-		<sprite origin="0,0" offset="47">
-			<picture ref="{hinisu-build-baseballstadium-1-126BC68B908B}"/>
-		</sprite>
-	</contribution>
-</plug-in>
+			<picture src="baseballstadium.png">
+				<override when="night" src="baseballstadium_n.png" />
+			</picture>
+		</contribution>
+		<contribution type="GenericStructure" id="{hinisu-build-baseballstadium-1-126BC73B58B}">
+			<name>Baseball stadium</name>
+			<structure>
+				<category byid="501001" />
+			</structure>
+			<price>500000000</price>
+			<size>7,7</size>
+			<height>2</height>
+			<population>
+				<class name="freetrain.contributions.population.ShopperPopulation" />
+				<base>20000</base>
+			</population>
+			<sprite origin="0,0" offset="47">
+				<picture ref="{hinisu-build-baseballstadium-1-126BC68B908B}" />
+			</sprite>
+			<category byid="501001" />
+		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Baseball stadium">野球場</text>
+				<text contribution="{hinisu-build-baseballstadium-1-126BC73B58B}" field="name" source="Baseball stadium">野球場</text>
+			</locale>
+		</localizations>
+	</plug-in>

@@ -4,7 +4,7 @@
   <contribution type="trainCar" id="{CyberExpress1703d-keisei-AE}-h">
     <class name="freetrain.contributions.train.AsymTrainCarImpl" />
     <sprite origin="0,0">
-      <picture src="AE/AEa.bmp" />
+      <picture src="AE/AEa.png" />
     </sprite>
     <capacity>40</capacity>
     <seatedcapacity>40</seatedcapacity>
@@ -14,7 +14,7 @@
   <contribution type="trainCar" id="{CyberExpress1703d-keisei-AE}-m">
     <class name="freetrain.contributions.train.SymTrainCarImpl" />
     <sprite origin="0,0">
-      <picture src="AE/AEb.bmp" />
+      <picture src="AE/AEb.png" />
     </sprite>
     <capacity>53</capacity>
     <seatedcapacity>53</seatedcapacity>
