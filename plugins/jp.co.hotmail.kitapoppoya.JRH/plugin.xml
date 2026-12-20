@@ -37,7 +37,7 @@
     </contribution>
     <!-- 711系中間車 -->
 　<contribution type="trainCar" id="{757F660D-9BC9-48E4-9E1-711-C}">
-      <class name="freetrain.contributions.train.AsymTrainCarImpl" />
+      <class name="freetrain.contributions.train.SymTrainCarImpl" />
       <sprite origin="0,0">
         <picture src="711b.png" />
       </sprite>

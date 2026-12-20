@@ -637,7 +637,7 @@
 	
 　　　　　　<!-- モハ165 新カヌ -->
 		<contribution type="trainCar" id="{AD070310-7653-11D7-A4B7-M165-M}">
-			<class name="freetrain.contributions.train.AsymTrainCarImpl" />
+			<class name="freetrain.contributions.train.SymTrainCarImpl" />
 			<sprite origin="0,0">
 				<picture ref="{AD070310-7653-11D7-A4B7-M165M}" />
 			</sprite>
@@ -661,7 +661,7 @@
 	
 　　　　　　<!-- モハ454 仙台色 -->
 		<contribution type="trainCar" id="{AD070310-7653-11D7-A4B7-M454-S}">
-			<class name="freetrain.contributions.train.AsymTrainCarImpl" />
+			<class name="freetrain.contributions.train.SymTrainCarImpl" />
 			<sprite origin="0,0">
 				<picture ref="{AD070310-7653-11D7-A4B7-M455S}" />
 			</sprite>
@@ -685,7 +685,7 @@
 	
 　　　　　　<!-- モハ454 仙山色 -->
 		<contribution type="trainCar" id="{AD070310-7653-11D7-A4B7-M454-Y}">
-			<class name="freetrain.contributions.train.AsymTrainCarImpl" />
+			<class name="freetrain.contributions.train.SymTrainCarImpl" />
 			<sprite origin="0,0">
 				<picture ref="{AD070310-7653-11D7-A4B7-M455Y}" />
 			</sprite>
@@ -709,7 +709,7 @@
 	
 　　　　　　<!-- モハ454 磐越西色 -->
 		<contribution type="trainCar" id="{AD070310-7653-11D7-A4B7-M454-B}">
-			<class name="freetrain.contributions.train.AsymTrainCarImpl" />
+			<class name="freetrain.contributions.train.SymTrainCarImpl" />
 			<sprite origin="0,0">
 				<picture ref="{AD070310-7653-11D7-A4B7-M455B}" />
 			</sprite>
@@ -733,7 +733,7 @@
 	
 　　　　　　<!-- モハ168 三鷹色 -->
 		<contribution type="trainCar" id="{AD070310-7653-11D7-A4B7-M168-H}">
-			<class name="freetrain.contributions.train.AsymTrainCarImpl" />
+			<class name="freetrain.contributions.train.SymTrainCarImpl" />
 			<sprite origin="0,0">
 				<picture ref="{AD070310-7653-11D7-A4B7-M168H}" />
 			</sprite>
