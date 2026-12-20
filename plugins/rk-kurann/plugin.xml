@@ -3,37 +3,40 @@
 		<author>RK</author>
 		<homepage />
 		<title>Port Crane</title>
-		<contribution type="trainCar" id="{rk-FreeTrain-FreightCar-picture-kuren}">
-			<class name="freetrain.contributions.train.AsymTrainCarImpl" />
-			<sprite origin="0,0">
-				<picture src="kuren01.png" />
-			</sprite>
-			<capacity>0</capacity>
-			<seatedcapacity>0</seatedcapacity>
+		<contribution type="picture" id="{rk-PortCrane-picture}">
+			<picture src="kuren01.png" />
 		</contribution>
-		<contribution type="train" id="{rk-FreeTrain-FreightCar-TrainCar-kuren}">
-			<company>Other</company>
-			<type>Port Crane</type>
-			<name>Crane</name>
-			<author>HanabishiRekka</author>
-			<description>
-		</description>
-			<fare>100</fare>
-			<amenity>100</amenity>
-			<triprange>short&gt;</triprange>
-			<price>20000000</price>
-			<speed>40</speed>
-			<composition>
-				<body carRef="{rk-FreeTrain-FreightCar-picture-kuren}" />
-			</composition>
+		<contribution type="commercial" id="{rk-PortCrane-left}">
+			<name>Port Crane (Left)</name>
+			<group>Port Crane</group>
+			<price>0</price>
+			<size>1,1</size>
+			<height>1</height>
+			<computerCannotBuild />
+			<sprite origin="0,0" offset="16">
+				<picture ref="{rk-PortCrane-picture}" />
+			</sprite>
+			<category byid="280110" />
+		</contribution>
+		<contribution type="commercial" id="{rk-PortCrane-right}">
+			<name>Port Crane (Right)</name>
+			<group>Port Crane</group>
+			<price>0</price>
+			<size>1,1</size>
+			<height>1</height>
+			<computerCannotBuild />
+			<sprite origin="128,0" offset="16">
+				<picture ref="{rk-PortCrane-picture}" />
+			</sprite>
+			<category byid="280110" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="author" source="HanabishiRekka">花菱烈火</text>
 				<text field="title" source="Port Crane">港クレーン</text>
-				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="name" source="Crane">クレーン</text>
-				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="company" source="Other">その他</text>
-				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="type" source="Port Crane">港クレーン</text>
+				<text contribution="{rk-PortCrane-left}" field="name" source="Port Crane (Left)">港クレーン（左向き）</text>
+				<text contribution="{rk-PortCrane-left}" field="group" source="Port Crane">港クレーン</text>
+				<text contribution="{rk-PortCrane-right}" field="name" source="Port Crane (Right)">港クレーン（右向き）</text>
+				<text contribution="{rk-PortCrane-right}" field="group" source="Port Crane">港クレーン</text>
 			</locale>
 		</localizations>
 	</plug-in>
