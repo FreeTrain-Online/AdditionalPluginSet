@@ -13,6 +13,7 @@
 			<seatedcapacity>84</seatedcapacity>
 		</contribution>
 		<!-- キハ55系 中間車-->
+		<!-- Commented out: unused template leftover; kiha55b.bmp was never drawn or shipped in the original set0.exe release (2004-02)
 		<contribution type="trainCar" id="{TYPHOON-JNR-k55-7567171D3CEF}-m">
 			<class name="freetrain.contributions.train.SymTrainCarImpl" />
 			<sprite origin="0,0">
@@ -21,6 +22,7 @@
 			<capacity>84</capacity>
 			<seatedcapacity>84</seatedcapacity>
 		</contribution>
+		-->
 		<!-- キハ55系 後尾車-->
 		<contribution type="trainCar" id="{TYPHOON-JNR-k55-7567171D3CEF}-t">
 			<class name="freetrain.contributions.train.ReverseTrainCarImpl" />
