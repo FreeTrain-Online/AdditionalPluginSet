@@ -75,6 +75,7 @@
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A24-KobaiRailGraphic-picture-1002}">
 			<picture src="024.png" />
 		</contribution>
+		<!-- Commented out: unused leftover from plugins/koubai; the ballast-free single-track embankment group (勾配単線盛土) and its sheets were intentionally omitted from Riorio's ballast-recolor variants
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A101-KobaiRailGraphic-picture-1002}">
 			<picture src="101.png" />
 		</contribution>
@@ -87,6 +88,7 @@
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A104-KobaiRailGraphic-picture-1002}">
 			<picture src="104.png" />
 		</contribution>
+		-->
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A109-KobaiRailGraphic-picture-1002}">
 			<picture src="109.png" />
 		</contribution>
@@ -147,6 +149,7 @@
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A128-KobaiRailGraphic-picture-1002}">
 			<picture src="128.png" />
 		</contribution>
+		<!-- Commented out: unused leftover from plugins/koubai; the ballast-free single-track embankment group (勾配単線盛土) and its sheets were intentionally omitted from Riorio's ballast-recolor variants
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A129-KobaiRailGraphic-picture-1002}">
 			<picture src="129.png" />
 		</contribution>
@@ -159,6 +162,7 @@
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A132-KobaiRailGraphic-picture-1002}">
 			<picture src="132.png" />
 		</contribution>
+		-->
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A133-KobaiRailGraphic-picture-1002}">
 			<picture src="133.png" />
 		</contribution>
