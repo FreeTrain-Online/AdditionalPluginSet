@@ -6,12 +6,12 @@
 		<contribution type="bgm" id="{445_FT-bgm-C000-0000-4C8B212Dharu}">
 			<name>Valley Train</name>
 			<author>haru</author>
-			<href>445_FT.mid</href>
+			<href metadata="recordings.json">445_FT.opus</href>
 		</contribution>
 		<contribution type="bgm" id="{473_FT-bgm-C000-0000-4C8B212Dharu}">
 			<name>Skyscrapers</name>
 			<author>haru</author>
-			<href>473_FT.mid</href>
+			<href metadata="recordings.json">473_FT.opus</href>
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
