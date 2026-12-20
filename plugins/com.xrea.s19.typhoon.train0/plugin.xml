@@ -2,7 +2,7 @@
 <plug-in>
 		<title>車両セット　0号車</title>
 		<author>Typhoon</author>
-		<homepage />
+		<homepage>http://typhoon.s19.xrea.com/ft/</homepage>
 		<!-- キハ55系 先頭車-->
 		<contribution type="trainCar" id="{TYPHOON-JNR-k55-7567171D3CEF}-h">
 			<class name="freetrain.contributions.train.AsymTrainCarImpl" />
