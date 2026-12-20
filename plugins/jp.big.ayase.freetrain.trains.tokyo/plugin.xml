@@ -20,11 +20,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-T01}">
 			<company>Tokyo Metropolitan Bureau of Transportation</company>
-			<type>都電</type>
-			<name>7500 series</name>
+			<type>Toden</type>
+			<name>7500 Series</name>
 			<author>Hiro Ayase</author>
-			<description>東京都交通局の路面電車用車両。通常、単行で運転される。
-		</description>
+			<description>Tokyo Metropolitan Bureau of Transportation's streetcar. Normally operated as a single car.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -39,8 +38,10 @@
 				<text field="title" source="Tokyo Metropolitan Bureau of Transportation">東京都交通局</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-T01}" field="company" source="Tokyo Metropolitan Bureau of Transportation">東京都交通局</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-T01}" field="name" source="7500 series">7500系</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-T01}" field="name" source="7500 Series">7500系</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-T01}" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-T01}" field="description" source="Tokyo Metropolitan Bureau of Transportation's streetcar. Normally operated as a single car.">東京都交通局の路面電車用車両。通常、単行で運転される。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-T01}" field="type" source="Toden">都電</text>
 			</locale>
 		</localizations>
 	</plug-in>

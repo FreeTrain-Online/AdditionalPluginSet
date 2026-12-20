@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>橋脚プラグイン</title>
+		<title>Bridge pier</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RailStructureImage-Station-03}">
 			<picture src="kouka2.png" origin="0,0" offset="16" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Station-03a}">
-			<group>駅下橋脚</group>
+			<group>Bridge pier under station</group>
 			<price>2000000</price>
 			<height>1</height>
 			<size>1,2</size>
@@ -17,7 +17,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Station-03b}">
-			<group>駅下橋脚</group>
+			<group>Bridge pier under station</group>
 			<price>2000000</price>
 			<height>1</height>
 			<size>2,1</size>
@@ -29,6 +29,9 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text field="title" source="Bridge pier">橋脚プラグイン</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Station-03a}" field="group" source="Bridge pier under station">駅下橋脚</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Station-03b}" field="group" source="Bridge pier under station">駅下橋脚</text>
 			</locale>
 		</localizations>
 	</plug-in>

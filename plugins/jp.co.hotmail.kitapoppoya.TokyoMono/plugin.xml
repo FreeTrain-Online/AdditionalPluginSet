@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>東京モノレールパック</title>
+    <title>Tokyo Monorail Pack</title>
     <author>Kita no Kisha-ya</author>
     <homepage>http://www.geocities.jp/kitapoppoya/</homepage>
     <!-- 1000系旧塗装先頭車 -->
@@ -75,10 +75,9 @@
     <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-TM1000-Q-W}">
       <company>Tokyo Monorail</company>
       <type>1000 series</type>
-      <name>旧塗装</name>
+      <name>Old Livery</name>
       <author>Kita no Kisha-ya</author>
-      <description>1000系は塗装変更までこの塗装で活躍していた。
-</description>
+      <description>The 1000 series operated in this livery until its repaint.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -93,10 +92,9 @@
     <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-TM1000-N-W}">
       <company>Tokyo Monorail</company>
       <type>1000 series</type>
-      <name>新塗装</name>
+      <name>New Livery</name>
       <author>Kita no Kisha-ya</author>
-      <description>現在、新型の2000系とともに主力である車両。2000系導入時に塗装変更が行われた。
-</description>
+      <description>Currently a mainstay alongside the newer 2000 series. Its livery was updated when the 2000 series was introduced.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -113,8 +111,7 @@
       <type>2000 series</type>
       <name />
       <author>Kita no Kisha-ya</author>
-      <description>旧型車を一掃するために導入された東京モノレールの新型。VVVFインバータ制御。
-</description>
+      <description>New Tokyo Monorail train introduced to replace all older rolling stock. Equipped with VVVF inverter control.</description>
       <fare>400</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -138,6 +135,12 @@
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-TM2000-N-W}" field="company" source="Tokyo Monorail">東京モノレール</text>
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-TM2000-N-W}" field="type" source="2000 series">2000系</text>
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-TM2000-N-W}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Tokyo Monorail Pack">東京モノレールパック</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-TM1000-Q-W}" field="name" source="Old Livery">旧塗装</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-TM1000-Q-W}" field="description" source="The 1000 series operated in this livery until its repaint.">1000系は塗装変更までこの塗装で活躍していた。</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-TM1000-N-W}" field="name" source="New Livery">新塗装</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-TM1000-N-W}" field="description" source="Currently a mainstay alongside the newer 2000 series. Its livery was updated when the 2000 series was introduced.">現在、新型の2000系とともに主力である車両。2000系導入時に塗装変更が行われた。</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-TM2000-N-W}" field="description" source="New Tokyo Monorail train introduced to replace all older rolling stock. Equipped with VVVF inverter control.">旧型車を一掃するために導入された東京モノレールの新型。VVVFインバータ制御。</text>
       </locale>
     </localizations>
   </plug-in>

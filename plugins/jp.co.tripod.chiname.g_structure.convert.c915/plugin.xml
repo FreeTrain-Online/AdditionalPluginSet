@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>お寺/民家/貸しビル</title>
+		<title>Temple / Private Houses / Office Buildings</title>
 		<author>915</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.c915" />
@@ -22,7 +22,7 @@
 			<category byid="7050" />
 		</contribution>
 		<contribution type="GenericStructure" id="{DD8340A1-BD1A-4E2E-B42D-F162D6D6CE65}-gs">
-			<group>民家(小)</group>
+			<group>Private House (Small)</group>
 			<price>1500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -39,7 +39,7 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{22532C5A-CE0B-4C4D-9DC8-C7FC7C5A3FE5}-gs">
-			<group>民家(小)</group>
+			<group>Private House (Small)</group>
 			<price>1500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -56,7 +56,7 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{15D9C4FA-0F6E-4915-B19F-CDBB19C29AB4}-gs">
-			<group>民家(小)</group>
+			<group>Private House (Small)</group>
 			<price>1500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -73,7 +73,7 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FA1FDEDE-6E4E-48F2-A45C-DFEA3979D1D3}-gs">
-			<group>民家(小)</group>
+			<group>Private House (Small)</group>
 			<price>1500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -90,7 +90,7 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0C468024-EB7E-44BE-8026-326FC3F09539}-gs">
-			<group>民家(小)</group>
+			<group>Private House (Small)</group>
 			<price>1500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -107,7 +107,7 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{924FBFF1-69E4-49C6-9067-86D915638A9A}-gs">
-			<group>民家(小)</group>
+			<group>Private House (Small)</group>
 			<price>1500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -124,7 +124,7 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{26601128-3116-4EFA-AB8E-233BC566D031}-gs">
-			<group>民家(小)</group>
+			<group>Private House (Small)</group>
 			<price>1500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -141,7 +141,7 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{91857E01-6499-40CE-8825-6D52247F80C9}-gs">
-			<group>民家(小)</group>
+			<group>Private House (Small)</group>
 			<price>1500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -158,7 +158,7 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4A00A798-AC00-437e-A888-D89BA53AE521}-gs">
-			<group>貸しビル(1x1)</group>
+			<group>Office building (1×1)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -184,7 +184,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{8CA77980-AF45-4ee6-9835-05AE2265DE02}-gs">
-			<group>貸しビル(1x1)</group>
+			<group>Office building (1×1)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -210,7 +210,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{B33B8F45-ABEE-4c88-AD85-F37B06D1C0FB}-gs">
-			<group>貸しビル(1x1)</group>
+			<group>Office building (1×1)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -236,7 +236,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{042F75D2-0C64-4e42-8A94-1F0245304F8B}-gs">
-			<group>貸しビル(1x1)</group>
+			<group>Office building (1×1)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -262,7 +262,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{A39D0D3D-DEE7-4492-9EBC-678D331F3A52}-gs">
-			<group>貸しビル(1x1)</group>
+			<group>Office building (1×1)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -288,7 +288,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ABD65D7D-DBFB-41A1-838C-F633CE2BF928}-gs">
-			<group>貸しビル(1x1)</group>
+			<group>Office building (1×1)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -314,7 +314,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AD743C11-C9A9-4E76-AD68-178CFA9F6E3E}-gs">
-			<group>貸しビル(1x1)</group>
+			<group>Office building (1×1)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -340,7 +340,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{9ECE312F-DB6A-415a-880A-E62FCE9AEB00}-gs">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -366,7 +366,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{87F5416D-BEC0-4712-A6CB-B8E3E77EBB83}-gs">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -392,7 +392,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{01C78302-65B7-473B-9426-A1BAB8F413BB}-gs">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -421,9 +421,25 @@
 			<locale lang="ja">
 				<text field="author" source="915">915さん</text>
 				<text contribution="{628C6F59-9B1A-48a8-8815-48AC0D15765E}-gs" field="name" source="Temple">お寺</text>
-				<text contribution="{9ECE312F-DB6A-415a-880A-E62FCE9AEB00}-gs" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{87F5416D-BEC0-4712-A6CB-B8E3E77EBB83}-gs" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{01C78302-65B7-473B-9426-A1BAB8F413BB}-gs" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
+				<text contribution="{9ECE312F-DB6A-415a-880A-E62FCE9AEB00}-gs" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{87F5416D-BEC0-4712-A6CB-B8E3E77EBB83}-gs" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{01C78302-65B7-473B-9426-A1BAB8F413BB}-gs" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text field="title" source="Temple / Private Houses / Office Buildings">お寺/民家/貸しビル</text>
+				<text contribution="{DD8340A1-BD1A-4E2E-B42D-F162D6D6CE65}-gs" field="group" source="Private House (Small)">民家(小)</text>
+				<text contribution="{22532C5A-CE0B-4C4D-9DC8-C7FC7C5A3FE5}-gs" field="group" source="Private House (Small)">民家(小)</text>
+				<text contribution="{15D9C4FA-0F6E-4915-B19F-CDBB19C29AB4}-gs" field="group" source="Private House (Small)">民家(小)</text>
+				<text contribution="{FA1FDEDE-6E4E-48F2-A45C-DFEA3979D1D3}-gs" field="group" source="Private House (Small)">民家(小)</text>
+				<text contribution="{0C468024-EB7E-44BE-8026-326FC3F09539}-gs" field="group" source="Private House (Small)">民家(小)</text>
+				<text contribution="{924FBFF1-69E4-49C6-9067-86D915638A9A}-gs" field="group" source="Private House (Small)">民家(小)</text>
+				<text contribution="{26601128-3116-4EFA-AB8E-233BC566D031}-gs" field="group" source="Private House (Small)">民家(小)</text>
+				<text contribution="{91857E01-6499-40CE-8825-6D52247F80C9}-gs" field="group" source="Private House (Small)">民家(小)</text>
+				<text contribution="{4A00A798-AC00-437e-A888-D89BA53AE521}-gs" field="group" source="Office building (1×1)">貸しビル(1x1)</text>
+				<text contribution="{8CA77980-AF45-4ee6-9835-05AE2265DE02}-gs" field="group" source="Office building (1×1)">貸しビル(1x1)</text>
+				<text contribution="{B33B8F45-ABEE-4c88-AD85-F37B06D1C0FB}-gs" field="group" source="Office building (1×1)">貸しビル(1x1)</text>
+				<text contribution="{042F75D2-0C64-4e42-8A94-1F0245304F8B}-gs" field="group" source="Office building (1×1)">貸しビル(1x1)</text>
+				<text contribution="{A39D0D3D-DEE7-4492-9EBC-678D331F3A52}-gs" field="group" source="Office building (1×1)">貸しビル(1x1)</text>
+				<text contribution="{ABD65D7D-DBFB-41A1-838C-F633CE2BF928}-gs" field="group" source="Office building (1×1)">貸しビル(1x1)</text>
+				<text contribution="{AD743C11-C9A9-4E76-AD68-178CFA9F6E3E}-gs" field="group" source="Office building (1×1)">貸しビル(1x1)</text>
 			</locale>
 		</localizations>
 	</plug-in>

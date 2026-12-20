@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>205系・209系・211系FIXEDver</title>
+    <title>205, 209 &amp; 211 Series (Fixed Ver.)</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 205系1000番台鶴見先頭車 -->
@@ -140,7 +140,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-205TSURUMI}">
       <company>JR East</company>
       <type>205 series</type>
-      <name>1000番台 鶴見線</name>
+      <name>1000 Subseries (Tsurumi Line)</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>10000000</price>
@@ -156,7 +156,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-205KEIYOYT}">
       <company>JR East</company>
       <type>205 series</type>
-      <name>京葉線　転入車</name>
+      <name>Keiyo Line (Transferred)</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>10000000</price>
@@ -172,7 +172,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-2092100}">
       <company>JR East</company>
       <type>209 series</type>
-      <name>2100番台　内房線・外房線</name>
+      <name>2100 Subseries (Uchibo &amp; Sotobo Lines)</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>10000000</price>
@@ -189,7 +189,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-7567-211BOSO}">
       <company>JR East</company>
       <type>211 series</type>
-      <name>内房線</name>
+      <name>Uchibo Line</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>10000000</price>
@@ -206,7 +206,7 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-211SUKA}">
       <company>JR East</company>
       <type>211 series</type>
-      <name>横須賀線(ｳｿ電)</name>
+      <name>Yokosuka Line (Fictional)</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>660</fare>
@@ -243,6 +243,12 @@
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-211SUKA}" field="company" source="JR East">JR東日本</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-211SUKA}" field="type" source="211 series">211系</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-211SUKA}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="205, 209 &amp; 211 Series (Fixed Ver.)">205系・209系・211系FIXEDver</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-205TSURUMI}" field="name" source="1000 Subseries (Tsurumi Line)">1000番台 鶴見線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-205KEIYOYT}" field="name" source="Keiyo Line (Transferred)">京葉線　転入車</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-2092100}" field="name" source="2100 Subseries (Uchibo &amp; Sotobo Lines)">2100番台　内房線・外房線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-7567-211BOSO}" field="name" source="Uchibo Line">内房線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-211SUKA}" field="name" source="Yokosuka Line (Fictional)">横須賀線(ｳｿ電)</text>
       </locale>
     </localizations>
   </plug-in>

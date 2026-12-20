@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>柵type高架橋壁</title>
+		<title>Fence-Type Viaduct Wall</title>
 		<author>riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain</homepage>
 		<contribution type="picture" id="{picture-riorio-fence-000A-823a45c65d3}">
@@ -12,7 +12,7 @@
 		</picture>
 		</contribution>
 		<contribution type="land" id="{landfence-riorio-kokakyo-0001-a3c212b354}">
-			<group>高架橋壁</group>
+			<group>Viaduct Wall</group>
 			<name>Fences</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -23,11 +23,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>100000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{landfence-riorio-kokakyo-0002-45c321a321b}">
-			<group>高架橋壁</group>
-			<name>柵 新</name>
+			<group>Viaduct Wall</group>
+			<name>Fence (New)</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
 			<picture ref="{picture-riorio-fence-000B-as2d5d43c6a}" offset="16">
@@ -37,11 +37,15 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>100000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{landfence-riorio-kokakyo-0001-a3c212b354}" field="name" source="Fences">柵</text>
+				<text field="title" source="Fence-Type Viaduct Wall">柵type高架橋壁</text>
+				<text contribution="{landfence-riorio-kokakyo-0001-a3c212b354}" field="group" source="Viaduct Wall">高架橋壁</text>
+				<text contribution="{landfence-riorio-kokakyo-0002-45c321a321b}" field="group" source="Viaduct Wall">高架橋壁</text>
+				<text contribution="{landfence-riorio-kokakyo-0002-45c321a321b}" field="name" source="Fence (New)">柵 新</text>
 			</locale>
 		</localizations>
 	</plug-in>

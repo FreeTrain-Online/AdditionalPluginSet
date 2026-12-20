@@ -19,7 +19,7 @@
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-1,0">
 			<group>JNR containers</group>
@@ -34,7 +34,7 @@
 			<sprite origin="32, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-2,0">
 			<group>JNR containers</group>
@@ -49,7 +49,7 @@
 			<sprite origin="64, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-3,0">
 			<group>JNR containers</group>
@@ -64,7 +64,7 @@
 			<sprite origin="96, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-4,0">
 			<group>JNR containers</group>
@@ -79,7 +79,7 @@
 			<sprite origin="128, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-5,0">
 			<group>JNR containers</group>
@@ -94,7 +94,7 @@
 			<sprite origin="160, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-6,0">
 			<group>JNR containers</group>
@@ -109,7 +109,7 @@
 			<sprite origin="192, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-7,0">
 			<group>JNR containers</group>
@@ -124,7 +124,7 @@
 			<sprite origin="224, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-8,0">
 			<group>JNR containers</group>
@@ -139,7 +139,7 @@
 			<sprite origin="256, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-9,0">
 			<group>JNR containers</group>
@@ -154,7 +154,7 @@
 			<sprite origin="288, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-a,0">
 			<group>JNR containers</group>
@@ -169,7 +169,7 @@
 			<sprite origin="320, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-b,0">
 			<group>JNR containers</group>
@@ -184,7 +184,7 @@
 			<sprite origin="352, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-c,0">
 			<group>JNR containers</group>
@@ -199,7 +199,7 @@
 			<sprite origin="384, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-d,0">
 			<group>JNR containers</group>
@@ -214,7 +214,7 @@
 			<sprite origin="416, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-e,0">
 			<group>JNR containers</group>
@@ -229,7 +229,7 @@
 			<sprite origin="448, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-f,0">
 			<group>JNR containers</group>
@@ -244,7 +244,7 @@
 			<sprite origin="480, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,0">
 			<group>JNR containers</group>
@@ -259,7 +259,7 @@
 			<sprite origin="512, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,0">
 			<group>JNR containers</group>
@@ -274,7 +274,7 @@
 			<sprite origin="544, 0" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-0,1">
 			<group>JNR containers</group>
@@ -289,7 +289,7 @@
 			<sprite origin=" 0, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-1,1">
 			<group>JNR containers</group>
@@ -304,7 +304,7 @@
 			<sprite origin="32, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-2,1">
 			<group>JNR containers</group>
@@ -319,7 +319,7 @@
 			<sprite origin="64, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-3,1">
 			<group>JNR containers</group>
@@ -334,7 +334,7 @@
 			<sprite origin="96, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-4,1">
 			<group>JNR containers</group>
@@ -349,7 +349,7 @@
 			<sprite origin="128, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-5,1">
 			<group>JNR containers</group>
@@ -364,7 +364,7 @@
 			<sprite origin="160, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-6,1">
 			<group>JNR containers</group>
@@ -379,7 +379,7 @@
 			<sprite origin="192, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-7,1">
 			<group>JNR containers</group>
@@ -394,7 +394,7 @@
 			<sprite origin="224, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-8,1">
 			<group>JNR containers</group>
@@ -409,7 +409,7 @@
 			<sprite origin="256, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-9,1">
 			<group>JNR containers</group>
@@ -424,7 +424,7 @@
 			<sprite origin="288, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-a,1">
 			<group>JNR containers</group>
@@ -439,7 +439,7 @@
 			<sprite origin="320, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-b,1">
 			<group>JNR containers</group>
@@ -454,7 +454,7 @@
 			<sprite origin="352, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-c,1">
 			<group>JNR containers</group>
@@ -469,7 +469,7 @@
 			<sprite origin="384, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-d,1">
 			<group>JNR containers</group>
@@ -484,7 +484,7 @@
 			<sprite origin="416, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-e,1">
 			<group>JNR containers</group>
@@ -499,7 +499,7 @@
 			<sprite origin="448, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-f,1">
 			<group>JNR containers</group>
@@ -514,7 +514,7 @@
 			<sprite origin="480, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,1">
 			<group>JNR containers</group>
@@ -529,7 +529,7 @@
 			<sprite origin="512, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,1">
 			<group>JNR containers</group>
@@ -544,7 +544,7 @@
 			<sprite origin="544, 32" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-0,2">
 			<group>JNR containers</group>
@@ -559,7 +559,7 @@
 			<sprite origin=" 0, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-1,2">
 			<group>JNR containers</group>
@@ -574,7 +574,7 @@
 			<sprite origin="32, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-2,2">
 			<group>JNR containers</group>
@@ -589,7 +589,7 @@
 			<sprite origin="64, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-3,2">
 			<group>JNR containers</group>
@@ -604,7 +604,7 @@
 			<sprite origin="96, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-4,2">
 			<group>JNR containers</group>
@@ -619,7 +619,7 @@
 			<sprite origin="128, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-5,2">
 			<group>JNR containers</group>
@@ -634,7 +634,7 @@
 			<sprite origin="160, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-6,2">
 			<group>JNR containers</group>
@@ -649,7 +649,7 @@
 			<sprite origin="192, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-7,2">
 			<group>JNR containers</group>
@@ -664,7 +664,7 @@
 			<sprite origin="224, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-8,2">
 			<group>JNR containers</group>
@@ -679,7 +679,7 @@
 			<sprite origin="256, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-9,2">
 			<group>JNR containers</group>
@@ -694,7 +694,7 @@
 			<sprite origin="288, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-a,2">
 			<group>JNR containers</group>
@@ -709,7 +709,7 @@
 			<sprite origin="320, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-b,2">
 			<group>JNR containers</group>
@@ -724,7 +724,7 @@
 			<sprite origin="352, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-c,2">
 			<group>JNR containers</group>
@@ -739,7 +739,7 @@
 			<sprite origin="384, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-d,2">
 			<group>JNR containers</group>
@@ -754,7 +754,7 @@
 			<sprite origin="416, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-e,2">
 			<group>JNR containers</group>
@@ -769,7 +769,7 @@
 			<sprite origin="448, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-f,2">
 			<group>JNR containers</group>
@@ -784,7 +784,7 @@
 			<sprite origin="480, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,2">
 			<group>JNR containers</group>
@@ -799,7 +799,7 @@
 			<sprite origin="512, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,2">
 			<group>JNR containers</group>
@@ -814,7 +814,7 @@
 			<sprite origin="544, 64" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-0,3">
 			<group>JNR containers</group>
@@ -829,7 +829,7 @@
 			<sprite origin=" 0, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-1,3">
 			<group>JNR containers</group>
@@ -844,7 +844,7 @@
 			<sprite origin="32, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-2,3">
 			<group>JNR containers</group>
@@ -859,7 +859,7 @@
 			<sprite origin="64, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-3,3">
 			<group>JNR containers</group>
@@ -874,7 +874,7 @@
 			<sprite origin="96, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-4,3">
 			<group>JNR containers</group>
@@ -889,7 +889,7 @@
 			<sprite origin="128, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-5,3">
 			<group>JNR containers</group>
@@ -904,7 +904,7 @@
 			<sprite origin="160, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-6,3">
 			<group>JNR containers</group>
@@ -919,7 +919,7 @@
 			<sprite origin="192, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-7,3">
 			<group>JNR containers</group>
@@ -934,7 +934,7 @@
 			<sprite origin="224, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-8,3">
 			<group>JNR containers</group>
@@ -949,7 +949,7 @@
 			<sprite origin="256, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-9,3">
 			<group>JNR containers</group>
@@ -964,7 +964,7 @@
 			<sprite origin="288, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-a,3">
 			<group>JNR containers</group>
@@ -979,7 +979,7 @@
 			<sprite origin="320, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-b,3">
 			<group>JNR containers</group>
@@ -994,7 +994,7 @@
 			<sprite origin="352, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-c,3">
 			<group>JNR containers</group>
@@ -1009,7 +1009,7 @@
 			<sprite origin="384, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-d,3">
 			<group>JNR containers</group>
@@ -1024,7 +1024,7 @@
 			<sprite origin="416, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-e,3">
 			<group>JNR containers</group>
@@ -1039,7 +1039,7 @@
 			<sprite origin="448, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-f,3">
 			<group>JNR containers</group>
@@ -1054,7 +1054,7 @@
 			<sprite origin="480, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,3">
 			<group>JNR containers</group>
@@ -1069,7 +1069,7 @@
 			<sprite origin="512, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,3">
 			<group>JNR containers</group>
@@ -1084,10 +1084,10 @@
 			<sprite origin="544, 96" offset="16">
 				<picture ref="{FreeTrain-riorio-AYASE-Hiro-LandImg-Containers}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-01a}">
-			<group>国鉄コンテナ(冷)</group>
+			<group>JNR containers (Refrigerated)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1102,10 +1102,10 @@
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-7,0
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-8,0
 		</lands>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-01b}">
-			<group>国鉄コンテナ(冷)</group>
+			<group>JNR containers (Refrigerated)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1120,10 +1120,10 @@
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-7,1
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-8,1
 		</lands>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-02a}">
-			<group>国鉄コンテナ(C20)</group>
+			<group>JNR containers (C20)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1139,10 +1139,10 @@
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,0
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,0
 		</lands>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-02b}">
-			<group>国鉄コンテナ(C20)</group>
+			<group>JNR containers (C20)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1158,10 +1158,10 @@
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,1
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,1
 		</lands>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-03a}">
-			<group>国鉄コンテナ(C21)</group>
+			<group>JNR containers (C21)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1176,10 +1176,10 @@
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-7,2
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-8,2
 		</lands>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-03b}">
-			<group>国鉄コンテナ(C21)</group>
+			<group>JNR containers (C21)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1194,10 +1194,10 @@
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-7,3
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-8,3
 		</lands>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-04a}">
-			<group>国鉄コンテナ(Mix)</group>
+			<group>JNR containers (Mix)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1213,10 +1213,10 @@
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,2
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,2
 		</lands>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<contribution type="land" id="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-04b}">
-			<group>国鉄コンテナ(Mix)</group>
+			<group>JNR containers (Mix)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1232,7 +1232,7 @@
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,3
 			{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,3
 		</lands>
-			<category byid="00" />
+			<category byid="2904" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
@@ -1310,6 +1310,14 @@
 				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-f,3" field="group" source="JNR containers">国鉄コンテナ</text>
 				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-g,3" field="group" source="JNR containers">国鉄コンテナ</text>
 				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers}-h,3" field="group" source="JNR containers">国鉄コンテナ</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-01a}" field="group" source="JNR containers (Refrigerated)">国鉄コンテナ(冷)</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-01b}" field="group" source="JNR containers (Refrigerated)">国鉄コンテナ(冷)</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-02a}" field="group" source="JNR containers (C20)">国鉄コンテナ(C20)</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-02b}" field="group" source="JNR containers (C20)">国鉄コンテナ(C20)</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-03a}" field="group" source="JNR containers (C21)">国鉄コンテナ(C21)</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-03b}" field="group" source="JNR containers (C21)">国鉄コンテナ(C21)</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-04a}" field="group" source="JNR containers (Mix)">国鉄コンテナ(Mix)</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-LandImpl-Containers-04b}" field="group" source="JNR containers (Mix)">国鉄コンテナ(Mix)</text>
 			</locale>
 		</localizations>
 	</plug-in>

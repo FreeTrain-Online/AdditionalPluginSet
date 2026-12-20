@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両（FreeTrain-想作館）</title>
+		<title>Trains (FreeTrain-Sousakukan)</title>
 		<author>haru</author>
 		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
 		<contribution type="picture" id="{40AF8687-117A-3311-A95D-1570512E5210}">
@@ -88,13 +88,13 @@
 			<name />
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>117 series</type>
+			<type>117 Series</type>
 			<company>JR West</company>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
 			<amenity>115</amenity>
-			<description>国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</description>
+			<description>Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.</description>
 			<composition>
 				<head carRef="{ADF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 				<body carRef="{ADF87135-9F9C-117A-9B45-04F846A0479D}-b" />
@@ -221,16 +221,16 @@
 			<base carRef="{BDF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 		</contribution>
 		<contribution type="train" id="{BDF87135-9F9C-117A-9B45-04F846A0479D}">
-			<name>福知山色</name>
+			<name>Fukuchiyama Colors</name>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>115</amenity>
 			<speed>medium</speed>
 			<triprange>middle</triprange>
 			<author>qra_ra</author>
-			<type>117 series</type>
+			<type>117 Series</type>
 			<company>JR West</company>
-			<description>国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</description>
+			<description>Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.</description>
 			<composition>
 				<head carRef="{BDF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 				<body carRef="{BDF87135-9F9C-117A-9B45-04F846A0479D}-b" />
@@ -377,16 +377,16 @@
 			<base carRef="{CDF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 		</contribution>
 		<contribution type="train" id="{CDF87135-9F9C-117A-9B45-04F846A0479D}">
-			<name>オーシャンカラー</name>
+			<name>Ocean Colors</name>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>115</amenity>
 			<triprange>middle</triprange>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>117 series</type>
+			<type>117 Series</type>
 			<company>JR West</company>
-			<description>国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</description>
+			<description>Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.</description>
 			<composition>
 				<head carRef="{CDF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 				<body carRef="{CDF87135-9F9C-117A-9B45-04F846A0479D}-b" />
@@ -528,16 +528,16 @@
 			<base carRef="{DDF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 		</contribution>
 		<contribution type="train" id="{DDF87135-9F9C-117A-9B45-04F846A0479D}">
-			<name>サンライナー</name>
+			<name>Sunliner</name>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>115</amenity>
 			<triprange>middle</triprange>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>117 series</type>
+			<type>117 Series</type>
 			<company>JR West</company>
-			<description>国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</description>
+			<description>Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.</description>
 			<composition>
 				<head carRef="{DDF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 				<body carRef="{DDF87135-9F9C-117A-9B45-04F846A0479D}-b" />
@@ -655,16 +655,16 @@
 			<base carRef="{EDF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 		</contribution>
 		<contribution type="train" id="{EDF87135-9F9C-117A-9B45-04F846A0479D}">
-			<name>東海色</name>
+			<name>Tokai Colors</name>
 			<triprange>middle</triprange>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>115</amenity>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>117 series</type>
+			<type>117 Series</type>
 			<company>JR Central</company>
-			<description>国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</description>
+			<description>Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.</description>
 			<composition>
 				<head carRef="{EDF87135-9F9C-117A-9B45-04F846A0479D}-h" />
 				<body carRef="{EDF87135-9F9C-117A-9B45-04F846A0479D}-b" />
@@ -701,16 +701,16 @@
 			<base carRef="{trainCar-oct60-3311-A95D-9570512E5210}-h" />
 		</contribution>
 		<contribution type="train" id="{train-oct60-3311-A95D-9570512E5210}">
-			<name>堺筋線</name>
+			<name>Sakaisuji Line</name>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>60 series</type>
+			<type>60 Series</type>
 			<company>Osaka Municipal Transportation Bureau</company>
-			<description>大阪市営地下鉄堺筋線で開通時から使用されている車両。天神橋筋六丁目から阪急に乗り入れるため、大阪市営地下鉄としては珍しい架線集電方式を採用している。
-今では一般的なフロントガラスを上部屋根付近まで延長したデザインは製造当時は斬新だった。</description>
+			<description>Trains used on the Osaka Municipal Subway Sakaisuji Line since its opening. Because they run through onto Hankyu lines from Tenjimbashisuji 6-chome, they use overhead-wire current collection, which is unusual for the Osaka Municipal Subway.
+Their windshield design extending up toward the roofline—now commonplace—was innovative at the time of manufacture.</description>
 			<composition>
 				<head carRef="{trainCar-oct60-3311-A95D-9570512E5210}-h" />
 				<body carRef="{trainCar-oct60-3311-A95D-9570512E5210}-b" />
@@ -801,15 +801,15 @@
 			<base carRef="{trainCar-oct10-0001-A95D-9570512E5210}-h" />
 		</contribution>
 		<contribution type="train" id="{train-oct10-0001-A95D-9570512E5210}">
-			<name>御堂筋線</name>
+			<name>Midosuji Line</name>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>10 series</type>
+			<type>10 Series</type>
 			<company>Osaka Municipal Transportation Bureau</company>
-			<description>御堂筋線で使われているサイリスタチョッパ制御車両。多くの路線がトンネル上部にスペースの少ない第三軌条方式を採用している大阪市営地下鉄で、初の冷房搭載車となった。</description>
+			<description>Thyristor chopper-controlled trains operated on the Midosuji Line. They were the first air-conditioned trains on the Osaka Municipal Subway, where most lines use third-rail power supply with limited overhead clearance in tunnels.</description>
 			<composition>
 				<head carRef="{trainCar-oct10-0001-A95D-9570512E5210}-h" />
 				<body carRef="{trainCar-oct10-0001-A95D-9570512E5210}-b" />
@@ -908,15 +908,15 @@
 			<base carRef="{trainCar-oct10-0002-A95D-9570512E5210}-h" />
 		</contribution>
 		<contribution type="train" id="{train-oct10-0002-A95D-9570512E5210}">
-			<name>御堂筋線（新塗装）</name>
+			<name>Midosuji Line (New Colors)</name>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>10 series</type>
+			<type>10 Series</type>
 			<company>Osaka Municipal Transportation Bureau</company>
-			<description>御堂筋線で使われているサイリスタチョッパ制御車両。多くの路線がトンネル上部にスペースの少ない第三軌条方式を採用している大阪市営地下鉄で、初の冷房搭載車となった。</description>
+			<description>Thyristor chopper-controlled trains operated on the Midosuji Line. They were the first air-conditioned trains on the Osaka Municipal Subway, where most lines use third-rail power supply with limited overhead clearance in tunnels.</description>
 			<composition>
 				<head carRef="{trainCar-oct10-0002-A95D-9570512E5210}-h" />
 				<body carRef="{trainCar-oct10-0002-A95D-9570512E5210}-b" />
@@ -1034,15 +1034,15 @@
 			<base carRef="{trainCar-oct10-0003-A95D-9570512E5210}-h" />
 		</contribution>
 		<contribution type="train" id="{train-oct10-0003-A95D-9570512E5210}">
-			<name>谷町線</name>
+			<name>Tanimachi Line</name>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>20 series</type>
+			<type>20 Series</type>
 			<company>Osaka Municipal Transportation Bureau</company>
-			<description>昭和59年に登場した大阪市交通局初のVVVFインバータ制御車両。中央線と谷町線に投入された。</description>
+			<description>Introduced in 1984 as the Osaka Municipal Transportation Bureau's first VVVF inverter-controlled trains. Deployed on the Chuo and Tanimachi Lines.</description>
 			<composition>
 				<head carRef="{trainCar-oct10-0003-A95D-9570512E5210}-h" />
 				<body carRef="{trainCar-oct10-0003-A95D-9570512E5210}-b" />
@@ -1148,15 +1148,15 @@
 			<base carRef="{trainCar-oct10-0004-A95D-9570512E5210}-h" />
 		</contribution>
 		<contribution type="train" id="{train-oct10-0004-A95D-9570512E5210}">
-			<name>谷町線（新塗装）</name>
+			<name>Tanimachi Line (New Colors)</name>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>20 series</type>
+			<type>20 Series</type>
 			<company>Osaka Municipal Transportation Bureau</company>
-			<description>昭和59年に登場した大阪市交通局初のVVVFインバータ制御車両。中央線と谷町線に投入された。</description>
+			<description>Introduced in 1984 as the Osaka Municipal Transportation Bureau's first VVVF inverter-controlled trains. Deployed on the Chuo and Tanimachi Lines.</description>
 			<composition>
 				<head carRef="{trainCar-oct10-0004-A95D-9570512E5210}-h" />
 				<body carRef="{trainCar-oct10-0004-A95D-9570512E5210}-b" />
@@ -1272,15 +1272,15 @@
 			<base carRef="{trainCar-oct10-0005-A95D-9570512E5210}-h" />
 		</contribution>
 		<contribution type="train" id="{train-oct10-0005-A95D-9570512E5210}">
-			<name>中央線</name>
+			<name>Chuo Line</name>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>20 series</type>
+			<type>20 Series</type>
 			<company>Osaka Municipal Transportation Bureau</company>
-			<description>昭和59年に登場した大阪市交通局初のVVVFインバータ制御車両。中央線と谷町線に投入された。</description>
+			<description>Introduced in 1984 as the Osaka Municipal Transportation Bureau's first VVVF inverter-controlled trains. Deployed on the Chuo and Tanimachi Lines.</description>
 			<composition>
 				<head carRef="{trainCar-oct10-0005-A95D-9570512E5210}-h" />
 				<body carRef="{trainCar-oct10-0005-A95D-9570512E5210}-b" />
@@ -1394,15 +1394,15 @@
 			<base carRef="{trainCar-oct10-0006-A95D-9570512E5210}-h" />
 		</contribution>
 		<contribution type="train" id="{train-oct10-0006-A95D-9570512E5210}">
-			<name>中央線（新塗装）</name>
+			<name>Chuo Line (New Colors)</name>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
 			<speed>medium</speed>
 			<author>qra_ra</author>
-			<type>20 series</type>
+			<type>20 Series</type>
 			<company>Osaka Municipal Transportation Bureau</company>
-			<description>昭和59年に登場した大阪市交通局初のVVVFインバータ制御車両。中央線と谷町線に投入された。</description>
+			<description>Introduced in 1984 as the Osaka Municipal Transportation Bureau's first VVVF inverter-controlled trains. Deployed on the Chuo and Tanimachi Lines.</description>
 			<composition>
 				<head carRef="{trainCar-oct10-0006-A95D-9570512E5210}-h" />
 				<body carRef="{trainCar-oct10-0006-A95D-9570512E5210}-b" />
@@ -1718,16 +1718,16 @@
 			<base carRef="{trainCar-e257-0001-A95D-1570512E5210}-11R" />
 		</contribution>
 		<contribution type="train" id="{train-e257-0001-A95D-1570512E5210}">
-			<name>あずさ、かいじ</name>
+			<name>Azusa, Kaiji</name>
 			<fare>750</fare>
 			<price>52500000</price>
 			<amenity>125</amenity>
 			<speed>fast</speed>
 			<triprange>long</triprange>
 			<author>qra_ra</author>
-			<type>E257 series</type>
+			<type>E257 Series</type>
 			<company>JR East</company>
-			<description>中央線の183系、189系を置き換えるため製造された車両。基本の9両編成か2両増結した11両編成で運転される。</description>
+			<description>Built to replace the 183 and 189 series on the Chuo Line. Operated as a base 9-car formation or an 11-car formation with 2 additional cars coupled.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{trainCar-e257-0001-A95D-1570512E5210}-1" />
@@ -1771,11 +1771,11 @@
 			<amenity>90</amenity>
 			<speed>slow</speed>
 			<author>qra_ra</author>
-			<type>モ510形</type>
+			<type>Mo 510 Series</type>
 			<company>Nagoya Railroad</company>
-			<description>大正15年生まれの古豪であるが、2両が健在。現在は予備車として揖斐線、岐阜市内線で使用されている。
-路面電車区間である岐阜市内線に乗り入れるため、扉下にはステップが装備されている。
-昭和62年、鉄道友の会「エバーグリーン賞」を受賞。</description>
+			<description>A veteran built in 1926, with two cars still in service. Currently used as reserve cars on the Ibi Line and Gifu City Line.
+Steps are fitted beneath the doors for through operation onto the street-running Gifu City Line tram section.
+Awarded the Japan Railfan Club's Evergreen Award in 1987.</description>
 			<composition>
 				<body carRef="{BDFFADEA-5581-CD36-75CF-885D7EDMO510}" />
 			</composition>
@@ -1933,19 +1933,18 @@
 			<base carRef="{e653-trainCar-C005-000a-4C8B212Dharu}" />
 		</contribution>
 		<contribution type="train" id="{e653-train-C001-0000-4C8B212Dharu}">
-			<name>(赤)フレッシュひたち</name>
+			<name>Fresh Hitachi (Red)</name>
 			<fare>750</fare>
 			<price>52500000</price>
 			<amenity>120</amenity>
 			<speed>fast</speed>
 			<author>haru</author>
 			<triprange>long</triprange>
-			<type>E653 series</type>
+			<type>E653 Series</type>
 			<company>JR East</company>
-			<description>5,7,11,14両編成のみ購入可能
-11両→7両(赤)+4両(橙)
-14両→7両(赤)+7両(青)
-</description>
+			<description>Available in 5-, 7-, 11-, and 14-car formations only
+11-car: 7-car (Red) + 4-car (Orange)
+14-car: 7-car (Red) + 7-car (Blue)</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{e653-trainCar-C001-000a-4C8B212Dharu}" />
@@ -1964,19 +1963,18 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{e653-train-C002-0000-4C8B212Dharu}">
-			<name>(青)フレッシュひたち</name>
+			<name>Fresh Hitachi (Blue)</name>
 			<fare>750</fare>
 			<price>52500000</price>
 			<amenity>120</amenity>
 			<speed>fast</speed>
 			<triprange>long</triprange>
 			<author>haru</author>
-			<type>E653 series</type>
+			<type>E653 Series</type>
 			<company>JR East</company>
-			<description>5,7,11,14両編成のみ購入可能
-11両→7両(青)+4両(橙)
-14両→7両(青)+7両(黄)
-</description>
+			<description>Available in 5-, 7-, 11-, and 14-car formations only
+11-car: 7-car (Blue) + 4-car (Orange)
+14-car: 7-car (Blue) + 7-car (Yellow)</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{e653-trainCar-C002-000a-4C8B212Dharu}" />
@@ -1995,19 +1993,18 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{e653-train-C003-0000-4C8B212Dharu}">
-			<name>(黄)フレッシュひたち</name>
+			<name>Fresh Hitachi (Yellow)</name>
 			<fare>750</fare>
 			<price>52500000</price>
 			<amenity>120</amenity>
 			<triprange>long</triprange>
 			<speed>fast</speed>
 			<author>haru</author>
-			<type>E653 series</type>
+			<type>E653 Series</type>
 			<company>JR East</company>
-			<description>5,7,11,14両編成のみ購入可能
-11両→7両(黄)+4両(橙)
-14両→7両(黄)+7両(緑)
-</description>
+			<description>Available in 5-, 7-, 11-, and 14-car formations only
+11-car: 7-car (Yellow) + 4-car (Orange)
+14-car: 7-car (Yellow) + 7-car (Green)</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{e653-trainCar-C003-000a-4C8B212Dharu}" />
@@ -2026,19 +2023,18 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{e653-train-C004-0000-4C8B212Dharu}">
-			<name>(緑)フレッシュひたち</name>
+			<name>Fresh Hitachi (Green)</name>
 			<fare>750</fare>
 			<price>52500000</price>
 			<triprange>long</triprange>
 			<amenity>120</amenity>
 			<speed>fast</speed>
 			<author>haru</author>
-			<type>E653 series</type>
+			<type>E653 Series</type>
 			<company>JR East</company>
-			<description>5,7,11,14両編成のみ購入可能
-11両→7両(緑)+4両(橙)
-14両→7両(緑)+7両(赤)
-</description>
+			<description>Available in 5-, 7-, 11-, and 14-car formations only
+11-car: 7-car (Green) + 4-car (Orange)
+14-car: 7-car (Green) + 7-car (Red)</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{e653-trainCar-C004-000a-4C8B212Dharu}" />
@@ -2057,16 +2053,16 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{e653-train-C005-0000-4C8B212Dharu}">
-			<name>(オレンジ)フレッシュひたち</name>
+			<name>Fresh Hitachi (Orange)</name>
 			<fare>750</fare>
 			<price>52500000</price>
 			<amenity>120</amenity>
 			<speed>fast</speed>
 			<triprange>long</triprange>
 			<author>haru</author>
-			<type>E653 series</type>
+			<type>E653 Series</type>
 			<company>JR East</company>
-			<description>4両編成のみ購入可能</description>
+			<description>Available in 4-car formation only</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="←" ref="{e653-trainCar-C005-000a-4C8B212Dharu}" />
@@ -2188,17 +2184,16 @@
 			<seatedcapacity>40</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{721-train-C000-0010-4C8B212Dharu}">
-			<name>快速エアポート</name>
+			<name>Airport Rapid</name>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>110</amenity>
 			<speed>fast</speed>
 			<triprange>middle</triprange>
 			<author>haru</author>
-			<type>721 series</type>
+			<type>721 Series</type>
 			<company>JR Hokkaido</company>
-			<description>3,5,6両編成のみ購入可能
-</description>
+			<description>Available in 3-, 5-, and 6-car formations only</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{721-trainCar-C001-000a-4C8B212Dharu}" />
@@ -2211,17 +2206,16 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{721-train-C000-0020-4C8B212Dharu}">
-			<name>快速エアポート（uシート車クハ編成）</name>
+			<name>Airport Rapid (Formation with KuHa u-Seat carriage)</name>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>110</amenity>
 			<speed>fast</speed>
 			<author>haru</author>
 			<triprange>middle</triprange>
-			<type>721 series</type>
+			<type>721 Series</type>
 			<company>JR Hokkaido</company>
-			<description>3,5,6両編成のみ購入可能
-</description>
+			<description>Available in 3-, 5-, and 6-car formations only</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{721-trainCar-C001-000a-4C8B212Dharu}" />
@@ -2234,17 +2228,16 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{721-train-C000-0030-4C8B212Dharu}">
-			<name>uシート無し編成</name>
+			<name>Formation w/o u-Seat</name>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
 			<speed>fast</speed>
 			<triprange>middle</triprange>
 			<author>haru</author>
-			<type>721 series</type>
+			<type>721 Series</type>
 			<company>JR Hokkaido</company>
-			<description>3,5,6両編成のみ購入可能
-</description>
+			<description>Available in 3-, 5-, and 6-car formations only</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{721-trainCar-C001-000a-4C8B212Dharu}" />
@@ -2321,14 +2314,14 @@
 			<base carRef="{885-trainCar-C002-000a-4C8B212Dharu}" />
 		</contribution>
 		<contribution type="train" id="{885-train-C001-0000-4C8B212Dharu}">
-			<name>白いかもめ</name>
+			<name>White Kamome</name>
 			<fare>800</fare>
 			<price>61000000</price>
 			<amenity>130</amenity>
 			<speed>fast</speed>
 			<author>haru</author>
 			<triprange>long</triprange>
-			<type>885 series</type>
+			<type>885 Series</type>
 			<company>JR Kyushu</company>
 			<description />
 			<composition>
@@ -2338,13 +2331,13 @@
 			</composition>
 		</contribution>
 		<contribution type="train" id="{885-train-C002-0000-4C8B212Dharu}">
-			<name>白いソニック</name>
+			<name>White Sonic</name>
 			<fare>800</fare>
 			<price>61000000</price>
 			<amenity>130</amenity>
 			<speed>fast</speed>
 			<author>haru</author>
-			<type>885 series</type>
+			<type>885 Series</type>
 			<triprange>long</triprange>
 			<company>JR Kyushu</company>
 			<description />
@@ -2398,7 +2391,7 @@
 			<speed>fast</speed>
 			<author>haru</author>
 			<triprange>long</triprange>
-			<type>787 series</type>
+			<type>787 Series</type>
 			<company>JR Kyushu</company>
 			<description />
 			<composition>
@@ -2409,55 +2402,112 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{ADF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 series">117系</text>
+				<text contribution="{ADF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 Series">117系</text>
 				<text contribution="{ADF87135-9F9C-117A-9B45-04F846A0479D}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{BDF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 series">117系</text>
+				<text contribution="{BDF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 Series">117系</text>
 				<text contribution="{BDF87135-9F9C-117A-9B45-04F846A0479D}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{CDF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 series">117系</text>
+				<text contribution="{CDF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 Series">117系</text>
 				<text contribution="{CDF87135-9F9C-117A-9B45-04F846A0479D}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{DDF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 series">117系</text>
+				<text contribution="{DDF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 Series">117系</text>
 				<text contribution="{DDF87135-9F9C-117A-9B45-04F846A0479D}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{EDF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 series">117系</text>
+				<text contribution="{EDF87135-9F9C-117A-9B45-04F846A0479D}" field="type" source="117 Series">117系</text>
 				<text contribution="{EDF87135-9F9C-117A-9B45-04F846A0479D}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{train-oct60-3311-A95D-9570512E5210}" field="type" source="60 series">60系</text>
+				<text contribution="{train-oct60-3311-A95D-9570512E5210}" field="type" source="60 Series">60系</text>
 				<text contribution="{train-oct60-3311-A95D-9570512E5210}" field="company" source="Osaka Municipal Transportation Bureau">大阪市交通局</text>
-				<text contribution="{train-oct10-0001-A95D-9570512E5210}" field="type" source="10 series">10系</text>
+				<text contribution="{train-oct10-0001-A95D-9570512E5210}" field="type" source="10 Series">10系</text>
 				<text contribution="{train-oct10-0001-A95D-9570512E5210}" field="company" source="Osaka Municipal Transportation Bureau">大阪市交通局</text>
-				<text contribution="{train-oct10-0002-A95D-9570512E5210}" field="type" source="10 series">10系</text>
+				<text contribution="{train-oct10-0002-A95D-9570512E5210}" field="type" source="10 Series">10系</text>
 				<text contribution="{train-oct10-0002-A95D-9570512E5210}" field="company" source="Osaka Municipal Transportation Bureau">大阪市交通局</text>
-				<text contribution="{train-oct10-0003-A95D-9570512E5210}" field="type" source="20 series">20系</text>
+				<text contribution="{train-oct10-0003-A95D-9570512E5210}" field="type" source="20 Series">20系</text>
 				<text contribution="{train-oct10-0003-A95D-9570512E5210}" field="company" source="Osaka Municipal Transportation Bureau">大阪市交通局</text>
-				<text contribution="{train-oct10-0004-A95D-9570512E5210}" field="type" source="20 series">20系</text>
+				<text contribution="{train-oct10-0004-A95D-9570512E5210}" field="type" source="20 Series">20系</text>
 				<text contribution="{train-oct10-0004-A95D-9570512E5210}" field="company" source="Osaka Municipal Transportation Bureau">大阪市交通局</text>
-				<text contribution="{train-oct10-0005-A95D-9570512E5210}" field="type" source="20 series">20系</text>
+				<text contribution="{train-oct10-0005-A95D-9570512E5210}" field="type" source="20 Series">20系</text>
 				<text contribution="{train-oct10-0005-A95D-9570512E5210}" field="company" source="Osaka Municipal Transportation Bureau">大阪市交通局</text>
-				<text contribution="{train-oct10-0006-A95D-9570512E5210}" field="type" source="20 series">20系</text>
+				<text contribution="{train-oct10-0006-A95D-9570512E5210}" field="type" source="20 Series">20系</text>
 				<text contribution="{train-oct10-0006-A95D-9570512E5210}" field="company" source="Osaka Municipal Transportation Bureau">大阪市交通局</text>
-				<text contribution="{train-e257-0001-A95D-1570512E5210}" field="type" source="E257 series">E257系</text>
+				<text contribution="{train-e257-0001-A95D-1570512E5210}" field="type" source="E257 Series">E257系</text>
 				<text contribution="{train-e257-0001-A95D-1570512E5210}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{BDEFADEA-5581-8000-75CF-885D7EDMO510}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{e653-train-C001-0000-4C8B212Dharu}" field="type" source="E653 series">E653系</text>
+				<text contribution="{e653-train-C001-0000-4C8B212Dharu}" field="type" source="E653 Series">E653系</text>
 				<text contribution="{e653-train-C001-0000-4C8B212Dharu}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{e653-train-C002-0000-4C8B212Dharu}" field="type" source="E653 series">E653系</text>
+				<text contribution="{e653-train-C002-0000-4C8B212Dharu}" field="type" source="E653 Series">E653系</text>
 				<text contribution="{e653-train-C002-0000-4C8B212Dharu}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{e653-train-C003-0000-4C8B212Dharu}" field="type" source="E653 series">E653系</text>
+				<text contribution="{e653-train-C003-0000-4C8B212Dharu}" field="type" source="E653 Series">E653系</text>
 				<text contribution="{e653-train-C003-0000-4C8B212Dharu}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{e653-train-C004-0000-4C8B212Dharu}" field="type" source="E653 series">E653系</text>
+				<text contribution="{e653-train-C004-0000-4C8B212Dharu}" field="type" source="E653 Series">E653系</text>
 				<text contribution="{e653-train-C004-0000-4C8B212Dharu}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{e653-train-C005-0000-4C8B212Dharu}" field="type" source="E653 series">E653系</text>
+				<text contribution="{e653-train-C005-0000-4C8B212Dharu}" field="type" source="E653 Series">E653系</text>
 				<text contribution="{e653-train-C005-0000-4C8B212Dharu}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{721-train-C000-0010-4C8B212Dharu}" field="type" source="721 series">721系</text>
+				<text contribution="{721-train-C000-0010-4C8B212Dharu}" field="type" source="721 Series">721系</text>
 				<text contribution="{721-train-C000-0010-4C8B212Dharu}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{721-train-C000-0020-4C8B212Dharu}" field="type" source="721 series">721系</text>
+				<text contribution="{721-train-C000-0020-4C8B212Dharu}" field="type" source="721 Series">721系</text>
 				<text contribution="{721-train-C000-0020-4C8B212Dharu}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{721-train-C000-0030-4C8B212Dharu}" field="type" source="721 series">721系</text>
+				<text contribution="{721-train-C000-0030-4C8B212Dharu}" field="type" source="721 Series">721系</text>
 				<text contribution="{721-train-C000-0030-4C8B212Dharu}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{885-train-C001-0000-4C8B212Dharu}" field="type" source="885 series">885系</text>
+				<text contribution="{885-train-C001-0000-4C8B212Dharu}" field="type" source="885 Series">885系</text>
 				<text contribution="{885-train-C001-0000-4C8B212Dharu}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{885-train-C002-0000-4C8B212Dharu}" field="type" source="885 series">885系</text>
+				<text contribution="{885-train-C002-0000-4C8B212Dharu}" field="type" source="885 Series">885系</text>
 				<text contribution="{885-train-C002-0000-4C8B212Dharu}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{787-train-C001-0000-4C8B212Dharu}" field="type" source="787 series">787系</text>
+				<text contribution="{787-train-C001-0000-4C8B212Dharu}" field="type" source="787 Series">787系</text>
 				<text contribution="{787-train-C001-0000-4C8B212Dharu}" field="company" source="JR Kyushu">JR九州</text>
+				<text field="title" source="Trains (FreeTrain-Sousakukan)">車両（FreeTrain-想作館）</text>
+				<text contribution="{ADF87135-9F9C-117A-9B45-04F846A0479D}" field="description" source="Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.">国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</text>
+				<text contribution="{BDF87135-9F9C-117A-9B45-04F846A0479D}" field="description" source="Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.">国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</text>
+				<text contribution="{BDF87135-9F9C-117A-9B45-04F846A0479D}" field="name" source="Fukuchiyama Colors">福知山色</text>
+				<text contribution="{CDF87135-9F9C-117A-9B45-04F846A0479D}" field="description" source="Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.">国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</text>
+				<text contribution="{CDF87135-9F9C-117A-9B45-04F846A0479D}" field="name" source="Ocean Colors">オーシャンカラー</text>
+				<text contribution="{DDF87135-9F9C-117A-9B45-04F846A0479D}" field="description" source="Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.">国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</text>
+				<text contribution="{DDF87135-9F9C-117A-9B45-04F846A0479D}" field="name" source="Sunliner">サンライナー</text>
+				<text contribution="{EDF87135-9F9C-117A-9B45-04F846A0479D}" field="description" source="Built by JNR to compete with rival private railways in the Keihanshin area. Deployed on Special Rapid services in that region as well as in the Chukyo metropolitan area. Featuring two-door cars with reversible transverse seating and air-suspension bogies, it stood apart from other JNR suburban trains.">国鉄が京阪神の競合私鉄に対抗すべく新製した形式。同地区の新快速に投入されたほか、中京圏にも投入された。2扉の転換クロスシートの室内に空気バネの台車を履くなど、他の国鉄近郊型車両とは一線を画していた。</text>
+				<text contribution="{EDF87135-9F9C-117A-9B45-04F846A0479D}" field="name" source="Tokai Colors">東海色</text>
+				<text contribution="{train-oct60-3311-A95D-9570512E5210}" field="name" source="Sakaisuji Line">堺筋線</text>
+				<text contribution="{train-oct60-3311-A95D-9570512E5210}" field="description" source="Trains used on the Osaka Municipal Subway Sakaisuji Line since its opening. Because they run through onto Hankyu lines from Tenjimbashisuji 6-chome, they use overhead-wire current collection, which is unusual for the Osaka Municipal Subway.&#10;Their windshield design extending up toward the roofline—now commonplace—was innovative at the time of manufacture.">大阪市営地下鉄堺筋線で開通時から使用されている車両。天神橋筋六丁目から阪急に乗り入れるため、大阪市営地下鉄としては珍しい架線集電方式を採用している。
+今では一般的なフロントガラスを上部屋根付近まで延長したデザインは製造当時は斬新だった。</text>
+				<text contribution="{train-oct10-0001-A95D-9570512E5210}" field="name" source="Midosuji Line">御堂筋線</text>
+				<text contribution="{train-oct10-0001-A95D-9570512E5210}" field="description" source="Thyristor chopper-controlled trains operated on the Midosuji Line. They were the first air-conditioned trains on the Osaka Municipal Subway, where most lines use third-rail power supply with limited overhead clearance in tunnels.">御堂筋線で使われているサイリスタチョッパ制御車両。多くの路線がトンネル上部にスペースの少ない第三軌条方式を採用している大阪市営地下鉄で、初の冷房搭載車となった。</text>
+				<text contribution="{train-oct10-0002-A95D-9570512E5210}" field="description" source="Thyristor chopper-controlled trains operated on the Midosuji Line. They were the first air-conditioned trains on the Osaka Municipal Subway, where most lines use third-rail power supply with limited overhead clearance in tunnels.">御堂筋線で使われているサイリスタチョッパ制御車両。多くの路線がトンネル上部にスペースの少ない第三軌条方式を採用している大阪市営地下鉄で、初の冷房搭載車となった。</text>
+				<text contribution="{train-oct10-0002-A95D-9570512E5210}" field="name" source="Midosuji Line (New Colors)">御堂筋線（新塗装）</text>
+				<text contribution="{train-oct10-0003-A95D-9570512E5210}" field="name" source="Tanimachi Line">谷町線</text>
+				<text contribution="{train-oct10-0003-A95D-9570512E5210}" field="description" source="Introduced in 1984 as the Osaka Municipal Transportation Bureau's first VVVF inverter-controlled trains. Deployed on the Chuo and Tanimachi Lines.">昭和59年に登場した大阪市交通局初のVVVFインバータ制御車両。中央線と谷町線に投入された。</text>
+				<text contribution="{train-oct10-0004-A95D-9570512E5210}" field="description" source="Introduced in 1984 as the Osaka Municipal Transportation Bureau's first VVVF inverter-controlled trains. Deployed on the Chuo and Tanimachi Lines.">昭和59年に登場した大阪市交通局初のVVVFインバータ制御車両。中央線と谷町線に投入された。</text>
+				<text contribution="{train-oct10-0004-A95D-9570512E5210}" field="name" source="Tanimachi Line (New Colors)">谷町線（新塗装）</text>
+				<text contribution="{train-oct10-0005-A95D-9570512E5210}" field="description" source="Introduced in 1984 as the Osaka Municipal Transportation Bureau's first VVVF inverter-controlled trains. Deployed on the Chuo and Tanimachi Lines.">昭和59年に登場した大阪市交通局初のVVVFインバータ制御車両。中央線と谷町線に投入された。</text>
+				<text contribution="{train-oct10-0005-A95D-9570512E5210}" field="name" source="Chuo Line">中央線</text>
+				<text contribution="{train-oct10-0006-A95D-9570512E5210}" field="description" source="Introduced in 1984 as the Osaka Municipal Transportation Bureau's first VVVF inverter-controlled trains. Deployed on the Chuo and Tanimachi Lines.">昭和59年に登場した大阪市交通局初のVVVFインバータ制御車両。中央線と谷町線に投入された。</text>
+				<text contribution="{train-oct10-0006-A95D-9570512E5210}" field="name" source="Chuo Line (New Colors)">中央線（新塗装）</text>
+				<text contribution="{train-e257-0001-A95D-1570512E5210}" field="name" source="Azusa, Kaiji">あずさ、かいじ</text>
+				<text contribution="{train-e257-0001-A95D-1570512E5210}" field="description" source="Built to replace the 183 and 189 series on the Chuo Line. Operated as a base 9-car formation or an 11-car formation with 2 additional cars coupled.">中央線の183系、189系を置き換えるため製造された車両。基本の9両編成か2両増結した11両編成で運転される。</text>
+				<text contribution="{BDEFADEA-5581-8000-75CF-885D7EDMO510}" field="description" source="A veteran built in 1926, with two cars still in service. Currently used as reserve cars on the Ibi Line and Gifu City Line.&#10;Steps are fitted beneath the doors for through operation onto the street-running Gifu City Line tram section.&#10;Awarded the Japan Railfan Club's Evergreen Award in 1987.">大正15年生まれの古豪であるが、2両が健在。現在は予備車として揖斐線、岐阜市内線で使用されている。
+路面電車区間である岐阜市内線に乗り入れるため、扉下にはステップが装備されている。
+昭和62年、鉄道友の会「エバーグリーン賞」を受賞。</text>
+				<text contribution="{BDEFADEA-5581-8000-75CF-885D7EDMO510}" field="type" source="Mo 510 Series">モ510形</text>
+				<text contribution="{e653-train-C001-0000-4C8B212Dharu}" field="name" source="Fresh Hitachi (Red)">(赤)フレッシュひたち</text>
+				<text contribution="{e653-train-C001-0000-4C8B212Dharu}" field="description" source="Available in 5-, 7-, 11-, and 14-car formations only&#10;11-car: 7-car (Red) + 4-car (Orange)&#10;14-car: 7-car (Red) + 7-car (Blue)">5,7,11,14両編成のみ購入可能
+11両→7両(赤)+4両(橙)
+14両→7両(赤)+7両(青)</text>
+				<text contribution="{e653-train-C002-0000-4C8B212Dharu}" field="name" source="Fresh Hitachi (Blue)">(青)フレッシュひたち</text>
+				<text contribution="{e653-train-C002-0000-4C8B212Dharu}" field="description" source="Available in 5-, 7-, 11-, and 14-car formations only&#10;11-car: 7-car (Blue) + 4-car (Orange)&#10;14-car: 7-car (Blue) + 7-car (Yellow)">5,7,11,14両編成のみ購入可能
+11両→7両(青)+4両(橙)
+14両→7両(青)+7両(黄)</text>
+				<text contribution="{e653-train-C003-0000-4C8B212Dharu}" field="name" source="Fresh Hitachi (Yellow)">(黄)フレッシュひたち</text>
+				<text contribution="{e653-train-C003-0000-4C8B212Dharu}" field="description" source="Available in 5-, 7-, 11-, and 14-car formations only&#10;11-car: 7-car (Yellow) + 4-car (Orange)&#10;14-car: 7-car (Yellow) + 7-car (Green)">5,7,11,14両編成のみ購入可能
+11両→7両(黄)+4両(橙)
+14両→7両(黄)+7両(緑)</text>
+				<text contribution="{e653-train-C004-0000-4C8B212Dharu}" field="name" source="Fresh Hitachi (Green)">(緑)フレッシュひたち</text>
+				<text contribution="{e653-train-C004-0000-4C8B212Dharu}" field="description" source="Available in 5-, 7-, 11-, and 14-car formations only&#10;11-car: 7-car (Green) + 4-car (Orange)&#10;14-car: 7-car (Green) + 7-car (Red)">5,7,11,14両編成のみ購入可能
+11両→7両(緑)+4両(橙)
+14両→7両(緑)+7両(赤)</text>
+				<text contribution="{e653-train-C005-0000-4C8B212Dharu}" field="name" source="Fresh Hitachi (Orange)">(オレンジ)フレッシュひたち</text>
+				<text contribution="{e653-train-C005-0000-4C8B212Dharu}" field="description" source="Available in 4-car formation only">4両編成のみ購入可能</text>
+				<text contribution="{721-train-C000-0010-4C8B212Dharu}" field="name" source="Airport Rapid">快速エアポート</text>
+				<text contribution="{721-train-C000-0010-4C8B212Dharu}" field="description" source="Available in 3-, 5-, and 6-car formations only">3,5,6両編成のみ購入可能</text>
+				<text contribution="{721-train-C000-0020-4C8B212Dharu}" field="description" source="Available in 3-, 5-, and 6-car formations only">3,5,6両編成のみ購入可能</text>
+				<text contribution="{721-train-C000-0020-4C8B212Dharu}" field="name" source="Airport Rapid (Formation with KuHa u-Seat carriage)">快速エアポート（uシート車クハ編成）</text>
+				<text contribution="{721-train-C000-0030-4C8B212Dharu}" field="description" source="Available in 3-, 5-, and 6-car formations only">3,5,6両編成のみ購入可能</text>
+				<text contribution="{721-train-C000-0030-4C8B212Dharu}" field="name" source="Formation w/o u-Seat">uシート無し編成</text>
+				<text contribution="{885-train-C001-0000-4C8B212Dharu}" field="name" source="White Kamome">白いかもめ</text>
+				<text contribution="{885-train-C002-0000-4C8B212Dharu}" field="name" source="White Sonic">白いソニック</text>
 			</locale>
 		</localizations>
 	</plug-in>

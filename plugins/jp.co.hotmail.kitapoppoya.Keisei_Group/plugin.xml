@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>京成グループ+</title>
+    <title>Keisei Group+</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- AE100系先頭車 -->
@@ -105,10 +105,9 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-9-AE100}">
       <company>Keisei Electric Railway</company>
       <type>AE100 series</type>
-      <name>スカイライナー</name>
+      <name>Skyliner</name>
       <author>Kita no Kisha-ya</author>
-      <description>成田空港特急でお馴染みの車両。新高速鉄道の開業時に置き換えが決まっている。
-</description>
+      <description>The familiar Narita Airport Limited Express train. It is slated for replacement when the new high-speed railway line opens.</description>
       <fare>800</fare>
       <price>56000000</price>
       <triprange>long</triprange>
@@ -122,11 +121,11 @@
       </composition>
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7300}">
-      <company>Hokusō Railway</company>
+      <company>Hokuso Railway</company>
       <type>7300 series</type>
-      <name>北総線</name>
+      <name>Hokuso Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>京成3700系の姉妹車両。</description>
+      <description>Sister train to the Keisei 3700 series.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -138,11 +137,11 @@
       </composition>
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7500}">
-      <company>Hokusō Railway</company>
+      <company>Hokuso Railway</company>
       <type>7500 series</type>
-      <name>北総線</name>
+      <name>Hokuso Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>京成3000系の姉妹車両。北総線の旧型車置き換えを目的として登場した。</description>
+      <description>Sister train to the Keisei 3000 series, introduced to replace older rolling stock on the Hokuso Line.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -154,11 +153,11 @@
       </composition>
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-CNTR9100}">
-      <company>千葉ニュータウン鉄道</company>
+      <company>Chiba New Town Railway</company>
       <type>9100 series</type>
-      <name>北総線</name>
+      <name>Hokuso Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>もともとは住宅公団の所有車両。奇抜なデザインで知られる。</description>
+      <description>Originally owned by the Housing and Urban Development Corporation. Known for its unconventional design.</description>
       <fare>400</fare>
       <price>29000000</price>
       <amenity>100</amenity>
@@ -180,14 +179,24 @@
         <text contribution="{757F660D-9BC9-48E4-9E1F-9-AE100}" field="company" source="Keisei Electric Railway">京成電鉄</text>
         <text contribution="{757F660D-9BC9-48E4-9E1F-9-AE100}" field="type" source="AE100 series">AE100系</text>
         <text contribution="{757F660D-9BC9-48E4-9E1F-9-AE100}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
-        <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7300}" field="company" source="Hokusō Railway">北総鉄道</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7300}" field="company" source="Hokuso Railway">北総鉄道</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7300}" field="type" source="7300 series">7300系</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7300}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
-        <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7500}" field="company" source="Hokusō Railway">北総鉄道</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7500}" field="company" source="Hokuso Railway">北総鉄道</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7500}" field="type" source="7500 series">7500系</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7500}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-CNTR9100}" field="type" source="9100 series">9100系</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-CNTR9100}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Keisei Group+">京成グループ+</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-AE100}" field="name" source="Skyliner">スカイライナー</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-AE100}" field="description" source="The familiar Narita Airport Limited Express train. It is slated for replacement when the new high-speed railway line opens.">成田空港特急でお馴染みの車両。新高速鉄道の開業時に置き換えが決まっている。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7300}" field="name" source="Hokuso Line">北総線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7300}" field="description" source="Sister train to the Keisei 3700 series.">京成3700系の姉妹車両。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7500}" field="name" source="Hokuso Line">北総線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-HOKUSO7500}" field="description" source="Sister train to the Keisei 3000 series, introduced to replace older rolling stock on the Hokuso Line.">京成3000系の姉妹車両。北総線の旧型車置き換えを目的として登場した。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-CNTR9100}" field="name" source="Hokuso Line">北総線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-CNTR9100}" field="description" source="Originally owned by the Housing and Urban Development Corporation. Known for its unconventional design.">もともとは住宅公団の所有車両。奇抜なデザインで知られる。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-CNTR9100}" field="company" source="Chiba New Town Railway">千葉ニュータウン鉄道</text>
       </locale>
     </localizations>
   </plug-in>

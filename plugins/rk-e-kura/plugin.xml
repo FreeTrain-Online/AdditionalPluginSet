@@ -5,77 +5,77 @@
 		<homepage />
 		<depend on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0001}">
-			<name>倉Ａ01</name>
+			<name>Shed A01</name>
 			<sprite>
 				<picture src="ekura01.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0002}">
-			<name>倉Ａ02</name>
+			<name>Shed A02</name>
 			<sprite>
 				<picture src="ekura02.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0003}">
-			<name>倉Ａ03</name>
+			<name>Shed A03</name>
 			<sprite>
 				<picture src="ekura03.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0004}">
-			<name>倉Ａ04</name>
+			<name>Shed A04</name>
 			<sprite>
 				<picture src="ekura04.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0005}">
-			<name>倉Ａ05</name>
+			<name>Shed A05</name>
 			<sprite>
 				<picture src="ekura05.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0006}">
-			<name>倉Ａ06</name>
+			<name>Shed A06</name>
 			<sprite>
 				<picture src="ekura06.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0009}">
-			<name>倉Ａ07</name>
+			<name>Shed A07</name>
 			<sprite>
 				<picture src="ekura07.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0010}">
-			<name>倉Ａ08</name>
+			<name>Shed A08</name>
 			<sprite>
 				<picture src="ekura08.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0011}">
-			<name>倉Ａ09</name>
+			<name>Shed A09</name>
 			<sprite>
 				<picture src="ekura09.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0007}">
-			<name>倉Ａ10</name>
+			<name>Shed A10</name>
 			<sprite>
 				<picture src="depot_c1.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{357BF062-3812-rk01-kura-0008}">
-			<name>倉Ａ11</name>
+			<name>Shed A11</name>
 			<sprite>
 				<picture src="depot_c2.png" />
 			</sprite>
@@ -83,38 +83,38 @@
 		</contribution>
 		<contribution type="road" id="{rk-ken0001-FENCE-1001}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
-			<name>列車庫（三角屋根01）</name>
-			<description>列車庫</description>
+			<name>Train Shed (Gable Roof 01)</name>
+			<description>Train shed</description>
 			<picture src="yane01.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{rk-ken0001-FENCE-1002}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
-			<name>列車庫（三角屋根02）</name>
-			<description>列車庫</description>
+			<name>Train Shed (Gable Roof 02)</name>
+			<description>Train shed</description>
 			<picture src="yane02.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{rk-ken0001-FENCE-1003}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
-			<name>列車庫（三角屋根03）</name>
-			<description>列車庫</description>
+			<name>Train Shed (Gable Roof 03)</name>
+			<description>Train shed</description>
 			<picture src="yane03.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{rk-ken0001-FENCE-1004}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
-			<name>列車庫（三角屋根04）</name>
-			<description>列車庫</description>
+			<name>Train Shed (Gable Roof 04)</name>
+			<description>Train shed</description>
 			<picture src="yane04.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{rk-ken0001-FENCE-1005}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="unknown" />
-			<name>列車庫（三角屋根05）</name>
+			<name>Train Shed (Gable Roof 05)</name>
 			<style name="footpath" />
-			<description>列車庫</description>
+			<description>Train shed</description>
 			<picture src="yane05.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
@@ -122,7 +122,7 @@
 			<picture src="tora.png" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-001}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -133,7 +133,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-002}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -144,7 +144,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-003}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -155,7 +155,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-004}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -166,7 +166,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-005}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -177,7 +177,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-006}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -188,7 +188,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-007}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -199,7 +199,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-008}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -210,7 +210,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-009}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -221,7 +221,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-rk-torabasa-010}">
-			<group>トラバーサー</group>
+			<group>Traverser</group>
 			<price>10000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -234,6 +234,37 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
+				<text contribution="{357BF062-3812-rk01-kura-0001}" field="name" source="Shed A01">倉Ａ01</text>
+				<text contribution="{357BF062-3812-rk01-kura-0002}" field="name" source="Shed A02">倉Ａ02</text>
+				<text contribution="{357BF062-3812-rk01-kura-0003}" field="name" source="Shed A03">倉Ａ03</text>
+				<text contribution="{357BF062-3812-rk01-kura-0004}" field="name" source="Shed A04">倉Ａ04</text>
+				<text contribution="{357BF062-3812-rk01-kura-0005}" field="name" source="Shed A05">倉Ａ05</text>
+				<text contribution="{357BF062-3812-rk01-kura-0006}" field="name" source="Shed A06">倉Ａ06</text>
+				<text contribution="{357BF062-3812-rk01-kura-0009}" field="name" source="Shed A07">倉Ａ07</text>
+				<text contribution="{357BF062-3812-rk01-kura-0010}" field="name" source="Shed A08">倉Ａ08</text>
+				<text contribution="{357BF062-3812-rk01-kura-0011}" field="name" source="Shed A09">倉Ａ09</text>
+				<text contribution="{357BF062-3812-rk01-kura-0007}" field="name" source="Shed A10">倉Ａ10</text>
+				<text contribution="{357BF062-3812-rk01-kura-0008}" field="name" source="Shed A11">倉Ａ11</text>
+				<text contribution="{rk-ken0001-FENCE-1001}" field="name" source="Train Shed (Gable Roof 01)">列車庫（三角屋根01）</text>
+				<text contribution="{rk-ken0001-FENCE-1001}" field="description" source="Train shed">列車庫</text>
+				<text contribution="{rk-ken0001-FENCE-1002}" field="description" source="Train shed">列車庫</text>
+				<text contribution="{rk-ken0001-FENCE-1002}" field="name" source="Train Shed (Gable Roof 02)">列車庫（三角屋根02）</text>
+				<text contribution="{rk-ken0001-FENCE-1003}" field="description" source="Train shed">列車庫</text>
+				<text contribution="{rk-ken0001-FENCE-1003}" field="name" source="Train Shed (Gable Roof 03)">列車庫（三角屋根03）</text>
+				<text contribution="{rk-ken0001-FENCE-1004}" field="description" source="Train shed">列車庫</text>
+				<text contribution="{rk-ken0001-FENCE-1004}" field="name" source="Train Shed (Gable Roof 04)">列車庫（三角屋根04）</text>
+				<text contribution="{rk-ken0001-FENCE-1005}" field="description" source="Train shed">列車庫</text>
+				<text contribution="{rk-ken0001-FENCE-1005}" field="name" source="Train Shed (Gable Roof 05)">列車庫（三角屋根05）</text>
+				<text contribution="{FreeTrain-rk-torabasa-001}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-002}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-003}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-004}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-005}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-006}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-007}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-008}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-009}" field="group" source="Traverser">トラバーサー</text>
+				<text contribution="{FreeTrain-rk-torabasa-010}" field="group" source="Traverser">トラバーサー</text>
 			</locale>
 		</localizations>
 	</plug-in>

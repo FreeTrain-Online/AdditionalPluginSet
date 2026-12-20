@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　しの</title>
+		<title>Generic Structure Conversion: Shino</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="FreeTrain.structure.piugin.1.shino" />
@@ -8,7 +8,7 @@
 			<picture src="shared/FreeTrain.structure.piugin.1.shino/kokusai.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-gs">
-			<group>国際展示場</group>
+			<group>International Exhibition Center</group>
 			<price>50000000</price>
 			<size>4,7</size>
 			<height>2</height>
@@ -26,6 +26,8 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
+				<text field="title" source="Generic Structure Conversion: Shino">建物総合コンバート　しの</text>
+				<text contribution="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-gs" field="group" source="International Exhibition Center">国際展示場</text>
 			</locale>
 		</localizations>
 	</plug-in>

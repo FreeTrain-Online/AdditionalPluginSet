@@ -7,24 +7,24 @@
 		<contribution type="road" id="{Tomonori-road-gb-ballast}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>軌道/灰色+茶色</name>
-			<description>軌道用石</description>
+			<name>Railway track/gray+brown</name>
+			<description>Ballast</description>
 			<picture src="ballast_g+b.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{Tomonori-road-ob-ballast}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>軌道/黄土色+茶色</name>
-			<description>軌道用石</description>
+			<name>Railway track/khaki+brown</name>
+			<description>Ballast</description>
 			<picture src="ballast_o+b.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{Tomonori-road-brown-ballast}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>軌道/茶色</name>
-			<description>軌道用石</description>
+			<name>Railway track/brown</name>
+			<description>Ballast</description>
 			<picture src="ballast_brown.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
@@ -32,6 +32,12 @@
 			<locale lang="ja">
 				<text field="title" source="Roads">道路</text>
 				<text field="author" source="Tomonori Takeuchi">竹内 智紀</text>
+				<text contribution="{Tomonori-road-gb-ballast}" field="name" source="Railway track/gray+brown">軌道/灰色+茶色</text>
+				<text contribution="{Tomonori-road-gb-ballast}" field="description" source="Ballast">軌道用石</text>
+				<text contribution="{Tomonori-road-ob-ballast}" field="description" source="Ballast">軌道用石</text>
+				<text contribution="{Tomonori-road-ob-ballast}" field="name" source="Railway track/khaki+brown">軌道/黄土色+茶色</text>
+				<text contribution="{Tomonori-road-brown-ballast}" field="description" source="Ballast">軌道用石</text>
+				<text contribution="{Tomonori-road-brown-ballast}" field="name" source="Railway track/brown">軌道/茶色</text>
 			</locale>
 		</localizations>
 	</plug-in>

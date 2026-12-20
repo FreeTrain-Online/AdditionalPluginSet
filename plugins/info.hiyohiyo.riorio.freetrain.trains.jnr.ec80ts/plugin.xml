@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>列車プラグイン　国鉄80系電車サロつき</title>
+		<title>Train Plugin: JNR 80 Series EMU (with SaRo Green Car)</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<!-- 80系湘南型電車 -->
@@ -194,10 +194,9 @@
 		<contribution type="train" id="{riorio-hima-jnr80ec-A287-4528788BF74E}">
 			<company>Former Japanese National Railways</company>
 			<type>80 series</type>
-			<name>湘南電車(2枚窓タイプ) サロ入り</name>
+			<name>Shonan Train (2-Window Type, with SaRo)</name>
 			<author>Riorio ← Hima</author>
-			<description>国鉄が製作した最初の長距離電車。途中から製作された2枚窓のスタイルは私鉄を中心にブームになった。7両～15両ではグリーン車の入った編成を組めます。6,11,16両のときには荷物車がつきます。
-		</description>
+			<description>The first long-distance electric train built by JNR. The two-window front styling introduced midway through production sparked a trend, especially among private railways. Formations of 7 to 15 cars include a Green Car; 6-, 11-, and 16-car formations include a baggage car.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>90</amenity>
@@ -230,10 +229,9 @@
 		<contribution type="train" id="{riorio-hima-jnr80l-BE61-BDC769FD2320}">
 			<company>Former Japanese National Railways</company>
 			<type>80 series</type>
-			<name>荷物電車</name>
+			<name>Baggage EMU</name>
 			<author>Riorio ← Hima</author>
-			<description>国鉄が製作した最初の長距離電車。荷物車のみで構成された荷物電車です。
-		</description>
+			<description>The first long-distance electric train built by JNR. This is a baggage EMU composed entirely of baggage cars.</description>
 			<fare>0</fare>
 			<price>30000000</price>
 			<amenity>90</amenity>
@@ -245,10 +243,9 @@
 		<contribution type="train" id="{riorio-hima-jnr70ec-9F12-057EAC3DBB72}">
 			<company>Former Japanese National Railways</company>
 			<type>70 series</type>
-			<name>横須賀線 サロ入り</name>
+			<name>Yokosuka Line (with SaRo)</name>
 			<author>Riorio ← Hima</author>
-			<description>国鉄が80系をベースに横須賀線向けとして３扉で製作した電車。いわゆるスカ色に塗り分けられています。6両以上ではグリーン車の入った編成を組めます。
-		</description>
+			<description>A three-door electric train built by JNR for the Yokosuka Line based on the 80 series. Painted in the classic Yokosuka ("Suka") livery. Formations of 6 or more cars include a Green Car.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<triprange>middle</triprange>
@@ -275,10 +272,9 @@
 		<contribution type="train" id="{riorio-hima-jnr70niigata-8D76-9F18C7E15FC3}">
 			<company>Former Japanese National Railways</company>
 			<type>70 series</type>
-			<name>新潟色</name>
+			<name>Niigata Livery</name>
 			<author>Riorio ← Hima</author>
-			<description>国鉄が80系をベースに横須賀線向けとして３扉で製作した電車。横須賀線に113系が投入されるようになると新潟地区に転出し、金太郎塗りと呼ばれた赤と黄色のツートンに塗り替えられました。4,6,8両編成を組みます。
-		</description>
+			<description>A three-door electric train built by JNR for the Yokosuka Line based on the 80 series. When the 113 series was introduced on the Yokosuka Line, these trains were transferred to the Niigata area and repainted in a red-and-yellow two-tone scheme known as the "Kintaro" livery. Operates in 4-, 6-, and 8-car formations.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -309,6 +305,15 @@
 				<text contribution="{riorio-hima-jnr70niigata-8D76-9F18C7E15FC3}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{riorio-hima-jnr70niigata-8D76-9F18C7E15FC3}" field="type" source="70 series">70系</text>
 				<text contribution="{riorio-hima-jnr70niigata-8D76-9F18C7E15FC3}" field="author" source="Riorio ← Hima">りおりお←暇</text>
+				<text field="title" source="Train Plugin: JNR 80 Series EMU (with SaRo Green Car)">列車プラグイン　国鉄80系電車サロつき</text>
+				<text contribution="{riorio-hima-jnr80ec-A287-4528788BF74E}" field="name" source="Shonan Train (2-Window Type, with SaRo)">湘南電車(2枚窓タイプ) サロ入り</text>
+				<text contribution="{riorio-hima-jnr80ec-A287-4528788BF74E}" field="description" source="The first long-distance electric train built by JNR. The two-window front styling introduced midway through production sparked a trend, especially among private railways. Formations of 7 to 15 cars include a Green Car; 6-, 11-, and 16-car formations include a baggage car.">国鉄が製作した最初の長距離電車。途中から製作された2枚窓のスタイルは私鉄を中心にブームになった。7両～15両ではグリーン車の入った編成を組めます。6,11,16両のときには荷物車がつきます。</text>
+				<text contribution="{riorio-hima-jnr80l-BE61-BDC769FD2320}" field="name" source="Baggage EMU">荷物電車</text>
+				<text contribution="{riorio-hima-jnr80l-BE61-BDC769FD2320}" field="description" source="The first long-distance electric train built by JNR. This is a baggage EMU composed entirely of baggage cars.">国鉄が製作した最初の長距離電車。荷物車のみで構成された荷物電車です。</text>
+				<text contribution="{riorio-hima-jnr70ec-9F12-057EAC3DBB72}" field="name" source="Yokosuka Line (with SaRo)">横須賀線 サロ入り</text>
+				<text contribution="{riorio-hima-jnr70ec-9F12-057EAC3DBB72}" field="description" source='A three-door electric train built by JNR for the Yokosuka Line based on the 80 series. Painted in the classic Yokosuka ("Suka") livery. Formations of 6 or more cars include a Green Car.'>国鉄が80系をベースに横須賀線向けとして３扉で製作した電車。いわゆるスカ色に塗り分けられています。6両以上ではグリーン車の入った編成を組めます。</text>
+				<text contribution="{riorio-hima-jnr70niigata-8D76-9F18C7E15FC3}" field="name" source="Niigata Livery">新潟色</text>
+				<text contribution="{riorio-hima-jnr70niigata-8D76-9F18C7E15FC3}" field="description" source='A three-door electric train built by JNR for the Yokosuka Line based on the 80 series. When the 113 series was introduced on the Yokosuka Line, these trains were transferred to the Niigata area and repainted in a red-and-yellow two-tone scheme known as the "Kintaro" livery. Operates in 4-, 6-, and 8-car formations.'>国鉄が80系をベースに横須賀線向けとして３扉で製作した電車。横須賀線に113系が投入されるようになると新潟地区に転出し、金太郎塗りと呼ばれた赤と黄色のツートンに塗り替えられました。4,6,8両編成を組みます。</text>
 			</locale>
 		</localizations>
 	</plug-in>

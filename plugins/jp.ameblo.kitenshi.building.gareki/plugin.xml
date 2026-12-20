@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>瓦礫</title>
+    <title>Rubble</title>
     <author>Genki</author>
     <homepage>http://www19.atwiki.jp/freetrain-exav/</homepage>
     <contribution type="picture" id="{1FD2AE8B-75FE-4847-9831-31747A7F4EBB}">
       <picture src="gareki.png" />
     </contribution>
     <contribution type="GenericStructure" id="{B985E561-5E47-4FCE-8F0C-17DA82C3470C}">
-      <group>瓦礫</group>
+      <group>Rubble</group>
       <structure>
   　<category byid="99" />
       </structure>
@@ -23,6 +23,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Genki">げんき</text>
+        <text field="title" source="Rubble">瓦礫</text>
+        <text contribution="{B985E561-5E47-4FCE-8F0C-17DA82C3470C}" field="group" source="Rubble">瓦礫</text>
       </locale>
     </localizations>
   </plug-in>

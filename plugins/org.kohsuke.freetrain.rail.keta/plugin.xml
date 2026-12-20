@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Overhead line poles</title>
-		<author>Rekka Hanabishi</author>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="picture" id="{874B8BFD-1EF4-5008-9C5A-D0EA1049D28D}">
@@ -17,28 +17,28 @@
 			<picture src="keta03.png" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-5000-9C5A-D0EA1049D28D}">
-			<name>橋桁(下)</name>
+			<name>Bridge girder (lower)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-5008-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-5001-9C5A-D0EA1049D28D}">
-			<name>橋桁(上)</name>
+			<name>Bridge girder (upper)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-5009-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-5002-9C5A-D0EA1049D28D}">
-			<name>橋桁(無)</name>
+			<name>Bridge girder (empty)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-5007-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-5003-9C5A-D0EA1049D28D}">
-			<name>橋桁(土手)</name>
+			<name>Bridge girder (bank)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-5006-9C5A-D0EA1049D28D}" />
 			</sprite>
@@ -47,7 +47,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text contribution="{874B8BFD-1EF4-5000-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (lower)">橋桁(下)</text>
+				<text contribution="{874B8BFD-1EF4-5001-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (upper)">橋桁(上)</text>
+				<text contribution="{874B8BFD-1EF4-5002-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (empty)">橋桁(無)</text>
+				<text contribution="{874B8BFD-1EF4-5003-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (bank)">橋桁(土手)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Western-style timber station building</title>
+		<title>European wooden station</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{FC522DC0-8CB6-4106-C477-E2FCA3848D1E}">
@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-1a">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -23,7 +23,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-0a">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -37,7 +37,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-2a">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -51,7 +51,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-3a">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -65,7 +65,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-1b">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -79,7 +79,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-0b">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -93,7 +93,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-2b">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -107,7 +107,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-3b">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -121,7 +121,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-1c">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -135,7 +135,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-0c">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -149,7 +149,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-2c">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -163,7 +163,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-3c">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -177,7 +177,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-1d">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -191,7 +191,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-0d">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -205,7 +205,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-2d">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -219,7 +219,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{2A279F76-C913-4692-C477-04FF49922523}-3d">
-			<group>Western-style timber station building A</group>
+			<group>European wooden station A</group>
 			<price>25000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -234,24 +234,24 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Western-style timber station building">洋風木造駅舎</text>
+				<text field="title" source="European wooden station">洋風木造駅舎</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-1a" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-0a" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-2a" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-3a" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-1b" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-0b" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-2b" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-3b" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-1c" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-0c" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-2c" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-3c" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-1d" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-0d" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-2d" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
-				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-3d" field="group" source="Western-style timber station building A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-1a" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-0a" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-2a" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-3a" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-1b" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-0b" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-2b" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-3b" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-1c" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-0c" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-2c" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-3c" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-1d" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-0d" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-2d" field="group" source="European wooden station A">洋風木造駅舎A</text>
+				<text contribution="{2A279F76-C913-4692-C477-04FF49922523}-3d" field="group" source="European wooden station A">洋風木造駅舎A</text>
 			</locale>
 		</localizations>
 	</plug-in>

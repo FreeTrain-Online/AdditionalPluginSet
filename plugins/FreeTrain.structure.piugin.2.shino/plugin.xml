@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>工場(大)</title>
+		<title>Factory (big)</title>
 		<author>Shino</author>
 		<homepage />
 		<contribution type="commercial" id="{AE49208E-BEB2-4319-8477-F20E0BF1F1BB}">
-			<group>工場(大)</group>
+			<group>Factory (big)</group>
 			<price>58000000</price>
 			<size>5,8</size>
 			<height>2</height>
@@ -12,11 +12,13 @@
 				<picture src="koujyou1.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="2106" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shino">しの</text>
+				<text field="title" source="Factory (big)">工場(大)</text>
+				<text contribution="{AE49208E-BEB2-4319-8477-F20E0BF1F1BB}" field="group" source="Factory (big)">工場(大)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -13,12 +13,11 @@
 			<seatedcapacity>84</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{8B8C5CB2-F81D-43a5-A287-4528788BF74E}">
-			<company>Former Japanese National Railways</company>
-			<type>80 series</type>
-			<name>湘南電車(2枚窓タイプ)</name>
+			<company>Japanese National Railways</company>
+			<type>80 Series</type>
+			<name>Shonan Electric Train (2-Window Type)</name>
 			<author>Hima</author>
-			<description>国鉄が製作した最初の長距離電車。途中から製作された2枚窓のスタイルは私鉄を中心にブームになった。
-		</description>
+			<description>The first long-distance electric train built by JNR. The two-window front design introduced mid-production became a major trend, especially among private railways.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>90</amenity>
@@ -38,12 +37,11 @@
 			<seatedcapacity>60</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{82C533CE-FAB1-4bcb-B3D2-415F760ED605}">
-			<company>Former Japanese National Railways</company>
-			<type>72／73形</type>
-			<name>ゲタ電</name>
+			<company>Japanese National Railways</company>
+			<type>72/73 Series</type>
+			<name>Geta Train</name>
 			<author>Hima</author>
-			<description>戦時中に製造された63型を桜木町火災事故をきっかけとして改造され誕生した。戦後の通勤輸送で大きな役割を果たした。
-		</description>
+			<description>Created by rebuilding wartime 63 series cars following the Sakuragicho train fire. Played a major role in postwar commuter transport.</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -62,12 +60,11 @@
 			<seatedcapacity>60</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{C8F663B1-0016-43dd-80AB-FBD44E9AEF85}">
-			<company>Former Japanese National Railways</company>
-			<type>72／73形</type>
-			<name>ゲタ電(淀)</name>
+			<company>Japanese National Railways</company>
+			<type>72/73 Series</type>
+			<name>Geta Train (Yodogawa)</name>
 			<author>Hima</author>
-			<description>淀川電車区に配属された73形はオレンジ色に塗られ大阪環状線、桜島線、片町線で活躍した。後に阪和線にも採用され、異色の存在となっていた。
-		</description>
+			<description>73 series cars assigned to Yodogawa Depot were painted orange and served on the Osaka Loop, Sakurajima, and Katamachi lines. Later adopted on the Hanwa Line as well, where they stood out as an unusual sight.</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -86,12 +83,11 @@
 			<seatedcapacity>60</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{67705E9E-4ED1-49b2-92FD-FE45DAC33699}">
-			<company>Former Japanese National Railways</company>
-			<type>72／73形</type>
-			<name>ゲタ電(横)</name>
+			<company>Japanese National Railways</company>
+			<type>72/73 Series</type>
+			<name>Getaden (Yokosuka Livery)</name>
 			<author>Hima</author>
-			<description>御殿場線の電化完成に伴いスカ色に変更されて投入された。1979年秋、新性能車に置き換えられるまで使用された。
-		</description>
+			<description>Repainted in Yokosuka livery and introduced upon the electrification of the Gotemba Line. Remained in service until replaced by modern-performance trains in autumn 1979.</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -124,13 +120,12 @@
 			<base carRef="{7E51D8D7-2CD4-4593-85C0-42D2FC515438}-h" />
 		</contribution>
 		<contribution type="train" id="{7E51D8D7-2CD4-4593-85C0-42D2FC515438}">
-			<company>Former Japanese National Railways</company>
-			<type>KiHa 181 series</type>
+			<company>Japanese National Railways</company>
+			<type>KiHa 181 Series</type>
 			<name />
 			<author>1500v</author>
-			<description>大馬力エンジンを搭載した国鉄の特急型気動車。
-中間車の屋根上に載ってる放熱器が目立つ。
-		</description>
+			<description>JNR limited express diesel railcar equipped with high-output engines.
+Notable for the prominent radiators mounted on the roofs of intermediate cars.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<triprange>long</triprange>
@@ -144,18 +139,31 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{8B8C5CB2-F81D-43a5-A287-4528788BF74E}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{8B8C5CB2-F81D-43a5-A287-4528788BF74E}" field="type" source="80 series">80系</text>
+				<text contribution="{8B8C5CB2-F81D-43a5-A287-4528788BF74E}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{8B8C5CB2-F81D-43a5-A287-4528788BF74E}" field="type" source="80 Series">80系</text>
 				<text contribution="{8B8C5CB2-F81D-43a5-A287-4528788BF74E}" field="author" source="Hima">暇</text>
-				<text contribution="{82C533CE-FAB1-4bcb-B3D2-415F760ED605}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{82C533CE-FAB1-4bcb-B3D2-415F760ED605}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{82C533CE-FAB1-4bcb-B3D2-415F760ED605}" field="author" source="Hima">暇</text>
-				<text contribution="{C8F663B1-0016-43dd-80AB-FBD44E9AEF85}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{C8F663B1-0016-43dd-80AB-FBD44E9AEF85}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{C8F663B1-0016-43dd-80AB-FBD44E9AEF85}" field="author" source="Hima">暇</text>
-				<text contribution="{67705E9E-4ED1-49b2-92FD-FE45DAC33699}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{67705E9E-4ED1-49b2-92FD-FE45DAC33699}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{67705E9E-4ED1-49b2-92FD-FE45DAC33699}" field="author" source="Hima">暇</text>
-				<text contribution="{7E51D8D7-2CD4-4593-85C0-42D2FC515438}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{7E51D8D7-2CD4-4593-85C0-42D2FC515438}" field="type" source="KiHa 181 series">キハ181系</text>
+				<text contribution="{7E51D8D7-2CD4-4593-85C0-42D2FC515438}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{7E51D8D7-2CD4-4593-85C0-42D2FC515438}" field="type" source="KiHa 181 Series">キハ181系</text>
 				<text contribution="{7E51D8D7-2CD4-4593-85C0-42D2FC515438}" field="author" source="1500v">1500vさん</text>
+				<text contribution="{8B8C5CB2-F81D-43a5-A287-4528788BF74E}" field="name" source="Shonan Electric Train (2-Window Type)">湘南電車(2枚窓タイプ)</text>
+				<text contribution="{8B8C5CB2-F81D-43a5-A287-4528788BF74E}" field="description" source="The first long-distance electric train built by JNR. The two-window front design introduced mid-production became a major trend, especially among private railways.">国鉄が製作した最初の長距離電車。途中から製作された2枚窓のスタイルは私鉄を中心にブームになった。</text>
+				<text contribution="{82C533CE-FAB1-4bcb-B3D2-415F760ED605}" field="name" source="Geta Train">ゲタ電</text>
+				<text contribution="{82C533CE-FAB1-4bcb-B3D2-415F760ED605}" field="description" source="Created by rebuilding wartime 63 series cars following the Sakuragicho train fire. Played a major role in postwar commuter transport.">戦時中に製造された63型を桜木町火災事故をきっかけとして改造され誕生した。戦後の通勤輸送で大きな役割を果たした。</text>
+				<text contribution="{82C533CE-FAB1-4bcb-B3D2-415F760ED605}" field="type" source="72/73 Series">72／73形</text>
+				<text contribution="{C8F663B1-0016-43dd-80AB-FBD44E9AEF85}" field="type" source="72/73 Series">72／73形</text>
+				<text contribution="{C8F663B1-0016-43dd-80AB-FBD44E9AEF85}" field="name" source="Geta Train (Yodogawa)">ゲタ電(淀)</text>
+				<text contribution="{C8F663B1-0016-43dd-80AB-FBD44E9AEF85}" field="description" source="73 series cars assigned to Yodogawa Depot were painted orange and served on the Osaka Loop, Sakurajima, and Katamachi lines. Later adopted on the Hanwa Line as well, where they stood out as an unusual sight.">淀川電車区に配属された73形はオレンジ色に塗られ大阪環状線、桜島線、片町線で活躍した。後に阪和線にも採用され、異色の存在となっていた。</text>
+				<text contribution="{67705E9E-4ED1-49b2-92FD-FE45DAC33699}" field="type" source="72/73 Series">72／73形</text>
+				<text contribution="{67705E9E-4ED1-49b2-92FD-FE45DAC33699}" field="name" source="Getaden (Yokosuka Livery)">ゲタ電(横)</text>
+				<text contribution="{67705E9E-4ED1-49b2-92FD-FE45DAC33699}" field="description" source="Repainted in Yokosuka livery and introduced upon the electrification of the Gotemba Line. Remained in service until replaced by modern-performance trains in autumn 1979.">御殿場線の電化完成に伴いスカ色に変更されて投入された。1979年秋、新性能車に置き換えられるまで使用された。</text>
+				<text contribution="{7E51D8D7-2CD4-4593-85C0-42D2FC515438}" field="description" source="JNR limited express diesel railcar equipped with high-output engines.&#10;Notable for the prominent radiators mounted on the roofs of intermediate cars.">大馬力エンジンを搭載した国鉄の特急型気動車。
+中間車の屋根上に載ってる放熱器が目立つ。</text>
 			</locale>
 		</localizations>
 	</plug-in>

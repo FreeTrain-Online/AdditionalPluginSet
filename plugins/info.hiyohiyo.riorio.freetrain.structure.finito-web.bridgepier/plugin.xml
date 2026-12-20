@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物　ボクセル端橋脚</title>
-		<author>りおりお　←画HEUER</author>
+		<title>Structures: Voxel-Edge Bridge Piers</title>
+		<author>Riorio ← HEUER (graphics)</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<!-- 橋脚 -->
 		<contribution type="picture" id="{riorio-HEUER-BRIDGEPIER-PICTURE-0001}">
@@ -16,7 +16,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0001}">
-			<name>端高架橋脚</name>
+			<name>Edge Viaduct Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -52,7 +52,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0001}" />
@@ -100,7 +100,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0003}">
-			<name>端高架橋脚</name>
+			<name>Edge Viaduct Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -136,7 +136,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0001}" />
@@ -184,7 +184,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0005}">
-			<name>端高架橋脚</name>
+			<name>Edge Viaduct Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -220,7 +220,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0001}" />
@@ -268,7 +268,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0007}">
-			<name>端高架橋脚</name>
+			<name>Edge Viaduct Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -304,7 +304,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0001}" />
@@ -352,7 +352,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0009}">
-			<name>端高架橋脚</name>
+			<name>Edge Viaduct Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -388,7 +388,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0001}" />
@@ -436,7 +436,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0011}">
-			<name>端橋脚</name>
+			<name>Edge Bridge Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -471,7 +471,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -487,7 +487,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0013}">
-			<name>端橋脚</name>
+			<name>Edge Bridge Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -522,7 +522,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<sprite origin="64,0" offset="16">
 				<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0001}" />
 			</sprite>
@@ -538,7 +538,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0015}">
-			<name>端橋脚</name>
+			<name>Edge Bridge Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -573,7 +573,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<sprite origin="64,0" offset="16">
 				<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -589,7 +589,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0017}">
-			<name>端橋脚</name>
+			<name>Edge Bridge Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -624,7 +624,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<sprite origin="32,0" offset="16">
 				<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -640,7 +640,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0019}">
-			<name>端橋脚</name>
+			<name>Edge Bridge Pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -675,7 +675,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<sprite origin="192,0" offset="16">
 				<picture ref="{riorio-HEUER-BRIDGEPIER-PICTURE-0001}" />
 			</sprite>
@@ -690,4 +690,30 @@
 			</sprite>
 			<category byid="82" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Structures: Voxel-Edge Bridge Piers">建物　ボクセル端橋脚</text>
+				<text field="author" source="Riorio ← HEUER (graphics)">りおりお　←画HEUER</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0001}" field="name" source="Edge Viaduct Pier">端高架橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0001}" field="design" source="Normal">通常</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0003}" field="name" source="Edge Viaduct Pier">端高架橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0003}" field="design" source="Water">水面</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0005}" field="name" source="Edge Viaduct Pier">端高架橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0005}" field="design" source="Grassland">草原</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0007}" field="name" source="Edge Viaduct Pier">端高架橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0007}" field="design" source="Mountain">山肌</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0009}" field="name" source="Edge Viaduct Pier">端高架橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0009}" field="design" source="Asphalt">アスファルト</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0011}" field="name" source="Edge Bridge Pier">端橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0011}" field="design" source="Normal">通常</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0013}" field="name" source="Edge Bridge Pier">端橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0013}" field="design" source="Water">水面</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0015}" field="name" source="Edge Bridge Pier">端橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0015}" field="design" source="Grassland">草原</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0017}" field="name" source="Edge Bridge Pier">端橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0017}" field="design" source="Mountain">山肌</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0019}" field="name" source="Edge Bridge Pier">端橋脚</text>
+				<text contribution="{riorio-HEUER-BRIDGEPIER-STRUCTURE-0019}" field="design" source="Asphalt">アスファルト</text>
+			</locale>
+		</localizations>
 	</plug-in>

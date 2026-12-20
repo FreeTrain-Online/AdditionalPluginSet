@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>ケーブルカー</title>
-		<author>Rekka Hanabishi</author>
+		<title>Cable car</title>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="picture" id="{474B8BFD-K001-B411-8800-D0EA1049D28D}">
 			<picture src="keburu1.png" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-K001-0010-HRE-D0EA1049D201}">
-			<group>ケーブルカー線路</group>
+			<group>Cable railway</group>
 			<price>5100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -21,7 +21,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-K001-0011-HRE-D0EA1049D202}">
-			<group>ケーブルカー線路</group>
+			<group>Cable railway</group>
 			<price>5100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -35,7 +35,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-K001-0012-HRE-D0EA1049D201}">
-			<group>ケーブルカー駅舎</group>
+			<group>Cable railway station</group>
 			<price>5100000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -45,7 +45,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-K001-0013-HRE-D0EA1049D202}">
-			<group>ケーブルカー駅舎</group>
+			<group>Cable railway station</group>
 			<price>5100000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -55,7 +55,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-K001-0014-HRE-D0EA1049D201}">
-			<group>ケーブルカー</group>
+			<group>Cable car on railway</group>
 			<price>5100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -69,7 +69,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-K001-0015-HRE-D0EA1049D202}">
-			<group>ケーブルカー</group>
+			<group>Cable car on railway</group>
 			<price>5100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -84,7 +84,14 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text field="title" source="Cable car">ケーブルカー</text>
+				<text contribution="{474B8BFD-K001-0010-HRE-D0EA1049D201}" field="group" source="Cable railway">ケーブルカー線路</text>
+				<text contribution="{474B8BFD-K001-0011-HRE-D0EA1049D202}" field="group" source="Cable railway">ケーブルカー線路</text>
+				<text contribution="{474B8BFD-K001-0012-HRE-D0EA1049D201}" field="group" source="Cable railway station">ケーブルカー駅舎</text>
+				<text contribution="{474B8BFD-K001-0013-HRE-D0EA1049D202}" field="group" source="Cable railway station">ケーブルカー駅舎</text>
+				<text contribution="{474B8BFD-K001-0014-HRE-D0EA1049D201}" field="group" source="Cable car on railway">ケーブルカー</text>
+				<text contribution="{474B8BFD-K001-0015-HRE-D0EA1049D202}" field="group" source="Cable car on railway">ケーブルカー</text>
 			</locale>
 		</localizations>
 	</plug-in>

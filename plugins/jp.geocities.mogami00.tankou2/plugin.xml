@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>炭鉱2</title>
+    <title>Coal Mine 2</title>
     <author>Mogami</author>
     <homepage>hhttp://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{5EDD5701-A0F8-404C-9741-2CF47DAE4C48}">
@@ -8,7 +8,7 @@
   </picture>
     </contribution>
     <contribution type="GenericStructure" id="{5AB1D030-BB7A-431C-943D-B8F9EBC5B857}-0">
-      <group>炭鉱・倉庫</group>
+      <group>Coal Mine - Warehouse</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -22,7 +22,7 @@
       <category byid="315001" />
     </contribution>
     <contribution type="GenericStructure" id="{5AB1D030-BB7A-431C-943D-B8F9EBC5B857}-1">
-      <group>炭坑・ボタ山1</group>
+      <group>Coal Mine - Spoil Tip 1</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -36,7 +36,7 @@
       <category byid="315001" />
     </contribution>
     <contribution type="GenericStructure" id="{5AB1D030-BB7A-431C-943D-B8F9EBC5B857}-2">
-      <group>炭坑・ボタ山2</group>
+      <group>Coal Mine - Spoil Tip 2</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -50,7 +50,7 @@
       <category byid="315001" />
     </contribution>
     <contribution type="GenericStructure" id="{5AB1D030-BB7A-431C-943D-B8F9EBC5B857}-3">
-      <group>炭坑・クレーン</group>
+      <group>Coal Mine - Crane</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -66,6 +66,11 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Coal Mine 2">炭鉱2</text>
+        <text contribution="{5AB1D030-BB7A-431C-943D-B8F9EBC5B857}-0" field="group" source="Coal Mine - Warehouse">炭鉱・倉庫</text>
+        <text contribution="{5AB1D030-BB7A-431C-943D-B8F9EBC5B857}-1" field="group" source="Coal Mine - Spoil Tip 1">炭坑・ボタ山1</text>
+        <text contribution="{5AB1D030-BB7A-431C-943D-B8F9EBC5B857}-2" field="group" source="Coal Mine - Spoil Tip 2">炭坑・ボタ山2</text>
+        <text contribution="{5AB1D030-BB7A-431C-943D-B8F9EBC5B857}-3" field="group" source="Coal Mine - Crane">炭坑・クレーン</text>
       </locale>
     </localizations>
   </plug-in>

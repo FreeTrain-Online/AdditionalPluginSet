@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>フランス国鉄車両キット</title>
+		<title>French National Railways Train Kit</title>
 		<author>Kigami</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- TGV-PBA先頭車両 -->
@@ -27,14 +27,11 @@
 			<base carRef="{E732E738-5151-423A-B214-012F94C029C0}-h" />
 		</contribution>
 		<contribution type="train" id="{E732E738-5151-423A-B214-012F94C029C0}">
-			<company>SNCF</company>
+			<company>French National Railways</company>
 			<type>TGV-PBA</type>
 			<name>Thalys</name>
 			<author>Kigami</author>
-			<description>1996年登場のワインレッドの美しいTGV型車両タリス。最高速度300km。
-フランス、ベルギー、オランダ、ドイツが協力した国際高速車両。
-これはフランス国鉄所有のTGV-R型のタリス。基本編成：機関車+客車8両+機関車
-		</description>
+			<description>The wine-red Thalys TGV trainset introduced in 1996, with a top speed of 300 km/h. An international high-speed train developed jointly by France, Belgium, the Netherlands, and Germany. This is the SNCF-owned TGV-R variant of Thalys. Standard formation: locomotive + 8 passenger cars + locomotive.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>130</amenity>
@@ -70,14 +67,11 @@
 			<base carRef="{EA733861-452A-4FAC-80D3-D8274FB6FE7A}-h" />
 		</contribution>
 		<contribution type="train" id="{EA733861-452A-4FAC-80D3-D8274FB6FE7A}">
-			<company>SNCF</company>
+			<company>French National Railways</company>
 			<type>TGV-Atrantique</type>
-			<name>大西洋線</name>
+			<name>LGV Atlantique</name>
 			<author>Kigami</author>
-			<description>1989年に最高速度300kmで大西洋線にて営業運転を開始したフランスの高速鉄道。
-外装がオレンジから銀色へと変更され、現在の主流となる。
-1990年5月18日、試験線＆特別車両にて粘着式鉄道世界最高速度515.3kmを達成。基本編成：機関車+客車10両+機関車
-		</description>
+			<description>French high-speed train that entered commercial service on the Atlantique Line in 1989 at a top speed of 300 km/h. Its exterior livery changed from orange to silver, establishing the modern standard. On May 18, 1990, a modified test trainset achieved a world rail speed record of 515.3 km/h for conventional wheeled trains. Standard formation: locomotive + 10 passenger cars + locomotive.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>130</amenity>
@@ -113,13 +107,11 @@
 			<base carRef="{8DAA8764-10A7-4F32-A8E0-6154ECBCFC01}-h" />
 		</contribution>
 		<contribution type="train" id="{8DAA8764-10A7-4F32-A8E0-6154ECBCFC01}">
-			<company>SNCF</company>
+			<company>French National Railways</company>
 			<type>TGV-PSE</type>
-			<name>南東線</name>
+			<name>LGV Sud-Est</name>
 			<author>Kigami</author>
-			<description>1981年に最高速度270kmで南東線にて営業運転を開始したフランスの高速鉄道。
-経年による更新工事により最高速度300kmが可能になった。と同時に外装も銀色へと塗り替えられる。基本編成：機関車+客車8両+機関車
-		</description>
+			<description>French high-speed train that entered commercial service on the Sud-Est Line in 1981 at a top speed of 270 km/h. Subsequent mid-life refurbishment enabled 300 km/h operation and repainted the exterior in silver. Standard formation: locomotive + 8 passenger cars + locomotive.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>130</amenity>
@@ -134,12 +126,23 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Kigami">きがみさん</text>
-				<text contribution="{E732E738-5151-423A-B214-012F94C029C0}" field="company" source="SNCF">フランス国鉄</text>
+				<text contribution="{E732E738-5151-423A-B214-012F94C029C0}" field="company" source="French National Railways">フランス国鉄</text>
 				<text contribution="{E732E738-5151-423A-B214-012F94C029C0}" field="author" source="Kigami">きがみさん</text>
-				<text contribution="{EA733861-452A-4FAC-80D3-D8274FB6FE7A}" field="company" source="SNCF">フランス国鉄</text>
+				<text contribution="{EA733861-452A-4FAC-80D3-D8274FB6FE7A}" field="company" source="French National Railways">フランス国鉄</text>
 				<text contribution="{EA733861-452A-4FAC-80D3-D8274FB6FE7A}" field="author" source="Kigami">きがみさん</text>
-				<text contribution="{8DAA8764-10A7-4F32-A8E0-6154ECBCFC01}" field="company" source="SNCF">フランス国鉄</text>
+				<text contribution="{8DAA8764-10A7-4F32-A8E0-6154ECBCFC01}" field="company" source="French National Railways">フランス国鉄</text>
 				<text contribution="{8DAA8764-10A7-4F32-A8E0-6154ECBCFC01}" field="author" source="Kigami">きがみさん</text>
+				<text field="title" source="French National Railways Train Kit">フランス国鉄車両キット</text>
+				<text contribution="{E732E738-5151-423A-B214-012F94C029C0}" field="description" source="The wine-red Thalys TGV trainset introduced in 1996, with a top speed of 300 km/h. An international high-speed train developed jointly by France, Belgium, the Netherlands, and Germany. This is the SNCF-owned TGV-R variant of Thalys. Standard formation: locomotive + 8 passenger cars + locomotive.">1996年登場のワインレッドの美しいTGV型車両タリス。最高速度300km。
+フランス、ベルギー、オランダ、ドイツが協力した国際高速車両。
+これはフランス国鉄所有のTGV-R型のタリス。基本編成：機関車+客車8両+機関車</text>
+				<text contribution="{EA733861-452A-4FAC-80D3-D8274FB6FE7A}" field="name" source="LGV Atlantique">大西洋線</text>
+				<text contribution="{EA733861-452A-4FAC-80D3-D8274FB6FE7A}" field="description" source="French high-speed train that entered commercial service on the Atlantique Line in 1989 at a top speed of 300 km/h. Its exterior livery changed from orange to silver, establishing the modern standard. On May 18, 1990, a modified test trainset achieved a world rail speed record of 515.3 km/h for conventional wheeled trains. Standard formation: locomotive + 10 passenger cars + locomotive.">1989年に最高速度300kmで大西洋線にて営業運転を開始したフランスの高速鉄道。
+外装がオレンジから銀色へと変更され、現在の主流となる。
+1990年5月18日、試験線＆特別車両にて粘着式鉄道世界最高速度515.3kmを達成。基本編成：機関車+客車10両+機関車</text>
+				<text contribution="{8DAA8764-10A7-4F32-A8E0-6154ECBCFC01}" field="name" source="LGV Sud-Est">南東線</text>
+				<text contribution="{8DAA8764-10A7-4F32-A8E0-6154ECBCFC01}" field="description" source="French high-speed train that entered commercial service on the Sud-Est Line in 1981 at a top speed of 270 km/h. Subsequent mid-life refurbishment enabled 300 km/h operation and repainted the exterior in silver. Standard formation: locomotive + 8 passenger cars + locomotive.">1981年に最高速度270kmで南東線にて営業運転を開始したフランスの高速鉄道。
+経年による更新工事により最高速度300kmが可能になった。と同時に外装も銀色へと塗り替えられる。基本編成：機関車+客車8両+機関車</text>
 			</locale>
 		</localizations>
 	</plug-in>

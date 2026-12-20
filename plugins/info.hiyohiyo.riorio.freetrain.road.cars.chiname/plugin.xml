@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>自動車　コンテナトレーラ</title>
+		<title>Vehicles: Container Trailers</title>
 		<author>Riorio (adaptation) ← C477@2-ryome</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-cars-4295-C477-FA9010ACD1B9}">
 			<picture src="cars_container.png" />
 		</contribution>
 		<contribution type="DummyCar" id="{riorio-cars-4930-C477-9699E6F37DF8}-0,0">
-			<name>コンテナトレーラ(前)</name>
+			<name>Container Trailer (Front)</name>
 			<sprite origin="0, 0" offset="4">
 				<picture src="cars_container.png" />
 				<variations>
@@ -93,7 +93,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{riorio-cars-4930-C477-9699E6F37DF8}-1,0">
-			<name>コンテナトレーラ(後)</name>
+			<name>Container Trailer (Rear)</name>
 			<sprite origin="64, 0" offset="4">
 				<picture src="cars_container.png" />
 				<variations>
@@ -179,7 +179,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{riorio-cars-4930-C477-9699E6F37DF8}-0,1">
-			<name>空トレーラ(前)</name>
+			<name>Empty Trailer (Front)</name>
 			<sprite origin="0,24" offset="4">
 				<picture src="cars_container.png" />
 				<variations>
@@ -189,7 +189,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{riorio-cars-4930-C477-9699E6F37DF8}-1,1">
-			<name>空トレーラ(後)</name>
+			<name>Empty Trailer (Rear)</name>
 			<sprite origin="64,24" offset="4">
 				<picture src="cars_container.png" />
 				<variations>
@@ -199,7 +199,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{riorio-cars-4930-C477-9699E6F37DF8}-2,0">
-			<name>コンテナトレーラ*(前)</name>
+			<name>Container Trailer* (Front)</name>
 			<sprite origin="128, 0" offset="4">
 				<picture src="cars_container.png" />
 				<variations>
@@ -285,7 +285,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{riorio-cars-4930-C477-9699E6F37DF8}-3,0">
-			<name>コンテナトレーラ*(後)</name>
+			<name>Container Trailer* (Rear)</name>
 			<sprite origin="192, 0" offset="4">
 				<picture src="cars_container.png" />
 				<variations>
@@ -371,7 +371,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{riorio-cars-4930-C477-9699E6F37DF8}-2,1">
-			<name>空トレーラ(前)*</name>
+			<name>Empty Trailer (Front)*</name>
 			<sprite origin="128,24" offset="4">
 				<picture src="cars_container.png" />
 				<variations>
@@ -381,7 +381,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{riorio-cars-4930-C477-9699E6F37DF8}-3,1">
-			<name>空トレーラ(後)*</name>
+			<name>Empty Trailer (Rear)*</name>
 			<sprite origin="192,24" offset="4">
 				<picture src="cars_container.png" />
 				<variations>
@@ -393,6 +393,15 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio (adaptation) ← C477@2-ryome">りおりお書換←C477@2両目</text>
+				<text field="title" source="Vehicles: Container Trailers">自動車　コンテナトレーラ</text>
+				<text contribution="{riorio-cars-4930-C477-9699E6F37DF8}-0,0" field="name" source="Container Trailer (Front)">コンテナトレーラ(前)</text>
+				<text contribution="{riorio-cars-4930-C477-9699E6F37DF8}-1,0" field="name" source="Container Trailer (Rear)">コンテナトレーラ(後)</text>
+				<text contribution="{riorio-cars-4930-C477-9699E6F37DF8}-0,1" field="name" source="Empty Trailer (Front)">空トレーラ(前)</text>
+				<text contribution="{riorio-cars-4930-C477-9699E6F37DF8}-1,1" field="name" source="Empty Trailer (Rear)">空トレーラ(後)</text>
+				<text contribution="{riorio-cars-4930-C477-9699E6F37DF8}-2,0" field="name" source="Container Trailer* (Front)">コンテナトレーラ*(前)</text>
+				<text contribution="{riorio-cars-4930-C477-9699E6F37DF8}-3,0" field="name" source="Container Trailer* (Rear)">コンテナトレーラ*(後)</text>
+				<text contribution="{riorio-cars-4930-C477-9699E6F37DF8}-2,1" field="name" source="Empty Trailer (Front)*">空トレーラ(前)*</text>
+				<text contribution="{riorio-cars-4930-C477-9699E6F37DF8}-3,1" field="name" source="Empty Trailer (Rear)*">空トレーラ(後)*</text>
 			</locale>
 		</localizations>
 	</plug-in>

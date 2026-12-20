@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>イタリア国鉄車両セット</title>
+		<title>Trenitalia Train Set</title>
 		<author>Hima</author>
 		<homepage />
 		<!--Malpensa Express先頭車両 -->
@@ -31,8 +31,8 @@
 			<speed>fast</speed>
 			<author>Hima</author>
 			<type />
-			<company>イタリア国鉄</company>
-			<description>イタリアのマルペンサ空港とミラノを結ぶ空港特急。30分ごとに発車しており、その性格は「はるか」や「成田エクスプレス」とよく似ている。</description>
+			<company>Trenitalia</company>
+			<description>An airport limited express connecting Milan and Malpensa Airport in Italy. Departing every 30 minutes, it is similar in character to the "Haruka" and "Narita Express."</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<amenity>120</amenity>
@@ -47,6 +47,9 @@
 			<locale lang="ja">
 				<text field="author" source="Hima">暇</text>
 				<text contribution="{Malpensa-Express0306192133}" field="author" source="Hima">暇</text>
+				<text field="title" source="Trenitalia Train Set">イタリア国鉄車両セット</text>
+				<text contribution="{Malpensa-Express0306192133}" field="description" source='An airport limited express connecting Milan and Malpensa Airport in Italy. Departing every 30 minutes, it is similar in character to the "Haruka" and "Narita Express."'>イタリアのマルペンサ空港とミラノを結ぶ空港特急。30分ごとに発車しており、その性格は「はるか」や「成田エクスプレス」とよく似ている。</text>
+				<text contribution="{Malpensa-Express0306192133}" field="company" source="Trenitalia">イタリア国鉄</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -7,7 +7,7 @@
 			<picture src="causeway_1.png" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -17,7 +17,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,0">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -27,7 +27,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,0">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -37,7 +37,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,0">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -47,7 +47,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,0">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -57,7 +57,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,0">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -67,7 +67,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,0">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -77,7 +77,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,0">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -87,7 +87,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,0">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -97,7 +97,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,1">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -107,7 +107,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,1">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -117,7 +117,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,1">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -127,7 +127,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,1">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -137,7 +137,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,1">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -147,7 +147,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,1">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -157,7 +157,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,1">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -167,7 +167,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,1">
-			<group>Raised embankment</group>
+			<group>Causeway</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -177,7 +177,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,2">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -187,7 +187,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,2">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -197,7 +197,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,2">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -207,7 +207,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,2">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -217,7 +217,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,2">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -227,7 +227,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,2">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -237,7 +237,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,2">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -247,7 +247,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,2">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -257,7 +257,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,3">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -267,7 +267,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,3">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -277,7 +277,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,3">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -287,7 +287,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,3">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -297,7 +297,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,3">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -307,7 +307,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,3">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -317,7 +317,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,3">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -327,7 +327,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,3">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -337,7 +337,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,4">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -347,7 +347,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,4">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -357,7 +357,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,4">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -367,7 +367,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,4">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -377,7 +377,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,4">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -387,7 +387,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,4">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -397,7 +397,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,4">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -407,7 +407,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,4">
-			<group>盛土高架(分岐)</group>
+			<group>Causeway (branch)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -417,7 +417,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,5">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -427,7 +427,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,5">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -437,7 +437,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,5">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -447,7 +447,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,5">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -457,7 +457,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,5">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -467,7 +467,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,5">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -477,7 +477,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,5">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -487,7 +487,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,5">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -497,7 +497,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,6">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -507,7 +507,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,6">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -517,7 +517,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,6">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -527,7 +527,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,6">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -537,7 +537,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,6">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -547,7 +547,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,6">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -557,7 +557,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,6">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -567,7 +567,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,6">
-			<group>Curved raised embankment</group>
+			<group>Causeway (curve)</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -580,47 +580,63 @@
 			<locale lang="ja">
 				<text field="title" source="Railway facilities">鉄道施設</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,0" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,0" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,0" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,0" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,0" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,0" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,0" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,0" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,1" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,1" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,1" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,1" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,1" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,1" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,1" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,1" field="group" source="Raised embankment">盛土高架</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,2" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,2" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,2" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,2" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,2" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,2" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,2" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,2" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,5" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,5" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,5" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,5" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,5" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,5" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,5" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,5" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,6" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,6" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,6" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,6" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,6" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,6" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,6" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
-				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,6" field="group" source="Curved raised embankment">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,0" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,0" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,0" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,0" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,0" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,0" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,0" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,0" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,1" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,1" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,1" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,1" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,1" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,1" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,1" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,1" field="group" source="Causeway">盛土高架</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,2" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,2" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,2" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,2" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,2" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,2" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,2" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,2" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,5" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,5" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,5" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,5" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,5" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,5" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,5" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,5" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,6" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,6" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,6" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,6" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,6" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,6" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,6" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,6" field="group" source="Causeway (curve)">盛土高架(カーブ)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,3" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,3" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,3" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,3" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,3" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,3" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,3" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,3" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-0,4" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-1,4" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-2,4" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-3,4" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-4,4" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-5,4" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-6,4" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
+				<text contribution="{39F8B7DE-5105-4094-C477-71C2FF27E754}-7,4" field="group" source="Causeway (branch)">盛土高架(分岐)</text>
 			</locale>
 		</localizations>
 	</plug-in>

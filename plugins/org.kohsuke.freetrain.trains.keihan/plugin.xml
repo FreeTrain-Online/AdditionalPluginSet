@@ -14,12 +14,10 @@
 		</contribution>
 		<contribution type="train" id="{C1F95779-DC2F-4580-B905-836BC1D073ED}">
 			<company>Keihan Electric Railway</company>
-			<type>2600 series</type>
+			<type>2600 Series</type>
 			<name />
 			<author>Hima</author>
-			<description>
-2000系の車体などを活用した車両で、昭和53年より改造が始まった。2,3,4の各固定ユニットがあり、普通から急行まで幅広く運用される。2両編成や3両編成での運用は存在せず、最短は4両、最長は8両。
-		</description>
+			<description>Built using components such as bodies from the 2000 series, conversions began in 1978. Composed of fixed 2-, 3-, and 4-car units, it operates broadly from Local to Express services. It never runs as a standalone 2- or 3-car train; the shortest formation is 4 cars and the longest is 8 cars.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -53,11 +51,10 @@
 		</contribution>
 		<contribution type="train" id="{0B6321F5-C21F-4490-8486-28CBDC8C15D9}">
 			<company>Keihan Electric Railway</company>
-			<type>7000 series</type>
+			<type>7000 Series</type>
 			<name />
 			<author>Hima</author>
-			<description>平成元年、鴨東線開業時に8000系特急車とともに登場。後に7200系が登場したため全4編成と少数派だが、この車両から京阪の新しいスタイルが確立されたことは特筆すべきだろう。7両固定編成で急行から普通まで使用されている。
-		</description>
+			<description>Introduced in 1989 alongside the 8000 series limited express train when the Oto Line opened. Although only 4 sets were built due to the subsequent introduction of the 7200 series, it is notable for establishing Keihan's new design style. Operated in fixed 7-car formations on services from Local to Express.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -102,11 +99,10 @@
 		</contribution>
 		<contribution type="train" id="{01D6FB67-F28D-4da5-A3B0-630DB1F4D10D}">
 			<company>Keihan Electric Railway</company>
-			<type>8000 series</type>
+			<type>8000 Series</type>
 			<name />
 			<author>Hima</author>
-			<description>平成元年、鴨東線開業時に3000系の置き換えも兼ね登場。テレビカーなどの伝統を受け継いだばかりでなく、連続側面窓やワンハンドルマスコンなど新機軸も取り入れた。また、平成9年から平成10年にかけてダブルデッカー車両が増結され8両編成で主に特急に使用されている。
-		</description>
+			<description>Introduced in 1989 upon the opening of the Oto Line, also serving to replace the 3000 series. While carrying on traditions such as the TV Car, it introduced innovations including continuous side windows and a single-handle master controller. From 1997 to 1998, double-decker cars were added, forming 8-car formations used mainly on Limited Express services.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>110</amenity>
@@ -153,11 +149,10 @@
 		</contribution>
 		<contribution type="train" id="{0406051144}kh1900local">
 			<company>Keihan Electric Railway</company>
-			<type>1900系普通車</type>
+			<type>1900 Series Local</type>
 			<name />
 			<author>Hima</author>
-			<description>特急が3000系で統一されるまで京阪特急の代名詞として走っていた。特急引退後は3扉・ロングシート化、塗装変更のうえ、普通車に転用された。前面のバンパーや、普通車でありながら扉が片開きであるなど、京阪電車で特徴的な存在である。中には一車両中に両開きと片開きが混在する車両も存在する。
-		</description>
+			<description>Until Limited Express services were standardized on the 3000 series, this train was synonymous with the Keihan Limited Express. After retiring from Limited Express duty, it was converted to 3-door longitudinal seating, repainted, and reassigned to local service. With features such as a front bumper and single-leaf doors despite being a local car, it is a distinctive presence on Keihan Railway. Some cars even have a mix of double-leaf and single-leaf doors within the same car.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -193,11 +188,10 @@
 		</contribution>
 		<contribution type="train" id="{0406051249}kh1900local">
 			<company>Keihan Electric Railway</company>
-			<type>1900系特急車</type>
+			<type>1900 Series Limited Express</type>
 			<name />
 			<author>Hima</author>
-			<description>3000系の前の世代の特急車。淀屋橋延長の際に新造された車両と、1810系から編入された車両がある。前面のバンパーは当初、新造グループにのみ取り付けられていた。
-		</description>
+			<description>The Limited Express train generation preceding the 3000 series. It consists of cars newly built for the Yodoyabashi extension and cars transferred from the 1810 series. Front bumpers were originally fitted only to the newly built group.</description>
 			<fare>500</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -213,18 +207,25 @@
 			<locale lang="ja">
 				<text field="author" source="Hima">暇</text>
 				<text contribution="{C1F95779-DC2F-4580-B905-836BC1D073ED}" field="company" source="Keihan Electric Railway">京阪電鉄</text>
-				<text contribution="{C1F95779-DC2F-4580-B905-836BC1D073ED}" field="type" source="2600 series">2600系</text>
+				<text contribution="{C1F95779-DC2F-4580-B905-836BC1D073ED}" field="type" source="2600 Series">2600系</text>
 				<text contribution="{C1F95779-DC2F-4580-B905-836BC1D073ED}" field="author" source="Hima">暇</text>
 				<text contribution="{0B6321F5-C21F-4490-8486-28CBDC8C15D9}" field="company" source="Keihan Electric Railway">京阪電鉄</text>
-				<text contribution="{0B6321F5-C21F-4490-8486-28CBDC8C15D9}" field="type" source="7000 series">7000系</text>
+				<text contribution="{0B6321F5-C21F-4490-8486-28CBDC8C15D9}" field="type" source="7000 Series">7000系</text>
 				<text contribution="{0B6321F5-C21F-4490-8486-28CBDC8C15D9}" field="author" source="Hima">暇</text>
 				<text contribution="{01D6FB67-F28D-4da5-A3B0-630DB1F4D10D}" field="company" source="Keihan Electric Railway">京阪電鉄</text>
-				<text contribution="{01D6FB67-F28D-4da5-A3B0-630DB1F4D10D}" field="type" source="8000 series">8000系</text>
+				<text contribution="{01D6FB67-F28D-4da5-A3B0-630DB1F4D10D}" field="type" source="8000 Series">8000系</text>
 				<text contribution="{01D6FB67-F28D-4da5-A3B0-630DB1F4D10D}" field="author" source="Hima">暇</text>
 				<text contribution="{0406051144}kh1900local" field="company" source="Keihan Electric Railway">京阪電鉄</text>
 				<text contribution="{0406051144}kh1900local" field="author" source="Hima">暇</text>
 				<text contribution="{0406051249}kh1900local" field="company" source="Keihan Electric Railway">京阪電鉄</text>
 				<text contribution="{0406051249}kh1900local" field="author" source="Hima">暇</text>
+				<text contribution="{C1F95779-DC2F-4580-B905-836BC1D073ED}" field="description" source="Built using components such as bodies from the 2000 series, conversions began in 1978. Composed of fixed 2-, 3-, and 4-car units, it operates broadly from Local to Express services. It never runs as a standalone 2- or 3-car train; the shortest formation is 4 cars and the longest is 8 cars.">2000系の車体などを活用した車両で、昭和53年より改造が始まった。2,3,4の各固定ユニットがあり、普通から急行まで幅広く運用される。2両編成や3両編成での運用は存在せず、最短は4両、最長は8両。</text>
+				<text contribution="{0B6321F5-C21F-4490-8486-28CBDC8C15D9}" field="description" source="Introduced in 1989 alongside the 8000 series limited express train when the Oto Line opened. Although only 4 sets were built due to the subsequent introduction of the 7200 series, it is notable for establishing Keihan's new design style. Operated in fixed 7-car formations on services from Local to Express.">平成元年、鴨東線開業時に8000系特急車とともに登場。後に7200系が登場したため全4編成と少数派だが、この車両から京阪の新しいスタイルが確立されたことは特筆すべきだろう。7両固定編成で急行から普通まで使用されている。</text>
+				<text contribution="{01D6FB67-F28D-4da5-A3B0-630DB1F4D10D}" field="description" source="Introduced in 1989 upon the opening of the Oto Line, also serving to replace the 3000 series. While carrying on traditions such as the TV Car, it introduced innovations including continuous side windows and a single-handle master controller. From 1997 to 1998, double-decker cars were added, forming 8-car formations used mainly on Limited Express services.">平成元年、鴨東線開業時に3000系の置き換えも兼ね登場。テレビカーなどの伝統を受け継いだばかりでなく、連続側面窓やワンハンドルマスコンなど新機軸も取り入れた。また、平成9年から平成10年にかけてダブルデッカー車両が増結され8両編成で主に特急に使用されている。</text>
+				<text contribution="{0406051144}kh1900local" field="description" source="Until Limited Express services were standardized on the 3000 series, this train was synonymous with the Keihan Limited Express. After retiring from Limited Express duty, it was converted to 3-door longitudinal seating, repainted, and reassigned to local service. With features such as a front bumper and single-leaf doors despite being a local car, it is a distinctive presence on Keihan Railway. Some cars even have a mix of double-leaf and single-leaf doors within the same car.">特急が3000系で統一されるまで京阪特急の代名詞として走っていた。特急引退後は3扉・ロングシート化、塗装変更のうえ、普通車に転用された。前面のバンパーや、普通車でありながら扉が片開きであるなど、京阪電車で特徴的な存在である。中には一車両中に両開きと片開きが混在する車両も存在する。</text>
+				<text contribution="{0406051144}kh1900local" field="type" source="1900 Series Local">1900系普通車</text>
+				<text contribution="{0406051249}kh1900local" field="description" source="The Limited Express train generation preceding the 3000 series. It consists of cars newly built for the Yodoyabashi extension and cars transferred from the 1810 series. Front bumpers were originally fitted only to the newly built group.">3000系の前の世代の特急車。淀屋橋延長の際に新造された車両と、1810系から編入された車両がある。前面のバンパーは当初、新造グループにのみ取り付けられていた。</text>
+				<text contribution="{0406051249}kh1900local" field="type" source="1900 Series Limited Express">1900系特急車</text>
 			</locale>
 		</localizations>
 	</plug-in>

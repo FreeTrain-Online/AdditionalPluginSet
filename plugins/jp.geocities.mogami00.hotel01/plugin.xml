@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>ホテル01</title>
+    <title>Hotel 01</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-building-hotel01-picture-B8B9B3B1D2D8}">
@@ -9,7 +9,7 @@
       </picture>
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-hotel01-C51CA251FBZ9}">
-      <group>ビジネスホテル（3x3）</group>
+      <group>Business Hotel (3×3)</group>
       <structure>
         <category byid="410140" />
       </structure>
@@ -71,6 +71,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Hotel 01">ホテル01</text>
+        <text contribution="{mogami-building-hotel01-C51CA251FBZ9}" field="group" source="Business Hotel (3×3)">ビジネスホテル（3x3）</text>
       </locale>
     </localizations>
   </plug-in>

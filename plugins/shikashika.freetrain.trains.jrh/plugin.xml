@@ -10,10 +10,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-hokuto-Cassiopeia-1}">
 			<company>JR Hokkaido</company>
 			<type>DD 51</type>
-			<name>カシオペア</name>
+			<name>Cassiopeia</name>
 			<author>Shikashika</author>
-			<description>ディーゼル機関車DD51(北斗星色)が牽引する、オール2階建寝台列車です。
-		</description>
+			<description>Diesel Locomotive DD51 (Hokutosei Color) hauls 2-Level Sleeper Train.</description>
 			<fare>2000</fare>
 			<price>140000000</price>
 			<amenity>150</amenity>
@@ -49,10 +48,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-hokuto-Cassiopeia-2}">
 			<company>JR Hokkaido</company>
 			<type>DD 51</type>
-			<name>カシオペア(予備)</name>
+			<name>Cassiopeia (Reserve)</name>
 			<author>Shikashika</author>
-			<description>ディーゼル機関車DD51(北斗星色)が牽引する、オール2階建寝台列車です。電源車は予備のカヤ２７です。
-		</description>
+			<description>Diesel Locomotive DD51 (Hokutosei Color) hauls 2-Level Sleeper Train. The power car is the reserve KaYa 27.</description>
 			<fare>2000</fare>
 			<price>140000000</price>
 			<amenity>150</amenity>
@@ -88,10 +86,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-1}">
 			<company>JR Hokkaido</company>
 			<type>ED 79</type>
-			<name>カシオペア</name>
+			<name>Cassiopeia</name>
 			<author>Shikashika</author>
-			<description>津軽海峡線用の交流用電気機関車ED79が牽引する、オール2階建寝台列車です。
-		</description>
+			<description>The ED79 hauls a 2-Level Sleeper Train on the Tsugaru-Kaikyo Line</description>
 			<fare>2000</fare>
 			<price>140000000</price>
 			<amenity>150</amenity>
@@ -126,10 +123,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-2}">
 			<company>JR Hokkaido</company>
 			<type>ED 79</type>
-			<name>カシオペア(予備)</name>
+			<name>Cassiopeia (Reserve)</name>
 			<author>Shikashika</author>
-			<description>津軽海峡線用の交流用電気機関車ED79が牽引する、オール2階建寝台列車です。電源車は予備のカヤ２７です。
-		</description>
+			<description>The ED79 hauls a 2-Level Sleeper Train on the Tsugaru-Kaikyo Line. The power car is the reserve KaYa 27.</description>
 			<fare>2000</fare>
 			<price>140000000</price>
 			<amenity>150</amenity>
@@ -174,6 +170,14 @@
 				<text contribution="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-1}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-2}" field="company" source="JR Hokkaido">JR北海道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-2}" field="author" source="Shikashika">しかしか</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-hokuto-Cassiopeia-1}" field="name" source="Cassiopeia">カシオペア</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-hokuto-Cassiopeia-1}" field="description" source="Diesel Locomotive DD51 (Hokutosei Color) hauls 2-Level Sleeper Train.">ディーゼル機関車DD51(北斗星色)が牽引する、オール2階建寝台列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-1}" field="name" source="Cassiopeia">カシオペア</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-1}" field="description" source="The ED79 hauls a 2-Level Sleeper Train on the Tsugaru-Kaikyo Line">津軽海峡線用の交流用電気機関車ED79が牽引する、オール2階建寝台列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-hokuto-Cassiopeia-2}" field="name" source="Cassiopeia (Reserve)">カシオペア(予備)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-hokuto-Cassiopeia-2}" field="description" source="Diesel Locomotive DD51 (Hokutosei Color) hauls 2-Level Sleeper Train. The power car is the reserve KaYa 27.">ディーゼル機関車DD51(北斗星色)が牽引する、オール2階建寝台列車です。電源車は予備のカヤ２７です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-2}" field="name" source="Cassiopeia (Reserve)">カシオペア(予備)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-ED79-0-Cassiopeia-2}" field="description" source="The ED79 hauls a 2-Level Sleeper Train on the Tsugaru-Kaikyo Line. The power car is the reserve KaYa 27.">津軽海峡線用の交流用電気機関車ED79が牽引する、オール2階建寝台列車です。電源車は予備のカヤ２７です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

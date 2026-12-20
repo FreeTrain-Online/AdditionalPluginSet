@@ -63,7 +63,7 @@
       <type>TX1000 series</type>
       <name>tukuba</name>
       <author>Kita no Kisha-ya</author>
-      <description>2005年秋開業したつくばエクスプレス線用の通勤車両。秋葉原から守谷までの直流区間を走行する。</description>
+      <description>Commuter train for the Tsukuba Express Line, which opened in autumn 2005. Operates on the DC section between Akihabara and Moriya.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -79,7 +79,7 @@
       <type>TX2000 series</type>
       <name>tukuba</name>
       <author>Kita no Kisha-ya</author>
-      <description>2005年秋開業したつくばエクスプレス線用の近郊車両。つくばまで運行する交直流電車。</description>
+      <description>Suburban train for the Tsukuba Express Line, which opened in autumn 2005. A dual-voltage (AC/DC) EMU operating all the way to Tsukuba.</description>
       <fare>500</fare>
       <price>38500000</price>
       <amenity>110</amenity>
@@ -108,6 +108,8 @@
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TX2000}" field="company" source="Tsukuba Express">つくばエクスプレス</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TX2000}" field="type" source="TX2000 series">TX2000系</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TX2000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TX1000}" field="description" source="Commuter train for the Tsukuba Express Line, which opened in autumn 2005. Operates on the DC section between Akihabara and Moriya.">2005年秋開業したつくばエクスプレス線用の通勤車両。秋葉原から守谷までの直流区間を走行する。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TX2000}" field="description" source="Suburban train for the Tsukuba Express Line, which opened in autumn 2005. A dual-voltage (AC/DC) EMU operating all the way to Tsukuba.">2005年秋開業したつくばエクスプレス線用の近郊車両。つくばまで運行する交直流電車。</text>
       </locale>
     </localizations>
   </plug-in>

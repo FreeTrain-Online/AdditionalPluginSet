@@ -7,7 +7,7 @@
 			<picture src="koukasita.png" origin="0,0" offset="16" />
 		</contribution>
 		<contribution type="station" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Station-02a}">
-			<group>高架下駅舎(新幹線)</group>
+			<group>Under-viaduct station (Shinkansen)</group>
 			<price>10000000</price>
 			<height>1</height>
 			<operationCost>300000</operationCost>
@@ -18,7 +18,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Station-02b}">
-			<group>高架下駅舎(新幹線)</group>
+			<group>Under-viaduct station (Shinkansen)</group>
 			<price>10000000</price>
 			<height>1</height>
 			<operationCost>300000</operationCost>
@@ -32,6 +32,8 @@
 			<locale lang="ja">
 				<text field="title" source="Station Buildings">駅舎プラグイン</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Station-02a}" field="group" source="Under-viaduct station (Shinkansen)">高架下駅舎(新幹線)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Station-02b}" field="group" source="Under-viaduct station (Shinkansen)">高架下駅舎(新幹線)</text>
 			</locale>
 		</localizations>
 	</plug-in>

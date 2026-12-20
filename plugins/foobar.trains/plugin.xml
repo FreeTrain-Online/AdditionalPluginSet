@@ -2,7 +2,7 @@
 <plug-in>
 		<author>foobar</author>
 		<homepage>http://foobar.ifdef.jp</homepage>
-		<title>列車</title>
+		<title>Trains</title>
 		<!-- TAKUROUさんの「キハ３１」を流用したキハ54-500 -->
 		<depend on="jp.dion.kei_s.freetrain.train.TAKUROU" />
 		<!-- キハ54-500 -->
@@ -21,10 +21,10 @@
 		<!-- 列車定義 -->
 		<contribution type="train" id="{C9FC390D-64A1-42bf-A456-F8D8A95867B2}">
 			<company>Former Japanese National Railways</company>
-			<type>キハ54系500番台</type>
-			<name>キハ54-500のみ</name>
+			<type>KiHa 54 500 Subseries</type>
+			<name>KiHa 54-500 Only</name>
 			<author>foobar</author>
-			<description>キハ54-500のみの編成</description>
+			<description>Formation consisting solely of KiHa 54-500 cars.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -47,10 +47,10 @@
 		<!-- 列車定義 -->
 		<contribution type="train" id="{2111E09F-6C00-48d7-AE20-7EC1E4910E6E}">
 			<company>Former Japanese National Railways</company>
-			<type>キハ53系500番台</type>
-			<name>キハ53-500のみ</name>
+			<type>KiHa 53 500 Subseries</type>
+			<name>KiHa 53-500 Only</name>
 			<author>foobar</author>
-			<description>キハ53-500のみの編成</description>
+			<description>Formation consisting solely of KiHa 53-500 cars.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<triprange>middle</triprange>
@@ -64,6 +64,13 @@
 			<locale lang="ja">
 				<text contribution="{C9FC390D-64A1-42bf-A456-F8D8A95867B2}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{2111E09F-6C00-48d7-AE20-7EC1E4910E6E}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text field="title" source="Trains">列車</text>
+				<text contribution="{C9FC390D-64A1-42bf-A456-F8D8A95867B2}" field="name" source="KiHa 54-500 Only">キハ54-500のみ</text>
+				<text contribution="{C9FC390D-64A1-42bf-A456-F8D8A95867B2}" field="description" source="Formation consisting solely of KiHa 54-500 cars.">キハ54-500のみの編成</text>
+				<text contribution="{C9FC390D-64A1-42bf-A456-F8D8A95867B2}" field="type" source="KiHa 54 500 Subseries">キハ54系500番台</text>
+				<text contribution="{2111E09F-6C00-48d7-AE20-7EC1E4910E6E}" field="name" source="KiHa 53-500 Only">キハ53-500のみ</text>
+				<text contribution="{2111E09F-6C00-48d7-AE20-7EC1E4910E6E}" field="description" source="Formation consisting solely of KiHa 53-500 cars.">キハ53-500のみの編成</text>
+				<text contribution="{2111E09F-6C00-48d7-AE20-7EC1E4910E6E}" field="type" source="KiHa 53 500 Subseries">キハ53系500番台</text>
 			</locale>
 		</localizations>
 	</plug-in>

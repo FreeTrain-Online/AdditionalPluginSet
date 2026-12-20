@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>路面電車</title>
+		<title>Street Cars</title>
 		<!-- イメージ画像定義 -->
 		<!-- 広島電鉄 50形 -->
 		<contribution type="picture" id="{FreeTrain-Streetcar-Tramcar-picture-51}">
@@ -32,11 +32,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-51}">
 			<company>Hiroshima Electric Railway</company>
-			<type>貨50形</type>
-			<name>無蓋貨車</name>
+			<type>Ka 50 Series</type>
+			<name>Open Car</name>
 			<author>Shikashika</author>
-			<description>昭和4年梅鉢鉄工所･富永田造船所製造の元大阪市電の1600型で、昭和40年に広電に移籍し750形となり、昭和55年に無蓋貨車として改造され貨50形となりました。花電車としてフラワーフェスティバルや交通安全運動、カープなどの優勝パレードに運用されています。
-		</description>
+			<description>Originally an Osaka Municipal Tramway 1600 type built in 1929 by Umebachi Iron Works and Fujinagata Shipbuilding. Transferred to Hiroden in 1965 as the 750 type, it was converted into an open freight car in 1980 and designated the Ka 50 type. It operates as a decorated flower tram for the Flower Festival, traffic safety campaigns, and Carp championship parades.</description>
 			<fare>0</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -50,11 +49,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-52}">
 			<company>Hiroshima Electric Railway</company>
-			<type>貨50形</type>
-			<name>無蓋貨車(テント屋根付き)</name>
+			<type>Ka 50 Series</type>
+			<name>Open Car (with tent roof)</name>
 			<author>Shikashika</author>
-			<description>昭和4年梅鉢鉄工所･富永田造船所製造の元大阪市電の1600型で、昭和40年に広電に移籍し750形となり、昭和54年に無蓋貨車として改造され貨50形となりました。花電車としてフラワーフェスティバルや交通安全運動、カープなどの優勝パレードに運用されています。
-		</description>
+			<description>Originally an Osaka Municipal Tramway 1600 type built in 1929 by Umebachi Iron Works and Fujinagata Shipbuilding. Transferred to Hiroden in 1965 as the 750 type, it was converted into an open freight car in 1979 and designated the Ka 50 type. It operates as a decorated flower tram for the Flower Festival, traffic safety campaigns, and Carp championship parades.</description>
 			<fare>0</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -184,11 +182,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-76}">
 			<company>Hiroshima Electric Railway</company>
-			<type>70 type</type>
-			<name>元ドルトムント都市事業(銀)</name>
+			<type>70 Series</type>
+			<name>Ex-Dortmund City Works (Silver)</name>
 			<author>Shikashika</author>
-			<description>元西ドイツのドルトムント市のドルトムント都市事業のＧＴ－８形です。昭和34年デュワグ社製造で、アルナ工機で改造されて昭和56年に広電に移籍しています。76号は車体が銀色です。
-		</description>
+			<description>A former GT8 type tram from Dortmunder Stadtwerke in Dortmund, West Germany. Built by Duewag in 1959, it was modified by Alna Koki and transferred to Hiroden in 1981. Car 76 has a silver body.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -204,11 +201,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-77}">
 			<company>Hiroshima Electric Railway</company>
-			<type>70 type</type>
-			<name>元ドルトムント都市事業(茶)</name>
+			<type>70 Series</type>
+			<name>Ex-Dortmund City Works (Brown)</name>
 			<author>Shikashika</author>
-			<description>元西ドイツのドルトムント市のドルトムント都市事業のＧＴ－８形です。昭和34年デュワグ社製造で、アルナ工機で改造されて昭和56年に広電に移籍しています。77号は車体が茶色です。
-		</description>
+			<description>A former GT8 type tram from Dortmunder Stadtwerke in Dortmund, West Germany. Built by Duewag in 1959, it was modified by Alna Koki and transferred to Hiroden in 1981. Car 77 has a brown body.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -239,11 +235,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-101}">
 			<company>Hiroshima Electric Railway</company>
-			<type>100 type</type>
-			<name>大正電車</name>
+			<type>100 Series</type>
+			<name>Taisho Train</name>
 			<author>Shikashika</author>
-			<description>大正1年の｢広島電気軌道株式会社｣の開業時に走っていた、明治45年製造の2重屋根単車A形101号を復元したものです。車両は、大正14年梅鉢鉄工所製造で昭和46年に廃車となり交通公園に展示されていた被爆電車の157をベースにして、昭和59年に大阪車両で改造したものです。
-		</description>
+			<description>A replica of A type car 101, a clerestory-roof single-truck tram built in 1912 that ran when Hiroshima Electric Tramway Co., Ltd. opened in 1912. It was rebuilt by Osaka Sharyo in 1984 based on atomic-bombed tram 157, which had been built by Umebachi Iron Works in 1925, retired in 1971, and displayed at a traffic park.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -272,11 +267,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-156}">
 			<company>Hiroshima Electric Railway</company>
-			<type>150 type</type>
-			<name>被爆電車</name>
+			<type>150 Series</type>
+			<name>A-bombed Train</name>
 			<author>Shikashika</author>
-			<description>大正14年梅鉢鉄工所製造。昭和46年に一度廃車にされましたが、昭和62年に改良され車籍が復活しました。
-		</description>
+			<description>Built by Umebachi Iron Works in 1925. Retired in 1971, it was renovated and returned to the active roster in 1987.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -305,11 +299,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-238}">
 			<company>Hiroshima Electric Railway</company>
-			<type>200 type</type>
-			<name>元ハノーバー交通事業</name>
+			<type>200 Series</type>
+			<name>Ex-Hanover Transit Works</name>
 			<author>Shikashika</author>
-			<description>元西ドイツのハノーバー市のハノーバー交通事業の路面電車です。昭和3年製造ですが第２次大戦で被災し、昭和25年にデュワグ社で再生、昭和51年には廃車となりハノーバー市市電博物館で保存されていました。広島市とハノーバー市の姉妹都市提携5周年を記念して、平成1年に贈与されたものです(ちなみに広島市からは昭和63年に茶室を贈呈、その返礼)。
-		</description>
+			<description>A former tram from Hannoversche Verkehrsbetriebe in Hanover, West Germany. Built in 1928, it was damaged in World War II, rebuilt by Duewag in 1950, retired in 1976, and preserved at the Hanover Tramway Museum. It was gifted in 1989 to commemorate the 5th anniversary of the Hiroshima-Hanover sister city partnership (in return for a tea house gifted by Hiroshima City in 1988).</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -340,11 +333,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-238x}">
 			<company>Hiroshima Electric Railway</company>
-			<type>200 type</type>
-			<name>クリスマス電車</name>
+			<type>200 Series</type>
+			<name>Christmas Train</name>
 			<author>Shikashika</author>
-			<description>元西ドイツのハノーバー市のハノーバー交通事業の路面電車です。クリスマスになると電飾で飾られ、大量のサンタを乗せて(お客は乗せません)市内を巡回します。電飾のイルミネーションが綺麗です。
-		</description>
+			<description>A former tram from Hannoversche Verkehrsbetriebe in Hanover, West Germany. At Christmas, it is decked out in lights and patrols the city carrying loads of Santas (no passengers allowed). Its illuminated decorations are a lovely sight.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -373,11 +365,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-351}">
 			<company>Hiroshima Electric Railway</company>
-			<type>350 type</type>
-			<name>路面電車</name>
+			<type>350 Series</type>
+			<name>Streetcar</name>
 			<author>Shikashika</author>
-			<description>昭和33年ナニワ工機製造。当初は850形で、昭和37年には宮島線直通運転用として直通色(オリエントピーチ)に塗られていましが、昭和46年に350形に改番され、市内線色にされました。乙種免許の教習車としても使用されています。
-		</description>
+			<description>Built by Naniwa Koki in 1958. Originally designated the 850 type, it was painted in the through-service livery (Orient Peach) in 1962 for Miyajima Line through operations, then renumbered as the 350 type in 1971 and repainted in city line livery. It is also used as a training car for Class B tram licenses.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -406,12 +397,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-551}">
 			<company>Hiroshima Electric Railway</company>
-			<type>550 type</type>
-			<name>路面電車</name>
+			<type>550 Series</type>
+			<name>Streetcar</name>
 			<author>Shikashika</author>
-			<description>昭和30年ナニワ工機製造で、広電初の全金属製電車です。市内線としては初めてパンタグラフを装備しました。また、車体側面の広告は、半透明アクリル板で裏側から蛍光灯で照らし出す｢照明広告｣でしたが、現在は全車撤去されています。
-
-		</description>
+			<description>Built by Naniwa Koki in 1955, this was Hiroden's first all-metal tram and the first on the city lines to be equipped with a pantograph. Its side advertisements were originally "illuminated ads" lit from behind by fluorescent lamps through translucent acrylic panels, though these have since been removed from all cars.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -440,11 +429,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-571}">
 			<company>Hiroshima Electric Railway</company>
-			<type>570 type</type>
-			<name>元神戸市電</name>
+			<type>570 Series</type>
+			<name>Ex-Kobe City Train</name>
 			<author>Shikashika</author>
-			<description>昭和35年大阪車輌製造。元神戸市電の500形で、昭和46年に広電に移籍しています。
-		</description>
+			<description>Built by Osaka Sharyo in 1960. Originally a Kobe Municipal Tramway 500 type, it was transferred to Hiroden in 1971.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -473,11 +461,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-601}">
 			<company>Hiroshima Electric Railway</company>
-			<type>600 type</type>
-			<name>元西日本鉄道福岡市内線</name>
+			<type>600 Series</type>
+			<name>Ex-Nishi-Nippon Railroad Fukuoka City Line</name>
 			<author>Shikashika</author>
-			<description>昭和23年汽車会社製造。元西鉄の500形で、昭和51年に広電に移籍しています。
-		</description>
+			<description>Built by Kisha Seizo in 1948. Originally a Nishitetsu 500 type, it was transferred to Hiroden in 1976.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -506,11 +493,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-651}">
 			<company>Hiroshima Electric Railway</company>
-			<type>650 type</type>
-			<name>被爆電車</name>
+			<type>650 Series</type>
+			<name>A-bombed Train</name>
 			<author>Shikashika</author>
-			<description>昭和17年木南車輌製造。昭和20年に全5両被爆しながらも、同年8月中に652号が、他3両も翌年の3月までには復旧、爆心地に近く全焼だった655も昭和23年11月には復旧しました。残念なことに655号は昭和42年に事故に遭い廃車となっています。速度はゆっくりで年代を感じさせます…。
-		</description>
+			<description>Built by Kinami Sharyo in 1942. Although all five cars were caught in the 1945 atomic bombing, car 652 was restored that August, three others by March of the following year, and even car 655—which burned out near the hypocenter—was restored in November 1948. Unfortunately, car 655 was retired after an accident in 1967. Its leisurely speed really shows its age...</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -539,11 +525,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-701}">
 			<company>Hiroshima Electric Railway</company>
-			<type>700 type</type>
-			<name>軽快電車</name>
+			<type>700 Series</type>
+			<name>Light Train</name>
 			<author>Shikashika</author>
-			<description>昭和57年アルナ工機製造。省エネルギー・低騒音の軽快電車です。パンタフラフが菱形になっています。
-		</description>
+			<description>Built by Alna Koki in 1982. An energy-saving, low-noise lightweight tram fitted with a diamond-shaped pantograph.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -572,11 +557,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-801}">
 			<company>Hiroshima Electric Railway</company>
-			<type> 800形(旧)</type>
-			<name>路面電車</name>
+			<type>800 Series (old)</type>
+			<name>Streetcar</name>
 			<author>Shikashika</author>
-			<description>昭和26年ナニワ工機製造の旧800形です。元々は前後扉でしたが、昭和51年に803号は中扉増設と後扉封鎖の改造がなされ、801号に改番されました。
-		</description>
+			<description>The original 800 type built by Naniwa Koki in 1951. Initially configured with front and rear doors, car 803 was modified in 1976 with a new center door and a sealed rear door, and was renumbered as car 801.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -605,11 +589,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-802}">
 			<company>Hiroshima Electric Railway</company>
-			<type>800 type</type>
-			<name>軽快電車</name>
+			<type>800 Series</type>
+			<name>Light Train</name>
 			<author>Shikashika</author>
-			<description>昭和58年アルナ工機製造。省エネルギー・低騒音の軽快電車です。
-		</description>
+			<description>Built by Alna Koki in 1983. An energy-saving, low-noise lightweight tram.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -638,11 +621,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-803}">
 			<company>Hiroshima Electric Railway</company>
-			<type>800 type</type>
-			<name>軽快電車2次～</name>
+			<type>800 Series</type>
+			<name>Light Train 2nd Batch+</name>
 			<author>Shikashika</author>
-			<description>昭和62年アルナ工機製造。省エネルギー・低騒音の軽快電車です。801と前面のデザインなどが変更されています。
-		</description>
+			<description>Built by Alna Koki in 1987. An energy-saving, low-noise lightweight tram with a revised front design and other changes compared to car 801.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -671,11 +653,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-901}">
 			<company>Hiroshima Electric Railway</company>
-			<type>900 type</type>
-			<name>元大阪市電</name>
+			<type>900 Series</type>
+			<name>Ex-Osaka City Train</name>
 			<author>Shikashika</author>
-			<description>昭和32年大阪車両製造。元大阪市電の2600形で、昭和44年に広電に移籍しています。
-		</description>
+			<description>Built by Osaka Sharyo in 1957. Originally an Osaka Municipal Tramway 2600 type, it was transferred to Hiroden in 1969.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -704,11 +685,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-1103}">
 			<company>Hiroshima Electric Railway</company>
-			<type>1100 type</type>
-			<name>元神戸市電</name>
+			<type>1100 Series</type>
+			<name>Ex-Kobe City Train</name>
 			<author>Shikashika</author>
-			<description>昭和29年川崎車輌製造。元神戸市電の1100形で、昭和46年に広電に移籍しています。
-		</description>
+			<description>Built by Kawasaki Rolling Stock in 1954. Originally a Kobe Municipal Tramway 1100 type, it was transferred to Hiroden in 1971.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -737,11 +717,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-1901}">
 			<company>Hiroshima Electric Railway</company>
-			<type>1900 type</type>
-			<name>元京都市電</name>
+			<type>1900 Series</type>
+			<name>Ex-Kyoto City Train</name>
 			<author>Shikashika</author>
-			<description>昭和32年ナニワ工機製造。元京都市電の1900形で、昭和52～53年に広電に移籍しています。
-		</description>
+			<description>Built by Naniwa Koki in 1957. Originally a Kyoto Municipal Tramway 1900 type, it was transferred to Hiroden in 1977-1978.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -785,11 +764,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-2001}">
 			<company>Hiroshima Electric Railway</company>
-			<type>2000 type</type>
-			<name>直通色</name>
+			<type>2000 Series</type>
+			<name>Through-Service Colors</name>
 			<author>Shikashika</author>
-			<description>昭和35年ナニワ工機製造。もともとは単車両でしたが、昭和49年に広電で片側運転台を撤去して2連接車化する改造がされています。
-		</description>
+			<description>Built by Naniwa Koki in 1960. Originally single cars, they were modified by Hiroden in 1974 by removing one cab from each car to form 2-section articulated trams.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -836,11 +814,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-3001}">
 			<company>Hiroshima Electric Railway</company>
-			<type>3000 type</type>
-			<name>元西日本鉄道福岡市内線</name>
+			<type>3000 Series</type>
+			<name>Ex-Nishi-Nippon Railroad Fukuoka City Line</name>
 			<author>Shikashika</author>
-			<description>昭和38年日立製作所と汽車製造製造の西鉄の1100,1200,1300形を昭和54年～58年に大阪車両で3連接車両に改造したものです。
-		</description>
+			<description>Originally Nishitetsu 1100, 1200, and 1300 types built by Hitachi and Kisha Seizo in 1963, rebuilt by Osaka Sharyo into 3-section articulated trams between 1979 and 1983.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -890,11 +867,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-3001x}">
 			<company>Hiroshima Electric Railway</company>
-			<type>3000 type</type>
-			<name>イルミネーション電飾電車</name>
+			<type>3000 Series</type>
+			<name>Illumination Train</name>
 			<author>Shikashika</author>
-			<description>3006号(旧西鉄福岡市内電車)です。ライトアップ事業の一環として、冬場に電飾で飾られ運行されます。一般客も乗車できます。
-		</description>
+			<description>Car 3006 (formerly of the Nishitetsu Fukuoka City Line). Decorated with festive lights during winter as part of a city illumination event, and open to regular passengers.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -940,11 +916,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-3101}">
 			<company>Hiroshima Electric Railway</company>
-			<type>3100 type</type>
-			<name>ぐりーんらいなー</name>
+			<type>3100 Series</type>
+			<name>Green Liner</name>
 			<author>Shikashika</author>
-			<description>元々は昭和36年ナニワ工機製造の2500形２連接車であったものを、昭和60年に大阪車両で３連接車に改造したものです。昔はオリエントピーチに塗られていましたが、ぐりーんらいなー色に塗り替えられました。
-		</description>
+			<description>Originally a 2-section articulated 2500 type built by Naniwa Koki in 1961, rebuilt into a 3-section articulated tram by Osaka Sharyo in 1985. Formerly painted in Orient Peach, it was later repainted in Green Liner livery.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -990,11 +965,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-3501}">
 			<company>Hiroshima Electric Railway</company>
-			<type>3500 type</type>
-			<name>ぐりーんらいなー</name>
+			<type>3500 Series</type>
+			<name>Green Liner</name>
 			<author>Shikashika</author>
-			<description>日本鉄道技術協会が開発した日本初の軽快電車で、昭和55年アルナ工機と川崎重工製造。1編成のみ試作されました。宮島線･市内線直通用のぐりーんらいなーです。3連接車で、本当は中間車がもっと短いです。
-		</description>
+			<description>Japan's first lightweight tram, developed by the Japan Railway Engineers' Association and built by Alna Koki and Kawasaki Heavy Industries in 1980 as a single prototype set. A Green Liner for Miyajima Line and city line through service. It is a 3-section articulated tram, though the real middle section is shorter.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1040,11 +1014,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-3701}">
 			<company>Hiroshima Electric Railway</company>
-			<type>3700 type</type>
-			<name>ぐりーんらいなー</name>
+			<type>3700 Series</type>
+			<name>Green Liner</name>
 			<author>Shikashika</author>
-			<description>昭和59年アルナ工機製造。宮島線･市内線直通用のぐりーんらいなーです。3連接車で、本当は中間車がもっと短いです。
-		</description>
+			<description>Built by Alna Koki in 1984. A Green Liner for Miyajima Line and city line through service. It is a 3-section articulated tram, though the real middle section is shorter.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1090,11 +1063,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-3801}">
 			<company>Hiroshima Electric Railway</company>
-			<type>3800 type</type>
-			<name>ぐりーんらいなー</name>
+			<type>3800 Series</type>
+			<name>Green Liner</name>
 			<author>Shikashika</author>
-			<description>昭和62年アルナ工機製造。広電初のVVVFインバータ制御の3連接車で、本当は中間車がもっと短いです。
-		</description>
+			<description>Built by Alna Koki in 1987. Hiroden's first 3-section articulated tram with VVVF inverter control, though the real middle section is shorter.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1140,11 +1112,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-3901}">
 			<company>Hiroshima Electric Railway</company>
-			<type>3900 type</type>
-			<name>ぐりーんらいなー</name>
+			<type>3900 Series</type>
+			<name>Green Liner</name>
 			<author>Shikashika</author>
-			<description>平成2年アルナ工機製造。VVVFインバータ制御の3連接車で、本当は中間車がもっと短いです。
-		</description>
+			<description>Built by Alna Koki in 1990. A 3-section articulated tram with VVVF inverter control, though the real middle section is shorter.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1190,11 +1161,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-3951}">
 			<company>Hiroshima Electric Railway</company>
-			<type>3950 type</type>
+			<type>3950 Series</type>
 			<name>Green Liner</name>
 			<author>Shikashika</author>
-			<description>平成09年アルナ工機製造。車両デザインはデザイン総研広島です。3連接車で、本当は中間車がもっと短いです。
-		</description>
+			<description>Built by Alna Koki in 1997, with styling by Design Research Institute Hiroshima. A 3-section articulated tram, though the real middle section is shorter.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1240,12 +1210,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-5000}">
 			<company>Hiroshima Electric Railway</company>
-			<type>5000 type</type>
+			<type>5000 Series</type>
 			<name>GREEN MOVER</name>
 			<author>Shikashika</author>
-			<description>平成11年デュワグ(独)とアルナ工機製造。車両設計はシーメンス(独)、車両デザインはデザイン総研広島です。広電初、日本でも2番目の超低床電車です。本当は5連接車ですが、真ん中の1両に中間車3両分を無理矢理まとめて表現してるのでかなり無理が…。1999年グッドデザイン賞、ユニバーサルデザイン賞、2000年ローレル賞を受賞しています。
-
-		</description>
+			<description>Built in 1999 by Duewag (Germany) and Alna Koki, engineered by Siemens (Germany), and styled by Design Research Institute Hiroshima. It was Hiroden's first—and Japan's second—ultra-low-floor tram. In reality it is a 5-section articulated tram, so cramming three middle sections into a single center car here is quite a stretch... Winner of the 1999 Good Design Award, the Universal Design Award, and the 2000 Laurel Prize.</description>
 			<fare>300</fare>
 			<price>25000000</price>
 			<amenity>110</amenity>
@@ -1276,11 +1244,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-1030}">
 			<company>Hiroshima Electric Railway</company>
-			<type>1030 type</type>
-			<name>高床車</name>
+			<type>1030 Series</type>
+			<name>Takayuka Car</name>
 			<author>Shikashika</author>
-			<description>昭和5年宮島線の開業に伴い川崎車輌と藤永田造船所で製造された半鋼製車の高床車です。当時はH形でしたが昭和14年に1030形に改番されました。
-		</description>
+			<description>A semi-steel high-floor car built by Kawasaki Rolling Stock and Fujinagata Shipbuilding in 1930 for the opening of the Miyajima Line. Originally designated the H type, it was renumbered as the 1030 type in 1939.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1331,11 +1298,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-1050}">
 			<company>Hiroshima Electric Railway</company>
-			<type>1050 type</type>
-			<name>元京阪神急行電鉄 高床</name>
+			<type>1050 Series</type>
+			<name>Ex-Keihanshin Kyuko Railway Takayuka</name>
 			<author>Shikashika</author>
-			<description>元京阪神急行電鉄の木造車100,200型。高床車、宮島線専用車両です。昭和22年に広電に移籍し1050形となり、昭和28年にナニワ工機で全金属製車体に改造されています。昭和54年には2連接化もされましたが、昭和57年に1090形に改番されました。
-		</description>
+			<description>Originally wooden 100 and 200 type cars from Keihanshin Kyuko Railway, used as high-floor cars exclusively on the Miyajima Line. Transferred to Hiroden in 1947 as the 1050 type, they were rebuilt with all-metal bodies by Naniwa Koki in 1953. Converted into 2-section articulated cars in 1979, they were renumbered as the 1090 type in 1982.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1367,11 +1333,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-1060}">
 			<company>Hiroshima Electric Railway</company>
-			<type>1060 type</type>
-			<name>高床車</name>
+			<type>1060 Series</type>
+			<name>Takayuka Car</name>
 			<author>Shikashika</author>
-			<description>昭和32年ナニワ工機製造。高床車、宮島線専用車両です。運転台が半室になっていて、残り半分のスペースは車端部まで座席がありました。高性能電車だったのですが1両しか製造されませんでした。
-		</description>
+			<description>Built by Naniwa Koki in 1957 as a high-floor car exclusively for the Miyajima Line. It had a half-width cab, with seating extending all the way to the car end in the remaining half. Despite being a high-performance car, only one was ever built.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1411,11 +1376,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-1070}">
 			<company>Hiroshima Electric Railway</company>
-			<type>1070 type</type>
-			<name>元阪急電鉄 高床車</name>
+			<type>1070 Series</type>
+			<name>Ex-Hankyu Corporation Takayuka Car</name>
 			<author>Shikashika</author>
-			<description>昭和13年川崎車輌製造の元阪急電鉄の500形で、昭和42年に広電に移籍しナニワ工機で改造されています。高床車、宮島線専用車両です。
-		</description>
+			<description>Originally a Hankyu Railway 500 type built by Kawasaki Rolling Stock in 1938, transferred to Hiroden in 1967 and modified by Naniwa Koki. A high-floor car used exclusively on the Miyajima Line.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1456,11 +1420,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-1080}">
 			<company>Hiroshima Electric Railway</company>
-			<type>1080 type</type>
-			<name>元阪急電鉄 高床車</name>
+			<type>1080 Series</type>
+			<name>Ex-Hankyu Corporation Takayuka Car</name>
 			<author>Shikashika</author>
-			<description>昭和31年ナニワ工機製造の元阪急電鉄の210形で廃車となり、昭和51年に広電に移籍しています。
-		</description>
+			<description>Originally a Hankyu Railway 210 type built by Naniwa Koki in 1956; retired and transferred to Hiroden in 1976.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1501,11 +1464,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-1091}">
 			<company>Hiroshima Electric Railway</company>
-			<type>1090 type</type>
-			<name>元京阪神急行電鉄 高床</name>
+			<type>1090 Series</type>
+			<name>Ex-Keihanshin Kyuko Railway Takayuka</name>
 			<author>Shikashika</author>
-			<description>元京阪神急行電鉄の木造車100,200型。高床車、宮島線専用車両です。昭和22年に広電に移籍し1050形となり、昭和57年に自社工場で２連結化し改番され1090形となりました。高床車では、唯一冷房化されています。
-		</description>
+			<description>Originally wooden 100 and 200 type cars from Keihanshin Kyuko Railway, used as high-floor cars exclusively on the Miyajima Line. Transferred to Hiroden in 1947 as the 1050 type, they were semi-permanently coupled into 2-car units at Hiroden's own workshop in 1982 and renumbered as the 1090 type. They were the only high-floor cars fitted with air conditioning.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>100</amenity>
@@ -1525,106 +1487,180 @@
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-52}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-52}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-76}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-76}" field="type" source="70 type">70形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-76}" field="type" source="70 Series">70形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-76}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-77}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-77}" field="type" source="70 type">70形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-77}" field="type" source="70 Series">70形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-77}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-101}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-101}" field="type" source="100 type">100形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-101}" field="type" source="100 Series">100形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-101}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-156}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-156}" field="type" source="150 type">150形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-156}" field="type" source="150 Series">150形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-156}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238}" field="type" source="200 type">200形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238}" field="type" source="200 Series">200形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238x}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238x}" field="type" source="200 type">200形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238x}" field="type" source="200 Series">200形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238x}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-351}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-351}" field="type" source="350 type">350形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-351}" field="type" source="350 Series">350形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-351}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-551}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-551}" field="type" source="550 type">550形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-551}" field="type" source="550 Series">550形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-551}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-571}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-571}" field="type" source="570 type">570形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-571}" field="type" source="570 Series">570形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-571}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-601}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-601}" field="type" source="600 type">600形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-601}" field="type" source="600 Series">600形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-601}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-651}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-651}" field="type" source="650 type">650形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-651}" field="type" source="650 Series">650形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-651}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-701}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-701}" field="type" source="700 type">700形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-701}" field="type" source="700 Series">700形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-701}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-801}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-801}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-802}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-802}" field="type" source="800 type">800形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-802}" field="type" source="800 Series">800形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-802}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-803}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-803}" field="type" source="800 type">800形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-803}" field="type" source="800 Series">800形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-803}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-901}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-901}" field="type" source="900 type">900形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-901}" field="type" source="900 Series">900形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-901}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1103}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1103}" field="type" source="1100 type">1100形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1103}" field="type" source="1100 Series">1100形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1103}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1901}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1901}" field="type" source="1900 type">1900形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1901}" field="type" source="1900 Series">1900形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1901}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-2001}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-2001}" field="type" source="2000 type">2000形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-2001}" field="type" source="2000 Series">2000形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-2001}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001}" field="type" source="3000 type">3000形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001}" field="type" source="3000 Series">3000形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001x}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001x}" field="type" source="3000 type">3000形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001x}" field="type" source="3000 Series">3000形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001x}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3101}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3101}" field="type" source="3100 type">3100形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3101}" field="type" source="3100 Series">3100形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3101}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3501}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3501}" field="type" source="3500 type">3500形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3501}" field="type" source="3500 Series">3500形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3501}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3701}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3701}" field="type" source="3700 type">3700形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3701}" field="type" source="3700 Series">3700形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3701}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3801}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3801}" field="type" source="3800 type">3800形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3801}" field="type" source="3800 Series">3800形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3801}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3901}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3901}" field="type" source="3900 type">3900形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3901}" field="type" source="3900 Series">3900形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3901}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3951}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3951}" field="type" source="3950 type">3950形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3951}" field="type" source="3950 Series">3950形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3951}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-5000}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-5000}" field="type" source="5000 type">5000形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-5000}" field="type" source="5000 Series">5000形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-5000}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1030}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1030}" field="type" source="1030 type">1030形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1030}" field="type" source="1030 Series">1030形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1030}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1050}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1050}" field="type" source="1050 type">1050形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1050}" field="type" source="1050 Series">1050形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1050}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1060}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1060}" field="type" source="1060 type">1060形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1060}" field="type" source="1060 Series">1060形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1060}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1070}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1070}" field="type" source="1070 type">1070形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1070}" field="type" source="1070 Series">1070形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1070}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1080}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1080}" field="type" source="1080 type">1080形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1080}" field="type" source="1080 Series">1080形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1080}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1091}" field="company" source="Hiroshima Electric Railway">広島電鉄</text>
-				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1091}" field="type" source="1090 type">1090形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1091}" field="type" source="1090 Series">1090形</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1091}" field="author" source="Shikashika">しかしか</text>
+				<text field="title" source="Street Cars">路面電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-51}" field="name" source="Open Car">無蓋貨車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-51}" field="description" source="Originally an Osaka Municipal Tramway 1600 type built in 1929 by Umebachi Iron Works and Fujinagata Shipbuilding. Transferred to Hiroden in 1965 as the 750 type, it was converted into an open freight car in 1980 and designated the Ka 50 type. It operates as a decorated flower tram for the Flower Festival, traffic safety campaigns, and Carp championship parades.">昭和4年梅鉢鉄工所･富永田造船所製造の元大阪市電の1600型で、昭和40年に広電に移籍し750形となり、昭和55年に無蓋貨車として改造され貨50形となりました。花電車としてフラワーフェスティバルや交通安全運動、カープなどの優勝パレードに運用されています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-51}" field="type" source="Ka 50 Series">貨50形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-52}" field="type" source="Ka 50 Series">貨50形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-52}" field="name" source="Open Car (with tent roof)">無蓋貨車(テント屋根付き)</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-52}" field="description" source="Originally an Osaka Municipal Tramway 1600 type built in 1929 by Umebachi Iron Works and Fujinagata Shipbuilding. Transferred to Hiroden in 1965 as the 750 type, it was converted into an open freight car in 1979 and designated the Ka 50 type. It operates as a decorated flower tram for the Flower Festival, traffic safety campaigns, and Carp championship parades.">昭和4年梅鉢鉄工所･富永田造船所製造の元大阪市電の1600型で、昭和40年に広電に移籍し750形となり、昭和54年に無蓋貨車として改造され貨50形となりました。花電車としてフラワーフェスティバルや交通安全運動、カープなどの優勝パレードに運用されています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-76}" field="name" source="Ex-Dortmund City Works (Silver)">元ドルトムント都市事業(銀)</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-76}" field="description" source="A former GT8 type tram from Dortmunder Stadtwerke in Dortmund, West Germany. Built by Duewag in 1959, it was modified by Alna Koki and transferred to Hiroden in 1981. Car 76 has a silver body.">元西ドイツのドルトムント市のドルトムント都市事業のＧＴ－８形です。昭和34年デュワグ社製造で、アルナ工機で改造されて昭和56年に広電に移籍しています。76号は車体が銀色です。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-77}" field="name" source="Ex-Dortmund City Works (Brown)">元ドルトムント都市事業(茶)</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-77}" field="description" source="A former GT8 type tram from Dortmunder Stadtwerke in Dortmund, West Germany. Built by Duewag in 1959, it was modified by Alna Koki and transferred to Hiroden in 1981. Car 77 has a brown body.">元西ドイツのドルトムント市のドルトムント都市事業のＧＴ－８形です。昭和34年デュワグ社製造で、アルナ工機で改造されて昭和56年に広電に移籍しています。77号は車体が茶色です。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-101}" field="name" source="Taisho Train">大正電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-101}" field="description" source="A replica of A type car 101, a clerestory-roof single-truck tram built in 1912 that ran when Hiroshima Electric Tramway Co., Ltd. opened in 1912. It was rebuilt by Osaka Sharyo in 1984 based on atomic-bombed tram 157, which had been built by Umebachi Iron Works in 1925, retired in 1971, and displayed at a traffic park.">大正1年の｢広島電気軌道株式会社｣の開業時に走っていた、明治45年製造の2重屋根単車A形101号を復元したものです。車両は、大正14年梅鉢鉄工所製造で昭和46年に廃車となり交通公園に展示されていた被爆電車の157をベースにして、昭和59年に大阪車両で改造したものです。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-156}" field="name" source="A-bombed Train">被爆電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-156}" field="description" source="Built by Umebachi Iron Works in 1925. Retired in 1971, it was renovated and returned to the active roster in 1987.">大正14年梅鉢鉄工所製造。昭和46年に一度廃車にされましたが、昭和62年に改良され車籍が復活しました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-651}" field="name" source="A-bombed Train">被爆電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-651}" field="description" source="Built by Kinami Sharyo in 1942. Although all five cars were caught in the 1945 atomic bombing, car 652 was restored that August, three others by March of the following year, and even car 655—which burned out near the hypocenter—was restored in November 1948. Unfortunately, car 655 was retired after an accident in 1967. Its leisurely speed really shows its age...">昭和17年木南車輌製造。昭和20年に全5両被爆しながらも、同年8月中に652号が、他3両も翌年の3月までには復旧、爆心地に近く全焼だった655も昭和23年11月には復旧しました。残念なことに655号は昭和42年に事故に遭い廃車となっています。速度はゆっくりで年代を感じさせます…。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238}" field="name" source="Ex-Hanover Transit Works">元ハノーバー交通事業</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238}" field="description" source="A former tram from Hannoversche Verkehrsbetriebe in Hanover, West Germany. Built in 1928, it was damaged in World War II, rebuilt by Duewag in 1950, retired in 1976, and preserved at the Hanover Tramway Museum. It was gifted in 1989 to commemorate the 5th anniversary of the Hiroshima-Hanover sister city partnership (in return for a tea house gifted by Hiroshima City in 1988).">元西ドイツのハノーバー市のハノーバー交通事業の路面電車です。昭和3年製造ですが第２次大戦で被災し、昭和25年にデュワグ社で再生、昭和51年には廃車となりハノーバー市市電博物館で保存されていました。広島市とハノーバー市の姉妹都市提携5周年を記念して、平成1年に贈与されたものです(ちなみに広島市からは昭和63年に茶室を贈呈、その返礼)。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238x}" field="name" source="Christmas Train">クリスマス電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-238x}" field="description" source="A former tram from Hannoversche Verkehrsbetriebe in Hanover, West Germany. At Christmas, it is decked out in lights and patrols the city carrying loads of Santas (no passengers allowed). Its illuminated decorations are a lovely sight.">元西ドイツのハノーバー市のハノーバー交通事業の路面電車です。クリスマスになると電飾で飾られ、大量のサンタを乗せて(お客は乗せません)市内を巡回します。電飾のイルミネーションが綺麗です。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-351}" field="name" source="Streetcar">路面電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-351}" field="description" source="Built by Naniwa Koki in 1958. Originally designated the 850 type, it was painted in the through-service livery (Orient Peach) in 1962 for Miyajima Line through operations, then renumbered as the 350 type in 1971 and repainted in city line livery. It is also used as a training car for Class B tram licenses.">昭和33年ナニワ工機製造。当初は850形で、昭和37年には宮島線直通運転用として直通色(オリエントピーチ)に塗られていましが、昭和46年に350形に改番され、市内線色にされました。乙種免許の教習車としても使用されています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-551}" field="name" source="Streetcar">路面電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-551}" field="description" source="Built by Naniwa Koki in 1955, this was Hiroden's first all-metal tram and the first on the city lines to be equipped with a pantograph. Its side advertisements were originally &quot;illuminated ads&quot; lit from behind by fluorescent lamps through translucent acrylic panels, though these have since been removed from all cars.">昭和30年ナニワ工機製造で、広電初の全金属製電車です。市内線としては初めてパンタグラフを装備しました。また、車体側面の広告は、半透明アクリル板で裏側から蛍光灯で照らし出す｢照明広告｣でしたが、現在は全車撤去されています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-801}" field="name" source="Streetcar">路面電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-801}" field="description" source="The original 800 type built by Naniwa Koki in 1951. Initially configured with front and rear doors, car 803 was modified in 1976 with a new center door and a sealed rear door, and was renumbered as car 801.">昭和26年ナニワ工機製造の旧800形です。元々は前後扉でしたが、昭和51年に803号は中扉増設と後扉封鎖の改造がなされ、801号に改番されました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-801}" field="type" source="800 Series (old)">800形(旧)</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-571}" field="name" source="Ex-Kobe City Train">元神戸市電</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-571}" field="description" source="Built by Osaka Sharyo in 1960. Originally a Kobe Municipal Tramway 500 type, it was transferred to Hiroden in 1971.">昭和35年大阪車輌製造。元神戸市電の500形で、昭和46年に広電に移籍しています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1103}" field="name" source="Ex-Kobe City Train">元神戸市電</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1103}" field="description" source="Built by Kawasaki Rolling Stock in 1954. Originally a Kobe Municipal Tramway 1100 type, it was transferred to Hiroden in 1971.">昭和29年川崎車輌製造。元神戸市電の1100形で、昭和46年に広電に移籍しています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-601}" field="name" source="Ex-Nishi-Nippon Railroad Fukuoka City Line">元西日本鉄道福岡市内線</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-601}" field="description" source="Built by Kisha Seizo in 1948. Originally a Nishitetsu 500 type, it was transferred to Hiroden in 1976.">昭和23年汽車会社製造。元西鉄の500形で、昭和51年に広電に移籍しています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001}" field="name" source="Ex-Nishi-Nippon Railroad Fukuoka City Line">元西日本鉄道福岡市内線</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001}" field="description" source="Originally Nishitetsu 1100, 1200, and 1300 types built by Hitachi and Kisha Seizo in 1963, rebuilt by Osaka Sharyo into 3-section articulated trams between 1979 and 1983.">昭和38年日立製作所と汽車製造製造の西鉄の1100,1200,1300形を昭和54年～58年に大阪車両で3連接車両に改造したものです。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-701}" field="name" source="Light Train">軽快電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-701}" field="description" source="Built by Alna Koki in 1982. An energy-saving, low-noise lightweight tram fitted with a diamond-shaped pantograph.">昭和57年アルナ工機製造。省エネルギー・低騒音の軽快電車です。パンタフラフが菱形になっています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-802}" field="name" source="Light Train">軽快電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-802}" field="description" source="Built by Alna Koki in 1983. An energy-saving, low-noise lightweight tram.">昭和58年アルナ工機製造。省エネルギー・低騒音の軽快電車です。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-803}" field="name" source="Light Train 2nd Batch+">軽快電車2次～</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-803}" field="description" source="Built by Alna Koki in 1987. An energy-saving, low-noise lightweight tram with a revised front design and other changes compared to car 801.">昭和62年アルナ工機製造。省エネルギー・低騒音の軽快電車です。801と前面のデザインなどが変更されています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-901}" field="name" source="Ex-Osaka City Train">元大阪市電</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-901}" field="description" source="Built by Osaka Sharyo in 1957. Originally an Osaka Municipal Tramway 2600 type, it was transferred to Hiroden in 1969.">昭和32年大阪車両製造。元大阪市電の2600形で、昭和44年に広電に移籍しています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1901}" field="name" source="Ex-Kyoto City Train">元京都市電</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1901}" field="description" source="Built by Naniwa Koki in 1957. Originally a Kyoto Municipal Tramway 1900 type, it was transferred to Hiroden in 1977-1978.">昭和32年ナニワ工機製造。元京都市電の1900形で、昭和52～53年に広電に移籍しています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-2001}" field="name" source="Through-Service Colors">直通色</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-2001}" field="description" source="Built by Naniwa Koki in 1960. Originally single cars, they were modified by Hiroden in 1974 by removing one cab from each car to form 2-section articulated trams.">昭和35年ナニワ工機製造。もともとは単車両でしたが、昭和49年に広電で片側運転台を撤去して2連接車化する改造がされています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001x}" field="name" source="Illumination Train">イルミネーション電飾電車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3001x}" field="description" source="Car 3006 (formerly of the Nishitetsu Fukuoka City Line). Decorated with festive lights during winter as part of a city illumination event, and open to regular passengers.">3006号(旧西鉄福岡市内電車)です。ライトアップ事業の一環として、冬場に電飾で飾られ運行されます。一般客も乗車できます。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3101}" field="name" source="Green Liner">ぐりーんらいなー</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3101}" field="description" source="Originally a 2-section articulated 2500 type built by Naniwa Koki in 1961, rebuilt into a 3-section articulated tram by Osaka Sharyo in 1985. Formerly painted in Orient Peach, it was later repainted in Green Liner livery.">元々は昭和36年ナニワ工機製造の2500形２連接車であったものを、昭和60年に大阪車両で３連接車に改造したものです。昔はオリエントピーチに塗られていましたが、ぐりーんらいなー色に塗り替えられました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3501}" field="name" source="Green Liner">ぐりーんらいなー</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3501}" field="description" source="Japan's first lightweight tram, developed by the Japan Railway Engineers' Association and built by Alna Koki and Kawasaki Heavy Industries in 1980 as a single prototype set. A Green Liner for Miyajima Line and city line through service. It is a 3-section articulated tram, though the real middle section is shorter.">日本鉄道技術協会が開発した日本初の軽快電車で、昭和55年アルナ工機と川崎重工製造。1編成のみ試作されました。宮島線･市内線直通用のぐりーんらいなーです。3連接車で、本当は中間車がもっと短いです。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3701}" field="name" source="Green Liner">ぐりーんらいなー</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3701}" field="description" source="Built by Alna Koki in 1984. A Green Liner for Miyajima Line and city line through service. It is a 3-section articulated tram, though the real middle section is shorter.">昭和59年アルナ工機製造。宮島線･市内線直通用のぐりーんらいなーです。3連接車で、本当は中間車がもっと短いです。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3801}" field="name" source="Green Liner">ぐりーんらいなー</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3801}" field="description" source="Built by Alna Koki in 1987. Hiroden's first 3-section articulated tram with VVVF inverter control, though the real middle section is shorter.">昭和62年アルナ工機製造。広電初のVVVFインバータ制御の3連接車で、本当は中間車がもっと短いです。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3901}" field="name" source="Green Liner">ぐりーんらいなー</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3901}" field="description" source="Built by Alna Koki in 1990. A 3-section articulated tram with VVVF inverter control, though the real middle section is shorter.">平成2年アルナ工機製造。VVVFインバータ制御の3連接車で、本当は中間車がもっと短いです。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-3951}" field="description" source="Built by Alna Koki in 1997, with styling by Design Research Institute Hiroshima. A 3-section articulated tram, though the real middle section is shorter.">平成09年アルナ工機製造。車両デザインはデザイン総研広島です。3連接車で、本当は中間車がもっと短いです。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-5000}" field="description" source="Built in 1999 by Duewag (Germany) and Alna Koki, engineered by Siemens (Germany), and styled by Design Research Institute Hiroshima. It was Hiroden's first—and Japan's second—ultra-low-floor tram. In reality it is a 5-section articulated tram, so cramming three middle sections into a single center car here is quite a stretch... Winner of the 1999 Good Design Award, the Universal Design Award, and the 2000 Laurel Prize.">平成11年デュワグ(独)とアルナ工機製造。車両設計はシーメンス(独)、車両デザインはデザイン総研広島です。広電初、日本でも2番目の超低床電車です。本当は5連接車ですが、真ん中の1両に中間車3両分を無理矢理まとめて表現してるのでかなり無理が…。1999年グッドデザイン賞、ユニバーサルデザイン賞、2000年ローレル賞を受賞しています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1030}" field="name" source="Takayuka Car">高床車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1030}" field="description" source="A semi-steel high-floor car built by Kawasaki Rolling Stock and Fujinagata Shipbuilding in 1930 for the opening of the Miyajima Line. Originally designated the H type, it was renumbered as the 1030 type in 1939.">昭和5年宮島線の開業に伴い川崎車輌と藤永田造船所で製造された半鋼製車の高床車です。当時はH形でしたが昭和14年に1030形に改番されました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1060}" field="name" source="Takayuka Car">高床車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1060}" field="description" source="Built by Naniwa Koki in 1957 as a high-floor car exclusively for the Miyajima Line. It had a half-width cab, with seating extending all the way to the car end in the remaining half. Despite being a high-performance car, only one was ever built.">昭和32年ナニワ工機製造。高床車、宮島線専用車両です。運転台が半室になっていて、残り半分のスペースは車端部まで座席がありました。高性能電車だったのですが1両しか製造されませんでした。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1050}" field="name" source="Ex-Keihanshin Kyuko Railway Takayuka">元京阪神急行電鉄 高床</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1050}" field="description" source="Originally wooden 100 and 200 type cars from Keihanshin Kyuko Railway, used as high-floor cars exclusively on the Miyajima Line. Transferred to Hiroden in 1947 as the 1050 type, they were rebuilt with all-metal bodies by Naniwa Koki in 1953. Converted into 2-section articulated cars in 1979, they were renumbered as the 1090 type in 1982.">元京阪神急行電鉄の木造車100,200型。高床車、宮島線専用車両です。昭和22年に広電に移籍し1050形となり、昭和28年にナニワ工機で全金属製車体に改造されています。昭和54年には2連接化もされましたが、昭和57年に1090形に改番されました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1091}" field="name" source="Ex-Keihanshin Kyuko Railway Takayuka">元京阪神急行電鉄 高床</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1091}" field="description" source="Originally wooden 100 and 200 type cars from Keihanshin Kyuko Railway, used as high-floor cars exclusively on the Miyajima Line. Transferred to Hiroden in 1947 as the 1050 type, they were semi-permanently coupled into 2-car units at Hiroden's own workshop in 1982 and renumbered as the 1090 type. They were the only high-floor cars fitted with air conditioning.">元京阪神急行電鉄の木造車100,200型。高床車、宮島線専用車両です。昭和22年に広電に移籍し1050形となり、昭和57年に自社工場で２連結化し改番され1090形となりました。高床車では、唯一冷房化されています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1070}" field="name" source="Ex-Hankyu Corporation Takayuka Car">元阪急電鉄 高床車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1070}" field="description" source="Originally a Hankyu Railway 500 type built by Kawasaki Rolling Stock in 1938, transferred to Hiroden in 1967 and modified by Naniwa Koki. A high-floor car used exclusively on the Miyajima Line.">昭和13年川崎車輌製造の元阪急電鉄の500形で、昭和42年に広電に移籍しナニワ工機で改造されています。高床車、宮島線専用車両です。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1080}" field="name" source="Ex-Hankyu Corporation Takayuka Car">元阪急電鉄 高床車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-1080}" field="description" source="Originally a Hankyu Railway 210 type built by Naniwa Koki in 1956; retired and transferred to Hiroden in 1976.">昭和31年ナニワ工機製造の元阪急電鉄の210形で廃車となり、昭和51年に広電に移籍しています。</text>
 			</locale>
 		</localizations>
 	</plug-in>

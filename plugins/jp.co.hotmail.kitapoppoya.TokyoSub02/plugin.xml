@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>東京地下鉄補完計画その2</title>
+    <title>Tokyo Subway Completion Project Part 2</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 都営6300系先頭車 -->
@@ -213,9 +213,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOEI6300}">
       <company>Tokyo Metropolitan Bureau of Transportation</company>
       <type>6300 series</type>
-      <name>三田線</name>
+      <name>Mita Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧式化した6000系置き換えと、東急目黒線相互乗り入れを目的に導入された車両。</description>
+      <description>Trains introduced to replace the outdated 6000 series and enable through-service with the Tokyu Meguro Line.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -229,9 +229,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOKYU3000}">
       <company>Tokyu Corporation</company>
       <type>3000 series</type>
-      <name>目黒線</name>
+      <name>Meguro Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>都営三田線・東京メトロ南北線乗り入れに際し導入された車両。</description>
+      <description>Trains introduced for through-service onto the Toei Mita Line and Tokyo Metro Namboku Line.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -244,10 +244,10 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOEI10000}">
       <company>Tokyo Metropolitan Bureau of Transportation (KP)</company>
-      <type>10-000系(KP)</type>
-      <name>新宿線</name>
+      <type>10-000 series (KP)</type>
+      <name>Shinjuku Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>都営新宿線の主力車両。</description>
+      <description>The mainstay trains of the Toei Shinjuku Line.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -260,10 +260,10 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOEI10270}">
       <company>Tokyo Metropolitan Bureau of Transportation (KP)</company>
-      <type>10-270系(KP)</type>
-      <name>新宿線</name>
+      <type>10-270 series (KP)</type>
+      <name>Shinjuku Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>都営新宿線10-000系のマイナーチェンジ車両。前面の意匠などが異なっている。</description>
+      <description>A minor-change variant of the Toei Shinjuku Line 10-000 series, featuring a different front-end design and other updates.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -276,10 +276,10 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOEI10300}">
       <company>Tokyo Metropolitan Bureau of Transportation</company>
-      <type>10-300系</type>
-      <name>新宿線</name>
+      <type>10-300 series</type>
+      <name>Shinjuku Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>老朽化した10-000系一部編成の置き換えのため登場した車両。</description>
+      <description>Trains introduced to replace some aging 10-000 series formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -292,10 +292,10 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOEI10300R}">
       <company>Tokyo Metropolitan Bureau of Transportation</company>
-      <type>10-300R系</type>
-      <name>新宿線</name>
+      <type>10-300R series</type>
+      <name>Shinjuku Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>老朽化した10-000系編成のうち、経年の激しい先頭車のみを10-300系と同系の車両に交換したもの。</description>
+      <description>Trains created by replacing only the heavily aged cab cars of aging 10-000 series formations with cars of the same design as the 10-300 series.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -308,10 +308,10 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOEI12000E}">
       <company>Tokyo Metropolitan Bureau of Transportation</company>
-      <type>12-000系(初期型)</type>
-      <name>大江戸線</name>
+      <type>12-000 series (Early)</type>
+      <name>Oedo Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>都営大江戸線のうち、練馬-光が丘間の部分開業時に製造された車両。</description>
+      <description>Trains built for the partial opening of the Toei Oedo Line between Nerima and Hikarigaoka.</description>
       <fare>400</fare>
       <price>32000000</price>
       <amenity>100</amenity>
@@ -324,10 +324,10 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOEI12000L}">
       <company>Tokyo Metropolitan Bureau of Transportation</company>
-      <type>12-000系</type>
-      <name>大江戸線</name>
+      <type>12-000 series</type>
+      <name>Oedo Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>都営大江戸線の車両。初期型と違い無塗装車体である。</description>
+      <description>Toei Oedo Line trains. Unlike the early type, they feature unpainted bodies.</description>
       <fare>400</fare>
       <price>30000000</price>
       <amenity>100</amenity>
@@ -341,9 +341,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TOEI5300}">
       <company>Tokyo Metropolitan Bureau of Transportation</company>
       <type>5300 series</type>
-      <name>浅草線</name>
+      <name>Asakusa Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>都営浅草線の旧型車置き換え・冷房化を目的として導入された車両。空港間連絡列車などにも利用される。</description>
+      <description>Trains introduced to replace older cars and add air conditioning on the Toei Asakusa Line. They are also used for inter-airport link services.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -378,6 +378,31 @@
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI5300}" field="company" source="Tokyo Metropolitan Bureau of Transportation">東京都交通局</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI5300}" field="type" source="5300 series">5300系</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI5300}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Tokyo Subway Completion Project Part 2">東京地下鉄補完計画その2</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI6300}" field="name" source="Mita Line">三田線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI6300}" field="description" source="Trains introduced to replace the outdated 6000 series and enable through-service with the Tokyu Meguro Line.">旧式化した6000系置き換えと、東急目黒線相互乗り入れを目的に導入された車両。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOKYU3000}" field="name" source="Meguro Line">目黒線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOKYU3000}" field="description" source="Trains introduced for through-service onto the Toei Mita Line and Tokyo Metro Namboku Line.">都営三田線・東京メトロ南北線乗り入れに際し導入された車両。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10000}" field="name" source="Shinjuku Line">新宿線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10000}" field="description" source="The mainstay trains of the Toei Shinjuku Line.">都営新宿線の主力車両。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10000}" field="type" source="10-000 series (KP)">10-000系(KP)</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10270}" field="name" source="Shinjuku Line">新宿線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10270}" field="description" source="A minor-change variant of the Toei Shinjuku Line 10-000 series, featuring a different front-end design and other updates.">都営新宿線10-000系のマイナーチェンジ車両。前面の意匠などが異なっている。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10270}" field="type" source="10-270 series (KP)">10-270系(KP)</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10300}" field="name" source="Shinjuku Line">新宿線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10300}" field="description" source="Trains introduced to replace some aging 10-000 series formations.">老朽化した10-000系一部編成の置き換えのため登場した車両。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10300}" field="type" source="10-300 series">10-300系</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10300R}" field="name" source="Shinjuku Line">新宿線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10300R}" field="description" source="Trains created by replacing only the heavily aged cab cars of aging 10-000 series formations with cars of the same design as the 10-300 series.">老朽化した10-000系編成のうち、経年の激しい先頭車のみを10-300系と同系の車両に交換したもの。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI10300R}" field="type" source="10-300R series">10-300R系</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI12000E}" field="name" source="Oedo Line">大江戸線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI12000E}" field="description" source="Trains built for the partial opening of the Toei Oedo Line between Nerima and Hikarigaoka.">都営大江戸線のうち、練馬-光が丘間の部分開業時に製造された車両。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI12000E}" field="type" source="12-000 series (Early)">12-000系(初期型)</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI12000L}" field="name" source="Oedo Line">大江戸線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI12000L}" field="description" source="Toei Oedo Line trains. Unlike the early type, they feature unpainted bodies.">都営大江戸線の車両。初期型と違い無塗装車体である。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI12000L}" field="type" source="12-000 series">12-000系</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI5300}" field="name" source="Asakusa Line">浅草線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TOEI5300}" field="description" source="Trains introduced to replace older cars and add air conditioning on the Toei Asakusa Line. They are also used for inter-airport link services.">都営浅草線の旧型車置き換え・冷房化を目的として導入された車両。空港間連絡列車などにも利用される。</text>
       </locale>
     </localizations>
   </plug-in>

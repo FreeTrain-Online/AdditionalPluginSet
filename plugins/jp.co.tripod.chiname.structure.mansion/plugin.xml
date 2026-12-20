@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>分譲マンション</title>
+		<title>Condominium</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{35EA4620-0BE3-4424-C477-CE11599C3EF1}">
@@ -14,7 +14,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{0B1A4A3C-0BA0-418F-C477-6207429BA639}">
-			<group>分譲マンション(4x2)</group>
+			<group>Condominium (4×2)</group>
 			<size>4,2</size>
 			<structure>
 				<category byid="010401" />
@@ -91,7 +91,7 @@
 			<category byid="010401" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1F0EDC38-0EB4-4354-C477-A40FEF387758}">
-			<group>分譲マンション(2x2)</group>
+			<group>Condominium (2×2)</group>
 			<price>240000000</price>
 			<size>2,2</size>
 			<structure>
@@ -170,6 +170,9 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Condominium">分譲マンション</text>
+				<text contribution="{0B1A4A3C-0BA0-418F-C477-6207429BA639}" field="group" source="Condominium (4×2)">分譲マンション(4x2)</text>
+				<text contribution="{1F0EDC38-0EB4-4354-C477-A40FEF387758}" field="group" source="Condominium (2×2)">分譲マンション(2x2)</text>
 			</locale>
 		</localizations>
 	</plug-in>

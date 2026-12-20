@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物"picture"(FreeTrain-想作館)</title>
+		<title>Buildings "picture" (FreeTrain-Sousakukan)</title>
 		<author>haru</author>
 		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
 		<!-- 喫茶店 -->
@@ -377,4 +377,9 @@
 				<override when="night" src="ampark_square_001n.png" />
 			</picture>
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source='Buildings "picture" (FreeTrain-Sousakukan)'>建物"picture"(FreeTrain-想作館)</text>
+			</locale>
+		</localizations>
 	</plug-in>

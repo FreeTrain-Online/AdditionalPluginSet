@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>架線柱タイプ地下鉄区間壁</title>
+		<title>Subway Section Walls (Overhead-Line Pole Type)</title>
 		<author>Riorio(original artwork and Kita no Kisha-ya)</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
@@ -53,70 +53,70 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-object-0001-7F2AE70CF695}">
-			<name>地下駅壁駅名板</name>
+			<name>Underground Station Wall (Station Sign)</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0001-1784188A2626}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-object-0002-7F2AE70CF695}">
-			<name>地下駅壁路線図</name>
+			<name>Underground Station Wall (Route Map)</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0002-1784188A2626}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-object-0003-7F2AE70CF695}">
-			<name>地下駅壁</name>
+			<name>Underground Station Wall</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0003-1784188A2626}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-object-0004-7F2AE70CF695}">
-			<name>地下鉄中柱</name>
+			<name>Subway Center Pillar</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0004-1784188A2626}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-object-0005-7F2AE70CF695}">
-			<name>地下鉄壁</name>
+			<name>Subway Wall</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0005-1784188A2626}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-platform-0001-7F2AE70CF695}">
-			<name>地下ホーム駅名板</name>
+			<name>Underground Platform (Station Sign)</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0001-1784188A2626}-pf" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-platform-0002-7F2AE70CF695}">
-			<name>地下ホーム路線図</name>
+			<name>Underground Platform (Route Map)</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0002-1784188A2626}-pf" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-platform-0003-7F2AE70CF695}">
-			<name>地下ホーム</name>
+			<name>Underground Platform</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0003-1784188A2626}-pf" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-platform-0004-7F2AE70CF695}">
-			<name>地下鉄中柱・ホーム</name>
+			<name>Subway Center Pillar &amp; Platform</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0004-1784188A2626}-pf" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-subwaywall-platform-0006-7F2AE70CF695}">
-			<name>地下鉄中柱無ホーム</name>
+			<name>Subway Platform (No Center Pillar)</name>
 			<sprite>
 				<picture ref="{riorio-ep-subwaywall-picture-0006-1784188A2626}-pf" />
 			</sprite>
@@ -125,6 +125,17 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio(original artwork and Kita no Kisha-ya)">りおりお（原画・北の汽車屋）</text>
+				<text field="title" source="Subway Section Walls (Overhead-Line Pole Type)">架線柱タイプ地下鉄区間壁</text>
+				<text contribution="{riorio-ep-subwaywall-object-0001-7F2AE70CF695}" field="name" source="Underground Station Wall (Station Sign)">地下駅壁駅名板</text>
+				<text contribution="{riorio-ep-subwaywall-object-0002-7F2AE70CF695}" field="name" source="Underground Station Wall (Route Map)">地下駅壁路線図</text>
+				<text contribution="{riorio-ep-subwaywall-object-0003-7F2AE70CF695}" field="name" source="Underground Station Wall">地下駅壁</text>
+				<text contribution="{riorio-ep-subwaywall-object-0004-7F2AE70CF695}" field="name" source="Subway Center Pillar">地下鉄中柱</text>
+				<text contribution="{riorio-ep-subwaywall-object-0005-7F2AE70CF695}" field="name" source="Subway Wall">地下鉄壁</text>
+				<text contribution="{riorio-ep-subwaywall-platform-0001-7F2AE70CF695}" field="name" source="Underground Platform (Station Sign)">地下ホーム駅名板</text>
+				<text contribution="{riorio-ep-subwaywall-platform-0002-7F2AE70CF695}" field="name" source="Underground Platform (Route Map)">地下ホーム路線図</text>
+				<text contribution="{riorio-ep-subwaywall-platform-0003-7F2AE70CF695}" field="name" source="Underground Platform">地下ホーム</text>
+				<text contribution="{riorio-ep-subwaywall-platform-0004-7F2AE70CF695}" field="name" source="Subway Center Pillar &amp; Platform">地下鉄中柱・ホーム</text>
+				<text contribution="{riorio-ep-subwaywall-platform-0006-7F2AE70CF695}" field="name" source="Subway Platform (No Center Pillar)">地下鉄中柱無ホーム</text>
 			</locale>
 		</localizations>
 	</plug-in>

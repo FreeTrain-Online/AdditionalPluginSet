@@ -13,7 +13,7 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-tutaya004-001}">
-			<name>ゴルフ練習場</name>
+			<name>Golf Driving Range</name>
 			<price>28000000</price>
 			<size>3,3</size>
 			<height>2</height>
@@ -21,7 +21,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>62</base>
 			</population>
-			<design>ゴルフ練習場</design>
+			<design>Golf driving range</design>
 			<structure>
 				<category byid="501810" />
 			</structure>
@@ -37,6 +37,8 @@
 			<locale lang="ja">
 				<text field="title" source="Building Set">建物セット</text>
 				<text field="author" source="Rekka">烈火</text>
+				<text contribution="{rk-tateya-tutaya004-001}" field="name" source="Golf Driving Range">ゴルフ練習場</text>
+				<text contribution="{rk-tateya-tutaya004-001}" field="design" source="Golf driving range">ゴルフ練習場</text>
 			</locale>
 		</localizations>
 	</plug-in>

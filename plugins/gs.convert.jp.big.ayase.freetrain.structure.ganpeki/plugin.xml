@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　綾瀬ヒロ</title>
+		<title>Generic Structure Conversion: Hiro Ayase</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="jp.big.ayase.freetrain.structure.ganpeki" />
@@ -127,6 +127,7 @@
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-ganpeki-06}-gs" field="group" source="Quays">岸壁</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-ganpeki-07}-gs" field="group" source="Quays">岸壁</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-ganpeki-08}-gs" field="group" source="Quays">岸壁</text>
+				<text field="title" source="Generic Structure Conversion: Hiro Ayase">建物総合コンバート　綾瀬ヒロ</text>
 			</locale>
 		</localizations>
 	</plug-in>

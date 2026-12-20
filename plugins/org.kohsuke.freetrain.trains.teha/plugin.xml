@@ -33,10 +33,9 @@
 		<contribution type="train" id="{4161129C-2C3C-493A-B703-16825455D353}">
 			<company>JR West</company>
 			<type>EF81</type>
-			<name>トワイライトエクスプレス</name>
+			<name>Twilight Express</name>
 			<author>Teha</author>
-			<description>大阪～札幌間を走行する豪華寝台特急。ホテル並みの設備を揃える。
-		</description>
+			<description>A luxury Sleeper Limited Express operating between Osaka and Sapporo, boasting hotel-grade amenities.</description>
 			<fare>1500</fare>
 			<price>105000000</price>
 			<amenity>150</amenity>
@@ -86,11 +85,10 @@
 		</contribution>
 		<contribution type="train" id="{4B41FC2E-DFFE-4F57-9412-74F2A368577C}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>USJ　アメリカの町並</name>
+			<type>103 Series</type>
+			<name>USJ America-no-Machinami</name>
 			<author>Teha</author>
-			<description>USJの開業に合わせてラッピングされた103系、全車N40改造車である。(メモリ食い…)
-</description>
+			<description>A 103 series wrapped for the opening of Universal Studios Japan; all cars are N40 refurbished. (Memory-hungry...)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -138,11 +136,10 @@
 		</contribution>
 		<contribution type="train" id="{5174FFB3-C406-41C1-9198-CD23D40DCA3F}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>USJ　ユニバーサルグローブ</name>
+			<type>103 Series</type>
+			<name>USJ Universal Globe</name>
 			<author>Teha</author>
-			<description>USJの開業に合わせてラッピングされた103系、全車N40改造車である。
-</description>
+			<description>A 103 series wrapped for the opening of Universal Studios Japan; all cars are N40 refurbished.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -185,11 +182,10 @@
 		</contribution>
 		<contribution type="train" id="{2C7C4B10-8BBB-4196-873A-764A5BFC53D0}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>103系朱色　低運転台</name>
+			<type>103 Series</type>
+			<name>103 Series Vermilion (low motorman's seat)</name>
 			<author>Teha</author>
-			<description>
-N40延命改造を受けた103系、シート等は207系レベルに変更されているが乗り心地は103系…　大阪環状線等で使用されている		</description>
+			<description>A 103 series that underwent N40 life-extension refurbishment. While the seats and interior were upgraded to 207 series standards, the ride quality is still pure 103 series... Used on the Osaka Loop Line and other routes.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -225,11 +221,10 @@ N40延命改造を受けた103系、シート等は207系レベルに変更さ�
 		</contribution>
 		<contribution type="train" id="{97C123C3-89A2-488C-AB83-1D9AB108741F}">
 			<company>JR West</company>
-			<type>207 series</type>
-			<name>207系　0番台</name>
+			<type>207 Series</type>
+			<name>207 Series 0 Subseries</name>
 			<author>Teha</author>
-			<description>JR西日本の標準型通勤車、乗り心地が良いがかなり高額なのが…ちなみにJR東日本に900番台が在籍しているが、全く別物である。
-		</description>
+			<description>JR West's standard commuter train. It offers a comfortable ride, though it is quite expensive... Incidentally, JR East also has a 207 series 900 subseries, but it is a completely different train.</description>
 			<fare>400</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -242,11 +237,10 @@ N40延命改造を受けた103系、シート等は207系レベルに変更さ�
 		</contribution>
 		<contribution type="train" id="{B2F41693-134A-4044-9D13-49990166AD47}">
 			<company>JR West</company>
-			<type>207 series</type>
-			<name>207系　学研都市、東西線</name>
+			<type>207 Series</type>
+			<name>207 Series Gakkentoshi, Tozai Line</name>
 			<author>Teha</author>
-			<description>学研都市、東西線では4+3で走っている、松井山手で前3両を切り離して運転するからである。また、東西線区間はダブルパンタで走行する。
-		</description>
+			<description>Operates in 4+3-car formations on the Gakkentoshi and Tozai Lines, as the front 3 cars are uncoupled at Matsuiyamate. On the Tozai Line section, it runs with dual pantographs raised.</description>
 			<fare>400</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -272,20 +266,32 @@ N40延命改造を受けた103系、シート等は207系レベルに変更さ�
 				<text contribution="{4161129C-2C3C-493A-B703-16825455D353}" field="company" source="JR West">JR西日本</text>
 				<text contribution="{4161129C-2C3C-493A-B703-16825455D353}" field="author" source="Teha">ては</text>
 				<text contribution="{4B41FC2E-DFFE-4F57-9412-74F2A368577C}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{4B41FC2E-DFFE-4F57-9412-74F2A368577C}" field="type" source="103 series">103系</text>
+				<text contribution="{4B41FC2E-DFFE-4F57-9412-74F2A368577C}" field="type" source="103 Series">103系</text>
 				<text contribution="{4B41FC2E-DFFE-4F57-9412-74F2A368577C}" field="author" source="Teha">ては</text>
 				<text contribution="{5174FFB3-C406-41C1-9198-CD23D40DCA3F}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{5174FFB3-C406-41C1-9198-CD23D40DCA3F}" field="type" source="103 series">103系</text>
+				<text contribution="{5174FFB3-C406-41C1-9198-CD23D40DCA3F}" field="type" source="103 Series">103系</text>
 				<text contribution="{5174FFB3-C406-41C1-9198-CD23D40DCA3F}" field="author" source="Teha">ては</text>
 				<text contribution="{2C7C4B10-8BBB-4196-873A-764A5BFC53D0}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{2C7C4B10-8BBB-4196-873A-764A5BFC53D0}" field="type" source="103 series">103系</text>
+				<text contribution="{2C7C4B10-8BBB-4196-873A-764A5BFC53D0}" field="type" source="103 Series">103系</text>
 				<text contribution="{2C7C4B10-8BBB-4196-873A-764A5BFC53D0}" field="author" source="Teha">ては</text>
 				<text contribution="{97C123C3-89A2-488C-AB83-1D9AB108741F}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{97C123C3-89A2-488C-AB83-1D9AB108741F}" field="type" source="207 series">207系</text>
+				<text contribution="{97C123C3-89A2-488C-AB83-1D9AB108741F}" field="type" source="207 Series">207系</text>
 				<text contribution="{97C123C3-89A2-488C-AB83-1D9AB108741F}" field="author" source="Teha">ては</text>
 				<text contribution="{B2F41693-134A-4044-9D13-49990166AD47}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{B2F41693-134A-4044-9D13-49990166AD47}" field="type" source="207 series">207系</text>
+				<text contribution="{B2F41693-134A-4044-9D13-49990166AD47}" field="type" source="207 Series">207系</text>
 				<text contribution="{B2F41693-134A-4044-9D13-49990166AD47}" field="author" source="Teha">ては</text>
+				<text contribution="{4161129C-2C3C-493A-B703-16825455D353}" field="name" source="Twilight Express">トワイライトエクスプレス</text>
+				<text contribution="{4161129C-2C3C-493A-B703-16825455D353}" field="description" source="A luxury Sleeper Limited Express operating between Osaka and Sapporo, boasting hotel-grade amenities.">大阪～札幌間を走行する豪華寝台特急。ホテル並みの設備を揃える。</text>
+				<text contribution="{4B41FC2E-DFFE-4F57-9412-74F2A368577C}" field="name" source="USJ America-no-Machinami">USJ　アメリカの町並</text>
+				<text contribution="{4B41FC2E-DFFE-4F57-9412-74F2A368577C}" field="description" source="A 103 series wrapped for the opening of Universal Studios Japan; all cars are N40 refurbished. (Memory-hungry...)">USJの開業に合わせてラッピングされた103系、全車N40改造車である。(メモリ食い…)</text>
+				<text contribution="{5174FFB3-C406-41C1-9198-CD23D40DCA3F}" field="name" source="USJ Universal Globe">USJ　ユニバーサルグローブ</text>
+				<text contribution="{5174FFB3-C406-41C1-9198-CD23D40DCA3F}" field="description" source="A 103 series wrapped for the opening of Universal Studios Japan; all cars are N40 refurbished.">USJの開業に合わせてラッピングされた103系、全車N40改造車である。</text>
+				<text contribution="{2C7C4B10-8BBB-4196-873A-764A5BFC53D0}" field="name" source="103 Series Vermilion (low motorman's seat)">103系朱色　低運転台</text>
+				<text contribution="{2C7C4B10-8BBB-4196-873A-764A5BFC53D0}" field="description" source="A 103 series that underwent N40 life-extension refurbishment. While the seats and interior were upgraded to 207 series standards, the ride quality is still pure 103 series... Used on the Osaka Loop Line and other routes.">N40延命改造を受けた103系、シート等は207系レベルに変更されているが乗り心地は103系…　大阪環状線等で使用されている</text>
+				<text contribution="{97C123C3-89A2-488C-AB83-1D9AB108741F}" field="name" source="207 Series 0 Subseries">207系　0番台</text>
+				<text contribution="{97C123C3-89A2-488C-AB83-1D9AB108741F}" field="description" source="JR West's standard commuter train. It offers a comfortable ride, though it is quite expensive... Incidentally, JR East also has a 207 series 900 subseries, but it is a completely different train.">JR西日本の標準型通勤車、乗り心地が良いがかなり高額なのが…ちなみにJR東日本に900番台が在籍しているが、全く別物である。</text>
+				<text contribution="{B2F41693-134A-4044-9D13-49990166AD47}" field="name" source="207 Series Gakkentoshi, Tozai Line">207系　学研都市、東西線</text>
+				<text contribution="{B2F41693-134A-4044-9D13-49990166AD47}" field="description" source="Operates in 4+3-car formations on the Gakkentoshi and Tozai Lines, as the front 3 cars are uncoupled at Matsuiyamate. On the Tozai Line section, it runs with dual pantographs raised.">学研都市、東西線では4+3で走っている、松井山手で前3両を切り離して運転するからである。また、東西線区間はダブルパンタで走行する。</text>
 			</locale>
 		</localizations>
 	</plug-in>

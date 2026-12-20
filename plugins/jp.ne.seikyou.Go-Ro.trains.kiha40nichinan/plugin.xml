@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>キハ40日南色（車両所プラグイン依存）</title>
+		<title>KiHa 40 Nichinan Colors (Requires Depot Plugin)</title>
 		<author>haru(qra_ra)</author>
 		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
 		<depend on="org.kohsuke.freetrain.trains.qra" />
@@ -72,13 +72,13 @@
 			<seatedcapacity>64</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{kiha40-train-nichinan-0001-4C8B212Dharu}">
-			<name>日南色</name>
+			<name>Nichinan Colors</name>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
 			<speed>slow</speed>
 			<author>haru</author>
-			<type>KiHa 40</type>
+			<type>KiHa 40 Series</type>
 			<triprange>middle</triprange>
 			<company>JR Kyushu</company>
 			<description />
@@ -88,16 +88,16 @@
 		</contribution>
 		<!-- kiha40 九州色+日南色-->
 		<contribution type="train" id="{kiha40-train-nichinan-0002-4C8B212Dharu}">
-			<name>九州色+日南色</name>
+			<name>Kyushu Colors + Nichinan Colors</name>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
 			<speed>slow</speed>
 			<author>haru</author>
 			<triprange>middle</triprange>
-			<type>KiHa 40</type>
+			<type>KiHa 40 Series</type>
 			<company>JR Kyushu</company>
-			<description>２～５両購入可</description>
+			<description>Available in 2- to 5-car formations.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="日" ref="{kiha40-trainCar-nichinan-000a-4C8B212Dharu}" />
@@ -111,10 +111,14 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{kiha40-train-nichinan-0001-4C8B212Dharu}" field="type" source="KiHa 40">キハ40形</text>
+				<text contribution="{kiha40-train-nichinan-0001-4C8B212Dharu}" field="type" source="KiHa 40 Series">キハ40形</text>
 				<text contribution="{kiha40-train-nichinan-0001-4C8B212Dharu}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{kiha40-train-nichinan-0002-4C8B212Dharu}" field="type" source="KiHa 40">キハ40形</text>
+				<text contribution="{kiha40-train-nichinan-0002-4C8B212Dharu}" field="type" source="KiHa 40 Series">キハ40形</text>
 				<text contribution="{kiha40-train-nichinan-0002-4C8B212Dharu}" field="company" source="JR Kyushu">JR九州</text>
+				<text field="title" source="KiHa 40 Nichinan Colors (Requires Depot Plugin)">キハ40日南色（車両所プラグイン依存）</text>
+				<text contribution="{kiha40-train-nichinan-0001-4C8B212Dharu}" field="name" source="Nichinan Colors">日南色</text>
+				<text contribution="{kiha40-train-nichinan-0002-4C8B212Dharu}" field="name" source="Kyushu Colors + Nichinan Colors">九州色+日南色</text>
+				<text contribution="{kiha40-train-nichinan-0002-4C8B212Dharu}" field="description" source="Available in 2- to 5-car formations.">２～５両購入可</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　花菱烈火</title>
+		<title>Generic Structure Conversion: HanabishiRekka</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.tebou" />
@@ -229,6 +229,7 @@
 				<text contribution="{S5776500-11118-hana-C308-A0036A6ECDEB}-gs" field="group" source="Floodgates">水門</text>
 				<text contribution="{S5776500-11118-hana-C310-A0036A6ECDEB}-gs" field="group" source="Floodgates">水門</text>
 				<text contribution="{S5776500-11118-hana-C312-A0036A6ECDEB}-gs" field="group" source="Floodgates">水門</text>
+				<text field="title" source="Generic Structure Conversion: HanabishiRekka">建物総合コンバート　花菱烈火</text>
 			</locale>
 		</localizations>
 	</plug-in>

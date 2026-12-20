@@ -9,8 +9,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{kaden-js01d1-1001201801}">
-			<group>家電量販店</group>
-			<name>ジョーシンtype1</name>
+			<group>Consumer Electronics Store</group>
+			<name>Joshin Type 1</name>
 			<price>100000000</price>
 			<size>2,2</size>
 			<height>2</height>
@@ -35,8 +35,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{kaden-md01d1-1001242203}">
-			<group>家電量販店</group>
-			<name>ミドリ電化type1</name>
+			<group>Consumer Electronics Store</group>
+			<name>Midori Denka Type 1</name>
 			<price>100000000</price>
 			<size>2,2</size>
 			<height>2</height>
@@ -61,8 +61,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{diy-kn01d1-1001302235}">
-			<group>日曜大工店</group>
-			<name>コーナンtype1</name>
+			<group>Home Improvement Store</group>
+			<name>Kohnan Type 1</name>
 			<price>100000000</price>
 			<size>3,3</size>
 			<height>2</height>
@@ -87,8 +87,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{DIY-km01d1-1001311926}">
-			<group>日曜大工店</group>
-			<name>コメリtype1</name>
+			<group>Home Improvement Store</group>
+			<name>Komeri Type 1</name>
 			<price>50000000</price>
 			<size>2,2</size>
 			<height>2</height>
@@ -111,6 +111,14 @@
 			<locale lang="ja">
 				<text field="title" source="Building Set">建物セット</text>
 				<text field="author" source="Hima">暇</text>
+				<text contribution="{kaden-js01d1-1001201801}" field="name" source="Joshin Type 1">ジョーシンtype1</text>
+				<text contribution="{kaden-js01d1-1001201801}" field="group" source="Consumer Electronics Store">家電量販店</text>
+				<text contribution="{kaden-md01d1-1001242203}" field="group" source="Consumer Electronics Store">家電量販店</text>
+				<text contribution="{kaden-md01d1-1001242203}" field="name" source="Midori Denka Type 1">ミドリ電化type1</text>
+				<text contribution="{diy-kn01d1-1001302235}" field="name" source="Kohnan Type 1">コーナンtype1</text>
+				<text contribution="{diy-kn01d1-1001302235}" field="group" source="Home Improvement Store">日曜大工店</text>
+				<text contribution="{DIY-km01d1-1001311926}" field="group" source="Home Improvement Store">日曜大工店</text>
+				<text contribution="{DIY-km01d1-1001311926}" field="name" source="Komeri Type 1">コメリtype1</text>
 			</locale>
 		</localizations>
 	</plug-in>

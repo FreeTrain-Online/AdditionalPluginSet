@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>百貨店</title>
+		<title>Department Store</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{4383FF24-42A2-4534-C477-61DA0E9B62CB}">
@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{73EE8000-5448-443E-C477-47B6AD9E8EB8}">
-			<name>大○ 札幌店</name>
+			<name>Dai* Sapporo Store</name>
 			<structure>
 				<category byid="1022" />
 			</structure>
@@ -37,6 +37,8 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Department Store">百貨店</text>
+				<text contribution="{73EE8000-5448-443E-C477-47B6AD9E8EB8}" field="name" source="Dai* Sapporo Store">大○ 札幌店</text>
 			</locale>
 		</localizations>
 	</plug-in>

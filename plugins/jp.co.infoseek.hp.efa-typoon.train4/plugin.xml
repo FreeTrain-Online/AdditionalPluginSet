@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両セット　1号車</title>
+		<title>Train Set No. 1</title>
 		<homepage>http://typhoon.s19.xrea.com/ft/index.html</homepage>
 		<author>Typhoon</author>
 		<!-- 南海旧7000系先頭車 -->
@@ -28,8 +28,8 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-71KN-8FE0-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>7000 series</type>
-			<name>旧塗装</name>
+			<type>7000 Series</type>
+			<name>Old Colors</name>
 			<author>Typhoon</author>
 			<description />
 			<fare>400</fare>
@@ -67,7 +67,7 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-70KN-8FE0-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>7000 series</type>
+			<type>7000 Series</type>
 			<name />
 			<author>Typhoon</author>
 			<description />
@@ -106,8 +106,8 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-11KN-8FE0-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>旧1000系</type>
-			<name>四国など</name>
+			<type>Old 1000 Series</type>
+			<name>Shikoku, etc.</name>
 			<author>Typhoon</author>
 			<description />
 			<fare>500</fare>
@@ -146,10 +146,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-20KN-8FE0-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>2000 series</type>
+			<type>2000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>(12両までの偶数両のみ編成可)</description>
+			<description>(Even-numbered formations up to 12 cars only)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -192,10 +192,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-NANKAI-NEW10000-HENSEI-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>10000 series</type>
-			<name>サザン</name>
+			<type>10000 Series</type>
+			<name>Southern</name>
 			<author>Typhoon</author>
-			<description>(4・8・12両のみ編成可)</description>
+			<description>(4-, 8-, or 12-car formations only)</description>
 			<fare>750</fare>
 			<triprange>long</triprange>
 			<price>52500000</price>
@@ -213,10 +213,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-NANKAI-NEW17000-HENSEI-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>10000系+7000系</type>
-			<name>サザン</name>
+			<type>10000 Series + 7000 Series</type>
+			<name>Southern</name>
 			<author>Typhoon</author>
-			<description>(8両のみ編成可)</description>
+			<description>(8-car formation only)</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<triprange>long</triprange>
@@ -249,10 +249,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-NANKAI-OLD10000-HENSEI-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>10000 series</type>
-			<name>旧塗装　サザン</name>
+			<type>10000 Series</type>
+			<name>Old Colors Southern</name>
 			<author>Typhoon</author>
-			<description>(12両までの偶数両のみ編成可)</description>
+			<description>(Even-numbered formations up to 12 cars only)</description>
 			<fare>750</fare>
 			<price>52500000</price>
 			<amenity>120</amenity>
@@ -272,10 +272,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-NANKAI-OLD17000-HENSEI-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>10000系+7000系</type>
-			<name>旧塗装　サザン</name>
+			<type>10000 Series + 7000 Series</type>
+			<name>Old Colors Southern</name>
 			<author>Typhoon</author>
-			<description>(6両のみ編成可)</description>
+			<description>(6-car formation only)</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>110</amenity>
@@ -316,10 +316,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-10KN-8FE0-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>1000 series</type>
+			<type>1000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>(12両までの偶数両のみ編成可)</description>
+			<description>(Even-numbered formations up to 12 cars only)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -362,7 +362,7 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-55MT-8FE0-7567171D3CEF}">
 			<company>Nagoya Railroad</company>
-			<type>5500 series</type>
+			<type>5500 Series</type>
 			<name />
 			<author>Typhoon</author>
 			<description />
@@ -411,10 +411,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-MT55A-8FE0-7567171D3CEF}">
 			<company>Nagoya Railroad</company>
-			<type>5500 series</type>
-			<name>スカーレット白帯</name>
+			<type>5500 Series</type>
+			<name>Scarlet + White Stripe</name>
 			<author>Typhoon</author>
-			<description>(8両までの偶数両のみ編成可)</description>
+			<description>(Even-numbered formations up to 8 cars only)</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -475,10 +475,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-MT55B-8FE0-7567171D3CEF}">
 			<company>Nagoya Railroad</company>
-			<type>5500 series</type>
-			<name>ストロークリーム赤帯</name>
+			<type>5500 Series</type>
+			<name>Straw Cream + Red Stripe</name>
 			<author>Typhoon</author>
-			<description>(8両までの偶数両のみ編成可)</description>
+			<description>(Even-numbered formations up to 8 cars only)</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -509,10 +509,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-MEITETSU-CHO5500-HENSEI-7567171D3CEF}">
 			<company>Nagoya Railroad</company>
-			<type>5500 series</type>
-			<name>チョコレート</name>
+			<type>5500 Series</type>
+			<name>Chocolate</name>
 			<author>Typhoon</author>
-			<description>(8両までの偶数両のみ編成可)</description>
+			<description>(Even-numbered formations up to 8 cars only)</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -529,10 +529,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-MT55D-8FE0-7567171D3CEF}">
 			<company>Nagoya Railroad</company>
-			<type>5500 series</type>
-			<name>重連</name>
+			<type>5500 Series</type>
+			<name>Double-Headed</name>
 			<author>Typhoon</author>
-			<description>(6・12両までの偶数両のみ編成可)</description>
+			<description>(Even-numbered formations up to 6 or 12 cars only)</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -574,10 +574,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-TOBU-30000-HENSEI-7567171D3CEF}">
 			<company>Tobu Railway</company>
-			<type>30000 series</type>
+			<type>30000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>半蔵門線、田園都市線直通の電車です。</description>
+			<description>Train for through services to the Hanzomon Line and Den-en-toshi Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -592,47 +592,72 @@
 			<locale lang="ja">
 				<text field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-71KN-8FE0-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
-				<text contribution="{57644AE6-7FFA-71KN-8FE0-7567171D3CEF}" field="type" source="7000 series">7000系</text>
+				<text contribution="{57644AE6-7FFA-71KN-8FE0-7567171D3CEF}" field="type" source="7000 Series">7000系</text>
 				<text contribution="{57644AE6-7FFA-71KN-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-70KN-8FE0-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
-				<text contribution="{57644AE6-7FFA-70KN-8FE0-7567171D3CEF}" field="type" source="7000 series">7000系</text>
+				<text contribution="{57644AE6-7FFA-70KN-8FE0-7567171D3CEF}" field="type" source="7000 Series">7000系</text>
 				<text contribution="{57644AE6-7FFA-70KN-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-11KN-8FE0-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
 				<text contribution="{57644AE6-7FFA-11KN-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-20KN-8FE0-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
-				<text contribution="{57644AE6-7FFA-20KN-8FE0-7567171D3CEF}" field="type" source="2000 series">2000系</text>
+				<text contribution="{57644AE6-7FFA-20KN-8FE0-7567171D3CEF}" field="type" source="2000 Series">2000系</text>
 				<text contribution="{57644AE6-7FFA-20KN-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-NANKAI-NEW10000-HENSEI-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
-				<text contribution="{TYPHOON-NANKAI-NEW10000-HENSEI-7567171D3CEF}" field="type" source="10000 series">10000系</text>
+				<text contribution="{TYPHOON-NANKAI-NEW10000-HENSEI-7567171D3CEF}" field="type" source="10000 Series">10000系</text>
 				<text contribution="{TYPHOON-NANKAI-NEW10000-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-NANKAI-NEW17000-HENSEI-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
 				<text contribution="{TYPHOON-NANKAI-NEW17000-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-NANKAI-OLD10000-HENSEI-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
-				<text contribution="{TYPHOON-NANKAI-OLD10000-HENSEI-7567171D3CEF}" field="type" source="10000 series">10000系</text>
+				<text contribution="{TYPHOON-NANKAI-OLD10000-HENSEI-7567171D3CEF}" field="type" source="10000 Series">10000系</text>
 				<text contribution="{TYPHOON-NANKAI-OLD10000-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-NANKAI-OLD17000-HENSEI-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
 				<text contribution="{TYPHOON-NANKAI-OLD17000-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-10KN-8FE0-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
-				<text contribution="{57644AE6-7FFA-10KN-8FE0-7567171D3CEF}" field="type" source="1000 series">1000系</text>
+				<text contribution="{57644AE6-7FFA-10KN-8FE0-7567171D3CEF}" field="type" source="1000 Series">1000系</text>
 				<text contribution="{57644AE6-7FFA-10KN-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-55MT-8FE0-7567171D3CEF}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{57644AE6-7FFA-55MT-8FE0-7567171D3CEF}" field="type" source="5500 series">5500系</text>
+				<text contribution="{57644AE6-7FFA-55MT-8FE0-7567171D3CEF}" field="type" source="5500 Series">5500系</text>
 				<text contribution="{57644AE6-7FFA-55MT-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-MT55A-8FE0-7567171D3CEF}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{57644AE6-7FFA-MT55A-8FE0-7567171D3CEF}" field="type" source="5500 series">5500系</text>
+				<text contribution="{57644AE6-7FFA-MT55A-8FE0-7567171D3CEF}" field="type" source="5500 Series">5500系</text>
 				<text contribution="{57644AE6-7FFA-MT55A-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-MT55B-8FE0-7567171D3CEF}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{57644AE6-7FFA-MT55B-8FE0-7567171D3CEF}" field="type" source="5500 series">5500系</text>
+				<text contribution="{57644AE6-7FFA-MT55B-8FE0-7567171D3CEF}" field="type" source="5500 Series">5500系</text>
 				<text contribution="{57644AE6-7FFA-MT55B-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-MEITETSU-CHO5500-HENSEI-7567171D3CEF}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{TYPHOON-MEITETSU-CHO5500-HENSEI-7567171D3CEF}" field="type" source="5500 series">5500系</text>
+				<text contribution="{TYPHOON-MEITETSU-CHO5500-HENSEI-7567171D3CEF}" field="type" source="5500 Series">5500系</text>
 				<text contribution="{TYPHOON-MEITETSU-CHO5500-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-MT55D-8FE0-7567171D3CEF}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{57644AE6-7FFA-MT55D-8FE0-7567171D3CEF}" field="type" source="5500 series">5500系</text>
+				<text contribution="{57644AE6-7FFA-MT55D-8FE0-7567171D3CEF}" field="type" source="5500 Series">5500系</text>
 				<text contribution="{57644AE6-7FFA-MT55D-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-TOBU-30000-HENSEI-7567171D3CEF}" field="company" source="Tobu Railway">東武鉄道</text>
-				<text contribution="{TYPHOON-TOBU-30000-HENSEI-7567171D3CEF}" field="type" source="30000 series">30000系</text>
+				<text contribution="{TYPHOON-TOBU-30000-HENSEI-7567171D3CEF}" field="type" source="30000 Series">30000系</text>
 				<text contribution="{TYPHOON-TOBU-30000-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
+				<text field="title" source="Train Set No. 1">車両セット　1号車</text>
+				<text contribution="{57644AE6-7FFA-71KN-8FE0-7567171D3CEF}" field="name" source="Old Colors">旧塗装</text>
+				<text contribution="{57644AE6-7FFA-11KN-8FE0-7567171D3CEF}" field="name" source="Shikoku, etc.">四国など</text>
+				<text contribution="{57644AE6-7FFA-11KN-8FE0-7567171D3CEF}" field="type" source="Old 1000 Series">旧1000系</text>
+				<text contribution="{57644AE6-7FFA-20KN-8FE0-7567171D3CEF}" field="description" source="(Even-numbered formations up to 12 cars only)">(12両までの偶数両のみ編成可)</text>
+				<text contribution="{TYPHOON-NANKAI-OLD10000-HENSEI-7567171D3CEF}" field="description" source="(Even-numbered formations up to 12 cars only)">(12両までの偶数両のみ編成可)</text>
+				<text contribution="{TYPHOON-NANKAI-OLD10000-HENSEI-7567171D3CEF}" field="name" source="Old Colors Southern">旧塗装　サザン</text>
+				<text contribution="{57644AE6-7FFA-10KN-8FE0-7567171D3CEF}" field="description" source="(Even-numbered formations up to 12 cars only)">(12両までの偶数両のみ編成可)</text>
+				<text contribution="{TYPHOON-NANKAI-NEW10000-HENSEI-7567171D3CEF}" field="name" source="Southern">サザン</text>
+				<text contribution="{TYPHOON-NANKAI-NEW10000-HENSEI-7567171D3CEF}" field="description" source="(4-, 8-, or 12-car formations only)">(4・8・12両のみ編成可)</text>
+				<text contribution="{TYPHOON-NANKAI-NEW17000-HENSEI-7567171D3CEF}" field="name" source="Southern">サザン</text>
+				<text contribution="{TYPHOON-NANKAI-NEW17000-HENSEI-7567171D3CEF}" field="description" source="(8-car formation only)">(8両のみ編成可)</text>
+				<text contribution="{TYPHOON-NANKAI-NEW17000-HENSEI-7567171D3CEF}" field="type" source="10000 Series + 7000 Series">10000系+7000系</text>
+				<text contribution="{TYPHOON-NANKAI-OLD17000-HENSEI-7567171D3CEF}" field="type" source="10000 Series + 7000 Series">10000系+7000系</text>
+				<text contribution="{TYPHOON-NANKAI-OLD17000-HENSEI-7567171D3CEF}" field="name" source="Old Colors Southern">旧塗装　サザン</text>
+				<text contribution="{TYPHOON-NANKAI-OLD17000-HENSEI-7567171D3CEF}" field="description" source="(6-car formation only)">(6両のみ編成可)</text>
+				<text contribution="{57644AE6-7FFA-MT55A-8FE0-7567171D3CEF}" field="name" source="Scarlet + White Stripe">スカーレット白帯</text>
+				<text contribution="{57644AE6-7FFA-MT55A-8FE0-7567171D3CEF}" field="description" source="(Even-numbered formations up to 8 cars only)">(8両までの偶数両のみ編成可)</text>
+				<text contribution="{57644AE6-7FFA-MT55B-8FE0-7567171D3CEF}" field="description" source="(Even-numbered formations up to 8 cars only)">(8両までの偶数両のみ編成可)</text>
+				<text contribution="{57644AE6-7FFA-MT55B-8FE0-7567171D3CEF}" field="name" source="Straw Cream + Red Stripe">ストロークリーム赤帯</text>
+				<text contribution="{TYPHOON-MEITETSU-CHO5500-HENSEI-7567171D3CEF}" field="description" source="(Even-numbered formations up to 8 cars only)">(8両までの偶数両のみ編成可)</text>
+				<text contribution="{TYPHOON-MEITETSU-CHO5500-HENSEI-7567171D3CEF}" field="name" source="Chocolate">チョコレート</text>
+				<text contribution="{57644AE6-7FFA-MT55D-8FE0-7567171D3CEF}" field="name" source="Double-Headed">重連</text>
+				<text contribution="{57644AE6-7FFA-MT55D-8FE0-7567171D3CEF}" field="description" source="(Even-numbered formations up to 6 or 12 cars only)">(6・12両までの偶数両のみ編成可)</text>
+				<text contribution="{TYPHOON-TOBU-30000-HENSEI-7567171D3CEF}" field="description" source="Train for through services to the Hanzomon Line and Den-en-toshi Line.">半蔵門線、田園都市線直通の電車です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

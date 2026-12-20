@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>113系湘南色・スカ色</title>
-    <author>りおりお←たいふ～ん</author>
+    <title>113 Series Shonan &amp; Yokosuka Liveries</title>
+    <author>Riorio ← Typhoon</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
     <!-- 113系スカ 先頭車-->
     <contribution type="trainCar" id="{riorio-typhoon-113suka-8FE0-7567171D3CEF}-h">
@@ -63,9 +63,9 @@
     <contribution type="train" id="{riorio-typhoon-113sukaMONO-8FE0-7567171D3CEF}">
       <company>Former Japanese National Railways</company>
       <type>113 series</type>
-      <name>横須賀色モノクラス</name>
-      <author>りおりお塗替←たいふ～ん</author>
-      <description>千葉方面ローカルや横須賀線ローカルのスカ色モノクラス113系です。</description>
+      <name>Yokosuka Livery (Single-Class)</name>
+      <author>Riorio (repaint) ← Typhoon</author>
+      <description>Single-class 113 series in Yokosuka livery for Chiba-area and Yokosuka Line local services.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>95</amenity>
@@ -94,9 +94,9 @@
     <contribution type="train" id="{riorio-typhoon-113sukaTs-8FE0-7567171D3CEF}">
       <company>Former Japanese National Railways</company>
       <type>113 series</type>
-      <name>横須賀色サロ入り</name>
-      <author>りおりお塗替←たいふ～ん</author>
-      <description>横須賀線・総武快速線のグリーン車入りスカ色113系です。7両から15両の編成になります。</description>
+      <name>Yokosuka Livery (with SaRo)</name>
+      <author>Riorio (repaint) ← Typhoon</author>
+      <description>113 series in Yokosuka livery with Green Cars for the Yokosuka Line and Sobu Rapid Line. Available in 7- to 15-car formations.</description>
       <fare>550</fare>
       <price>38500000</price>
       <amenity>110</amenity>
@@ -204,9 +204,9 @@
     <contribution type="train" id="{riorio-typhoon-113shonanMONO-8FE0-7567171D3CEF}">
       <company>Former Japanese National Railways</company>
       <type>113 series</type>
-      <name>湘南色モノクラス</name>
-      <author>りおりお塗替←たいふ～ん</author>
-      <description>東海道本線・山陽本線・東北本線等で幅広く走っていた湘南色モノクラス113系です。</description>
+      <name>Shonan Livery (Single-Class)</name>
+      <author>Riorio (repaint) ← Typhoon</author>
+      <description>Single-class 113 series in Shonan livery that operated widely on the Tokaido Main Line, Sanyo Main Line, Tohoku Main Line, and other routes.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>95</amenity>
@@ -235,9 +235,9 @@
     <contribution type="train" id="{riorio-typhoon-113shonanTs-8FE0-7567171D3CEF}">
       <company>Former Japanese National Railways</company>
       <type>113 series</type>
-      <name>湘南色サロ入り</name>
-      <author>りおりお塗替←たいふ～ん</author>
-      <description>東海道線のグリーン車入り湘南色113系です。7両から15両の編成になります。</description>
+      <name>Shonan Livery (with SaRo)</name>
+      <author>Riorio (repaint) ← Typhoon</author>
+      <description>113 series in Shonan livery with Green Cars for the Tokaido Line. Available in 7- to 15-car formations.</description>
       <fare>550</fare>
       <price>38500000</price>
       <amenity>110</amenity>
@@ -270,6 +270,20 @@
         <text contribution="{riorio-typhoon-113shonanMONO-8FE0-7567171D3CEF}" field="type" source="113 series">113系</text>
         <text contribution="{riorio-typhoon-113shonanTs-8FE0-7567171D3CEF}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
         <text contribution="{riorio-typhoon-113shonanTs-8FE0-7567171D3CEF}" field="type" source="113 series">113系</text>
+        <text field="title" source="113 Series Shonan &amp; Yokosuka Liveries">113系湘南色・スカ色</text>
+        <text field="author" source="Riorio ← Typhoon">りおりお←たいふ～ん</text>
+        <text contribution="{riorio-typhoon-113sukaMONO-8FE0-7567171D3CEF}" field="name" source="Yokosuka Livery (Single-Class)">横須賀色モノクラス</text>
+        <text contribution="{riorio-typhoon-113sukaMONO-8FE0-7567171D3CEF}" field="description" source="Single-class 113 series in Yokosuka livery for Chiba-area and Yokosuka Line local services.">千葉方面ローカルや横須賀線ローカルのスカ色モノクラス113系です。</text>
+        <text contribution="{riorio-typhoon-113sukaMONO-8FE0-7567171D3CEF}" field="author" source="Riorio (repaint) ← Typhoon">りおりお塗替←たいふ～ん</text>
+        <text contribution="{riorio-typhoon-113sukaTs-8FE0-7567171D3CEF}" field="author" source="Riorio (repaint) ← Typhoon">りおりお塗替←たいふ～ん</text>
+        <text contribution="{riorio-typhoon-113sukaTs-8FE0-7567171D3CEF}" field="name" source="Yokosuka Livery (with SaRo)">横須賀色サロ入り</text>
+        <text contribution="{riorio-typhoon-113sukaTs-8FE0-7567171D3CEF}" field="description" source="113 series in Yokosuka livery with Green Cars for the Yokosuka Line and Sobu Rapid Line. Available in 7- to 15-car formations.">横須賀線・総武快速線のグリーン車入りスカ色113系です。7両から15両の編成になります。</text>
+        <text contribution="{riorio-typhoon-113shonanMONO-8FE0-7567171D3CEF}" field="author" source="Riorio (repaint) ← Typhoon">りおりお塗替←たいふ～ん</text>
+        <text contribution="{riorio-typhoon-113shonanMONO-8FE0-7567171D3CEF}" field="name" source="Shonan Livery (Single-Class)">湘南色モノクラス</text>
+        <text contribution="{riorio-typhoon-113shonanMONO-8FE0-7567171D3CEF}" field="description" source="Single-class 113 series in Shonan livery that operated widely on the Tokaido Main Line, Sanyo Main Line, Tohoku Main Line, and other routes.">東海道本線・山陽本線・東北本線等で幅広く走っていた湘南色モノクラス113系です。</text>
+        <text contribution="{riorio-typhoon-113shonanTs-8FE0-7567171D3CEF}" field="author" source="Riorio (repaint) ← Typhoon">りおりお塗替←たいふ～ん</text>
+        <text contribution="{riorio-typhoon-113shonanTs-8FE0-7567171D3CEF}" field="name" source="Shonan Livery (with SaRo)">湘南色サロ入り</text>
+        <text contribution="{riorio-typhoon-113shonanTs-8FE0-7567171D3CEF}" field="description" source="113 series in Shonan livery with Green Cars for the Tokaido Line. Available in 7- to 15-car formations.">東海道線のグリーン車入り湘南色113系です。7両から15両の編成になります。</text>
       </locale>
     </localizations>
   </plug-in>

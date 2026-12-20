@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Road Vehicles</title>
+		<title>Automobiles</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{4564C1E0-448F-4295-C477-FA9010ACD1B9}">
 			<picture src="cars_base.png" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-0,0">
-			<name>Station wagon (facing right)</name>
+			<name>Station wagon (front)</name>
 			<sprite origin="0, 0" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -79,7 +79,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-1,0">
-			<name>Station wagon (facing left)</name>
+			<name>Station wagon (rear)</name>
 			<sprite origin="64, 0" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -151,7 +151,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-0,1">
-			<name>Box van (front)</name>
+			<name>Minivan (front)</name>
 			<sprite origin="0,16" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -196,7 +196,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-1,1">
-			<name>Box van (rear)</name>
+			<name>Minivan (rear)</name>
 			<sprite origin="64,16" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -241,7 +241,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-0,2">
-			<name>Sedan (facing right)</name>
+			<name>Sedan (front)</name>
 			<sprite origin="0,32" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -323,7 +323,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-1,2">
-			<name>Sedan (facing left)</name>
+			<name>Sedan (rear)</name>
 			<sprite origin="64,32" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -405,7 +405,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-0,3">
-			<name>Kei car (facing right)</name>
+			<name>Minicar (front)</name>
 			<sprite origin="0,48" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -487,7 +487,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-1,3">
-			<name>Kei car (facing left)</name>
+			<name>Minicar (rear)</name>
 			<sprite origin="64,48" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -569,7 +569,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-0,4">
-			<name>Trailer truck (front)</name>
+			<name>Trailer (front)</name>
 			<sprite origin="0,64" offset="8">
 				<picture src="cars_base.png" />
 				<variations>
@@ -615,7 +615,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-1,4">
-			<name>Trailer truck (rear)</name>
+			<name>Trailer (rear)</name>
 			<sprite origin="64,64" offset="8">
 				<picture src="cars_base.png" />
 				<variations>
@@ -915,7 +915,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-2,1">
-			<name>Box van* (front)</name>
+			<name>Minivan* (front)</name>
 			<sprite origin="128,16" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -960,7 +960,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-3,1">
-			<name>Box van* (rear)</name>
+			<name>Minivan* (rear)</name>
 			<sprite origin="192,16" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -1005,7 +1005,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-2,2">
-			<name>Sedan (facing right, other lane)</name>
+			<name>Sedan (front)*</name>
 			<sprite origin="128,32" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -1087,7 +1087,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-3,2">
-			<name>Sedan (facing left, other lane)</name>
+			<name>Sedan (rear)*</name>
 			<sprite origin="192,32" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -1169,7 +1169,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-2,3">
-			<name>Kei car (facing right, other lane)</name>
+			<name>Minicar (front)*</name>
 			<sprite origin="128,48" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -1251,7 +1251,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-3,3">
-			<name>Kei car (facing left, other lane)</name>
+			<name>Minicar (rear)*</name>
 			<sprite origin="192,48" offset="0">
 				<picture src="cars_base.png" />
 				<variations>
@@ -1333,7 +1333,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-2,4">
-			<name>Trailer truck (front)*</name>
+			<name>Trailer (front)*</name>
 			<sprite origin="128,64" offset="8">
 				<picture src="cars_base.png" />
 				<variations>
@@ -1379,7 +1379,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="DummyCar" id="{FE805631-E213-4930-C477-9699E6F37DF8}-3,4">
-			<name>Trailer truck (rear)*</name>
+			<name>Trailer (rear)*</name>
 			<sprite origin="192,64" offset="8">
 				<picture src="cars_base.png" />
 				<variations>
@@ -1536,30 +1536,30 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Road Vehicles">自動車</text>
+				<text field="title" source="Automobiles">自動車</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,0" field="name" source="Station wagon (facing right)">ワゴン車(前)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,0" field="name" source="Station wagon (facing left)">ワゴン車(後)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,1" field="name" source="Box van (front)">1-BOX車(前)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,1" field="name" source="Box van (rear)">1-BOX車(後)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,2" field="name" source="Sedan (facing right)">セダン(前)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,2" field="name" source="Sedan (facing left)">セダン(後)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,3" field="name" source="Kei car (facing right)">軽自動車(前)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,3" field="name" source="Kei car (facing left)">軽自動車(後)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,4" field="name" source="Trailer truck (front)">トレーラ(前)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,4" field="name" source="Trailer truck (rear)">トレーラ(後)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,0" field="name" source="Station wagon (front)">ワゴン車(前)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,0" field="name" source="Station wagon (rear)">ワゴン車(後)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,1" field="name" source="Minivan (front)">1-BOX車(前)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,1" field="name" source="Minivan (rear)">1-BOX車(後)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,2" field="name" source="Sedan (front)">セダン(前)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,2" field="name" source="Sedan (rear)">セダン(後)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,3" field="name" source="Minicar (front)">軽自動車(前)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,3" field="name" source="Minicar (rear)">軽自動車(後)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,4" field="name" source="Trailer (front)">トレーラ(前)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,4" field="name" source="Trailer (rear)">トレーラ(後)</text>
 				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-0,5" field="name" source="Bus (front)">バス(前)</text>
 				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-1,5" field="name" source="Bus (rear)">バス(後)</text>
 				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,0" field="name" source="Station wagon* (front)">ワゴン車*(前)</text>
 				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,0" field="name" source="Station wagon* (rear)">ワゴン車*(後)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,1" field="name" source="Box van* (front)">1-BOX車*(前)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,1" field="name" source="Box van* (rear)">1-BOX車*(後)</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,2" field="name" source="Sedan (facing right, other lane)">セダン(前)*</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,2" field="name" source="Sedan (facing left, other lane)">セダン(後)*</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,3" field="name" source="Kei car (facing right, other lane)">軽自動車(前)*</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,3" field="name" source="Kei car (facing left, other lane)">軽自動車(後)*</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,4" field="name" source="Trailer truck (front)*">トレーラ(前)*</text>
-				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,4" field="name" source="Trailer truck (rear)*">トレーラ(後)*</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,1" field="name" source="Minivan* (front)">1-BOX車*(前)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,1" field="name" source="Minivan* (rear)">1-BOX車*(後)</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,2" field="name" source="Sedan (front)*">セダン(前)*</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,2" field="name" source="Sedan (rear)*">セダン(後)*</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,3" field="name" source="Minicar (front)*">軽自動車(前)*</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,3" field="name" source="Minicar (rear)*">軽自動車(後)*</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,4" field="name" source="Trailer (front)*">トレーラ(前)*</text>
+				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,4" field="name" source="Trailer (rear)*">トレーラ(後)*</text>
 				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-2,5" field="name" source="Bus (front)*">バス(前)*</text>
 				<text contribution="{FE805631-E213-4930-C477-9699E6F37DF8}-3,5" field="name" source="Bus (rear)*">バス(後)*</text>
 			</locale>

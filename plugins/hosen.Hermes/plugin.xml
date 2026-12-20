@@ -37,7 +37,7 @@
 			<category byid="8001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E403}">
-			<name>レール運搬用トロッコ</name>
+			<name>Rail Transport Trolley</name>
 			<price>120000</price>
 			<size>1,1</size>
 			<structure>
@@ -60,6 +60,7 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Track maintenance vehicles">保線車両</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E403}" field="name" source="Rail Transport Trolley">レール運搬用トロッコ</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>建物(娯楽)</title>
+		<title>Buildings (Recreation)</title>
 		<!-- 緑地 -->
 		<!-- 公園(1x1) -->
 		<contribution type="picture" id="{FreeTrain-Shika-picture-structure-amusement-park-001}">
@@ -71,7 +71,7 @@
 				</population>
 				<computerCannotBuild />
 			</population>
-			<design>公園(直線)</design>
+			<design>Park (straight)</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-amusement-park-001}" />
 			</sprite>
@@ -103,7 +103,7 @@
 				</population>
 				<computerCannotBuild />
 			</population>
-			<design>公園(十字路)</design>
+			<design>Park (crossing)</design>
 			<sprite origin="0,32" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-amusement-park-001}" />
 			</sprite>
@@ -135,7 +135,7 @@
 				</population>
 				<computerCannotBuild />
 			</population>
-			<design>公園(T字路)</design>
+			<design>Park (T-junction)</design>
 			<sprite origin="0,64" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-amusement-park-001}" />
 			</sprite>
@@ -167,7 +167,7 @@
 				</population>
 				<computerCannotBuild />
 			</population>
-			<design>公園(曲り角)</design>
+			<design>Park (corner)</design>
 			<sprite origin="0,96" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-amusement-park-001}" />
 			</sprite>
@@ -199,7 +199,7 @@
 				</population>
 				<computerCannotBuild />
 			</population>
-			<design>公園(花時計)</design>
+			<design>Park (flower clock)</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-amusement-park-002}" />
 			</sprite>
@@ -231,7 +231,7 @@
 				</population>
 				<computerCannotBuild />
 			</population>
-			<design>公園(噴水)</design>
+			<design>Park (fountain)</design>
 			<sprite origin="0,32" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-amusement-park-002}" />
 			</sprite>
@@ -263,7 +263,7 @@
 				</population>
 				<computerCannotBuild />
 			</population>
-			<design>公園(小僧)</design>
+			<design>Park (statuette)</design>
 			<sprite origin="0,64" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-amusement-park-002}" />
 			</sprite>
@@ -295,7 +295,7 @@
 				</population>
 				<computerCannotBuild />
 			</population>
-			<design>公園(ベンチ)</design>
+			<design>Park (bench)</design>
 			<sprite origin="0,96" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-amusement-park-002}" />
 			</sprite>
@@ -327,7 +327,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>公園(門)A</design>
+			<design>Park (gate) A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="237,235,236" />
 			</spriteType>
@@ -377,7 +377,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>公園(門)B</design>
+			<design>Park (gate) B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="237,235,236" />
 			</spriteType>
@@ -427,7 +427,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>公園(公衆便所)</design>
+			<design>Park (public toilet)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="237,235,236" />
 			</spriteType>
@@ -477,7 +477,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>公園(車止め)</design>
+			<design>Park (vehicle barrier)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="237,235,236" />
 			</spriteType>
@@ -515,28 +515,41 @@
 				<text field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-001straight}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-001straight}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-001straight}" field="design" source="Park (straight)">公園(直線)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-001crossroads}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-001crossroads}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-001crossroads}" field="design" source="Park (crossing)">公園(十字路)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-001t-shape}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-001t-shape}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-001t-shape}" field="design" source="Park (T-junction)">公園(T字路)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-001corner}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-001corner}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-001corner}" field="design" source="Park (corner)">公園(曲り角)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-002flowerclock}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-002flowerclock}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-002flowerclock}" field="design" source="Park (flower clock)">公園(花時計)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-002fountain}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-002fountain}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-002fountain}" field="design" source="Park (fountain)">公園(噴水)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-002brat}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-002brat}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-002brat}" field="design" source="Park (statuette)">公園(小僧)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-002bench}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-002bench}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-002bench}" field="design" source="Park (bench)">公園(ベンチ)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-003gate-a}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-003gate-a}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-003gate-a}" field="design" source="Park (gate) A">公園(門)A</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-003gate-b}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-003gate-b}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-003gate-b}" field="design" source="Park (gate) B">公園(門)B</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-003toilets}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-003toilets}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-003toilets}" field="design" source="Park (public toilet)">公園(公衆便所)</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-003post}" field="group" source="Parks">緑地</text>
 				<text contribution="{FreeTrain-Shika-structure-amusement-park-003post}" field="name" source="Park (1×1)">公園(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-amusement-park-003post}" field="design" source="Park (vehicle barrier)">公園(車止め)</text>
+				<text field="title" source="Buildings (Recreation)">建物(娯楽)</text>
 			</locale>
 		</localizations>
 	</plug-in>

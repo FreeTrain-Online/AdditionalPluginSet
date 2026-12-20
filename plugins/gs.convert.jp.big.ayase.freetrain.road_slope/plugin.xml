@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　綾瀬ヒロ</title>
+		<title>Generic Structure Conversion: Hiro Ayase</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="jp.big.ayase.freetrain.road_slope" />
 		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-RoadImg-SlopeN}-gs">
-			<group>勾配道路(一般)</group>
+			<group>Sloped Road (General)</group>
 			<price>10000000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -28,7 +28,7 @@
 			<category byid="81" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-RoadImg-Slope2N}-gs">
-			<group>勾配道路(高速)</group>
+			<group>Sloped Road (Expressway)</group>
 			<price>10000000</price>
 			<size>1,4</size>
 			<height>2</height>
@@ -53,6 +53,9 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
+				<text field="title" source="Generic Structure Conversion: Hiro Ayase">建物総合コンバート　綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-SlopeN}-gs" field="group" source="Sloped Road (General)">勾配道路(一般)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-Slope2N}-gs" field="group" source="Sloped Road (Expressway)">勾配道路(高速)</text>
 			</locale>
 		</localizations>
 	</plug-in>

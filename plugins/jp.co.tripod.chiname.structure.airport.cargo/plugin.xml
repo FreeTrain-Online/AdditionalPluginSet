@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>貨物ターミナル</title>
+		<title>Cargo Terminals</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{0F90DC7F-61D7-4D20-C477-68DCEDDD680C}-01">
@@ -17,7 +17,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-1">
 			<group>Cargo Terminals</group>
-			<design>Ａ</design>
+			<design>Type A</design>
 			<structure>
 				<category byid="270110" />
 			</structure>
@@ -50,7 +50,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-2">
 			<group>Cargo Terminals</group>
-			<design>Ｂ</design>
+			<design>Type B</design>
 			<structure>
 				<category byid="270110" />
 			</structure>
@@ -83,7 +83,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-3">
 			<group>Cargo Terminals</group>
-			<design>Ｃ</design>
+			<design>Type C</design>
 			<structure>
 				<category byid="270110" />
 			</structure>
@@ -117,7 +117,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-4">
 			<group>Cargo Terminals</group>
-			<design>Ｄ</design>
+			<design>Type D</design>
 			<structure>
 				<category byid="270110" />
 			</structure>
@@ -152,9 +152,14 @@
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
 				<text contribution="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-1" field="group" source="Cargo Terminals">貨物ターミナル</text>
+				<text contribution="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-1" field="design" source="Type A">Ａ</text>
 				<text contribution="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-2" field="group" source="Cargo Terminals">貨物ターミナル</text>
+				<text contribution="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-2" field="design" source="Type B">Ｂ</text>
 				<text contribution="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-3" field="group" source="Cargo Terminals">貨物ターミナル</text>
+				<text contribution="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-3" field="design" source="Type C">Ｃ</text>
 				<text contribution="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-4" field="group" source="Cargo Terminals">貨物ターミナル</text>
+				<text contribution="{C3BB57FE-9B46-4E39-C477-1F8129BBDFFA}-4" field="design" source="Type D">Ｄ</text>
+				<text field="title" source="Cargo Terminals">貨物ターミナル</text>
 			</locale>
 		</localizations>
 	</plug-in>

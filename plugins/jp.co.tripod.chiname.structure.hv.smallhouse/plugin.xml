@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Half-voxel Houses</title>
+		<title>Half-tile houses</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{55E4027B-B615-4ADF-C477-EC2CB88A96CB}">
 			<picture src="smallhouses.png" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-0">
-			<group>Half-voxel buildings</group>
-			<subgroup>Slate-roofed houses</subgroup>
-			<name>Two-story gabled house A</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Slate-covered roof house</subgroup>
+			<name>Gabled roof two-story A</name>
 			<price>4500000</price>
 			<height>1</height>
 			<population>
@@ -27,9 +27,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-1">
-			<group>Half-voxel buildings</group>
-			<subgroup>Slate-roofed houses</subgroup>
-			<name>Two-story gabled house B</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Slate-covered roof house</subgroup>
+			<name>Gabled roof two-story B</name>
 			<price>4500000</price>
 			<height>1</height>
 			<population>
@@ -47,9 +47,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-2">
-			<group>Half-voxel buildings</group>
-			<subgroup>Slate-roofed houses</subgroup>
-			<name>Two-story gabled house C</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Slate-covered roof house</subgroup>
+			<name>Gabled roof two-story C</name>
 			<price>4500000</price>
 			<height>1</height>
 			<population>
@@ -67,9 +67,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-3">
-			<group>Half-voxel buildings</group>
-			<subgroup>Slate-roofed houses</subgroup>
-			<name>Two-story gabled house with garage</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Slate-covered roof house</subgroup>
+			<name>Gabled roof two-story with carport</name>
 			<price>4500000</price>
 			<height>1</height>
 			<population>
@@ -87,9 +87,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-4">
-			<group>Half-voxel buildings</group>
-			<subgroup>Slate-roofed houses</subgroup>
-			<name>Two-story hip-roofed house A</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Slate-covered roof house</subgroup>
+			<name>Hip roof two-story A</name>
 			<price>5000000</price>
 			<height>1</height>
 			<population>
@@ -107,9 +107,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-5">
-			<group>Half-voxel buildings</group>
-			<subgroup>Slate-roofed houses</subgroup>
-			<name>Two-story hip-roofed house B</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Slate-covered roof house</subgroup>
+			<name>Hip roof two-story B</name>
 			<price>5000000</price>
 			<height>1</height>
 			<population>
@@ -128,26 +128,26 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Half-voxel Houses">半ボクセル住宅</text>
+				<text field="title" source="Half-tile houses">半ボクセル住宅</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-0" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-0" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-0" field="name" source="Two-story gabled house A">切妻二階建てA</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-1" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-1" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-1" field="name" source="Two-story gabled house B">切妻二階建てB</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-2" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-2" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-2" field="name" source="Two-story gabled house C">切妻二階建てC</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-3" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-3" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-3" field="name" source="Two-story gabled house with garage">車庫付切妻二階建て</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-4" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-4" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-4" field="name" source="Two-story hip-roofed house A">寄棟二階建てA</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-5" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-5" field="subgroup" source="Slate-roofed houses">スレート葺き住宅</text>
-				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-5" field="name" source="Two-story hip-roofed house B">寄棟二階建てB</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-0" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-0" field="subgroup" source="Slate-covered roof house">スレート葺き住宅</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-0" field="name" source="Gabled roof two-story A">切妻二階建てA</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-1" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-1" field="subgroup" source="Slate-covered roof house">スレート葺き住宅</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-1" field="name" source="Gabled roof two-story B">切妻二階建てB</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-2" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-2" field="subgroup" source="Slate-covered roof house">スレート葺き住宅</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-2" field="name" source="Gabled roof two-story C">切妻二階建てC</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-3" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-3" field="subgroup" source="Slate-covered roof house">スレート葺き住宅</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-3" field="name" source="Gabled roof two-story with carport">車庫付切妻二階建て</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-4" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-4" field="subgroup" source="Slate-covered roof house">スレート葺き住宅</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-4" field="name" source="Hip roof two-story A">寄棟二階建てA</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-5" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-5" field="subgroup" source="Slate-covered roof house">スレート葺き住宅</text>
+				<text contribution="{0BBC6983-D9AC-4348-C477-A93C14D9BBBC}-5" field="name" source="Hip roof two-story B">寄棟二階建てB</text>
 			</locale>
 		</localizations>
 	</plug-in>

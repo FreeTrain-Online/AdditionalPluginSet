@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>マクドナルド</title>
+		<title>McDonald's</title>
 		<author>ima</author>
 		<homepage>mailto:ima@imaden.bizland.com</homepage>
 		<depend on="org.kohsuke.freetrain.structure.ima" />
 		<contribution type="GenericStructure" id="{594D6A74-2678-4a35-9FE6-E2FFA90C207A}-gs">
-			<name>ハンバーガーショップ</name>
-			<design>マクドナルド</design>
+			<name>Burger Shop</name>
+			<design>McDonald's</design>
 			<structure>
 				<category byid="401101" />
 			</structure>
@@ -25,6 +25,9 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="ima">imaさん</text>
+				<text field="title" source="McDonald's">マクドナルド</text>
+				<text contribution="{594D6A74-2678-4a35-9FE6-E2FFA90C207A}-gs" field="name" source="Burger Shop">ハンバーガーショップ</text>
+				<text contribution="{594D6A74-2678-4a35-9FE6-E2FFA90C207A}-gs" field="design" source="McDonald's">マクドナルド</text>
 			</locale>
 		</localizations>
 	</plug-in>

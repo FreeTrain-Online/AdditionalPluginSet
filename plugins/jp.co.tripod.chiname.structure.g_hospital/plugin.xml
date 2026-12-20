@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>総合病院</title>
+		<title>General hospital</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{C1E8C47D-219F-4FAC-C477-7BCC21E2999A}">
@@ -14,8 +14,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{45E15A82-EC17-48FE-C477-27F07E6130F9}">
-			<name>総合病院</name>
-			<design>郊外型(主)</design>
+			<name>General hospital</name>
+			<design>Suburban main building</design>
 			<structure>
 				<category byid="7020" />
 			</structure>
@@ -50,8 +50,8 @@
 			<category byid="7020" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4A9A4AFC-3351-4B3D-C477-8D0AC25D5D0F}">
-			<name>総合病院</name>
-			<design>郊外型(副)</design>
+			<name>General hospital</name>
+			<design>Suburban sub-building</design>
 			<structure>
 				<category byid="7020" />
 			</structure>
@@ -88,6 +88,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="General hospital">総合病院</text>
+				<text contribution="{45E15A82-EC17-48FE-C477-27F07E6130F9}" field="name" source="General hospital">総合病院</text>
+				<text contribution="{45E15A82-EC17-48FE-C477-27F07E6130F9}" field="design" source="Suburban main building">郊外型(主)</text>
+				<text contribution="{4A9A4AFC-3351-4B3D-C477-8D0AC25D5D0F}" field="name" source="General hospital">総合病院</text>
+				<text contribution="{4A9A4AFC-3351-4B3D-C477-8D0AC25D5D0F}" field="design" source="Suburban sub-building">郊外型(副)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両セット　0号車</title>
+		<title>Train Set Number 0</title>
 		<author>Typhoon</author>
 		<homepage>http://typhoon.s19.xrea.com/ft/</homepage>
 		<!-- キハ55系 先頭車-->
@@ -29,11 +29,11 @@
 			<base carRef="{TYPHOON-JNR-k55-7567171D3CEF}-h" />
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JNR-k55-HENSEI-7567171D3CEF}">
-			<company>Former Japanese National Railways</company>
-			<type>KiHa 55 series</type>
-			<name>急行色</name>
+			<company>Japanese National Railways</company>
+			<type>KiHa 55 Series</type>
+			<name>Express Colors</name>
 			<author>Typhoon</author>
-			<description>8両まで編成可</description>
+			<description>Supports up to 8-car formations</description>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -55,11 +55,11 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-NANKAI-k5501-HENSEI-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>KiHa 5501 series</type>
+			<type>KiHa 5501 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>南海電気鉄道が国鉄紀勢本線への乗り入れの為、国鉄キハ55を基に昭和34年に製造した気動車。準急きのくにとして走り、後に急行に格上げされました。昭和60年の国鉄ダイヤ改正で廃止となりキハ5501も引退しました。
-（8両まで編成可）</description>
+			<description>A diesel railcar built by Nankai Electric Railway in 1959 based on the JNR KiHa 55 for through service onto the JNR Kisei Main Line. It operated as the Semi-Express "Kinokuni," later upgraded to an Express. Following the 1985 JNR timetable revision, the service was discontinued and the KiHa 5501 was retired.
+(Formations up to 8 cars)</description>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -81,10 +81,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-NANKAI-KINOKUNI-HENSEI-7567171D3CEF}">
 			<company>Nankai Electric Railway</company>
-			<type>キハ5501系+キハ58系</type>
-			<name>きのくに</name>
+			<type>KiHa 5501 Series + KiHa 58 Series</type>
+			<name>Kinokuni</name>
 			<author>Typhoon</author>
-			<description>（8両のみ編成可）</description>
+			<description>(8-car formation only)</description>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -102,14 +102,22 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Typhoon">たいふ～ん</text>
-				<text contribution="{TYPHOON-JNR-k55-HENSEI-7567171D3CEF}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{TYPHOON-JNR-k55-HENSEI-7567171D3CEF}" field="type" source="KiHa 55 series">キハ55系</text>
+				<text contribution="{TYPHOON-JNR-k55-HENSEI-7567171D3CEF}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{TYPHOON-JNR-k55-HENSEI-7567171D3CEF}" field="type" source="KiHa 55 Series">キハ55系</text>
 				<text contribution="{TYPHOON-JNR-k55-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-NANKAI-k5501-HENSEI-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
-				<text contribution="{TYPHOON-NANKAI-k5501-HENSEI-7567171D3CEF}" field="type" source="KiHa 5501 series">キハ5501系</text>
+				<text contribution="{TYPHOON-NANKAI-k5501-HENSEI-7567171D3CEF}" field="type" source="KiHa 5501 Series">キハ5501系</text>
 				<text contribution="{TYPHOON-NANKAI-k5501-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-NANKAI-KINOKUNI-HENSEI-7567171D3CEF}" field="company" source="Nankai Electric Railway">南海電鉄</text>
 				<text contribution="{TYPHOON-NANKAI-KINOKUNI-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
+				<text field="title" source="Train Set Number 0">車両セット　0号車</text>
+				<text contribution="{TYPHOON-JNR-k55-HENSEI-7567171D3CEF}" field="name" source="Express Colors">急行色</text>
+				<text contribution="{TYPHOON-JNR-k55-HENSEI-7567171D3CEF}" field="description" source="Supports up to 8-car formations">8両まで編成可</text>
+				<text contribution="{TYPHOON-NANKAI-k5501-HENSEI-7567171D3CEF}" field="description" source='A diesel railcar built by Nankai Electric Railway in 1959 based on the JNR KiHa 55 for through service onto the JNR Kisei Main Line. It operated as the Semi-Express "Kinokuni," later upgraded to an Express. Following the 1985 JNR timetable revision, the service was discontinued and the KiHa 5501 was retired.&#10;(Formations up to 8 cars)'>南海電気鉄道が国鉄紀勢本線への乗り入れの為、国鉄キハ55を基に昭和34年に製造した気動車。準急きのくにとして走り、後に急行に格上げされました。昭和60年の国鉄ダイヤ改正で廃止となりキハ5501も引退しました。
+（8両まで編成可）</text>
+				<text contribution="{TYPHOON-NANKAI-KINOKUNI-HENSEI-7567171D3CEF}" field="name" source="Kinokuni">きのくに</text>
+				<text contribution="{TYPHOON-NANKAI-KINOKUNI-HENSEI-7567171D3CEF}" field="description" source="(8-car formation only)">（8両のみ編成可）</text>
+				<text contribution="{TYPHOON-NANKAI-KINOKUNI-HENSEI-7567171D3CEF}" field="type" source="KiHa 5501 Series + KiHa 58 Series">キハ5501系+キハ58系</text>
 			</locale>
 		</localizations>
 	</plug-in>

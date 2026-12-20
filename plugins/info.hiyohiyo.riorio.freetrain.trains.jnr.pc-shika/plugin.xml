@@ -55,10 +55,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-laggageonly}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>茶 荷物列車</name>
+			<name>Brown Baggage Train</name>
 			<author>Riorio ← Shikashika</author>
-			<description>荷物列車。牽引はEF58の茶。
-		</description>
+			<description>A baggage train hauled by a brown EF58.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -90,10 +89,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-pcexpress}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>茶 急行列車</name>
+			<name>Brown Express Train</name>
 			<author>Riorio ← Shikashika</author>
-			<description>急行列車。牽引はEF58の茶。
-		</description>
+			<description>An express train hauled by a brown EF58.</description>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>95</amenity>
@@ -132,6 +130,10 @@
 				<text contribution="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-laggageonly}" field="author" source="Riorio ← Shikashika">りおりお←しかしか</text>
 				<text contribution="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-pcexpress}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-pcexpress}" field="author" source="Riorio ← Shikashika">りおりお←しかしか</text>
+				<text contribution="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-laggageonly}" field="name" source="Brown Baggage Train">茶 荷物列車</text>
+				<text contribution="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-laggageonly}" field="description" source="A baggage train hauled by a brown EF58.">荷物列車。牽引はEF58の茶。</text>
+				<text contribution="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-pcexpress}" field="name" source="Brown Express Train">茶 急行列車</text>
+				<text contribution="{FreeTrain-riorio-shikashika-TrainHensei-EF58boxbrown-pcexpress}" field="description" source="An express train hauled by a brown EF58.">急行列車。牽引はEF58の茶。</text>
 			</locale>
 		</localizations>
 	</plug-in>

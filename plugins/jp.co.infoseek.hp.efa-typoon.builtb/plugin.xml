@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<depend on="jp.co.infoseek.hp.efa-typoon.built" />
-		<title>建物セット1号館・拡張セット用</title>
+		<title>Building Set No. 1 (for Expansion Set)</title>
 		<author>Typhoon</author>
 		<homepage>http://typhoon.s19.xrea.com/ft/index.html</homepage>
 		<contribution type="GenericStructure" id="{TYPHOON-Military-Rader1B-7567171D3CEF}">
-			<name>レーダー</name>
-			<design>警戒レーダー</design>
+			<name>Radar</name>
+			<design>Warning radar</design>
 			<price>30000000</price>
 			<size>1,1</size>
 			<height>4</height>
@@ -23,8 +23,8 @@
 			<category byid="9910" />
 		</contribution>
 		<contribution type="GenericStructure" id="{TYPHOON-Military-Rader2B-7567171D3CEF}">
-			<name>レーダー</name>
-			<design>空港監視レーダーA</design>
+			<name>Radar</name>
+			<design>Airport surveillance radar A</design>
 			<price>12000000</price>
 			<size>1,1</size>
 			<height>4</height>
@@ -43,8 +43,8 @@
 			<category byid="9910" />
 		</contribution>
 		<contribution type="GenericStructure" id="{TYPHOON-Military-Rader3C-7567171D3CEF}">
-			<name>レーダー</name>
-			<design>空港監視レーダーB</design>
+			<name>Radar</name>
+			<design>Airport surveillance radar B</design>
 			<price>12000000</price>
 			<size>1,1</size>
 			<height>4</height>
@@ -63,8 +63,8 @@
 			<category byid="9910" />
 		</contribution>
 		<contribution type="GenericStructure" id="{TYPHOON-Military-F-15DJ2B-7567171D3CEF}">
-			<name>戦闘機</name>
-			<design>F-15DJ黒</design>
+			<name>Fighter Jet</name>
+			<design>F-15DJ (black)</design>
 			<price>12000000</price>
 			<size>2,2</size>
 			<height>1</height>
@@ -83,6 +83,15 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Typhoon">たいふ～ん</text>
+				<text field="title" source="Building Set No. 1 (for Expansion Set)">建物セット1号館・拡張セット用</text>
+				<text contribution="{TYPHOON-Military-Rader1B-7567171D3CEF}" field="name" source="Radar">レーダー</text>
+				<text contribution="{TYPHOON-Military-Rader1B-7567171D3CEF}" field="design" source="Warning radar">警戒レーダー</text>
+				<text contribution="{TYPHOON-Military-Rader2B-7567171D3CEF}" field="name" source="Radar">レーダー</text>
+				<text contribution="{TYPHOON-Military-Rader2B-7567171D3CEF}" field="design" source="Airport surveillance radar A">空港監視レーダーA</text>
+				<text contribution="{TYPHOON-Military-Rader3C-7567171D3CEF}" field="name" source="Radar">レーダー</text>
+				<text contribution="{TYPHOON-Military-Rader3C-7567171D3CEF}" field="design" source="Airport surveillance radar B">空港監視レーダーB</text>
+				<text contribution="{TYPHOON-Military-F-15DJ2B-7567171D3CEF}" field="name" source="Fighter Jet">戦闘機</text>
+				<text contribution="{TYPHOON-Military-F-15DJ2B-7567171D3CEF}" field="design" source="F-15DJ (black)">F-15DJ黒</text>
 			</locale>
 		</localizations>
 	</plug-in>

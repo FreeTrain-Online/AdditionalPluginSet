@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　なもー</title>
+		<title>Generic Structure Conversion: Namo</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="jp.co.medias.namote.structure" />
 		<contribution type="GenericStructure" id="{A5BD857C-F2A1-4218-936C-C61EA4D28084-1}-gs">
-			<group>サークルK</group>
+			<group>Circle K</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -22,7 +22,7 @@
 			<category byid="101002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{A5BD857C-F2A1-4218-936C-C61EA4D28085-1}-gs">
-			<group>美富士食堂</group>
+			<group>Mifuji Diner</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -149,6 +149,9 @@
 				<text contribution="{FD978351-73CE-442E-8816-76DBA52E8877-1}-gs" field="group" source="Mid-sized shopping centers">中型ショッピングセンター</text>
 				<text contribution="{FD978351-73CE-442E-8816-76DBA52E8877-3}-gs" field="group" source="Mid-sized shopping centers">中型ショッピングセンター</text>
 				<text contribution="{FD978351-73CE-442E-8816-76DBA52E8877-5}-gs" field="group" source="Mid-sized shopping centers">中型ショッピングセンター</text>
+				<text field="title" source="Generic Structure Conversion: Namo">建物総合コンバート　なもー</text>
+				<text contribution="{A5BD857C-F2A1-4218-936C-C61EA4D28084-1}-gs" field="group" source="Circle K">サークルK</text>
+				<text contribution="{A5BD857C-F2A1-4218-936C-C61EA4D28085-1}-gs" field="group" source="Mifuji Diner">美富士食堂</text>
 			</locale>
 		</localizations>
 	</plug-in>

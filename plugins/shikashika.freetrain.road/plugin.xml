@@ -1,44 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>Roads</title>
+    <title>Road</title>
     <author>Shikashika</author>
     <homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
     <!-- 石畳 -->
     <contribution type="road" id="{FreeTrain-Shika-Road-stonepaved}">
       <class name="freetrain.contributions.road.A3RoadContribution" />
-      <name>石畳/軌道/茶</name>
-      <description>軌道用石畳</description>
+      <name>Stone pavement/tramway/brown</name>
+      <description>Tramway stone pavement</description>
       <picture src="road_stonepaved001_ocher.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-stonepaved-grey}">
       <class name="freetrain.contributions.road.A3RoadContribution" />
-      <name>石畳/軌道/灰</name>
-      <description>軌道用石畳</description>
+      <name>Stone pavement/tramway/gray</name>
+      <description>Tramway stone pavement</description>
       <picture src="road_stonepaved001_grey.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-stonepaved-entrancepath-ocher}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>石畳/参道/茶</name>
+      <name>Stone pavement/shrine approach/brown</name>
       <style name="footpath" />
-      <description>参道</description>
+      <description>Shrine approach</description>
       <picture src="road_stonepaved002_ocher.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-stonepaved-entrancepath-grey}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>石畳/参道/灰</name>
+      <name>Stone pavement/shrine approach/gray</name>
       <style name="footpath" />
-      <description>参道</description>
+      <description>Shrine approach</description>
       <picture src="road_stonepaved002_grey.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-stonepaved-entrancepath-stonelantern-ocher}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>石畳/灯籠/茶</name>
+      <name>Stone pavement/garden lantern/brown</name>
       <style name="footpath" />
-      <description>参道(石灯籠付)</description>
+      <description>Shrine approach (with garden lantern)</description>
       <picture src="road_stonepaved003_ocher.png" size="32,32" offset="16">
         <override when="night" src="road_stonepaved003_ocher_n.png" />
       </picture>
@@ -46,9 +46,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-stonepaved-entrancepath-stonelantern-grey}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>石畳/灯籠/灰</name>
+      <name>Stone pavement/garden lantern/gray</name>
       <style name="footpath" />
-      <description>参道(石灯籠付)</description>
+      <description>Shrine approach (with garden lantern)</description>
       <picture src="road_stonepaved003_grey.png" size="32,32" offset="16">
         <override when="night" src="road_stonepaved003_grey_n.png" />
       </picture>
@@ -57,9 +57,9 @@
     <!-- 林道 -->
     <contribution type="road" id="{FreeTrain-Shika-Road-woodlandpath-001}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>林道/未舗装</name>
+      <name>Woodland path/unpaved</name>
       <style name="footpath" />
-      <description>林道(未舗装)</description>
+      <description>Woodland path (unpaved)</description>
       <picture src="road_woodlandpath_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_woodlandpath001_spring.png" />
         <override when="summer" src="road_woodlandpath001_summer.png" />
@@ -70,9 +70,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-woodlandpath-002}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>林道/舗装</name>
+      <name>Woodland path/paved</name>
       <style name="footpath" />
-      <description>林道(舗装)</description>
+      <description>Woodland path (paved)</description>
       <picture src="road_woodlandpath_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_woodlandpath002_spring.png" />
         <override when="summer" src="road_woodlandpath002_summer.png" />
@@ -84,81 +84,81 @@
     <!-- 大街路/無灯 -->
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-concrete-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/歩道付/コンクリート右</name>
+      <name>Avenue/no lights/sidewalk/concrete right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>コンクリート歩道付道路</description>
+      <description>Avenue with concrete sidewalk</description>
       <picture src="road_a000_concrete_r.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-concrete-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/歩道付/コンクリート左</name>
+      <name>Avenue/no lights/sidewalk/concrete left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>コンクリート歩道付道路</description>
+      <description>Avenue with concrete sidewalk</description>
       <picture src="road_a000_concrete_l.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-walk-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/歩道付/駅前歩道右</name>
+      <name>Avenue/no lights/sidewalk/station area right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前歩道付道路</description>
+      <description>Avenue sidewalk around station</description>
       <picture src="road_a000_walk_r.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-walk-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/歩道付/駅前歩道左</name>
+      <name>Avenue/no lights/sidewalk/station area left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前歩道付道路</description>
+      <description>Avenue sidewalk around station</description>
       <picture src="road_a000_walk_l.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-entrance-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/歩道付/駅前広場右</name>
+      <name>Avenue/no lights/sidewalk/station square right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前広場付道路</description>
+      <description>Road with station square</description>
       <picture src="road_a000_entrance_r.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-entrance-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/歩道付/駅前広場左</name>
+      <name>Avenue/no lights/sidewalk/station square left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前広場付道路</description>
+      <description>Road with station square</description>
       <picture src="road_a000_entrance_l.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-lane-add-add}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/2車線/追加車線</name>
+      <name>Avenue/no lights/2-lane/additional</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追加走行車線</description>
+      <description>Road additional lane</description>
       <picture src="road_a000_add.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-passinglane-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/2車線/追越右</name>
+      <name>Avenue/no lights/2-lane/passing right</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Road passing lane</description>
       <picture src="road_a000_pl_r.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-passinglane-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/2車線/追越左</name>
+      <name>Avenue/no lights/2-lane/passing left</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Road passing lane</description>
       <picture src="road_a000_pl_l.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-passinglane-verge-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/2車線/追越植栽付右</name>
+      <name>Avenue/no lights/2-lane/passing, verge right</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Road passing lane</description>
       <picture src="road_a000_pl_r_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a000_pl_r_spring.png" />
         <override when="summer" src="road_a000_pl_r_summer.png" />
@@ -169,9 +169,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-passinglane-verge-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/2車線/追越植栽付左</name>
+      <name>Avenue/no lights/2-lane/passing, verge left</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Road passing lane</description>
       <picture src="road_a000_pl_l_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a000_pl_l_spring.png" />
         <override when="summer" src="road_a000_pl_l_summer.png" />
@@ -182,25 +182,25 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-center-white}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/中央線/白実線</name>
+      <name>Avenue/no lights/center line/white</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>中央線白実線</description>
+      <description>Center line white</description>
       <picture src="road_a000_c_white.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-center-orange}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/中央線/橙実線</name>
+      <name>Avenue/no lights/center line/orange</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>中央線橙実線</description>
+      <description>Center line orange</description>
       <picture src="road_a000_c_orange.png" size="32,32" offset="16" />
       <category byid="81" />
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-verge-center}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/無灯/中央線/中央分離帯</name>
+      <name>Avenue/no lights/center line/median strip</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>中央分離帯</description>
+      <description>Median strip</description>
       <picture src="road_a000_c_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a000_c_spring.png" />
         <override when="summer" src="road_a000_c_summer.png" />
@@ -212,9 +212,9 @@
     <!-- 大街路/街灯付 -->
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-concrete-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/街灯/歩道付/コンクリート右</name>
+      <name>Avenue/light/sidewalk/concrete right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>コンクリート歩道付道路</description>
+      <description>Avenue with concrete sidewalk</description>
       <picture src="road_a001_concrete_r.png" size="32,32" offset="16">
         <override when="night" src="road_a001_concrete_r_n.png" />
       </picture>
@@ -222,9 +222,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-concrete-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/街灯/歩道付/コンクリート左</name>
+      <name>Avenue/light/sidewalk/concrete left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>コンクリート歩道付道路</description>
+      <description>Avenue with concrete sidewalk</description>
       <picture src="road_a001_concrete_l.png" size="32,32" offset="16">
         <override when="night" src="road_a001_concrete_l_n.png" />
       </picture>
@@ -232,9 +232,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-walk-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/街灯/歩道付/駅前歩道右</name>
+      <name>Avenue/light/sidewalk/station area right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前歩道付道路</description>
+      <description>Avenue sidewalk around station</description>
       <picture src="road_a001_walk_r.png" size="32,32" offset="16">
         <override when="night" src="road_a001_walk_r_n.png" />
       </picture>
@@ -242,9 +242,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-walk-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/街灯/歩道付/駅前歩道左</name>
+      <name>Avenue/light/sidewalk/station area left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前歩道付道路</description>
+      <description>Avenue sidewalk around station</description>
       <picture src="road_a001_walk_l.png" size="32,32" offset="16">
         <override when="night" src="road_a001_walk_l_n.png" />
       </picture>
@@ -252,9 +252,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-entrance-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/街灯/歩道付/駅前広場右</name>
+      <name>Avenue/light/sidewalk/station square right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前広場付道路</description>
+      <description>Road with station square</description>
       <picture src="road_a001_entrance_r.png" size="32,32" offset="16">
         <override when="night" src="road_a001_entrance_r_n.png" />
       </picture>
@@ -262,9 +262,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-entrance-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/街灯/歩道付/駅前広場左</name>
+      <name>Avenue/light/sidewalk/station square left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前広場付道路</description>
+      <description>Road with station square</description>
       <picture src="road_a001_entrance_l.png" size="32,32" offset="16">
         <override when="night" src="road_a001_entrance_l_n.png" />
       </picture>
@@ -272,9 +272,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/街灯/2車線/追越右</name>
+      <name>Avenue/light/2-lane/passing right</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Road passing lane</description>
       <picture src="road_a001_pl_r.png" size="32,32" offset="16">
         <override when="night" src="road_a001_pl_r_n.png" />
       </picture>
@@ -282,9 +282,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue--streetlamp-passinglane-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/街灯/2車線/追越左</name>
+      <name>Avenue/light/2-lane/passing left</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Road passing lane</description>
       <picture src="road_a001_pl_l.png" size="32,32" offset="16">
         <override when="night" src="road_a001_pl_l_n.png" />
       </picture>
@@ -293,9 +293,9 @@
     <!-- 大街路/街灯植栽帯付 -->
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-concrete-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/歩道付/コンクリート右</name>
+      <name>Avenue/verge/sidewalk/concrete right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>コンクリート歩道付道路</description>
+      <description>Avenue with concrete sidewalk</description>
       <picture src="road_a002_concrete_r_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a002_concrete_r_spring.png">
           <override when="night" src="road_a002_concrete_r_spring_n.png" />
@@ -314,9 +314,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-concrete-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/歩道付/コンクリート左</name>
+      <name>Avenue/verge/sidewalk/concrete left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>コンクリート歩道付道路</description>
+      <description>Avenue with concrete sidewalk</description>
       <picture src="road_a002_concrete_l_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a002_concrete_l_spring.png">
           <override when="night" src="road_a002_concrete_l_spring_n.png" />
@@ -335,9 +335,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-walk-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/歩道付/駅前歩道右</name>
+      <name>Avenue/verge/sidewalk/station area right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前歩道付道路</description>
+      <description>Avenue sidewalk around station</description>
       <picture src="road_a002_walk_r_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a002_walk_r_spring.png">
           <override when="night" src="road_a002_walk_r_spring_n.png" />
@@ -356,9 +356,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-walk-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/歩道付/駅前歩道左</name>
+      <name>Avenue/verge/sidewalk/station area left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前歩道付道路</description>
+      <description>Avenue sidewalk around station</description>
       <picture src="road_a002_walk_l_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a002_walk_l_spring.png">
           <override when="night" src="road_a002_walk_l_spring_n.png" />
@@ -377,9 +377,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-entrance-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/歩道付/駅前広場右</name>
+      <name>Avenue/verge/sidewalk/station square right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前広場付道路</description>
+      <description>Road with station square</description>
       <picture src="road_a002_entrance_r_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a002_entrance_r_spring.png">
           <override when="night" src="road_a002_entrance_r_spring_n.png" />
@@ -398,9 +398,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-entrance-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/歩道付/駅前広場左</name>
+      <name>Avenue/verge/sidewalk/station square left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>駅前広場付道路</description>
+      <description>Road with station square</description>
       <picture src="road_a002_entrance_l_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a002_entrance_l_spring.png">
           <override when="night" src="road_a002_entrance_l_spring_n.png" />
@@ -419,9 +419,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/2車線/追越右</name>
+      <name>Avenue/verge/2-lane/passing right</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Passing lane</description>
       <picture src="road_a002_pl_r_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a002_pl_r_spring.png">
           <override when="night" src="road_a002_pl_r_spring_n.png" />
@@ -440,9 +440,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/2車線/追越左</name>
+      <name>Avenue/verge/2-lane/passing left</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Passing lane</description>
       <picture src="road_a002_pl_l_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a002_pl_l_spring.png">
           <override when="night" src="road_a002_pl_l_spring_n.png" />
@@ -461,9 +461,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-streetlamp-verge-center}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/植栽/中央線/中央分離帯</name>
+      <name>Avenue/verge/center line/median strip</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>中央分離帯</description>
+      <description>Median strip</description>
       <picture src="road_a001_c_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a001_c_spring.png">
           <override when="night" src="road_a001_c_spring_n.png" />
@@ -483,9 +483,9 @@
     <!-- 大街路/橋脚付 -->
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-pier-concrete-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/橋脚/歩道付/コンクリート右</name>
+      <name>Avenue/pier/sidewalk/concrete right</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>コンクリート歩道付道路</description>
+      <description>Avenue with concrete sidewalk</description>
       <picture src="road_a003_concrete_r.png" size="32,32" offset="16">
         <override when="night" src="road_a003_concrete_r_n.png" />
       </picture>
@@ -493,9 +493,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-pier-concrete-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/橋脚/歩道付/コンクリート左</name>
+      <name>Avenue/pier/sidewalk/concrete left</name>
       <style name="street" sidewalk="pavement" lanes="1" />
-      <description>コンクリート歩道付道路</description>
+      <description>Avenue with concrete sidewalk</description>
       <picture src="road_a003_concrete_l.png" size="32,32" offset="16">
         <override when="night" src="road_a003_concrete_l_n.png" />
       </picture>
@@ -503,9 +503,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-pier-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/橋脚/２車線/追越右</name>
+      <name>Avenue/pier/2-lane/passing right</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Passing lane</description>
       <picture src="road_a003_pl_r_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a003_pl_r_spring.png">
           <override when="night" src="road_a003_pl_r_spring_n.png" />
@@ -524,9 +524,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-pier-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/橋脚/２車線/追越左</name>
+      <name>Avenue/pier/2-lane/passing left</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>追越車線</description>
+      <description>Passing lane</description>
       <picture src="road_a003_pl_l_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a003_pl_l_spring.png">
           <override when="night" src="road_a003_pl_l_spring_n.png" />
@@ -545,9 +545,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-avenue-streetlamp-verge-pier-center}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>大街路/橋脚/中央線/中央分離帯</name>
+      <name>Avenue/pier/center line/median strip</name>
       <style name="street" sidewalk="none" lanes="2" />
-      <description>中央分離帯</description>
+      <description>Median strip</description>
       <picture src="road_a003_c_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_a003_c_spring.png">
           <override when="night" src="road_a003_c_spring_n.png" />
@@ -567,9 +567,9 @@
     <!-- 高架下道路 -->
     <contribution type="road" id="{FreeTrain-Shika-Road-pier-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/1車線/右</name>
+      <name>Under-viaduct road/1-lane/right</name>
       <style name="street" sidewalk="shoulder" lanes="1" />
-      <description>高架下道路</description>
+      <description>Under-viaduct road</description>
       <picture src="road_pier001_r.png" size="32,32" offset="16">
         <override when="night" src="road_pier001_r_n.png" />
       </picture>
@@ -577,9 +577,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-pier-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/1車線/左</name>
+      <name>Under-viaduct road/1-lane/left</name>
       <style name="street" sidewalk="shoulder" lanes="1" />
-      <description>高架下道路</description>
+      <description>Under-viaduct road</description>
       <picture src="road_pier001_l.png" size="32,32" offset="16">
         <override when="night" src="road_pier001_l_n.png" />
       </picture>
@@ -587,9 +587,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-pier}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/2車線/中</name>
+      <name>Under-viaduct road/2-lane/middle</name>
       <style name="street" sidewalk="shoulder" lanes="2" />
-      <description>高架下道路</description>
+      <description>Under-viaduct road</description>
       <picture src="road_pier001_c_spring.png" size="32,32" offset="16">
         <override when="spring" src="road_pier001_c_spring.png">
           <override when="night" src="road_pier001_c_spring_n.png" />
@@ -608,9 +608,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-pier-lane2-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/2車線/右</name>
+      <name>Under-viaduct road/2-lane/right</name>
       <style name="street" sidewalk="shoulder" lanes="2" />
-      <description>高架下道路</description>
+      <description>Under-viaduct road</description>
       <picture src="road_pier002_r.png" size="32,32" offset="16">
         <override when="night" src="road_pier002_r_n.png" />
       </picture>
@@ -618,9 +618,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-pier-lane2-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/2車線/左</name>
+      <name>Under-viaduct road/2-lane/left</name>
       <style name="street" sidewalk="shoulder" lanes="2" />
-      <description>高架下道路</description>
+      <description>Under-viaduct road</description>
       <picture src="road_pier002_l.png" size="32,32" offset="16">
         <override when="night" src="road_pier002_l_n.png" />
       </picture>
@@ -629,9 +629,9 @@
     <!-- モノレール下道路 -->
     <contribution type="road" id="{FreeTrain-Shika-Road-monorail-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/モノレール下/高架1右</name>
+      <name>Under-viaduct road/under monorail/viaduct 1 right</name>
       <style name="street" sidewalk="shoulder" lanes="2" />
-      <description>モノレール下道路1</description>
+      <description>Road under monorail 1</description>
       <picture src="road_monorail001_r.png" size="32,32" offset="16">
         <override when="night" src="road_monorail001_r_n.png" />
       </picture>
@@ -639,9 +639,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-monorail-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/モノレール下/高架1左</name>
+      <name>Under-viaduct road/under monorail/viaduct 1 left</name>
       <style name="street" sidewalk="shoulder" lanes="2" />
-      <description>モノレール下道路1</description>
+      <description>Road under monorail 1</description>
       <picture src="road_monorail001_l.png" size="32,32" offset="16">
         <override when="night" src="road_monorail001_l_n.png" />
       </picture>
@@ -649,9 +649,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-monorail2-right}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/モノレール下/高架2右</name>
+      <name>Under-viaduct road/under monorail/viaduct 2 right</name>
       <style name="street" sidewalk="shoulder" lanes="2" />
-      <description>モノレール下道路2</description>
+      <description>Road under monorail 2</description>
       <picture src="road_monorail002_r.png" size="32,48" offset="32">
         <override when="night" src="road_monorail002_r_n.png" />
       </picture>
@@ -659,9 +659,9 @@
     </contribution>
     <contribution type="road" id="{FreeTrain-Shika-Road-monorail2-left}">
       <class name="freetrain.contributions.road.StandardRoadContribution" />
-      <name>高架下道路/モノレール下/高架2左</name>
+      <name>Under-viaduct road/under monorail/viaduct 2 left</name>
       <style name="street" sidewalk="shoulder" lanes="2" />
-      <description>モノレール下道路2</description>
+      <description>Road under monorail 2</description>
       <picture src="road_monorail002_l.png" size="32,48" offset="32">
         <override when="night" src="road_monorail002_l_n.png" />
       </picture>
@@ -669,8 +669,114 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="title" source="Roads">道路</text>
+        <text field="title" source="Road">道路</text>
         <text field="author" source="Shikashika">しかしか</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved}" field="name" source="Stone pavement/tramway/brown">石畳/軌道/茶</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved}" field="description" source="Tramway stone pavement">軌道用石畳</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-grey}" field="description" source="Tramway stone pavement">軌道用石畳</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-grey}" field="name" source="Stone pavement/tramway/gray">石畳/軌道/灰</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-entrancepath-ocher}" field="name" source="Stone pavement/shrine approach/brown">石畳/参道/茶</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-entrancepath-ocher}" field="description" source="Shrine approach">参道</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-entrancepath-grey}" field="description" source="Shrine approach">参道</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-entrancepath-grey}" field="name" source="Stone pavement/shrine approach/gray">石畳/参道/灰</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-entrancepath-stonelantern-ocher}" field="name" source="Stone pavement/garden lantern/brown">石畳/灯籠/茶</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-entrancepath-stonelantern-ocher}" field="description" source="Shrine approach (with garden lantern)">参道(石灯籠付)</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-entrancepath-stonelantern-grey}" field="description" source="Shrine approach (with garden lantern)">参道(石灯籠付)</text>
+        <text contribution="{FreeTrain-Shika-Road-stonepaved-entrancepath-stonelantern-grey}" field="name" source="Stone pavement/garden lantern/gray">石畳/灯籠/灰</text>
+        <text contribution="{FreeTrain-Shika-Road-woodlandpath-001}" field="name" source="Woodland path/unpaved">林道/未舗装</text>
+        <text contribution="{FreeTrain-Shika-Road-woodlandpath-001}" field="description" source="Woodland path (unpaved)">林道(未舗装)</text>
+        <text contribution="{FreeTrain-Shika-Road-woodlandpath-002}" field="name" source="Woodland path/paved">林道/舗装</text>
+        <text contribution="{FreeTrain-Shika-Road-woodlandpath-002}" field="description" source="Woodland path (paved)">林道(舗装)</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-concrete-right}" field="name" source="Avenue/no lights/sidewalk/concrete right">大街路/無灯/歩道付/コンクリート右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-concrete-right}" field="description" source="Avenue with concrete sidewalk">コンクリート歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-concrete-left}" field="description" source="Avenue with concrete sidewalk">コンクリート歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-concrete-left}" field="name" source="Avenue/no lights/sidewalk/concrete left">大街路/無灯/歩道付/コンクリート左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-concrete-right}" field="description" source="Avenue with concrete sidewalk">コンクリート歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-concrete-right}" field="name" source="Avenue/light/sidewalk/concrete right">大街路/街灯/歩道付/コンクリート右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-concrete-left}" field="description" source="Avenue with concrete sidewalk">コンクリート歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-concrete-left}" field="name" source="Avenue/light/sidewalk/concrete left">大街路/街灯/歩道付/コンクリート左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-concrete-right}" field="description" source="Avenue with concrete sidewalk">コンクリート歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-concrete-right}" field="name" source="Avenue/verge/sidewalk/concrete right">大街路/植栽/歩道付/コンクリート右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-concrete-left}" field="description" source="Avenue with concrete sidewalk">コンクリート歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-concrete-left}" field="name" source="Avenue/verge/sidewalk/concrete left">大街路/植栽/歩道付/コンクリート左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-pier-concrete-right}" field="description" source="Avenue with concrete sidewalk">コンクリート歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-pier-concrete-right}" field="name" source="Avenue/pier/sidewalk/concrete right">大街路/橋脚/歩道付/コンクリート右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-pier-concrete-left}" field="description" source="Avenue with concrete sidewalk">コンクリート歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-pier-concrete-left}" field="name" source="Avenue/pier/sidewalk/concrete left">大街路/橋脚/歩道付/コンクリート左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-walk-right}" field="name" source="Avenue/no lights/sidewalk/station area right">大街路/無灯/歩道付/駅前歩道右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-walk-right}" field="description" source="Avenue sidewalk around station">駅前歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-walk-left}" field="description" source="Avenue sidewalk around station">駅前歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-walk-left}" field="name" source="Avenue/no lights/sidewalk/station area left">大街路/無灯/歩道付/駅前歩道左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-walk-right}" field="description" source="Avenue sidewalk around station">駅前歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-walk-right}" field="name" source="Avenue/light/sidewalk/station area right">大街路/街灯/歩道付/駅前歩道右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-walk-left}" field="description" source="Avenue sidewalk around station">駅前歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-walk-left}" field="name" source="Avenue/light/sidewalk/station area left">大街路/街灯/歩道付/駅前歩道左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-walk-right}" field="description" source="Avenue sidewalk around station">駅前歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-walk-right}" field="name" source="Avenue/verge/sidewalk/station area right">大街路/植栽/歩道付/駅前歩道右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-walk-left}" field="description" source="Avenue sidewalk around station">駅前歩道付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-walk-left}" field="name" source="Avenue/verge/sidewalk/station area left">大街路/植栽/歩道付/駅前歩道左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-entrance-right}" field="name" source="Avenue/no lights/sidewalk/station square right">大街路/無灯/歩道付/駅前広場右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-entrance-right}" field="description" source="Road with station square">駅前広場付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-entrance-left}" field="description" source="Road with station square">駅前広場付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-entrance-left}" field="name" source="Avenue/no lights/sidewalk/station square left">大街路/無灯/歩道付/駅前広場左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-entrance-right}" field="description" source="Road with station square">駅前広場付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-entrance-right}" field="name" source="Avenue/light/sidewalk/station square right">大街路/街灯/歩道付/駅前広場右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-entrance-left}" field="description" source="Road with station square">駅前広場付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-entrance-left}" field="name" source="Avenue/light/sidewalk/station square left">大街路/街灯/歩道付/駅前広場左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-entrance-right}" field="description" source="Road with station square">駅前広場付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-entrance-right}" field="name" source="Avenue/verge/sidewalk/station square right">大街路/植栽/歩道付/駅前広場右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-entrance-left}" field="description" source="Road with station square">駅前広場付道路</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-sidewalk-streetlamp-verge-entrance-left}" field="name" source="Avenue/verge/sidewalk/station square left">大街路/植栽/歩道付/駅前広場左</text>
+        <text contribution="{FreeTrain-Shika-Road-lane-add-add}" field="name" source="Avenue/no lights/2-lane/additional">大街路/無灯/2車線/追加車線</text>
+        <text contribution="{FreeTrain-Shika-Road-lane-add-add}" field="description" source="Road additional lane">追加走行車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-passinglane-right}" field="name" source="Avenue/no lights/2-lane/passing right">大街路/無灯/2車線/追越右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-passinglane-right}" field="description" source="Road passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-passinglane-left}" field="description" source="Road passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-passinglane-left}" field="name" source="Avenue/no lights/2-lane/passing left">大街路/無灯/2車線/追越左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-passinglane-verge-right}" field="description" source="Road passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-passinglane-verge-right}" field="name" source="Avenue/no lights/2-lane/passing, verge right">大街路/無灯/2車線/追越植栽付右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-passinglane-verge-left}" field="description" source="Road passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-passinglane-verge-left}" field="name" source="Avenue/no lights/2-lane/passing, verge left">大街路/無灯/2車線/追越植栽付左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-right}" field="description" source="Road passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-right}" field="name" source="Avenue/light/2-lane/passing right">大街路/街灯/2車線/追越右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue--streetlamp-passinglane-left}" field="description" source="Road passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue--streetlamp-passinglane-left}" field="name" source="Avenue/light/2-lane/passing left">大街路/街灯/2車線/追越左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-right}" field="description" source="Passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-right}" field="name" source="Avenue/verge/2-lane/passing right">大街路/植栽/2車線/追越右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-left}" field="description" source="Passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-left}" field="name" source="Avenue/verge/2-lane/passing left">大街路/植栽/2車線/追越左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-pier-right}" field="description" source="Passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-pier-right}" field="name" source="Avenue/pier/2-lane/passing right">大街路/橋脚/２車線/追越右</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-pier-left}" field="description" source="Passing lane">追越車線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-passinglane-verge-pier-left}" field="name" source="Avenue/pier/2-lane/passing left">大街路/橋脚/２車線/追越左</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-center-white}" field="name" source="Avenue/no lights/center line/white">大街路/無灯/中央線/白実線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-center-white}" field="description" source="Center line white">中央線白実線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-center-orange}" field="name" source="Avenue/no lights/center line/orange">大街路/無灯/中央線/橙実線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-center-orange}" field="description" source="Center line orange">中央線橙実線</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-verge-center}" field="name" source="Avenue/no lights/center line/median strip">大街路/無灯/中央線/中央分離帯</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-verge-center}" field="description" source="Median strip">中央分離帯</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-verge-center}" field="description" source="Median strip">中央分離帯</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-verge-center}" field="name" source="Avenue/verge/center line/median strip">大街路/植栽/中央線/中央分離帯</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-verge-pier-center}" field="description" source="Median strip">中央分離帯</text>
+        <text contribution="{FreeTrain-Shika-Road-avenue-streetlamp-verge-pier-center}" field="name" source="Avenue/pier/center line/median strip">大街路/橋脚/中央線/中央分離帯</text>
+        <text contribution="{FreeTrain-Shika-Road-pier-right}" field="name" source="Under-viaduct road/1-lane/right">高架下道路/1車線/右</text>
+        <text contribution="{FreeTrain-Shika-Road-pier-right}" field="description" source="Under-viaduct road">高架下道路</text>
+        <text contribution="{FreeTrain-Shika-Road-pier-left}" field="description" source="Under-viaduct road">高架下道路</text>
+        <text contribution="{FreeTrain-Shika-Road-pier-left}" field="name" source="Under-viaduct road/1-lane/left">高架下道路/1車線/左</text>
+        <text contribution="{FreeTrain-Shika-Road-pier}" field="description" source="Under-viaduct road">高架下道路</text>
+        <text contribution="{FreeTrain-Shika-Road-pier}" field="name" source="Under-viaduct road/2-lane/middle">高架下道路/2車線/中</text>
+        <text contribution="{FreeTrain-Shika-Road-pier-lane2-right}" field="description" source="Under-viaduct road">高架下道路</text>
+        <text contribution="{FreeTrain-Shika-Road-pier-lane2-right}" field="name" source="Under-viaduct road/2-lane/right">高架下道路/2車線/右</text>
+        <text contribution="{FreeTrain-Shika-Road-pier-lane2-left}" field="description" source="Under-viaduct road">高架下道路</text>
+        <text contribution="{FreeTrain-Shika-Road-pier-lane2-left}" field="name" source="Under-viaduct road/2-lane/left">高架下道路/2車線/左</text>
+        <text contribution="{FreeTrain-Shika-Road-monorail-right}" field="name" source="Under-viaduct road/under monorail/viaduct 1 right">高架下道路/モノレール下/高架1右</text>
+        <text contribution="{FreeTrain-Shika-Road-monorail-right}" field="description" source="Road under monorail 1">モノレール下道路1</text>
+        <text contribution="{FreeTrain-Shika-Road-monorail-left}" field="description" source="Road under monorail 1">モノレール下道路1</text>
+        <text contribution="{FreeTrain-Shika-Road-monorail-left}" field="name" source="Under-viaduct road/under monorail/viaduct 1 left">高架下道路/モノレール下/高架1左</text>
+        <text contribution="{FreeTrain-Shika-Road-monorail2-right}" field="name" source="Under-viaduct road/under monorail/viaduct 2 right">高架下道路/モノレール下/高架2右</text>
+        <text contribution="{FreeTrain-Shika-Road-monorail2-right}" field="description" source="Road under monorail 2">モノレール下道路2</text>
+        <text contribution="{FreeTrain-Shika-Road-monorail2-left}" field="description" source="Road under monorail 2">モノレール下道路2</text>
+        <text contribution="{FreeTrain-Shika-Road-monorail2-left}" field="name" source="Under-viaduct road/under monorail/viaduct 2 left">高架下道路/モノレール下/高架2左</text>
       </locale>
     </localizations>
   </plug-in>

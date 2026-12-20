@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Railway Facilities</title>
+		<title>Railroad facilities</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RailStructureImg-Light}">
 			<picture src="light.png" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Light-1}">
-			<group>投光台</group>
+			<group>Floodlight</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>4</height>
@@ -18,7 +18,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Light-2}">
-			<group>投光台</group>
+			<group>Floodlight</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>4</height>
@@ -30,8 +30,10 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Railway Facilities">鉄道施設プラグイン</text>
+				<text field="title" source="Railroad facilities">鉄道施設プラグイン</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Light-1}" field="group" source="Floodlight">投光台</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Light-2}" field="group" source="Floodlight">投光台</text>
 			</locale>
 		</localizations>
 	</plug-in>

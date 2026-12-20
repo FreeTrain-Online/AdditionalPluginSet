@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>Bridges</title>
+    <title>Bridge</title>
     <author>Shikashika</author>
     <homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
     <!-- ワーレントラス橋 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1r-a}">
-      <name>橋-トラス1(赤,前)</name>
+      <name>Bridge-truss 1 (red, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -14,7 +14,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1r-b}">
-      <name>橋-トラス1(赤,中)</name>
+      <name>Bridge-truss 1 (red, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -23,7 +23,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1r-c}">
-      <name>橋-トラス1(赤,奥)</name>
+      <name>Bridge-truss 1 (red, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -32,7 +32,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1g-a}">
-      <name>橋-トラス1(緑,前)</name>
+      <name>Bridge-truss 1 (green, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -41,7 +41,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1g-b}">
-      <name>橋-トラス1(緑,中)</name>
+      <name>Bridge-truss 1 (green, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -50,7 +50,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1g-c}">
-      <name>橋-トラス1(緑,奥)</name>
+      <name>Bridge-truss 1 (green, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -59,7 +59,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1b-a}">
-      <name>橋-トラス1(紺,前)</name>
+      <name>Bridge-truss 1 (indigo, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -68,7 +68,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1b-b}">
-      <name>橋-トラス1(紺,中)</name>
+      <name>Bridge-truss 1 (indigo, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -77,7 +77,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1b-c}">
-      <name>橋-トラス1(紺,奥)</name>
+      <name>Bridge-truss 1 (indigo, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -86,7 +86,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1s-a}">
-      <name>橋-トラス1(空,前)</name>
+      <name>Bridge-truss 1 (cyan, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -95,7 +95,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1s-b}">
-      <name>橋-トラス1(空,中)</name>
+      <name>Bridge-truss 1 (cyan, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -104,7 +104,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1s-c}">
-      <name>橋-トラス1(空,奥)</name>
+      <name>Bridge-truss 1 (cyan, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -113,7 +113,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1gr-a}">
-      <name>橋-トラス1(灰,前)</name>
+      <name>Bridge-truss 1 (gray, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -122,7 +122,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1gr-b}">
-      <name>橋-トラス1(灰,中)</name>
+      <name>Bridge-truss 1 (gray, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -131,7 +131,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1gr-c}">
-      <name>橋-トラス1(灰,奥)</name>
+      <name>Bridge-truss 1 (gray, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -140,7 +140,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1w-a}">
-      <name>橋-トラス1(白,前)</name>
+      <name>Bridge-truss 1 (white, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -149,7 +149,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1w-b}">
-      <name>橋-トラス1(白,中)</name>
+      <name>Bridge-truss 1 (white, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -158,7 +158,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge1w-c}">
-      <name>橋-トラス1(白,奥)</name>
+      <name>Bridge-truss 1 (white, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -168,7 +168,7 @@
     </contribution>
     <!-- ワーレン(垂直材付)トラス橋 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2r-a}">
-      <name>橋-トラス2(赤,前)</name>
+      <name>Bridge-truss 2 (red, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -177,7 +177,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2r-b}">
-      <name>橋-トラス2(赤,中)</name>
+      <name>Bridge-truss 2 (red, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -186,7 +186,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2r-c}">
-      <name>橋-トラス2(赤,奥)</name>
+      <name>Bridge-truss 2 (red, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -195,7 +195,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2g-a}">
-      <name>橋-トラス2(緑,前)</name>
+      <name>Bridge-truss 2 (green, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -204,7 +204,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2g-b}">
-      <name>橋-トラス2(緑,中)</name>
+      <name>Bridge-truss 2 (green, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -213,7 +213,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2g-c}">
-      <name>橋-トラス2(緑,奥)</name>
+      <name>Bridge-truss 2 (green, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -222,7 +222,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2b-a}">
-      <name>橋-トラス2(紺,前)</name>
+      <name>Bridge-truss 2 (indigo, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -231,7 +231,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2b-b}">
-      <name>橋-トラス2(紺,中)</name>
+      <name>Bridge-truss 2 (indigo, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -240,7 +240,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2b-c}">
-      <name>橋-トラス2(紺,奥)</name>
+      <name>Bridge-truss 2 (indigo, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -249,7 +249,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2s-a}">
-      <name>橋-トラス2(空,前)</name>
+      <name>Bridge-truss 2 (cyan, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -258,7 +258,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2s-b}">
-      <name>橋-トラス2(空,中)</name>
+      <name>Bridge-truss 2 (cyan, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -267,7 +267,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2s-c}">
-      <name>橋-トラス2(空,奥)</name>
+      <name>Bridge-truss 2 (cyan, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -276,7 +276,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2gr-a}">
-      <name>橋-トラス2(灰,前)</name>
+      <name>Bridge-truss 2 (gray, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -285,7 +285,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2gr-b}">
-      <name>橋-トラス2(灰,中)</name>
+      <name>Bridge-truss 2 (gray, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -294,7 +294,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2gr-c}">
-      <name>橋-トラス2(灰,奥)</name>
+      <name>Bridge-truss 2 (gray, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -303,7 +303,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2w-a}">
-      <name>橋-トラス2(白,前)</name>
+      <name>Bridge-truss 2 (white, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -312,7 +312,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2w-b}">
-      <name>橋-トラス2(白,中)</name>
+      <name>Bridge-truss 2 (white, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -321,7 +321,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-trussbridge2w-c}">
-      <name>橋-トラス2(白,奥)</name>
+      <name>Bridge-truss 2 (white, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -331,7 +331,7 @@
     </contribution>
     <!-- アーチ(ローゼ)橋 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1r-a}">
-      <name>橋-ローゼ(赤,前)</name>
+      <name>Bridge - Lohse Arch (Red, Front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -340,7 +340,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1r-b}">
-      <name>橋-ローゼ(赤,中)</name>
+      <name>Bridge - Lohse Arch (Red, Middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -349,7 +349,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1r-c}">
-      <name>橋-ローゼ(赤,奥)</name>
+      <name>Bridge - Lohse Arch (Red, Back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="202,83,74" />
@@ -358,7 +358,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1g-a}">
-      <name>橋-ローゼ(緑,前)</name>
+      <name>Bridge - Lohse Arch (Green, Front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -367,7 +367,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1g-b}">
-      <name>橋-ローゼ(緑,中)</name>
+      <name>Bridge - Lohse Arch (Green, Middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -376,7 +376,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1g-c}">
-      <name>橋-ローゼ(緑,奥)</name>
+      <name>Bridge - Lohse Arch (Green, Back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="83,172,173" />
@@ -385,7 +385,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1b-a}">
-      <name>橋-ローゼ(紺,前)</name>
+      <name>Bridge - Lohse Arch (Navy, Front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -394,7 +394,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1b-b}">
-      <name>橋-ローゼ(紺,中)</name>
+      <name>Bridge - Lohse Arch (Navy, Middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -403,7 +403,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1b-c}">
-      <name>橋-ローゼ(紺,奥)</name>
+      <name>Bridge - Lohse Arch (Navy, Back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="75,101,143" />
@@ -412,7 +412,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1s-a}">
-      <name>橋-ローゼ(空,前)</name>
+      <name>Bridge - Lohse Arch (Sky Blue, Front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -421,7 +421,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1s-b}">
-      <name>橋-ローゼ(空,中)</name>
+      <name>Bridge - Lohse Arch (Sky Blue, Middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -430,7 +430,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1s-c}">
-      <name>橋-ローゼ(空,奥)</name>
+      <name>Bridge - Lohse Arch (Sky Blue, Back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="189,217,221" />
@@ -439,7 +439,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1gr-a}">
-      <name>橋-ローゼ(灰,前)</name>
+      <name>Bridge - Lohse Arch (Gray, Front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -448,7 +448,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1gr-b}">
-      <name>橋-ローゼ(灰,中)</name>
+      <name>Bridge - Lohse Arch (Gray, Middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -457,7 +457,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1gr-c}">
-      <name>橋-ローゼ(灰,奥)</name>
+      <name>Bridge - Lohse Arch (Gray, Back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -466,7 +466,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1w-a}">
-      <name>橋-ローゼ(白,前)</name>
+      <name>Bridge - Lohse Arch (White, Front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -475,7 +475,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1w-b}">
-      <name>橋-ローゼ(白,中)</name>
+      <name>Bridge - Lohse Arch (White, Middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -484,7 +484,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-loshebridge1w-c}">
-      <name>橋-ローゼ(白,奥)</name>
+      <name>Bridge - Lohse Arch (White, Back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -494,7 +494,7 @@
     </contribution>
     <!-- 桁橋 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge1gr-a}">
-      <name>橋-桁橋1(灰,前)</name>
+      <name>Bridge-girder 1 (gray, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -503,7 +503,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge1gr-b}">
-      <name>橋-桁橋1(灰,中)</name>
+      <name>Bridge-girder 1 (gray, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -512,7 +512,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge1gr-c}">
-      <name>橋-桁橋1(灰,奥)</name>
+      <name>Bridge-girder 1 (gray, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -521,7 +521,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge1w-a}">
-      <name>橋-桁橋1(白,前)</name>
+      <name>Bridge-girder 1 (white, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -530,7 +530,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge1w-b}">
-      <name>橋-桁橋1(白,中)</name>
+      <name>Bridge-girder 1 (white, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -539,7 +539,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge1w-c}">
-      <name>橋-桁橋1(白,奥)</name>
+      <name>Bridge-girder 1 (white, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -548,7 +548,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge2gr-a}">
-      <name>橋-桁橋2(灰,前)</name>
+      <name>Bridge-girder 2 (gray, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -557,7 +557,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge2gr-b}">
-      <name>橋-桁橋2(灰,中)</name>
+      <name>Bridge-girder 2 (gray, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -566,7 +566,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge2gr-c}">
-      <name>橋-桁橋2(灰,奥)</name>
+      <name>Bridge-girder 2 (gray, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -575,7 +575,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge2w-a}">
-      <name>橋-桁橋2(白,前)</name>
+      <name>Bridge-girder 2 (white, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -584,7 +584,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge2w-b}">
-      <name>橋-桁橋2(白,中)</name>
+      <name>Bridge-girder 2 (white, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -593,7 +593,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge2w-c}">
-      <name>橋-桁橋2(白,奥)</name>
+      <name>Bridge-girder 2 (white, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -602,7 +602,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge3gr-a}">
-      <name>橋-桁橋3(灰,前)</name>
+      <name>Bridge-girder 3 (gray, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -611,7 +611,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge3gr-b}">
-      <name>橋-桁橋3(灰,中)</name>
+      <name>Bridge-girder 3 (gray, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -620,7 +620,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge3gr-c}">
-      <name>橋-桁橋3(灰,奥)</name>
+      <name>Bridge-girder 3 (gray, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="190,185,170" />
@@ -629,7 +629,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge3w-a}">
-      <name>橋-桁橋3(白,前)</name>
+      <name>Bridge-girder 3 (white, front)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -638,7 +638,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge3w-b}">
-      <name>橋-桁橋3(白,中)</name>
+      <name>Bridge-girder 3 (white, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -647,7 +647,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-GirderBridge3w-c}">
-      <name>橋-桁橋3(白,奥)</name>
+      <name>Bridge-girder 3 (white, back)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -657,8 +657,80 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="title" source="Bridges">橋</text>
+        <text field="title" source="Bridge">橋</text>
         <text field="author" source="Shikashika">しかしか</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1r-a}" field="name" source="Bridge-truss 1 (red, front)">橋-トラス1(赤,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1r-b}" field="name" source="Bridge-truss 1 (red, middle)">橋-トラス1(赤,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1r-c}" field="name" source="Bridge-truss 1 (red, back)">橋-トラス1(赤,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1g-a}" field="name" source="Bridge-truss 1 (green, front)">橋-トラス1(緑,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1g-b}" field="name" source="Bridge-truss 1 (green, middle)">橋-トラス1(緑,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1g-c}" field="name" source="Bridge-truss 1 (green, back)">橋-トラス1(緑,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1b-a}" field="name" source="Bridge-truss 1 (indigo, front)">橋-トラス1(紺,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1b-b}" field="name" source="Bridge-truss 1 (indigo, middle)">橋-トラス1(紺,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1b-c}" field="name" source="Bridge-truss 1 (indigo, back)">橋-トラス1(紺,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1s-a}" field="name" source="Bridge-truss 1 (cyan, front)">橋-トラス1(空,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1s-b}" field="name" source="Bridge-truss 1 (cyan, middle)">橋-トラス1(空,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1s-c}" field="name" source="Bridge-truss 1 (cyan, back)">橋-トラス1(空,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1gr-a}" field="name" source="Bridge-truss 1 (gray, front)">橋-トラス1(灰,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1gr-b}" field="name" source="Bridge-truss 1 (gray, middle)">橋-トラス1(灰,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1gr-c}" field="name" source="Bridge-truss 1 (gray, back)">橋-トラス1(灰,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1w-a}" field="name" source="Bridge-truss 1 (white, front)">橋-トラス1(白,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1w-b}" field="name" source="Bridge-truss 1 (white, middle)">橋-トラス1(白,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge1w-c}" field="name" source="Bridge-truss 1 (white, back)">橋-トラス1(白,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2r-a}" field="name" source="Bridge-truss 2 (red, front)">橋-トラス2(赤,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2r-b}" field="name" source="Bridge-truss 2 (red, middle)">橋-トラス2(赤,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2r-c}" field="name" source="Bridge-truss 2 (red, back)">橋-トラス2(赤,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2g-a}" field="name" source="Bridge-truss 2 (green, front)">橋-トラス2(緑,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2g-b}" field="name" source="Bridge-truss 2 (green, middle)">橋-トラス2(緑,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2g-c}" field="name" source="Bridge-truss 2 (green, back)">橋-トラス2(緑,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2b-a}" field="name" source="Bridge-truss 2 (indigo, front)">橋-トラス2(紺,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2b-b}" field="name" source="Bridge-truss 2 (indigo, middle)">橋-トラス2(紺,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2b-c}" field="name" source="Bridge-truss 2 (indigo, back)">橋-トラス2(紺,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2s-a}" field="name" source="Bridge-truss 2 (cyan, front)">橋-トラス2(空,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2s-b}" field="name" source="Bridge-truss 2 (cyan, middle)">橋-トラス2(空,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2s-c}" field="name" source="Bridge-truss 2 (cyan, back)">橋-トラス2(空,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2gr-a}" field="name" source="Bridge-truss 2 (gray, front)">橋-トラス2(灰,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2gr-b}" field="name" source="Bridge-truss 2 (gray, middle)">橋-トラス2(灰,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2gr-c}" field="name" source="Bridge-truss 2 (gray, back)">橋-トラス2(灰,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2w-a}" field="name" source="Bridge-truss 2 (white, front)">橋-トラス2(白,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2w-b}" field="name" source="Bridge-truss 2 (white, middle)">橋-トラス2(白,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-trussbridge2w-c}" field="name" source="Bridge-truss 2 (white, back)">橋-トラス2(白,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1r-a}" field="name" source="Bridge - Lohse Arch (Red, Front)">橋-ローゼ(赤,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1r-b}" field="name" source="Bridge - Lohse Arch (Red, Middle)">橋-ローゼ(赤,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1r-c}" field="name" source="Bridge - Lohse Arch (Red, Back)">橋-ローゼ(赤,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1g-a}" field="name" source="Bridge - Lohse Arch (Green, Front)">橋-ローゼ(緑,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1g-b}" field="name" source="Bridge - Lohse Arch (Green, Middle)">橋-ローゼ(緑,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1g-c}" field="name" source="Bridge - Lohse Arch (Green, Back)">橋-ローゼ(緑,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1b-a}" field="name" source="Bridge - Lohse Arch (Navy, Front)">橋-ローゼ(紺,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1b-b}" field="name" source="Bridge - Lohse Arch (Navy, Middle)">橋-ローゼ(紺,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1b-c}" field="name" source="Bridge - Lohse Arch (Navy, Back)">橋-ローゼ(紺,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1s-a}" field="name" source="Bridge - Lohse Arch (Sky Blue, Front)">橋-ローゼ(空,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1s-b}" field="name" source="Bridge - Lohse Arch (Sky Blue, Middle)">橋-ローゼ(空,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1s-c}" field="name" source="Bridge - Lohse Arch (Sky Blue, Back)">橋-ローゼ(空,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1gr-a}" field="name" source="Bridge - Lohse Arch (Gray, Front)">橋-ローゼ(灰,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1gr-b}" field="name" source="Bridge - Lohse Arch (Gray, Middle)">橋-ローゼ(灰,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1gr-c}" field="name" source="Bridge - Lohse Arch (Gray, Back)">橋-ローゼ(灰,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1w-a}" field="name" source="Bridge - Lohse Arch (White, Front)">橋-ローゼ(白,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1w-b}" field="name" source="Bridge - Lohse Arch (White, Middle)">橋-ローゼ(白,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-loshebridge1w-c}" field="name" source="Bridge - Lohse Arch (White, Back)">橋-ローゼ(白,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge1gr-a}" field="name" source="Bridge-girder 1 (gray, front)">橋-桁橋1(灰,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge1gr-b}" field="name" source="Bridge-girder 1 (gray, middle)">橋-桁橋1(灰,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge1gr-c}" field="name" source="Bridge-girder 1 (gray, back)">橋-桁橋1(灰,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge1w-a}" field="name" source="Bridge-girder 1 (white, front)">橋-桁橋1(白,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge1w-b}" field="name" source="Bridge-girder 1 (white, middle)">橋-桁橋1(白,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge1w-c}" field="name" source="Bridge-girder 1 (white, back)">橋-桁橋1(白,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge2gr-a}" field="name" source="Bridge-girder 2 (gray, front)">橋-桁橋2(灰,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge2gr-b}" field="name" source="Bridge-girder 2 (gray, middle)">橋-桁橋2(灰,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge2gr-c}" field="name" source="Bridge-girder 2 (gray, back)">橋-桁橋2(灰,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge2w-a}" field="name" source="Bridge-girder 2 (white, front)">橋-桁橋2(白,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge2w-b}" field="name" source="Bridge-girder 2 (white, middle)">橋-桁橋2(白,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge2w-c}" field="name" source="Bridge-girder 2 (white, back)">橋-桁橋2(白,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge3gr-a}" field="name" source="Bridge-girder 3 (gray, front)">橋-桁橋3(灰,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge3gr-b}" field="name" source="Bridge-girder 3 (gray, middle)">橋-桁橋3(灰,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge3gr-c}" field="name" source="Bridge-girder 3 (gray, back)">橋-桁橋3(灰,奥)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge3w-a}" field="name" source="Bridge-girder 3 (white, front)">橋-桁橋3(白,前)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge3w-b}" field="name" source="Bridge-girder 3 (white, middle)">橋-桁橋3(白,中)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-GirderBridge3w-c}" field="name" source="Bridge-girder 3 (white, back)">橋-桁橋3(白,奥)</text>
       </locale>
     </localizations>
   </plug-in>

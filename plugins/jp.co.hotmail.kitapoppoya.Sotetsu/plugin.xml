@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>相鉄パック</title>
+    <title>Sotetsu Pack</title>
     <author>Kita no Kisha-ya</author>
     <homepage>http://www.geocities.jp/kitapoppoya/</homepage>
     <!-- 新7000先頭車 -->
@@ -106,7 +106,7 @@
     <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-STN7000}">
       <company>Sagami Railway</company>
       <type>7000 series</type>
-      <name>新7000系</name>
+      <name>New 7000 Series</name>
       <author>Kita no Kisha-ya</author>
       <description>
 </description>
@@ -190,6 +190,8 @@
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST11000}" field="company" source="Sagami Railway">相模鉄道</text>
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST11000}" field="type" source="11000 series">11000系</text>
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-ST11000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Sotetsu Pack">相鉄パック</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-STN7000}" field="name" source="New 7000 Series">新7000系</text>
       </locale>
     </localizations>
   </plug-in>

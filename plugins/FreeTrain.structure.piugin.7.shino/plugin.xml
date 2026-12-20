@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>ビルプラグイン</title>
+		<title>Building Plugin</title>
 		<author>Shino</author>
 		<homepage />
 		<contribution type="picture" id="{AE73B6F1-0437-48F0-A4C4-E01324AF0BCF}">
 			<picture src="2x2buil 002.png" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{21ECC7D2-E865-493D-9FBD-3E945EB219D9}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>31000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -27,10 +27,10 @@
 					<picture ref="{AE73B6F1-0437-48F0-A4C4-E01324AF0BCF}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{C7CF36F1-0E8E-4846-BDE3-147779C776B4}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>31000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -50,10 +50,10 @@
 					<picture ref="{AE73B6F1-0437-48F0-A4C4-E01324AF0BCF}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{8D8A3E10-5A2A-4948-83AB-EC566D0416DD}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>31000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -73,10 +73,10 @@
 					<picture ref="{AE73B6F1-0437-48F0-A4C4-E01324AF0BCF}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{74F83902-D791-4468-8AEC-0E4A66B613A0}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>31000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -96,13 +96,13 @@
 					<picture ref="{AE73B6F1-0437-48F0-A4C4-E01324AF0BCF}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="picture" id="{246656A9-8662-4A52-9B52-0A6D713EC83A}">
 			<picture src="2x2buil 003.png" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{F6519424-C47C-4281-B06E-12D21CDAF121}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>33000000</price>
 			<size>2,2</size>
 			<minHeight>5</minHeight>
@@ -122,10 +122,10 @@
 					<picture ref="{246656A9-8662-4A52-9B52-0A6D713EC83A}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{2E2DA89B-9847-468A-B457-8302D7728194}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>33000000</price>
 			<size>2,2</size>
 			<minHeight>5</minHeight>
@@ -145,10 +145,10 @@
 					<picture ref="{246656A9-8662-4A52-9B52-0A6D713EC83A}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{235025D1-9B10-4BDE-AFD9-AB998451D42B}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>33000000</price>
 			<size>2,2</size>
 			<minHeight>5</minHeight>
@@ -168,10 +168,10 @@
 					<picture ref="{246656A9-8662-4A52-9B52-0A6D713EC83A}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{6C559D81-7CCF-4D6E-8DC7-F9F49E2F0674}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>33000000</price>
 			<size>2,2</size>
 			<minHeight>5</minHeight>
@@ -191,13 +191,13 @@
 					<picture ref="{246656A9-8662-4A52-9B52-0A6D713EC83A}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="picture" id="{151209FC-ED44-420A-9943-F7B05874AB61}">
 			<picture src="2x2buil 004.png" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{D4ED7A69-2849-49BC-8A72-05B334E2D7B3}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>27000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -217,10 +217,10 @@
 					<picture ref="{151209FC-ED44-420A-9943-F7B05874AB61}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{035F693E-70F6-4CD5-B60E-29623097612D}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>27000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -240,10 +240,10 @@
 					<picture ref="{151209FC-ED44-420A-9943-F7B05874AB61}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{138ED158-FCC1-4FC0-8060-C768FF6F32FB}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>27000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -263,10 +263,10 @@
 					<picture ref="{151209FC-ED44-420A-9943-F7B05874AB61}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{98E66816-638B-4699-A88B-EF2818D56D17}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>27000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -286,23 +286,24 @@
 					<picture ref="{151209FC-ED44-420A-9943-F7B05874AB61}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shino">しの</text>
-				<text contribution="{21ECC7D2-E865-493D-9FBD-3E945EB219D9}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{C7CF36F1-0E8E-4846-BDE3-147779C776B4}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{8D8A3E10-5A2A-4948-83AB-EC566D0416DD}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{74F83902-D791-4468-8AEC-0E4A66B613A0}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{F6519424-C47C-4281-B06E-12D21CDAF121}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{2E2DA89B-9847-468A-B457-8302D7728194}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{235025D1-9B10-4BDE-AFD9-AB998451D42B}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{6C559D81-7CCF-4D6E-8DC7-F9F49E2F0674}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{D4ED7A69-2849-49BC-8A72-05B334E2D7B3}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{035F693E-70F6-4CD5-B60E-29623097612D}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{138ED158-FCC1-4FC0-8060-C768FF6F32FB}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
-				<text contribution="{98E66816-638B-4699-A88B-EF2818D56D17}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
+				<text contribution="{21ECC7D2-E865-493D-9FBD-3E945EB219D9}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{C7CF36F1-0E8E-4846-BDE3-147779C776B4}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{8D8A3E10-5A2A-4948-83AB-EC566D0416DD}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{74F83902-D791-4468-8AEC-0E4A66B613A0}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{F6519424-C47C-4281-B06E-12D21CDAF121}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{2E2DA89B-9847-468A-B457-8302D7728194}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{235025D1-9B10-4BDE-AFD9-AB998451D42B}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{6C559D81-7CCF-4D6E-8DC7-F9F49E2F0674}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{D4ED7A69-2849-49BC-8A72-05B334E2D7B3}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{035F693E-70F6-4CD5-B60E-29623097612D}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{138ED158-FCC1-4FC0-8060-C768FF6F32FB}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text contribution="{98E66816-638B-4699-A88B-EF2818D56D17}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
+				<text field="title" source="Building Plugin">ビルプラグイン</text>
 			</locale>
 		</localizations>
 	</plug-in>

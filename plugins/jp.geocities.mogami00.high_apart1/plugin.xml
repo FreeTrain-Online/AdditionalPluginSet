@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>5×3高層マンション</title>
+    <title>5×3 High-Rise Condominium</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{64F7FED7-F1E5-4256-ADD3-60C1008D9573}">
       <picture src="high_apart1.png" />
     </contribution>
     <contribution type="commercial" id="{062B8F4A-F404-4B74-B40E-D8F44124A050}">
-      <group>5×3高層マンション</group>
+      <group>5×3 High-Rise Condominium</group>
       <price>1200000000</price>
       <size>5,3</size>
       <structure>
@@ -22,11 +22,13 @@
         <picture ref="{64F7FED7-F1E5-4256-ADD3-60C1008D9573}" />
       </sprite>
 　<computerCannotBuild />
-      <category byid="00" />
+      <category byid="010401" />
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="5×3 High-Rise Condominium">5×3高層マンション</text>
+        <text contribution="{062B8F4A-F404-4B74-B40E-D8F44124A050}" field="group" source="5×3 High-Rise Condominium">5×3高層マンション</text>
       </locale>
     </localizations>
   </plug-in>

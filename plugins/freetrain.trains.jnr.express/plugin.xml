@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>国鉄急行電車プラグイン</title>
+		<title>JNR Express EMU Plugin</title>
 		<author>--</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- 153系電車 -->
@@ -68,17 +68,11 @@
 			<seatedcapacity>48</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{Freetrain-ytpe153-JNR-shounan-express}">
-			<company>Former Japanese National Railways</company>
-			<type>153 series</type>
-			<name>0番台サハシ付</name>
+			<company>Japanese National Railways</company>
+			<type>153 Series</type>
+			<name>0 Subseries with SaHaShi</name>
 			<author>――</author>
-			<description>
-			80系電車の置き換えとして平坦線区用に開発された。
-			当初は準急用であったが、運用変更で準急が消えたため急行形に変更された。
-			登場当時は低運転台であったが、踏み切り事故対策のため高運転台化された500番台が後に登場している。
-			最盛期は国鉄初のビュッフェ付のサハシ153や163系として開発されたサロ163などを組み込んで大所帯となったが
-			後継の165系などに順次置き換わったり老朽化などで昭和58年に全廃となった。
-		</description>
+			<description>Developed for flat routes to replace the 80 series EMUs. Originally built for Semi-Express services, they were reclassified as Express trains after Semi-Express services were abolished. Early cars had low driving cabs, while the later 500 subseries introduced high cabs to improve level-crossing safety. At their peak, they formed a massive fleet incorporating JNR's first buffet car, the SaHaShi 153, and the SaRo 163 Green Car originally designed for the 163 series, before being gradually replaced by the 165 series and retired completely in 1983.</description>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>110</amenity>
@@ -98,15 +92,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{Freetrain-ytpe153-JNR-saro153-900-express}">
-			<company>Former Japanese National Railways</company>
-			<type>153 series</type>
-			<name>0番台(サロ153-900付)</name>
+			<company>Japanese National Railways</company>
+			<type>153 Series</type>
+			<name>0 Subseries (incl. SaRo 153-900)</name>
 			<author>――</author>
-			<description>
-			ステンレス車体試験のために作られたサロ153-900付の編成。
-			当時では非常に珍しかったステンレス車体だが、2両のみの製造に終わった。
-			最終的には湘南色に塗られサロ110-900として113系に組み込まれた。
-		</description>
+			<description>An experimental formation including SaRo 153-900 to test a stainless steel body. Stainless steel carriages were at the time extremely rare and only two of this model were ever produced. In the end, it was painted in Shonan colors and coupled with 113 Series as SaRo 110-900.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>110</amenity>
@@ -129,12 +119,9 @@
 		<contribution type="train" id="{Freetrain-ytpe153-JNR-saro153-semi-express}">
 			<company>Former Japanese National Railways</company>
 			<type>153 series</type>
-			<name>0番台(サロ153)</name>
+			<name>0 Subseries (with SaRo 153)</name>
 			<author>――</author>
-			<description>
-			サロ153付の準急編成。
-			最終的にはサロ110として113系に組み込まれた。
-		</description>
+			<description>Semi-Express formation including a SaRo 153 Green Car. The SaRo 153 cars were eventually incorporated into the 113 series as the SaRo 110.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>110</amenity>
@@ -155,13 +142,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{Freetrain-ytpe153-JNR-shounan-express-nosaro}">
-			<company>Former Japanese National Railways</company>
-			<type>153 series</type>
-			<name>0番台(サロなし)</name>
+			<company>Japanese National Railways</company>
+			<type>153 Series</type>
+			<name>0 Subseries (w/o SaRo)</name>
 			<author>――</author>
-			<description>
-			急行で活躍した153系も晩年は房総急行としてモノクラス・短編成化されました。
-		</description>
+			<description>The 153 Series express train served during its later years in short formations and mono class as Boso Express.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>110</amenity>
@@ -249,17 +234,13 @@
 			<seatedcapacity>84</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{Freetrain-ytpe165-JNR-chouou-express}">
-			<company>Former Japanese National Railways</company>
-			<type>165 series</type>
-			<name>湘南色(モハ164-800番台)</name>
+			<company>Japanese National Railways</company>
+			<type>165 Series</type>
+			<name>Shonan Colors (MoHa 164-800 Subseries)</name>
 			<author>Nanashi</author>
-			<description>
-			153系の出力を上げ、山岳路線用に開発されました。最初は非冷房でしたが、後に冷房準備車や冷房試験車などが作られ順次冷房化されていきました。
-			サハシ・サロ組み込みで中央線の急行アルプスに投入され、全国の直流区間の急行は165系になったがJR化以後は急行列車が削減されていき2003年で全車引退となった。
-			
-			パンタグラフ低屋根構造のモハ164-800番台の急行アルプスの編成です。4･5両編成はサロなし非冷房の急行富士川。
-			7両編成は全冷房車・サロ2両の急行東海後期編成、8両編成は一部冷房車サロ2両の急行信州、11両編成は非冷房・サロ1両、サハシなし。12両はサロ2両・サハシあり一部冷房試作車です。
-		</description>
+			<description>Developed for mountainous lines by uprating the 153 series. Originally non-air-conditioned, air-conditioning-ready and prototype air-conditioned cars followed, and the fleet was progressively fitted with air conditioning. Introduced on the Chuo Line's Express "Alps" with SaHaShi buffet cars and SaRo Green Cars, the 165 series became the standard Express EMU on DC lines nationwide until Express services declined after JR privatization and all cars were retired in 2003.
+
+This is the Express "Alps" formation with low-roof pantograph MoHa 164-800 subseries cars. 4- and 5-car formations represent the non-air-conditioned Express "Fujikawa" without SaRo; 7-car formations represent the late-era fully air-conditioned Express "Tokai" with two SaRo; 8-car formations represent the partially air-conditioned Express "Shinshu" with two SaRo; 11-car formations are non-air-conditioned with one SaRo and no SaHaShi; 12-car formations feature two SaRo, a SaHaShi, and some prototype air-conditioned cars.</description>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>110</amenity>
@@ -286,14 +267,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{Freetrain-ytpe165-JNR-tokai-express}">
-			<company>Former Japanese National Railways</company>
-			<type>165 series</type>
-			<name>湘南色（東海道・山陽線）</name>
+			<company>Japanese National Railways</company>
+			<type>165 Series</type>
+			<name>Shonan Colors (Tokaido/Sanyo Line)</name>
 			<author>Nanashi</author>
-			<description>
-			モハ164-0番台を組み込んだ急行の編成です。			
-			7両編成は非冷房車の急行山陽編成、12両編成は1983年の急行東海の全冷房車編成となっています。
-		</description>
+			<description>Express formation incorporating MoHa 164-0 subseries cars. The 7-car formation represents the non-air-conditioned Express "Sanyo," and the 12-car formation represents the 1983 fully air-conditioned Express "Tokai."</description>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>110</amenity>
@@ -315,13 +293,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{Freetrain-ytpe165-JNR-shounan-express}">
-			<company>Former Japanese National Railways</company>
-			<type>165 series</type>
-			<name>湘南色(サロ・サハシなし)</name>
+			<company>Japanese National Railways</company>
+			<type>165 Series</type>
+			<name>Shonan Colors (no SaRo/SaHaShi)</name>
 			<author>Nanashi</author>
-			<description>
-			冷房化されたモノクラスのモハ164（通常屋根タイプ）編成です。			
-		</description>
+			<description>This formation is a mono class MoHa 164 with air-conditioning and normal roof.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<triprange>long</triprange>
@@ -343,23 +319,50 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{Freetrain-ytpe153-JNR-shounan-express}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-ytpe153-JNR-shounan-express}" field="type" source="153 series">153系</text>
-				<text contribution="{Freetrain-ytpe153-JNR-saro153-900-express}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-ytpe153-JNR-saro153-900-express}" field="type" source="153 series">153系</text>
+				<text contribution="{Freetrain-ytpe153-JNR-shounan-express}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-ytpe153-JNR-shounan-express}" field="type" source="153 Series">153系</text>
+				<text contribution="{Freetrain-ytpe153-JNR-saro153-900-express}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-ytpe153-JNR-saro153-900-express}" field="type" source="153 Series">153系</text>
 				<text contribution="{Freetrain-ytpe153-JNR-saro153-semi-express}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{Freetrain-ytpe153-JNR-saro153-semi-express}" field="type" source="153 series">153系</text>
-				<text contribution="{Freetrain-ytpe153-JNR-shounan-express-nosaro}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-ytpe153-JNR-shounan-express-nosaro}" field="type" source="153 series">153系</text>
-				<text contribution="{Freetrain-ytpe165-JNR-chouou-express}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-ytpe165-JNR-chouou-express}" field="type" source="165 series">165系</text>
+				<text contribution="{Freetrain-ytpe153-JNR-shounan-express-nosaro}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-ytpe153-JNR-shounan-express-nosaro}" field="type" source="153 Series">153系</text>
+				<text contribution="{Freetrain-ytpe165-JNR-chouou-express}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-ytpe165-JNR-chouou-express}" field="type" source="165 Series">165系</text>
 				<text contribution="{Freetrain-ytpe165-JNR-chouou-express}" field="author" source="Nanashi">ななし</text>
-				<text contribution="{Freetrain-ytpe165-JNR-tokai-express}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-ytpe165-JNR-tokai-express}" field="type" source="165 series">165系</text>
+				<text contribution="{Freetrain-ytpe165-JNR-tokai-express}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-ytpe165-JNR-tokai-express}" field="type" source="165 Series">165系</text>
 				<text contribution="{Freetrain-ytpe165-JNR-tokai-express}" field="author" source="Nanashi">ななし</text>
-				<text contribution="{Freetrain-ytpe165-JNR-shounan-express}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-ytpe165-JNR-shounan-express}" field="type" source="165 series">165系</text>
+				<text contribution="{Freetrain-ytpe165-JNR-shounan-express}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-ytpe165-JNR-shounan-express}" field="type" source="165 Series">165系</text>
 				<text contribution="{Freetrain-ytpe165-JNR-shounan-express}" field="author" source="Nanashi">ななし</text>
+				<text field="title" source="JNR Express EMU Plugin">国鉄急行電車プラグイン</text>
+				<text contribution="{Freetrain-ytpe153-JNR-shounan-express}" field="name" source="0 Subseries with SaHaShi">0番台サハシ付</text>
+				<text contribution="{Freetrain-ytpe153-JNR-shounan-express}" field="description" source="Developed for flat routes to replace the 80 series EMUs. Originally built for Semi-Express services, they were reclassified as Express trains after Semi-Express services were abolished. Early cars had low driving cabs, while the later 500 subseries introduced high cabs to improve level-crossing safety. At their peak, they formed a massive fleet incorporating JNR's first buffet car, the SaHaShi 153, and the SaRo 163 Green Car originally designed for the 163 series, before being gradually replaced by the 165 series and retired completely in 1983.">80系電車の置き換えとして平坦線区用に開発された。
+			当初は準急用であったが、運用変更で準急が消えたため急行形に変更された。
+			登場当時は低運転台であったが、踏み切り事故対策のため高運転台化された500番台が後に登場している。
+			最盛期は国鉄初のビュッフェ付のサハシ153や163系として開発されたサロ163などを組み込んで大所帯となったが
+			後継の165系などに順次置き換わったり老朽化などで昭和58年に全廃となった。</text>
+				<text contribution="{Freetrain-ytpe153-JNR-saro153-900-express}" field="name" source="0 Subseries (incl. SaRo 153-900)">0番台(サロ153-900付)</text>
+				<text contribution="{Freetrain-ytpe153-JNR-saro153-900-express}" field="description" source="An experimental formation including SaRo 153-900 to test a stainless steel body. Stainless steel carriages were at the time extremely rare and only two of this model were ever produced. In the end, it was painted in Shonan colors and coupled with 113 Series as SaRo 110-900.">ステンレス車体試験のために作られたサロ153-900付の編成。
+			当時では非常に珍しかったステンレス車体だが、2両のみの製造に終わった。
+			最終的には湘南色に塗られサロ110-900として113系に組み込まれた。</text>
+				<text contribution="{Freetrain-ytpe153-JNR-saro153-semi-express}" field="name" source="0 Subseries (with SaRo 153)">0番台(サロ153)</text>
+				<text contribution="{Freetrain-ytpe153-JNR-saro153-semi-express}" field="description" source="Semi-Express formation including a SaRo 153 Green Car. The SaRo 153 cars were eventually incorporated into the 113 series as the SaRo 110.">サロ153付の準急編成。
+			最終的にはサロ110として113系に組み込まれた。</text>
+				<text contribution="{Freetrain-ytpe153-JNR-shounan-express-nosaro}" field="name" source="0 Subseries (w/o SaRo)">0番台(サロなし)</text>
+				<text contribution="{Freetrain-ytpe153-JNR-shounan-express-nosaro}" field="description" source="The 153 Series express train served during its later years in short formations and mono class as Boso Express.">急行で活躍した153系も晩年は房総急行としてモノクラス・短編成化されました。</text>
+				<text contribution="{Freetrain-ytpe165-JNR-chouou-express}" field="name" source="Shonan Colors (MoHa 164-800 Subseries)">湘南色(モハ164-800番台)</text>
+				<text contribution="{Freetrain-ytpe165-JNR-chouou-express}" field="description" source="Developed for mountainous lines by uprating the 153 series. Originally non-air-conditioned, air-conditioning-ready and prototype air-conditioned cars followed, and the fleet was progressively fitted with air conditioning. Introduced on the Chuo Line's Express &quot;Alps&quot; with SaHaShi buffet cars and SaRo Green Cars, the 165 series became the standard Express EMU on DC lines nationwide until Express services declined after JR privatization and all cars were retired in 2003.&#10;&#10;This is the Express &quot;Alps&quot; formation with low-roof pantograph MoHa 164-800 subseries cars. 4- and 5-car formations represent the non-air-conditioned Express &quot;Fujikawa&quot; without SaRo; 7-car formations represent the late-era fully air-conditioned Express &quot;Tokai&quot; with two SaRo; 8-car formations represent the partially air-conditioned Express &quot;Shinshu&quot; with two SaRo; 11-car formations are non-air-conditioned with one SaRo and no SaHaShi; 12-car formations feature two SaRo, a SaHaShi, and some prototype air-conditioned cars.">153系の出力を上げ、山岳路線用に開発されました。最初は非冷房でしたが、後に冷房準備車や冷房試験車などが作られ順次冷房化されていきました。
+			サハシ・サロ組み込みで中央線の急行アルプスに投入され、全国の直流区間の急行は165系になったがJR化以後は急行列車が削減されていき2003年で全車引退となった。
+			
+			パンタグラフ低屋根構造のモハ164-800番台の急行アルプスの編成です。4･5両編成はサロなし非冷房の急行富士川。
+			7両編成は全冷房車・サロ2両の急行東海後期編成、8両編成は一部冷房車サロ2両の急行信州、11両編成は非冷房・サロ1両、サハシなし。12両はサロ2両・サハシあり一部冷房試作車です。</text>
+				<text contribution="{Freetrain-ytpe165-JNR-tokai-express}" field="name" source="Shonan Colors (Tokaido/Sanyo Line)">湘南色（東海道・山陽線）</text>
+				<text contribution="{Freetrain-ytpe165-JNR-tokai-express}" field="description" source='Express formation incorporating MoHa 164-0 subseries cars. The 7-car formation represents the non-air-conditioned Express "Sanyo," and the 12-car formation represents the 1983 fully air-conditioned Express "Tokai."'>モハ164-0番台を組み込んだ急行の編成です。			
+			7両編成は非冷房車の急行山陽編成、12両編成は1983年の急行東海の全冷房車編成となっています。</text>
+				<text contribution="{Freetrain-ytpe165-JNR-shounan-express}" field="name" source="Shonan Colors (no SaRo/SaHaShi)">湘南色(サロ・サハシなし)</text>
+				<text contribution="{Freetrain-ytpe165-JNR-shounan-express}" field="description" source="This formation is a mono class MoHa 164 with air-conditioning and normal roof.">冷房化されたモノクラスのモハ164（通常屋根タイプ）編成です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　ては</title>
+		<title>Generic Structure Conversion: Teha</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.teha" />
@@ -94,7 +94,7 @@
 			<picture src="shared/org.kohsuke.freetrain.structure.teha/actyosaka.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{B7330314-2AB8-48CB-842A-083088D1E239}-gs">
-			<group>カーフェリー(近海用)</group>
+			<group>Car Ferry (Coastal)</group>
 			<price>50000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -111,7 +111,7 @@
 			<category byid="28" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E1346B3F-4B69-4831-9433-5B82F3C83324}-gs">
-			<name>貨物船</name>
+			<name>Cargo Ship</name>
 			<price>50000000</price>
 			<size>4,1</size>
 			<height>1</height>
@@ -125,7 +125,7 @@
 			<category byid="28" />
 		</contribution>
 		<contribution type="GenericStructure" id="{B14C68C1-22CC-4BD1-B5B9-0429106E1B01}-gs">
-			<group>宇高連絡船</group>
+			<group>Uko Railway Ferry</group>
 			<price>50000000</price>
 			<size>4,1</size>
 			<height>1</height>
@@ -142,7 +142,7 @@
 			<category byid="28" />
 		</contribution>
 		<contribution type="GenericStructure" id="{13C1C973-27E8-40B3-AE37-139F39D68B89}-gs">
-			<name>アパート</name>
+			<name>Apartment Building</name>
 			<price>50000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -185,7 +185,7 @@
 			<category byid="2145" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E24C700F-40D3-4397-B4B3-6C9C98ECA774}-gs">
-			<name>梅田スカイビル</name>
+			<name>Umeda Sky Building</name>
 			<price>50000000</price>
 			<size>5,5</size>
 			<height>10</height>
@@ -203,7 +203,7 @@
 			<category byid="4001" hide="true" />
 		</contribution>
 		<contribution type="GenericStructure" id="{619F301B-EB53-4FA9-8B69-6A80E9C3DD42}-gs">
-			<name>大阪タワー</name>
+			<name>Osaka Tower</name>
 			<price>50000000</price>
 			<size>1,1</size>
 			<height>5</height>
@@ -217,7 +217,7 @@
 			<category byid="5980" />
 		</contribution>
 		<contribution type="GenericStructure" id="{5FF50C0C-BECF-4AFD-AA82-EEBE3D609BA8}-gs">
-			<name>学校</name>
+			<name>School</name>
 			<price>50000000</price>
 			<size>5,3</size>
 			<height>1</height>
@@ -235,7 +235,7 @@
 			<category byid="700201" />
 		</contribution>
 		<contribution type="GenericStructure" id="{F5B4222A-3EA0-4F98-BECD-1F32B5E64932}-gs">
-			<name>シャア専用ザク</name>
+			<name>Char's Custom Zaku</name>
 			<price>50000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -249,7 +249,7 @@
 			<category byid="9910" />
 		</contribution>
 		<contribution type="GenericStructure" id="{2EAF3250-AA84-4B86-9F79-02D2A3DD931E}-gs">
-			<name>ショッピングセンター</name>
+			<name>Shopping Center</name>
 			<price>50000000</price>
 			<size>3,4</size>
 			<height>2</height>
@@ -264,7 +264,7 @@
 			<category byid="401101" hide="true" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1A87615B-4B76-443F-8417-728D6BF0361A}-gs">
-			<name>ダム湖</name>
+			<name>Dam Reservoir</name>
 			<price>50000000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -278,7 +278,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{7D039D58-B250-4A93-AE83-DD81BA77B757}-gs">
-			<name>水(レベル3)</name>
+			<name>Water (Level 3)</name>
 			<price>50000000</price>
 			<size>1,1</size>
 			<height>3</height>
@@ -292,7 +292,7 @@
 			<category byid="852020" />
 		</contribution>
 		<contribution type="GenericStructure" id="{CC6A8B66-BE28-4863-B5E5-18F238938B00}-gs">
-			<name>滝</name>
+			<name>Waterfall</name>
 			<price>50000000</price>
 			<size>2,1</size>
 			<height>3</height>
@@ -308,7 +308,7 @@
 			<category byid="852020" />
 		</contribution>
 		<contribution type="GenericStructure" id="{7225141D-052F-4642-A084-8583DFE3484F}-gs">
-			<name>ダム</name>
+			<name>Dam</name>
 			<price>50000000</price>
 			<size>2,3</size>
 			<height>2</height>
@@ -322,7 +322,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FBDDC8DC-8E9D-422B-AD97-B7E9157D3D62}-gs">
-			<name>魔城ガッデム</name>
+			<name>Demon Castle Goddamn</name>
 			<price>50000000</price>
 			<size>2,2</size>
 			<height>2</height>
@@ -338,7 +338,7 @@
 			<category byid="5980" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6323EA1B-3D1E-4E7D-BEB9-1D6E6ED2E1A1}-gs">
-			<name>運命の塔</name>
+			<name>Tower of Destiny</name>
 			<price>50000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -354,7 +354,7 @@
 			<category byid="5980" />
 		</contribution>
 		<contribution type="GenericStructure" id="{A9823026-15C6-4836-905D-9DFE38E119A1}-gs">
-			<name>工作船</name>
+			<name>Spy Ship</name>
 			<price>50000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -368,7 +368,7 @@
 			<category byid="28" />
 		</contribution>
 		<contribution type="GenericStructure" id="{F752307B-C840-4162-9307-316389B29CF8}-gs">
-			<name>巡視船</name>
+			<name>Patrol Vessel</name>
 			<price>50000000</price>
 			<size>3,1</size>
 			<height>1</height>
@@ -382,7 +382,7 @@
 			<category byid="28" />
 		</contribution>
 		<contribution type="GenericStructure" id="{189F360B-CC55-4ACA-B406-1DD689F9D2E6}-gs">
-			<name>フェリーターミナル</name>
+			<name>Ferry Terminal</name>
 			<price>50000000</price>
 			<size>3,2</size>
 			<height>1</height>
@@ -433,7 +433,7 @@
 			<category byid="280190" />
 		</contribution>
 		<contribution type="GenericStructure" id="{53134BEE-9DE4-4660-9966-01764EC731D0}-gs">
-			<name>さんふらわあ</name>
+			<name>Ferry Sunflower</name>
 			<price>50000000</price>
 			<size>1,5</size>
 			<height>1</height>
@@ -447,7 +447,7 @@
 			<category byid="28" />
 		</contribution>
 		<contribution type="GenericStructure" id="{61CD8A5D-6A2D-4EC6-A1AA-99319C83EC2E}-gs">
-			<name>カーフェリー(遠洋)</name>
+			<name>Car Ferry (Ocean-Going)</name>
 			<price>50000000</price>
 			<size>1,5</size>
 			<height>1</height>
@@ -461,7 +461,7 @@
 			<category byid="28" />
 		</contribution>
 		<contribution type="GenericStructure" id="{C4A9FCAA-2754-409B-ABE3-573EF5DE92E6}-gs">
-			<name>水(レベル1)</name>
+			<name>Water (Level 1)</name>
 			<price>50000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -475,7 +475,7 @@
 			<category byid="852020" />
 		</contribution>
 		<contribution type="GenericStructure" id="{DFBD51DE-E6D1-4CE0-BD2F-5C0E1CBC61FE}-gs">
-			<name>静岡放送東京支社</name>
+			<name>Shizuoka Broadcasting System Tokyo Branch</name>
 			<price>50000000</price>
 			<size>2,1</size>
 			<height>4</height>
@@ -491,7 +491,7 @@
 			<category byid="5980" />
 		</contribution>
 		<contribution type="GenericStructure" id="{F34E2C0D-9ECE-4590-A25A-3203BA9184C8}-gs">
-			<name>中銀カプセルタワービル</name>
+			<name>Nakagin Capsule Tower</name>
 			<price>50000000</price>
 			<size>1,2</size>
 			<height>3</height>
@@ -507,7 +507,7 @@
 			<category byid="1110" />
 		</contribution>
 		<contribution type="GenericStructure" id="{5C13B5F3-7CDF-44A4-9C59-3D359E4DB6FE}-gs">
-			<name>ソニータワー</name>
+			<name>Sony Tower</name>
 			<price>50000000</price>
 			<size>1,2</size>
 			<height>4</height>
@@ -521,7 +521,7 @@
 			<category byid="1102" />
 		</contribution>
 		<contribution type="GenericStructure" id="{54A932D2-12BE-44BF-8E63-B517E93354F8}-gs">
-			<name>アクティ大阪</name>
+			<name>Acty Osaka</name>
 			<price>50000000</price>
 			<size>4,2</size>
 			<height>8</height>
@@ -547,6 +547,32 @@
 				<text contribution="{2679B42F-D747-488A-B327-6CF0CD2577DC}-gs" field="group" source="Factory">工場</text>
 				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-0gs" field="group" source="Quays">岸壁</text>
 				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-4gs" field="group" source="Quays">岸壁</text>
+				<text field="title" source="Generic Structure Conversion: Teha">建物総合コンバート　ては</text>
+				<text contribution="{B7330314-2AB8-48CB-842A-083088D1E239}-gs" field="group" source="Car Ferry (Coastal)">カーフェリー(近海用)</text>
+				<text contribution="{E1346B3F-4B69-4831-9433-5B82F3C83324}-gs" field="name" source="Cargo Ship">貨物船</text>
+				<text contribution="{B14C68C1-22CC-4BD1-B5B9-0429106E1B01}-gs" field="group" source="Uko Railway Ferry">宇高連絡船</text>
+				<text contribution="{13C1C973-27E8-40B3-AE37-139F39D68B89}-gs" field="name" source="Apartment Building">アパート</text>
+				<text contribution="{E24C700F-40D3-4397-B4B3-6C9C98ECA774}-gs" field="name" source="Umeda Sky Building">梅田スカイビル</text>
+				<text contribution="{619F301B-EB53-4FA9-8B69-6A80E9C3DD42}-gs" field="name" source="Osaka Tower">大阪タワー</text>
+				<text contribution="{5FF50C0C-BECF-4AFD-AA82-EEBE3D609BA8}-gs" field="name" source="School">学校</text>
+				<text contribution="{F5B4222A-3EA0-4F98-BECD-1F32B5E64932}-gs" field="name" source="Char's Custom Zaku">シャア専用ザク</text>
+				<text contribution="{2EAF3250-AA84-4B86-9F79-02D2A3DD931E}-gs" field="name" source="Shopping Center">ショッピングセンター</text>
+				<text contribution="{1A87615B-4B76-443F-8417-728D6BF0361A}-gs" field="name" source="Dam Reservoir">ダム湖</text>
+				<text contribution="{7D039D58-B250-4A93-AE83-DD81BA77B757}-gs" field="name" source="Water (Level 3)">水(レベル3)</text>
+				<text contribution="{CC6A8B66-BE28-4863-B5E5-18F238938B00}-gs" field="name" source="Waterfall">滝</text>
+				<text contribution="{7225141D-052F-4642-A084-8583DFE3484F}-gs" field="name" source="Dam">ダム</text>
+				<text contribution="{FBDDC8DC-8E9D-422B-AD97-B7E9157D3D62}-gs" field="name" source="Demon Castle Goddamn">魔城ガッデム</text>
+				<text contribution="{6323EA1B-3D1E-4E7D-BEB9-1D6E6ED2E1A1}-gs" field="name" source="Tower of Destiny">運命の塔</text>
+				<text contribution="{A9823026-15C6-4836-905D-9DFE38E119A1}-gs" field="name" source="Spy Ship">工作船</text>
+				<text contribution="{F752307B-C840-4162-9307-316389B29CF8}-gs" field="name" source="Patrol Vessel">巡視船</text>
+				<text contribution="{189F360B-CC55-4ACA-B406-1DD689F9D2E6}-gs" field="name" source="Ferry Terminal">フェリーターミナル</text>
+				<text contribution="{53134BEE-9DE4-4660-9966-01764EC731D0}-gs" field="name" source="Ferry Sunflower">さんふらわあ</text>
+				<text contribution="{61CD8A5D-6A2D-4EC6-A1AA-99319C83EC2E}-gs" field="name" source="Car Ferry (Ocean-Going)">カーフェリー(遠洋)</text>
+				<text contribution="{C4A9FCAA-2754-409B-ABE3-573EF5DE92E6}-gs" field="name" source="Water (Level 1)">水(レベル1)</text>
+				<text contribution="{DFBD51DE-E6D1-4CE0-BD2F-5C0E1CBC61FE}-gs" field="name" source="Shizuoka Broadcasting System Tokyo Branch">静岡放送東京支社</text>
+				<text contribution="{F34E2C0D-9ECE-4590-A25A-3203BA9184C8}-gs" field="name" source="Nakagin Capsule Tower">中銀カプセルタワービル</text>
+				<text contribution="{5C13B5F3-7CDF-44A4-9C59-3D359E4DB6FE}-gs" field="name" source="Sony Tower">ソニータワー</text>
+				<text contribution="{54A932D2-12BE-44BF-8E63-B517E93354F8}-gs" field="name" source="Acty Osaka">アクティ大阪</text>
 			</locale>
 		</localizations>
 	</plug-in>

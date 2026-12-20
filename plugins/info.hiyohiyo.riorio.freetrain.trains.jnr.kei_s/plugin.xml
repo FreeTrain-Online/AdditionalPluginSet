@@ -18,9 +18,9 @@
 		<contribution type="train" id="{riorio-freetrain-KeiH-TrainHensei-kiha30only}">
 			<company>Former Japanese National Railways</company>
 			<type>KiHa 30 series</type>
-			<name>一般色</name>
+			<name>Standard Livery</name>
 			<author>Riorio ← Kei</author>
-			<description>一般色に塗装されたキハ30系のみで編成された列車。</description>
+			<description>A train composed solely of KiHa 30 series cars in standard livery.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>85</amenity>
@@ -36,6 +36,8 @@
 				<text contribution="{riorio-freetrain-KeiH-TrainHensei-kiha30only}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{riorio-freetrain-KeiH-TrainHensei-kiha30only}" field="type" source="KiHa 30 series">キハ30系</text>
 				<text contribution="{riorio-freetrain-KeiH-TrainHensei-kiha30only}" field="author" source="Riorio ← Kei">りおりお←Kei</text>
+				<text contribution="{riorio-freetrain-KeiH-TrainHensei-kiha30only}" field="name" source="Standard Livery">一般色</text>
+				<text contribution="{riorio-freetrain-KeiH-TrainHensei-kiha30only}" field="description" source="A train composed solely of KiHa 30 series cars in standard livery.">一般色に塗装されたキハ30系のみで編成された列車。</text>
 			</locale>
 		</localizations>
 	</plug-in>

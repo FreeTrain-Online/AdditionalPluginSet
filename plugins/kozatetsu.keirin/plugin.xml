@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>競輪場</title>
+		<title>Keirin Velodrome</title>
 		<author>Kozatetsu</author>
 		<homepage />
 		<contribution type="picture" id="{kozatetsu-build-keirin-69CB08B91D04}">
@@ -17,7 +17,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{kozatetsu-build-keirin-1AB5F2BC8C08}">
-			<name>競輪場</name>
+			<name>Keirin Velodrome</name>
 			<structure>
 				<category byid="5009" />
 			</structure>
@@ -35,7 +35,7 @@
 			<category byid="5009" />
 		</contribution>
 		<contribution type="GenericStructure" id="{kozatetsu-build-keirin-red-1AB5F2BC8C08}">
-			<name>競輪場</name>
+			<name>Keirin Velodrome</name>
 			<structure>
 				<category byid="5009" />
 			</structure>
@@ -53,7 +53,7 @@
 			<category byid="5009" />
 		</contribution>
 		<contribution type="GenericStructure" id="{kozatetsu-build-keirin-pool-1AB5F2BC8C08}">
-			<name>競輪場</name>
+			<name>Keirin Velodrome</name>
 			<structure>
 				<category byid="5009" />
 			</structure>
@@ -73,6 +73,10 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Kozatetsu">こざてつ</text>
+				<text field="title" source="Keirin Velodrome">競輪場</text>
+				<text contribution="{kozatetsu-build-keirin-1AB5F2BC8C08}" field="name" source="Keirin Velodrome">競輪場</text>
+				<text contribution="{kozatetsu-build-keirin-red-1AB5F2BC8C08}" field="name" source="Keirin Velodrome">競輪場</text>
+				<text contribution="{kozatetsu-build-keirin-pool-1AB5F2BC8C08}" field="name" source="Keirin Velodrome">競輪場</text>
 			</locale>
 		</localizations>
 	</plug-in>

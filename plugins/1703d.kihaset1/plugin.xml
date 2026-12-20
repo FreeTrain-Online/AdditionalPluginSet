@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
     <title>Diesel Multiple Unit Set</title>
-    <author>Ichii</author>
+    <author>Itchy</author>
     <homepage />
     <!-- キハ48びゅうコースター風っこA -->
     <contribution type="trainCar" id="{CyberExpress1703d-kiha48kazekkoA-bmp}">
@@ -139,7 +139,7 @@
       <company>JR East</company>
       <type>KiHa 48 View Coaster Kazekko</type>
       <name>Standard formation</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>Two-car formation only. This excursion railcar was rebuilt from a KiHa 48 and features large windows that open down to floor level and a retro interior. It is based in Sendai and operates on various JR East lines.</description>
       <fare>550</fare>
       <price>38500000</price>
@@ -157,7 +157,7 @@
       <company>JR East</company>
       <type>KiHa 48 View Coaster Kazekko</type>
       <name>Kazekko Kururi</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>Four-car formation only. The Kazekko uses a KiHa 38 at the front when it runs on the Kururi Line.</description>
       <fare>550</fare>
       <price>38500000</price>
@@ -177,8 +177,8 @@
       <company>JR East</company>
       <type>KiHa 48 View Coaster Kazekko</type>
       <name>Kazekko Aizu Tadami</name>
-      <author>Ichii</author>
-      <description>Three-car formation only. This Kazekko service ran from Nagaoka in Niigata Prefecture to Tadami in Fukushima Prefecture. A regular railcar acted as a windbreak through the Rokujūrigoe Tunnel.</description>
+      <author>Itchy</author>
+      <description>Three-car formation only. This Kazekko service ran from Nagaoka in Niigata Prefecture to Tadami in Fukushima Prefecture. A regular railcar acted as a windbreak through the Rokujurigoe Tunnel.</description>
       <fare>550</fare>
       <price>38500000</price>
       <triprange>middle</triprange>
@@ -197,7 +197,7 @@
       <company>JR East</company>
       <type>KiHa 48 View Coaster Kazekko</type>
       <name>Kazekko Senzan Momiji</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>Two-car formation only. The Kazekko ran on the Senzan Line with a regular railcar whose more powerful engine helped it climb the steep grades along the route.</description>
       <fare>550</fare>
       <price>38500000</price>
@@ -214,9 +214,9 @@
     <contribution type="train" id="{CyberExpress1703d-kiha48kazekko-hanakairo}">
       <company>JR East</company>
       <type>KiHa 48 View Coaster Kazekko</type>
-      <name>Kazekko Hana Kairō</name>
-      <author>Ichii</author>
-      <description>※2両編成のみ※　山形鉄道フラワー長井線を運行した風っこ号です。途中に急勾配があるため、エンジンが強力な一般車両を連結しました。</description>
+      <name>Kazekko Hana Kairo</name>
+      <author>Itchy</author>
+      <description>Note: 2-car formation only. This is the Kazekko train that operated on the Yamagata Railway Flower Nagai Line. Because of steep gradients along the route, a standard railcar with a more powerful engine was coupled to it.</description>
       <fare>550</fare>
       <price>38500000</price>
       <triprange>middle</triprange>
@@ -233,8 +233,8 @@
       <company>JR West</company>
       <type>KiHa 40</type>
       <name>San'in Main Line</name>
-      <author>Ichii</author>
-      <description>A KiHa 40 series diesel railcar used on the San'in Main Line in Tottori and Hyōgo prefectures.</description>
+      <author>Itchy</author>
+      <description>A KiHa 40 series diesel railcar used on the San'in Main Line in Tottori and Hyogo prefectures.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -247,9 +247,9 @@
     <contribution type="train" id="{CyberExpress1703d-kiha40himi}">
       <company>JR West</company>
       <type>KiHa 40</type>
-      <name>Himi and Jōhana lines</name>
-      <author>Ichii</author>
-      <description>A KiHa 40 series diesel railcar used on the Himi and Jōhana lines.</description>
+      <name>Himi and Johana lines</name>
+      <author>Itchy</author>
+      <description>A KiHa 40 series diesel railcar used on the Himi and Johana lines.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -263,7 +263,7 @@
       <company>JR West</company>
       <type>KiHa 40</type>
       <name>Kibi Line and others</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>A KiHa 40 series diesel railcar used in the Okayama area.</description>
       <fare>500</fare>
       <price>35000000</price>
@@ -277,9 +277,9 @@
     <contribution type="train" id="{CyberExpress1703d-kiha52oito}">
       <company>JR West</company>
       <type>KiHa 52</type>
-      <name>Ōito Line</name>
-      <author>Ichii</author>
-      <description>A KiHa 52 used on the Ōito Line.</description>
+      <name>Oito Line</name>
+      <author>Itchy</author>
+      <description>A KiHa 52 used on the Oito Line.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>95</amenity>
@@ -293,7 +293,7 @@
       <company>JR East</company>
       <type>KiHa 100 series</type>
       <name>Aterazawa Line</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>A KiHa 100 series train (KiHa 101) used on the Aterazawa Line. It has longitudinal seating throughout and no toilets.</description>
       <fare>400</fare>
       <price>35000000</price>
@@ -308,7 +308,7 @@
       <company>JR East</company>
       <type>KiHa 110 series</type>
       <name>Rikuu East and Rikuu West lines</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>A KiHa 110 series diesel railcar used on the Rikuu East and Rikuu West lines, with a livery that differs from those of other lines.</description>
       <fare>500</fare>
       <price>35000000</price>
@@ -323,7 +323,7 @@
       <company>JR East</company>
       <type>KiHa 111–112 series</type>
       <name>Rikuu East and Rikuu West lines</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>A KiHa 111–112 series train used on the Rikuu East and Rikuu West lines.</description>
       <fare>500</fare>
       <price>35000000</price>
@@ -351,7 +351,7 @@
       <company>JR East</company>
       <type>KiHa E120</type>
       <name />
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>A new diesel railcar used on the Ban'etsu West, Uetsu, and Yonesaka lines.</description>
       <fare>500</fare>
       <price>35000000</price>
@@ -366,7 +366,7 @@
       <company>JR East</company>
       <type>KiHa E130</type>
       <name>Suigun Line</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>A new diesel railcar used on the Suigun Line.</description>
       <fare>500</fare>
       <price>35000000</price>
@@ -381,7 +381,7 @@
       <company>JR East</company>
       <type>KiHa E131–132 series</type>
       <name>Suigun Line</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>A two-car KiHa E131–E132 train used on the Suigun Line.</description>
       <fare>500</fare>
       <price>35000000</price>
@@ -409,7 +409,7 @@
       <company>JR East</company>
       <type>KiHa E200</type>
       <name>Koumi</name>
-      <author>Ichii</author>
+      <author>Itchy</author>
       <description>Introduced in 2007 as the world's first diesel hybrid train, this railcar runs on the Koumi Line.</description>
       <fare>500</fare>
       <price>40000000</price>
@@ -423,85 +423,86 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="title" source="Diesel Multiple Unit Set">気動車セット</text>
-        <text field="author" source="Ichii">いっちー</text>
+        <text field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko}" field="type" source="KiHa 48 View Coaster Kazekko">キハ48形 びゅうコースター風っこ</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko}" field="name" source="Standard formation">基本編成</text>
-        <text contribution="{CyberExpress1703d-kiha48kazekko}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha48kazekko}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko}" field="description" source="Two-car formation only. This excursion railcar was rebuilt from a KiHa 48 and features large windows that open down to floor level and a retro interior. It is based in Sendai and operates on various JR East lines.">※2両編成のみ※　キハ48を改造したトロッコ車両です。足元まで開いた大きな窓と、レトロ調の車内が特徴です。所属は仙台ですが、JR東日本の各線に出張して運行しています。</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-kururi}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-kururi}" field="type" source="KiHa 48 View Coaster Kazekko">キハ48形 びゅうコースター風っこ</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-kururi}" field="name" source="Kazekko Kururi">風っこくるり号</text>
-        <text contribution="{CyberExpress1703d-kiha48kazekko-kururi}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha48kazekko-kururi}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-kururi}" field="description" source="Four-car formation only. The Kazekko uses a KiHa 38 at the front when it runs on the Kururi Line.">※4両編成のみ※　久留里線で運行する風っこは、先頭にキハ38系を連結します。</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-tadami}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-tadami}" field="type" source="KiHa 48 View Coaster Kazekko">キハ48形 びゅうコースター風っこ</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-tadami}" field="name" source="Kazekko Aizu Tadami">風っこ会津只見号</text>
-        <text contribution="{CyberExpress1703d-kiha48kazekko-tadami}" field="author" source="Ichii">いっちー</text>
-        <text contribution="{CyberExpress1703d-kiha48kazekko-tadami}" field="description" source="Three-car formation only. This Kazekko service ran from Nagaoka in Niigata Prefecture to Tadami in Fukushima Prefecture. A regular railcar acted as a windbreak through the Rokujūrigoe Tunnel.">※3両編成のみ※　新潟県の長岡から福島県の只見まで運行した風っこ号です。途中に六十里越トンネルがあるため、風除け用に一般車両を連結しました。</text>
+        <text contribution="{CyberExpress1703d-kiha48kazekko-tadami}" field="author" source="Itchy">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha48kazekko-tadami}" field="description" source="Three-car formation only. This Kazekko service ran from Nagaoka in Niigata Prefecture to Tadami in Fukushima Prefecture. A regular railcar acted as a windbreak through the Rokujurigoe Tunnel.">※3両編成のみ※　新潟県の長岡から福島県の只見まで運行した風っこ号です。途中に六十里越トンネルがあるため、風除け用に一般車両を連結しました。</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-senzan}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-senzan}" field="type" source="KiHa 48 View Coaster Kazekko">キハ48形 びゅうコースター風っこ</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-senzan}" field="name" source="Kazekko Senzan Momiji">風っこ仙山もみじ号</text>
-        <text contribution="{CyberExpress1703d-kiha48kazekko-senzan}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha48kazekko-senzan}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-senzan}" field="description" source="Two-car formation only. The Kazekko ran on the Senzan Line with a regular railcar whose more powerful engine helped it climb the steep grades along the route.">※2両編成のみ※　仙山線を運行した風っこ号です。途中に急勾配があるため、エンジンが強力な一般車両を連結しました。</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-hanakairo}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kiha48kazekko-hanakairo}" field="type" source="KiHa 48 View Coaster Kazekko">キハ48形 びゅうコースター風っこ</text>
-        <text contribution="{CyberExpress1703d-kiha48kazekko-hanakairo}" field="name" source="Kazekko Hana Kairō">風っこ花回廊号</text>
-        <text contribution="{CyberExpress1703d-kiha48kazekko-hanakairo}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha48kazekko-hanakairo}" field="name" source="Kazekko Hana Kairo">風っこ花回廊号</text>
+        <text contribution="{CyberExpress1703d-kiha48kazekko-hanakairo}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha40sanin}" field="company" source="JR West">JR西日本</text>
         <text contribution="{CyberExpress1703d-kiha40sanin}" field="type" source="KiHa 40">キハ40形</text>
         <text contribution="{CyberExpress1703d-kiha40sanin}" field="name" source="San'in Main Line">山陰本線</text>
-        <text contribution="{CyberExpress1703d-kiha40sanin}" field="author" source="Ichii">いっちー</text>
-        <text contribution="{CyberExpress1703d-kiha40sanin}" field="description" source="A KiHa 40 series diesel railcar used on the San'in Main Line in Tottori and Hyōgo prefectures.">鳥取県、兵庫県内の山陰本線を走るキハ40系列です。</text>
+        <text contribution="{CyberExpress1703d-kiha40sanin}" field="author" source="Itchy">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha40sanin}" field="description" source="A KiHa 40 series diesel railcar used on the San'in Main Line in Tottori and Hyogo prefectures.">鳥取県、兵庫県内の山陰本線を走るキハ40系列です。</text>
         <text contribution="{CyberExpress1703d-kiha40himi}" field="company" source="JR West">JR西日本</text>
         <text contribution="{CyberExpress1703d-kiha40himi}" field="type" source="KiHa 40">キハ40形</text>
-        <text contribution="{CyberExpress1703d-kiha40himi}" field="name" source="Himi and Jōhana lines">氷見・城端線</text>
-        <text contribution="{CyberExpress1703d-kiha40himi}" field="author" source="Ichii">いっちー</text>
-        <text contribution="{CyberExpress1703d-kiha40himi}" field="description" source="A KiHa 40 series diesel railcar used on the Himi and Jōhana lines.">氷見線と城端線を走るキハ40系列です。</text>
+        <text contribution="{CyberExpress1703d-kiha40himi}" field="name" source="Himi and Johana lines">氷見・城端線</text>
+        <text contribution="{CyberExpress1703d-kiha40himi}" field="author" source="Itchy">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha40himi}" field="description" source="A KiHa 40 series diesel railcar used on the Himi and Johana lines.">氷見線と城端線を走るキハ40系列です。</text>
         <text contribution="{CyberExpress1703d-kiha40kibi}" field="company" source="JR West">JR西日本</text>
         <text contribution="{CyberExpress1703d-kiha40kibi}" field="type" source="KiHa 40">キハ40形</text>
         <text contribution="{CyberExpress1703d-kiha40kibi}" field="name" source="Kibi Line and others">吉備線ほか</text>
-        <text contribution="{CyberExpress1703d-kiha40kibi}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha40kibi}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha40kibi}" field="description" source="A KiHa 40 series diesel railcar used in the Okayama area.">岡山地区を走るキハ40系列です。</text>
         <text contribution="{CyberExpress1703d-kiha52oito}" field="company" source="JR West">JR西日本</text>
         <text contribution="{CyberExpress1703d-kiha52oito}" field="type" source="KiHa 52">キハ52形</text>
-        <text contribution="{CyberExpress1703d-kiha52oito}" field="name" source="Ōito Line">大糸線</text>
-        <text contribution="{CyberExpress1703d-kiha52oito}" field="author" source="Ichii">いっちー</text>
-        <text contribution="{CyberExpress1703d-kiha52oito}" field="description" source="A KiHa 52 used on the Ōito Line.">大糸線を走るキハ52形です。</text>
+        <text contribution="{CyberExpress1703d-kiha52oito}" field="name" source="Oito Line">大糸線</text>
+        <text contribution="{CyberExpress1703d-kiha52oito}" field="author" source="Itchy">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha52oito}" field="description" source="A KiHa 52 used on the Oito Line.">大糸線を走るキハ52形です。</text>
         <text contribution="{CyberExpress1703d-kiha101aterazawa}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kiha101aterazawa}" field="type" source="KiHa 100 series">キハ100系</text>
         <text contribution="{CyberExpress1703d-kiha101aterazawa}" field="name" source="Aterazawa Line">左沢線</text>
-        <text contribution="{CyberExpress1703d-kiha101aterazawa}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha101aterazawa}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha101aterazawa}" field="description" source="A KiHa 100 series train (KiHa 101) used on the Aterazawa Line. It has longitudinal seating throughout and no toilets.">左沢線を走るキハ100系(キハ101形)です。トイレなし、オールロングシートの編成です。</text>
         <text contribution="{CyberExpress1703d-kiha110riku}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kiha110riku}" field="type" source="KiHa 110 series">キハ110系</text>
         <text contribution="{CyberExpress1703d-kiha110riku}" field="name" source="Rikuu East and Rikuu West lines">陸羽東線･陸羽西線</text>
-        <text contribution="{CyberExpress1703d-kiha110riku}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha110riku}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha110riku}" field="description" source="A KiHa 110 series diesel railcar used on the Rikuu East and Rikuu West lines, with a livery that differs from those of other lines.">陸羽東線・陸羽西線を走るキハ110系です。他の路線とは車体の色が異なります。</text>
         <text contribution="{CyberExpress1703d-kiha111riku}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kiha111riku}" field="type" source="KiHa 111–112 series">キハ111･112系</text>
         <text contribution="{CyberExpress1703d-kiha111riku}" field="name" source="Rikuu East and Rikuu West lines">陸羽東線･陸羽西線</text>
-        <text contribution="{CyberExpress1703d-kiha111riku}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kiha111riku}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kiha111riku}" field="description" source="A KiHa 111–112 series train used on the Rikuu East and Rikuu West lines.">陸羽東線･陸羽西線を走るキハ111･112系です。</text>
         <text contribution="{CyberExpress1703d-kihaE120}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kihaE120}" field="type" source="KiHa E120">キハE120形</text>
-        <text contribution="{CyberExpress1703d-kihaE120}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kihaE120}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kihaE120}" field="description" source="A new diesel railcar used on the Ban'etsu West, Uetsu, and Yonesaka lines.">磐越西線・羽越線・米坂線を走る新型の気動車です。</text>
         <text contribution="{CyberExpress1703d-kihaE130}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kihaE130}" field="type" source="KiHa E130">キハE130形</text>
         <text contribution="{CyberExpress1703d-kihaE130}" field="name" source="Suigun Line">水郡線</text>
-        <text contribution="{CyberExpress1703d-kihaE130}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kihaE130}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kihaE130}" field="description" source="A new diesel railcar used on the Suigun Line.">水郡線を走る新型の気動車です。</text>
         <text contribution="{CyberExpress1703d-kihaE131}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kihaE131}" field="type" source="KiHa E131–132 series">キハE131･132系</text>
         <text contribution="{CyberExpress1703d-kihaE131}" field="name" source="Suigun Line">水郡線</text>
-        <text contribution="{CyberExpress1703d-kihaE131}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kihaE131}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kihaE131}" field="description" source="A two-car KiHa E131–E132 train used on the Suigun Line.">水郡線を走る2両編成のキハE131･132系です。</text>
         <text contribution="{CyberExpress1703d-kihaE200}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-kihaE200}" field="type" source="KiHa E200">キハE200形</text>
         <text contribution="{CyberExpress1703d-kihaE200}" field="name" source="Koumi">こうみ号</text>
-        <text contribution="{CyberExpress1703d-kihaE200}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-kihaE200}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-kihaE200}" field="description" source="Introduced in 2007 as the world's first diesel hybrid train, this railcar runs on the Koumi Line.">2007年に、世界初のディーゼルハイブリッド電車として登場した車両です。小海線を走ります。</text>
+        <text contribution="{CyberExpress1703d-kiha48kazekko-hanakairo}" field="description" source="Note: 2-car formation only. This is the Kazekko train that operated on the Yamagata Railway Flower Nagai Line. Because of steep gradients along the route, a standard railcar with a more powerful engine was coupled to it.">※2両編成のみ※　山形鉄道フラワー長井線を運行した風っこ号です。途中に急勾配があるため、エンジンが強力な一般車両を連結しました。</text>
       </locale>
     </localizations>
   </plug-in>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>小湊鐵道・いすみ鉄道車両プラグイン</title>
-		<author>Ichii</author>
+		<title>Kominato and Isumi Railway Plugin</title>
+		<author>Itchy</author>
 		<homepage>http://www.geocities.jp/cyber_express_1703d/freetrain/FT_plugin.html</homepage>
 		<!-- いすみ200 -->
 		<contribution type="trainCar" id="{cyber-express-1703d-040417-isumi200}-a">
@@ -13,13 +13,11 @@
 			<seatedcapacity>44</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{cyber-express-1703d-040417-isumi200}">
-			<company>いすみ鉄道</company>
-			<type>いすみ200形</type>
-			<name>いすみ線</name>
-			<author>Ichii</author>
-			<description>
-千葉県の大原～上総中野を結ぶ第三セクター、いすみ鉄道の車両です。
-		</description>
+			<company>Isumi Railway</company>
+			<type>Isumi 200 Series</type>
+			<name>Isumi Line</name>
+			<author>Itchy</author>
+			<description>An Isumi Railway train travelling from Ohara (in the Chiba Prefecture) to Kazusa Nakano on a 3rd Sector line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<triprange>middle</triprange>
@@ -39,15 +37,11 @@
 			<seatedcapacity>60</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{cyber-express-1703d-040417-kominato200}">
-			<company>小湊鐵道</company>
-			<type>KiHa 200</type>
+			<company>Kominato Railway</company>
+			<type>KiHa 200 Series</type>
 			<name />
-			<author>Ichii</author>
-			<description>
-千葉県の五井～上総中野を結ぶ私鉄、小湊鐵道の車両。
-国鉄への乗入れを考慮し国鉄キハ20形に準じて製作された車両で、以前は国鉄千葉駅へ乗入れていたが現在は設定されていない。
-編成両数は1両から5両。全14両が製作され現在も活躍中である。 
-		</description>
+			<author>Itchy</author>
+			<description>A Kominato Railway train travelling from Goi (in the Chiba Prefecture) to Kazusa Nakano. This vehicle was manufactured to conform to JNR's KiHa 20 and used to drive to Chiba Station, but hasn't been in service there recently. Supports from 1 to 5-car formations. A total of 14 were produced and all are still active.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -59,10 +53,19 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Ichii">いっちー</text>
-				<text contribution="{cyber-express-1703d-040417-isumi200}" field="author" source="Ichii">いっちー</text>
-				<text contribution="{cyber-express-1703d-040417-kominato200}" field="type" source="KiHa 200">キハ200形</text>
-				<text contribution="{cyber-express-1703d-040417-kominato200}" field="author" source="Ichii">いっちー</text>
+				<text field="author" source="Itchy">いっちー</text>
+				<text contribution="{cyber-express-1703d-040417-isumi200}" field="author" source="Itchy">いっちー</text>
+				<text contribution="{cyber-express-1703d-040417-kominato200}" field="type" source="KiHa 200 Series">キハ200形</text>
+				<text contribution="{cyber-express-1703d-040417-kominato200}" field="author" source="Itchy">いっちー</text>
+				<text field="title" source="Kominato and Isumi Railway Plugin">小湊鐵道・いすみ鉄道車両プラグイン</text>
+				<text contribution="{cyber-express-1703d-040417-isumi200}" field="name" source="Isumi Line">いすみ線</text>
+				<text contribution="{cyber-express-1703d-040417-isumi200}" field="description" source="An Isumi Railway train travelling from Ohara (in the Chiba Prefecture) to Kazusa Nakano on a 3rd Sector line.">千葉県の大原～上総中野を結ぶ第三セクター、いすみ鉄道の車両です。</text>
+				<text contribution="{cyber-express-1703d-040417-isumi200}" field="company" source="Isumi Railway">いすみ鉄道</text>
+				<text contribution="{cyber-express-1703d-040417-isumi200}" field="type" source="Isumi 200 Series">いすみ200形</text>
+				<text contribution="{cyber-express-1703d-040417-kominato200}" field="description" source="A Kominato Railway train travelling from Goi (in the Chiba Prefecture) to Kazusa Nakano. This vehicle was manufactured to conform to JNR's KiHa 20 and used to drive to Chiba Station, but hasn't been in service there recently. Supports from 1 to 5-car formations. A total of 14 were produced and all are still active.">千葉県の五井～上総中野を結ぶ私鉄、小湊鐵道の車両。
+国鉄への乗入れを考慮し国鉄キハ20形に準じて製作された車両で、以前は国鉄千葉駅へ乗入れていたが現在は設定されていない。
+編成両数は1両から5両。全14両が製作され現在も活躍中である。</text>
+				<text contribution="{cyber-express-1703d-040417-kominato200}" field="company" source="Kominato Railway">小湊鐵道</text>
 			</locale>
 		</localizations>
 	</plug-in>

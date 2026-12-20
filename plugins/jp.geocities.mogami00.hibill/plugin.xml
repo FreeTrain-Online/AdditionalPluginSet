@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>貸しビル(3x4)</title>
+    <title>Office Building (3×4)</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-buildingi-building-hibill2-picture-2E1004005113}">
       <picture src="hibill.png" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-hibill2-E07233000ED8}">
-      <group>貸しビル(3x4)</group>
+      <group>Office building (3×4)</group>
       <structure>
         <category byid="1101" />
       </structure>
@@ -47,6 +47,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Office Building (3×4)">貸しビル(3x4)</text>
+        <text contribution="{mogami-building-hibill2-E07233000ED8}" field="group" source="Office building (3×4)">貸しビル(3x4)</text>
       </locale>
     </localizations>
   </plug-in>

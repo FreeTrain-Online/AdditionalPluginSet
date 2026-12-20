@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>駅車止めプラグイン</title>
-    <author>201-nishi(駅は綾瀬ヒロ氏、バラストは花菱烈火氏)</author>
+    <title>Station Buffer Stop Plugin</title>
+    <author>201-nishi (station by Hiro Ayase, ballast by HanabishiRekka)</author>
     <homepage>http://niconiwa.wiki.fc2.com/</homepage>
   
 　<contribution type="picture" id="{201-nishi-picture-stoprailstation-A0DB42934E04}">
       <picture src="stoprailstation.png" />
     </contribution>
     <contribution type="railStationary" id="{201-nishi-railStationary-stoprailstation-A0DB42934E04-A}">
-      <group>花菱バラスト車止め(駅)</group>
+      <group>Hanabishi Ballast Buffer Stop (Station)</group>
       <price>100000</price>
       <size>1,1</size>
       <height>1</height>
@@ -18,7 +18,7 @@
       <category byid="80" />
     </contribution>
     <contribution type="railStationary" id="{201-nishi-railStationary-stoprailstation-A0DB42934E04-B}">
-      <group>花菱バラスト車止め(駅)</group>
+      <group>Hanabishi Ballast Buffer Stop (Station)</group>
       <price>100000</price>
       <size>1,1</size>
       <height>1</height>
@@ -28,7 +28,7 @@
       <category byid="80" />
     </contribution>
     <contribution type="railStationary" id="{201-nishi-railStationary-stoprailstation-A0DB42934E04-C}">
-      <group>花菱バラスト車止め(駅)</group>
+      <group>Hanabishi Ballast Buffer Stop (Station)</group>
       <price>100000</price>
       <size>1,1</size>
       <height>1</height>
@@ -38,7 +38,7 @@
       <category byid="80" />
     </contribution>
     <contribution type="railStationary" id="{201-nishi-railStationary-stoprailstation-A0DB42934E04-D}">
-      <group>花菱バラスト車止め(駅)</group>
+      <group>Hanabishi Ballast Buffer Stop (Station)</group>
       <price>100000</price>
       <size>1,1</size>
       <height>1</height>
@@ -48,7 +48,7 @@
       <category byid="80" />
     </contribution>
     <contribution type="railStationary" id="{201-nishi-railStationary-stoprailstation-A0DB42934E04-E}">
-      <group>花菱バラスト車止め(駅)</group>
+      <group>Hanabishi Ballast Buffer Stop (Station)</group>
       <price>100000</price>
       <size>1,1</size>
       <height>1</height>
@@ -58,7 +58,7 @@
       <category byid="80" />
     </contribution>
     <contribution type="railStationary" id="{201-nishi-railStationary-stoprailstation-A0DB42934E04-F}">
-      <group>花菱バラスト車止め(駅)</group>
+      <group>Hanabishi Ballast Buffer Stop (Station)</group>
       <price>100000</price>
       <size>1,1</size>
       <height>1</height>
@@ -68,7 +68,7 @@
       <category byid="80" />
     </contribution>
     <contribution type="railStationary" id="{201-nishi-railStationary-stoprailstation-A0DB42934E04-G}">
-      <group>花菱バラスト車止め(駅)</group>
+      <group>Hanabishi Ballast Buffer Stop (Station)</group>
       <price>100000</price>
       <size>1,1</size>
       <height>1</height>
@@ -78,7 +78,7 @@
       <category byid="80" />
     </contribution>
     <contribution type="railStationary" id="{201-nishi-railStationary-stoprailstation-A0DB42934E04-H}">
-      <group>花菱バラスト車止め(駅)</group>
+      <group>Hanabishi Ballast Buffer Stop (Station)</group>
       <price>100000</price>
       <size>1,1</size>
       <height>1</height>
@@ -87,4 +87,18 @@
       </sprite>
       <category byid="80" />
     </contribution>
+    <localizations schemaVersion="1" sourceLocale="en">
+      <locale lang="ja">
+        <text field="title" source="Station Buffer Stop Plugin">駅車止めプラグイン</text>
+        <text field="author" source="201-nishi (station by Hiro Ayase, ballast by HanabishiRekka)">201-nishi(駅は綾瀬ヒロ氏、バラストは花菱烈火氏)</text>
+        <text contribution="{201-nishi-railStationary-stoprailstation-A0DB42934E04-A}" field="group" source="Hanabishi Ballast Buffer Stop (Station)">花菱バラスト車止め(駅)</text>
+        <text contribution="{201-nishi-railStationary-stoprailstation-A0DB42934E04-B}" field="group" source="Hanabishi Ballast Buffer Stop (Station)">花菱バラスト車止め(駅)</text>
+        <text contribution="{201-nishi-railStationary-stoprailstation-A0DB42934E04-C}" field="group" source="Hanabishi Ballast Buffer Stop (Station)">花菱バラスト車止め(駅)</text>
+        <text contribution="{201-nishi-railStationary-stoprailstation-A0DB42934E04-D}" field="group" source="Hanabishi Ballast Buffer Stop (Station)">花菱バラスト車止め(駅)</text>
+        <text contribution="{201-nishi-railStationary-stoprailstation-A0DB42934E04-E}" field="group" source="Hanabishi Ballast Buffer Stop (Station)">花菱バラスト車止め(駅)</text>
+        <text contribution="{201-nishi-railStationary-stoprailstation-A0DB42934E04-F}" field="group" source="Hanabishi Ballast Buffer Stop (Station)">花菱バラスト車止め(駅)</text>
+        <text contribution="{201-nishi-railStationary-stoprailstation-A0DB42934E04-G}" field="group" source="Hanabishi Ballast Buffer Stop (Station)">花菱バラスト車止め(駅)</text>
+        <text contribution="{201-nishi-railStationary-stoprailstation-A0DB42934E04-H}" field="group" source="Hanabishi Ballast Buffer Stop (Station)">花菱バラスト車止め(駅)</text>
+      </locale>
+    </localizations>
   </plug-in>

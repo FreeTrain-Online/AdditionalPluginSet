@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Railway facilities</title>
-		<author>Ichii</author>
+		<author>Itchy</author>
 		<homepage />
 		<contribution type="picture" id="{E02D2B53-B41A-4071-1703d-D63D20E84534}">
 			<picture src="kokakyoA12.png" />
 		</contribution>
 		<contribution type="railStationary" id="{E02D2B53-B41A-4071-1703d-D63D20E84534}-A">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -20,7 +20,7 @@
 			<picture src="kokakyoA1B2.png" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA1-sokudo}-A">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -30,7 +30,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA1-sokudo}-B">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -40,7 +40,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA1-sokudo}-C">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -50,7 +50,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA1-sokudo}-D">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -60,7 +60,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA1-sokudo}-E">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -70,7 +70,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA1-sokudo}-F">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -80,7 +80,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA1-sokudo}-G">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -90,7 +90,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA1-sokudo}-H">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -103,7 +103,7 @@
 			<picture src="kokakyoA22.png" />
 		</contribution>
 		<contribution type="railStationary" id="{D6CED176-6E27-4506-1703d-9952D5C4DEED}-A">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -116,7 +116,7 @@
 			<picture src="kokakyoA2B2.png" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA2-sokudo}-A">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -126,7 +126,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA2-sokudo}-B">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -136,7 +136,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA2-sokudo}-C">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -146,7 +146,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA2-sokudo}-D">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -156,7 +156,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA2-sokudo}-E">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -166,7 +166,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA2-sokudo}-F">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -176,7 +176,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA2-sokudo}-G">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -186,7 +186,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA2-sokudo}-H">
-			<group>高架橋(側道付)</group>
+			<group>Viaduct (with Side Road)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -199,7 +199,7 @@
 			<picture src="kokakyoA2B3.png" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA3-sokudo}-A">
-			<group>高架橋(複合)</group>
+			<group>Viaduct (Composite)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -209,7 +209,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA3-sokudo}-B">
-			<group>高架橋(複合)</group>
+			<group>Viaduct (Composite)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -219,7 +219,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA3-sokudo}-C">
-			<group>高架橋(複合)</group>
+			<group>Viaduct (Composite)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -229,7 +229,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA3-sokudo}-D">
-			<group>高架橋(複合)</group>
+			<group>Viaduct (Composite)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -239,7 +239,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA3-sokudo}-E">
-			<group>高架橋(複合)</group>
+			<group>Viaduct (Composite)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -249,7 +249,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA3-sokudo}-F">
-			<group>高架橋(複合)</group>
+			<group>Viaduct (Composite)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -259,7 +259,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA3-sokudo}-G">
-			<group>高架橋(複合)</group>
+			<group>Viaduct (Composite)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -269,7 +269,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA3-sokudo}-H">
-			<group>高架橋(複合)</group>
+			<group>Viaduct (Composite)</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -282,7 +282,7 @@
 			<picture src="kokakyoComp1.png" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi}-A">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>1,4</size>
 			<height>2</height>
@@ -292,7 +292,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi}-B">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>4,1</size>
 			<height>2</height>
@@ -302,7 +302,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi}-C">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>1,4</size>
 			<height>2</height>
@@ -312,7 +312,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi}-D">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>4,1</size>
 			<height>2</height>
@@ -322,7 +322,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi}-E">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -332,7 +332,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi}-F">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>4,1</size>
 			<height>1</height>
@@ -342,7 +342,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi}-G">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -352,7 +352,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi}-H">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>4,1</size>
 			<height>1</height>
@@ -365,7 +365,7 @@
 			<picture src="kokakyoComp2.png" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi2}-A">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>2,3</size>
 			<height>1</height>
@@ -375,7 +375,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kumi2}-B">
-			<group>高架橋(組合せ)</group>
+			<group>Viaduct (Combination)</group>
 			<price>1200000</price>
 			<size>3,2</size>
 			<height>1</height>
@@ -388,7 +388,7 @@
 			<picture src="kokakyoSinkansen.png" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-A">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -398,7 +398,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-B">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -408,7 +408,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-C">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -418,7 +418,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-D">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -428,7 +428,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-E">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -438,7 +438,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-F">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -448,7 +448,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-G">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -458,7 +458,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-H">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -468,7 +468,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-I">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>1200000</price>
 			<size>2,2</size>
 			<height>2</height>
@@ -478,7 +478,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan}-J">
-			<group>高架橋(新幹線)</group>
+			<group>Viaduct (Shinkansen)</group>
 			<price>1200000</price>
 			<size>2,2</size>
 			<height>2</height>
@@ -491,7 +491,7 @@
 			<picture src="kokakyoSinkansen2.png" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-A">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -501,7 +501,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-B">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -511,7 +511,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-C">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -521,7 +521,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-D">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -531,7 +531,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-E">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -541,7 +541,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-F">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -551,7 +551,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-G">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -561,7 +561,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-H">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -571,7 +571,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-I">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -581,7 +581,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan2}-J">
-			<group>新幹線跨道橋1</group>
+			<group>Shinkansen Rail-over-Road Bridge 1</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -596,7 +596,7 @@
 			</picture>
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan3}-A">
-			<group>新幹線跨道橋2</group>
+			<group>Shinkansen Rail-over-Road Bridge 2</group>
 			<price>2000000</price>
 			<size>5,2</size>
 			<height>2</height>
@@ -606,7 +606,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan3}-B">
-			<group>新幹線跨道橋2</group>
+			<group>Shinkansen Rail-over-Road Bridge 2</group>
 			<price>2000000</price>
 			<size>2,5</size>
 			<height>2</height>
@@ -616,7 +616,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan3}-C">
-			<group>新幹線跨道橋2</group>
+			<group>Shinkansen Rail-over-Road Bridge 2</group>
 			<price>3000000</price>
 			<size>6,2</size>
 			<height>2</height>
@@ -626,7 +626,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan3}-D">
-			<group>新幹線跨道橋2</group>
+			<group>Shinkansen Rail-over-Road Bridge 2</group>
 			<price>3000000</price>
 			<size>2,6</size>
 			<height>2</height>
@@ -636,7 +636,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan3}-E">
-			<group>新幹線跨道橋2</group>
+			<group>Shinkansen Rail-over-Road Bridge 2</group>
 			<price>3000000</price>
 			<size>6,2</size>
 			<height>2</height>
@@ -646,7 +646,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1703d-kokakyoA-kan3}-F">
-			<group>新幹線跨道橋2</group>
+			<group>Shinkansen Rail-over-Road Bridge 2</group>
 			<price>3000000</price>
 			<size>2,6</size>
 			<height>2</height>
@@ -658,7 +658,69 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Railway facilities">鉄道施設</text>
-				<text field="author" source="Ichii">いっちー</text>
+				<text field="author" source="Itchy">いっちー</text>
+				<text contribution="{E02D2B53-B41A-4071-1703d-D63D20E84534}-A" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA1-sokudo}-A" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA1-sokudo}-B" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA1-sokudo}-C" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA1-sokudo}-D" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA1-sokudo}-E" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA1-sokudo}-F" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA1-sokudo}-G" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA1-sokudo}-H" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{D6CED176-6E27-4506-1703d-9952D5C4DEED}-A" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA2-sokudo}-A" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA2-sokudo}-B" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA2-sokudo}-C" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA2-sokudo}-D" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA2-sokudo}-E" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA2-sokudo}-F" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA2-sokudo}-G" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA2-sokudo}-H" field="group" source="Viaduct (with Side Road)">高架橋(側道付)</text>
+				<text contribution="{1703d-kokakyoA3-sokudo}-A" field="group" source="Viaduct (Composite)">高架橋(複合)</text>
+				<text contribution="{1703d-kokakyoA3-sokudo}-B" field="group" source="Viaduct (Composite)">高架橋(複合)</text>
+				<text contribution="{1703d-kokakyoA3-sokudo}-C" field="group" source="Viaduct (Composite)">高架橋(複合)</text>
+				<text contribution="{1703d-kokakyoA3-sokudo}-D" field="group" source="Viaduct (Composite)">高架橋(複合)</text>
+				<text contribution="{1703d-kokakyoA3-sokudo}-E" field="group" source="Viaduct (Composite)">高架橋(複合)</text>
+				<text contribution="{1703d-kokakyoA3-sokudo}-F" field="group" source="Viaduct (Composite)">高架橋(複合)</text>
+				<text contribution="{1703d-kokakyoA3-sokudo}-G" field="group" source="Viaduct (Composite)">高架橋(複合)</text>
+				<text contribution="{1703d-kokakyoA3-sokudo}-H" field="group" source="Viaduct (Composite)">高架橋(複合)</text>
+				<text contribution="{1703d-kokakyoA-kumi}-A" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi}-B" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi}-C" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi}-D" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi}-E" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi}-F" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi}-G" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi}-H" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi2}-A" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kumi2}-B" field="group" source="Viaduct (Combination)">高架橋(組合せ)</text>
+				<text contribution="{1703d-kokakyoA-kan}-A" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-B" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-C" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-D" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-E" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-F" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-G" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-H" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-I" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan}-J" field="group" source="Viaduct (Shinkansen)">高架橋(新幹線)</text>
+				<text contribution="{1703d-kokakyoA-kan2}-A" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-B" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-C" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-D" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-E" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-F" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-G" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-H" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-I" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan2}-J" field="group" source="Shinkansen Rail-over-Road Bridge 1">新幹線跨道橋1</text>
+				<text contribution="{1703d-kokakyoA-kan3}-A" field="group" source="Shinkansen Rail-over-Road Bridge 2">新幹線跨道橋2</text>
+				<text contribution="{1703d-kokakyoA-kan3}-B" field="group" source="Shinkansen Rail-over-Road Bridge 2">新幹線跨道橋2</text>
+				<text contribution="{1703d-kokakyoA-kan3}-C" field="group" source="Shinkansen Rail-over-Road Bridge 2">新幹線跨道橋2</text>
+				<text contribution="{1703d-kokakyoA-kan3}-D" field="group" source="Shinkansen Rail-over-Road Bridge 2">新幹線跨道橋2</text>
+				<text contribution="{1703d-kokakyoA-kan3}-E" field="group" source="Shinkansen Rail-over-Road Bridge 2">新幹線跨道橋2</text>
+				<text contribution="{1703d-kokakyoA-kan3}-F" field="group" source="Shinkansen Rail-over-Road Bridge 2">新幹線跨道橋2</text>
 			</locale>
 		</localizations>
 	</plug-in>

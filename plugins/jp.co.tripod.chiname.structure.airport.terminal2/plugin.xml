@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>空港ターミナルＢ</title>
+		<title>Airport terminal B</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{278D9A05-BD93-400B-C477-029AC72C275F}-01">
@@ -20,8 +20,8 @@
 		</contribution>
 		<!--メインドーム-->
 		<contribution type="GenericStructure" id="{DC4BD38D-FA51-4CDC-C477-9D6F5FFC8A34}">
-			<group>空港国際線ターミナル</group>
-			<design>メインホール</design>
+			<group>International Airport terminal</group>
+			<design>Main hall</design>
 			<price>10000000000</price>
 			<size>5,7</size>
 			<height>2</height>
@@ -44,8 +44,8 @@
 			<category byid="270120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{D73E9558-7685-4A09-C477-54902A0FAF7B}">
-			<group>空港国際線ターミナル</group>
-			<design>ホール拡張</design>
+			<group>International Airport terminal</group>
+			<design>Hall expansion</design>
 			<price>10000000000</price>
 			<size>5,7</size>
 			<height>2</height>
@@ -69,8 +69,8 @@
 		</contribution>
 		<!--出発ロビー-->
 		<contribution type="GenericStructure" id="{731CF80D-81C9-41B0-C477-E06FB565850D}">
-			<group>空港搭乗口</group>
-			<design>ミラーガラス</design>
+			<group>Airport Boarding Gate</group>
+			<design>Mirror glass</design>
 			<price>60000000</price>
 			<size>2,1</size>
 			<height>2</height>
@@ -95,6 +95,13 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Airport terminal B">空港ターミナルＢ</text>
+				<text contribution="{DC4BD38D-FA51-4CDC-C477-9D6F5FFC8A34}" field="group" source="International Airport terminal">空港国際線ターミナル</text>
+				<text contribution="{DC4BD38D-FA51-4CDC-C477-9D6F5FFC8A34}" field="design" source="Main hall">メインホール</text>
+				<text contribution="{D73E9558-7685-4A09-C477-54902A0FAF7B}" field="group" source="International Airport terminal">空港国際線ターミナル</text>
+				<text contribution="{D73E9558-7685-4A09-C477-54902A0FAF7B}" field="design" source="Hall expansion">ホール拡張</text>
+				<text contribution="{731CF80D-81C9-41B0-C477-E06FB565850D}" field="group" source="Airport Boarding Gate">空港搭乗口</text>
+				<text contribution="{731CF80D-81C9-41B0-C477-E06FB565850D}" field="design" source="Mirror glass">ミラーガラス</text>
 			</locale>
 		</localizations>
 	</plug-in>

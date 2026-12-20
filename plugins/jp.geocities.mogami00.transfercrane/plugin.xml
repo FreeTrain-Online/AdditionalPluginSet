@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>トランスファークレーン</title>
+    <title>Transfer Crane</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-building-transfercrane-picture-8E6ADCD909B5}">
@@ -8,7 +8,7 @@
   </picture>
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-transfercrane-6626CC7B95F1}-0">
-      <group>トランスファークレーン</group>
+      <group>Transfer Crane</group>
       <structure>
         <category byid="280110" />
       </structure>
@@ -29,7 +29,7 @@
       <category byid="280110" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-transfercrane-6626CC7B95F1}-1">
-      <group>トランスファークレーン</group>
+      <group>Transfer Crane</group>
       <structure>
         <category byid="280110" />
       </structure>
@@ -50,7 +50,7 @@
       <category byid="280110" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-transfercrane-6626CC7B95F1}-2">
-      <group>トランスファークレーン</group>
+      <group>Transfer Crane</group>
       <structure>
         <category byid="280110" />
       </structure>
@@ -71,7 +71,7 @@
       <category byid="280110" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-transfercrane-6626CC7B95F1}-3">
-      <group>トランスファークレーン</group>
+      <group>Transfer Crane</group>
       <structure>
         <category byid="280110" />
       </structure>
@@ -94,6 +94,11 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Transfer Crane">トランスファークレーン</text>
+        <text contribution="{mogami-building-transfercrane-6626CC7B95F1}-0" field="group" source="Transfer Crane">トランスファークレーン</text>
+        <text contribution="{mogami-building-transfercrane-6626CC7B95F1}-1" field="group" source="Transfer Crane">トランスファークレーン</text>
+        <text contribution="{mogami-building-transfercrane-6626CC7B95F1}-2" field="group" source="Transfer Crane">トランスファークレーン</text>
+        <text contribution="{mogami-building-transfercrane-6626CC7B95F1}-3" field="group" source="Transfer Crane">トランスファークレーン</text>
       </locale>
     </localizations>
   </plug-in>

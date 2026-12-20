@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>GenericStructure convert underpath ては</title>
+		<title>Generic Structure Conversion: Teha - Underpass</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="com.wakwak.bast.freetrain.underpath" />
@@ -9,7 +9,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{nekoneko-nyanyanya-underpath-1}-gs">
 			<group>Underpasses</group>
-			<design>2車線道路</design>
+			<design>2-lane road</design>
 			<price>1000000</price>
 			<size>4,1</size>
 			<height>1</height>
@@ -33,7 +33,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{nekoneko-nyanyanya-underpath-5}-gs">
 			<group>Underpasses</group>
-			<design>4車線道路</design>
+			<design>4-lane road</design>
 			<price>2000000</price>
 			<size>4,2</size>
 			<height>1</height>
@@ -59,7 +59,10 @@
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
 				<text contribution="{nekoneko-nyanyanya-underpath-1}-gs" field="group" source="Underpasses">アンダーパス</text>
+				<text contribution="{nekoneko-nyanyanya-underpath-1}-gs" field="design" source="2-lane road">2車線道路</text>
 				<text contribution="{nekoneko-nyanyanya-underpath-5}-gs" field="group" source="Underpasses">アンダーパス</text>
+				<text contribution="{nekoneko-nyanyanya-underpath-5}-gs" field="design" source="4-lane road">4車線道路</text>
+				<text field="title" source="Generic Structure Conversion: Teha - Underpass">GenericStructure convert underpath ては</text>
 			</locale>
 		</localizations>
 	</plug-in>

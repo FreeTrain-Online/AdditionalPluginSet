@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両セット　1号車 / 115系長野・弥彦・身延ベース</title>
+		<title>Rolling Stock Set No. 1 / 115 series Nagano, Yahiko &amp; Minobu Base</title>
 		<author>Typhoon</author>
 		<homepage />
 		<contribution type="picture" id="{TYPHOON-JRE-115BASE-7567171D3CEF}">
@@ -44,11 +44,11 @@
 			<base carRef="{57644AE6-7FFA-351D-8FE0-7567171D3CEF}-f" />
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-E351-8FE0-7567171D3CEF}">
-			<name>スーパーあずさ</name>
+			<name>Super Azusa</name>
 			<author>Typhoon</author>
-			<type>E351 series</type>
+			<type>E351 Series</type>
 			<company>JR East</company>
-			<description>中央東線のスーパーあずさ。12両まで編成可能。</description>
+			<description>Super Azusa on the Chuo East Line. Formations of up to 12 cars.</description>
 			<fare>800</fare>
 			<price>62000000</price>
 			<amenity>130</amenity>
@@ -110,10 +110,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-H731-8FE0-7567171D3CEF}">
 			<company>JR Hokkaido</company>
-			<type>731 series</type>
+			<type>731 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>JR北海道の731系です。</description>
+			<description>JR Hokkaido's 731 Series.</description>
 			<fare>400</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -156,10 +156,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-K201-8FE0-7567171D3CEF}">
 			<company>JR Hokkaido</company>
-			<type>KiHa 201 series</type>
+			<type>KiHa 201 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>JR北海道のキハ201系です。</description>
+			<description>JR Hokkaido's KiHa 201 Series.</description>
 			<fare>400</fare>
 			<price>30000000</price>
 			<triprange>middle</triprange>
@@ -174,9 +174,9 @@
 		<contribution type="train" id="{57644AE6-7FFA-H201-8FE0-7567171D3CEF}">
 			<author>Typhoon</author>
 			<company>JR Hokkaido</company>
-			<type>731系+キハ201系</type>
+			<type>731 Series + KiHa 201 Series</type>
 			<name />
-			<description>6両のみ編成可能。</description>
+			<description>6-car formation only.</description>
 			<fare>400</fare>
 			<price>30000000</price>
 			<triprange>middle</triprange>
@@ -218,10 +218,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-D115-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>115 series</type>
-			<name>横須賀色</name>
+			<type>115 Series</type>
+			<name>Yokosuka Colors</name>
 			<author>Typhoon</author>
-			<description>中央本線などで見られる横須賀色の115系です。豊田電車区の115系が減ったため、スカ色115系も減っている。</description>
+			<description>115 series in Yokosuka livery, seen on the Chuo Main Line and elsewhere. With fewer 115 series trains assigned to Toyoda Depot, Yokosuka-livery 115 series sets have also dwindled.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -257,11 +257,11 @@
 			<base carRef="{57644AE6-7FFA-115B-8FE0-7567171D3CEF}-h" />
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-E115-8FE0-7567171D3CEF}">
-			<company>しなの鉄道</company>
-			<type>115 series</type>
-			<name>しなの鉄道色</name>
+			<company>Shinano Railway</company>
+			<type>115 Series</type>
+			<name>Shinano Colors</name>
 			<author>Typhoon</author>
-			<description>しなの鉄道にJR東日本から譲渡された115系です。</description>
+			<description>The 115 Series train Shinano Railway inherited from JR East.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -318,10 +318,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-F115-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>115 series</type>
-			<name>Shōnan livery</name>
+			<type>115 Series</type>
+			<name>Shonan Colors</name>
 			<author>Typhoon</author>
-			<description>湘南色の115系です。</description>
+			<description>115 series in Shonan livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -335,10 +335,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-I115-8FE0-7567171D3CEF}">
 			<company>JR Central</company>
-			<type>115 series</type>
-			<name>Shōnan livery</name>
+			<type>115 Series</type>
+			<name>Shonan Colors</name>
 			<author>Typhoon</author>
-			<description>湘南色の115系です。</description>
+			<description>115 series in Shonan livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -379,10 +379,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-G115-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>115 series</type>
-			<name>長野色</name>
+			<type>115 Series</type>
+			<name>Nagano Colors</name>
 			<author>Typhoon</author>
-			<description>長野色の115系です。</description>
+			<description>115 series in Nagano livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -443,11 +443,11 @@
 			<base carRef="{57644AE6-7FFA-115E-8FE0-7567171D3CEF}-h" />
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-H115-8FE0-7567171D3CEF}">
-			<company>Former Japanese National Railways</company>
-			<type>115 series</type>
-			<name>2000番台　身延色</name>
+			<company>Japanese National Railways</company>
+			<type>115 Series</type>
+			<name>2000 Subseries Minobu Colors</name>
 			<author>Typhoon</author>
-			<description>旧形国電を淘汰するため85年に新造された身延線向け115系2000番台。甲州のぶどうをイメージした塗装で身延線の名物だった。現在はこの塗装は見られない。</description>
+			<description>115 series 2000 subseries built in 1985 for the Minobu Line to replace older JNR electric trains. Its Koshu grape-inspired livery was a hallmark of the Minobu Line, though it is no longer seen today.</description>
 			<fare>500</fare>
 			<triprange>middle</triprange>
 			<price>35000000</price>
@@ -501,10 +501,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRE-115YAHI-HENSEI-7567171D3CEF}">
 			<company>JR East</company>
-			<type>115 series</type>
-			<name>弥彦線色</name>
+			<type>115 Series</type>
+			<name>Yahiko Line Colors</name>
 			<author>Typhoon</author>
-			<description>本当はこの色の中間車はないはず。12両まで編成可。</description>
+			<description>In reality, no intermediate cars ever carried this livery. Formations of up to 12 cars.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -554,10 +554,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-E215-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>215 series</type>
+			<type>215 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>JR東日本215系。東海道線の混雑緩和をめざして開発された車両。「湘南ライナー」や「湘南新宿ライン」などに使用されている。</description>
+			<description>JR East 215 series. Developed to ease crowding on the Tokaido Line, used on services such as the Shonan Liner and the Shonan-Shinjuku Line.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<triprange>middle</triprange>
@@ -603,10 +603,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRW-113OBAMA-HENSEI-7567171D3CEF}">
 			<company>JR West</company>
-			<type>113 series</type>
-			<name>小浜線色</name>
+			<type>113 Series</type>
+			<name>Obama Line Colors</name>
 			<author>Typhoon</author>
-			<description>小浜線電化開業時に草津線・湖西線用の113系を改造・転用したもの。ラッシュ時に4両で運転。N40更新を受けているので転換クロスシートである。</description>
+			<description>113 series cars modified and transferred from the Kusatsu and Kosei lines when the Obama Line was electrified. Operated in 4-car formations during rush hour, with reversible transverse seating from the N40 refurbishment.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -622,44 +622,67 @@
 			<locale lang="ja">
 				<text field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-E351-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
-				<text contribution="{57644AE6-7FFA-E351-8FE0-7567171D3CEF}" field="type" source="E351 series">E351系</text>
+				<text contribution="{57644AE6-7FFA-E351-8FE0-7567171D3CEF}" field="type" source="E351 Series">E351系</text>
 				<text contribution="{57644AE6-7FFA-E351-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{57644AE6-7FFA-H731-8FE0-7567171D3CEF}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{57644AE6-7FFA-H731-8FE0-7567171D3CEF}" field="type" source="731 series">731系</text>
+				<text contribution="{57644AE6-7FFA-H731-8FE0-7567171D3CEF}" field="type" source="731 Series">731系</text>
 				<text contribution="{57644AE6-7FFA-H731-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-K201-8FE0-7567171D3CEF}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{57644AE6-7FFA-K201-8FE0-7567171D3CEF}" field="type" source="KiHa 201 series">キハ201系</text>
+				<text contribution="{57644AE6-7FFA-K201-8FE0-7567171D3CEF}" field="type" source="KiHa 201 Series">キハ201系</text>
 				<text contribution="{57644AE6-7FFA-K201-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-H201-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-H201-8FE0-7567171D3CEF}" field="company" source="JR Hokkaido">JR北海道</text>
 				<text contribution="{57644AE6-7FFA-D115-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-D115-8FE0-7567171D3CEF}" field="type" source="115 series">115系</text>
+				<text contribution="{57644AE6-7FFA-D115-8FE0-7567171D3CEF}" field="type" source="115 Series">115系</text>
 				<text contribution="{57644AE6-7FFA-D115-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
-				<text contribution="{57644AE6-7FFA-E115-8FE0-7567171D3CEF}" field="type" source="115 series">115系</text>
+				<text contribution="{57644AE6-7FFA-E115-8FE0-7567171D3CEF}" field="type" source="115 Series">115系</text>
 				<text contribution="{57644AE6-7FFA-E115-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-F115-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-F115-8FE0-7567171D3CEF}" field="type" source="115 series">115系</text>
-				<text contribution="{57644AE6-7FFA-F115-8FE0-7567171D3CEF}" field="name" source="Shōnan livery">湘南色</text>
+				<text contribution="{57644AE6-7FFA-F115-8FE0-7567171D3CEF}" field="type" source="115 Series">115系</text>
+				<text contribution="{57644AE6-7FFA-F115-8FE0-7567171D3CEF}" field="name" source="Shonan Colors">湘南色</text>
 				<text contribution="{57644AE6-7FFA-F115-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-I115-8FE0-7567171D3CEF}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{57644AE6-7FFA-I115-8FE0-7567171D3CEF}" field="type" source="115 series">115系</text>
-				<text contribution="{57644AE6-7FFA-I115-8FE0-7567171D3CEF}" field="name" source="Shōnan livery">湘南色</text>
+				<text contribution="{57644AE6-7FFA-I115-8FE0-7567171D3CEF}" field="type" source="115 Series">115系</text>
+				<text contribution="{57644AE6-7FFA-I115-8FE0-7567171D3CEF}" field="name" source="Shonan Colors">湘南色</text>
 				<text contribution="{57644AE6-7FFA-I115-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-G115-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-G115-8FE0-7567171D3CEF}" field="type" source="115 series">115系</text>
+				<text contribution="{57644AE6-7FFA-G115-8FE0-7567171D3CEF}" field="type" source="115 Series">115系</text>
 				<text contribution="{57644AE6-7FFA-G115-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
-				<text contribution="{57644AE6-7FFA-H115-8FE0-7567171D3CEF}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{57644AE6-7FFA-H115-8FE0-7567171D3CEF}" field="type" source="115 series">115系</text>
+				<text contribution="{57644AE6-7FFA-H115-8FE0-7567171D3CEF}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{57644AE6-7FFA-H115-8FE0-7567171D3CEF}" field="type" source="115 Series">115系</text>
 				<text contribution="{57644AE6-7FFA-H115-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRE-115YAHI-HENSEI-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{TYPHOON-JRE-115YAHI-HENSEI-7567171D3CEF}" field="type" source="115 series">115系</text>
+				<text contribution="{TYPHOON-JRE-115YAHI-HENSEI-7567171D3CEF}" field="type" source="115 Series">115系</text>
 				<text contribution="{TYPHOON-JRE-115YAHI-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-E215-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-E215-8FE0-7567171D3CEF}" field="type" source="215 series">215系</text>
+				<text contribution="{57644AE6-7FFA-E215-8FE0-7567171D3CEF}" field="type" source="215 Series">215系</text>
 				<text contribution="{57644AE6-7FFA-E215-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRW-113OBAMA-HENSEI-7567171D3CEF}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{TYPHOON-JRW-113OBAMA-HENSEI-7567171D3CEF}" field="type" source="113 series">113系</text>
+				<text contribution="{TYPHOON-JRW-113OBAMA-HENSEI-7567171D3CEF}" field="type" source="113 Series">113系</text>
 				<text contribution="{TYPHOON-JRW-113OBAMA-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
+				<text field="title" source="Rolling Stock Set No. 1 / 115 series Nagano, Yahiko &amp; Minobu Base">車両セット　1号車 / 115系長野・弥彦・身延ベース</text>
+				<text contribution="{57644AE6-7FFA-E351-8FE0-7567171D3CEF}" field="name" source="Super Azusa">スーパーあずさ</text>
+				<text contribution="{57644AE6-7FFA-E351-8FE0-7567171D3CEF}" field="description" source="Super Azusa on the Chuo East Line. Formations of up to 12 cars.">中央東線のスーパーあずさ。12両まで編成可能。</text>
+				<text contribution="{57644AE6-7FFA-H731-8FE0-7567171D3CEF}" field="description" source="JR Hokkaido's 731 Series.">JR北海道の731系です。</text>
+				<text contribution="{57644AE6-7FFA-K201-8FE0-7567171D3CEF}" field="description" source="JR Hokkaido's KiHa 201 Series.">JR北海道のキハ201系です。</text>
+				<text contribution="{57644AE6-7FFA-H201-8FE0-7567171D3CEF}" field="description" source="6-car formation only.">6両のみ編成可能。</text>
+				<text contribution="{57644AE6-7FFA-H201-8FE0-7567171D3CEF}" field="type" source="731 Series + KiHa 201 Series">731系+キハ201系</text>
+				<text contribution="{57644AE6-7FFA-D115-8FE0-7567171D3CEF}" field="name" source="Yokosuka Colors">横須賀色</text>
+				<text contribution="{57644AE6-7FFA-D115-8FE0-7567171D3CEF}" field="description" source="115 series in Yokosuka livery, seen on the Chuo Main Line and elsewhere. With fewer 115 series trains assigned to Toyoda Depot, Yokosuka-livery 115 series sets have also dwindled.">中央本線などで見られる横須賀色の115系です。豊田電車区の115系が減ったため、スカ色115系も減っている。</text>
+				<text contribution="{57644AE6-7FFA-E115-8FE0-7567171D3CEF}" field="name" source="Shinano Colors">しなの鉄道色</text>
+				<text contribution="{57644AE6-7FFA-E115-8FE0-7567171D3CEF}" field="description" source="The 115 Series train Shinano Railway inherited from JR East.">しなの鉄道にJR東日本から譲渡された115系です。</text>
+				<text contribution="{57644AE6-7FFA-E115-8FE0-7567171D3CEF}" field="company" source="Shinano Railway">しなの鉄道</text>
+				<text contribution="{57644AE6-7FFA-F115-8FE0-7567171D3CEF}" field="description" source="115 series in Shonan livery.">湘南色の115系です。</text>
+				<text contribution="{57644AE6-7FFA-I115-8FE0-7567171D3CEF}" field="description" source="115 series in Shonan livery.">湘南色の115系です。</text>
+				<text contribution="{57644AE6-7FFA-G115-8FE0-7567171D3CEF}" field="name" source="Nagano Colors">長野色</text>
+				<text contribution="{57644AE6-7FFA-G115-8FE0-7567171D3CEF}" field="description" source="115 series in Nagano livery.">長野色の115系です。</text>
+				<text contribution="{57644AE6-7FFA-H115-8FE0-7567171D3CEF}" field="name" source="2000 Subseries Minobu Colors">2000番台　身延色</text>
+				<text contribution="{57644AE6-7FFA-H115-8FE0-7567171D3CEF}" field="description" source="115 series 2000 subseries built in 1985 for the Minobu Line to replace older JNR electric trains. Its Koshu grape-inspired livery was a hallmark of the Minobu Line, though it is no longer seen today.">旧形国電を淘汰するため85年に新造された身延線向け115系2000番台。甲州のぶどうをイメージした塗装で身延線の名物だった。現在はこの塗装は見られない。</text>
+				<text contribution="{TYPHOON-JRE-115YAHI-HENSEI-7567171D3CEF}" field="name" source="Yahiko Line Colors">弥彦線色</text>
+				<text contribution="{TYPHOON-JRE-115YAHI-HENSEI-7567171D3CEF}" field="description" source="In reality, no intermediate cars ever carried this livery. Formations of up to 12 cars.">本当はこの色の中間車はないはず。12両まで編成可。</text>
+				<text contribution="{57644AE6-7FFA-E215-8FE0-7567171D3CEF}" field="description" source="JR East 215 series. Developed to ease crowding on the Tokaido Line, used on services such as the Shonan Liner and the Shonan-Shinjuku Line.">JR東日本215系。東海道線の混雑緩和をめざして開発された車両。「湘南ライナー」や「湘南新宿ライン」などに使用されている。</text>
+				<text contribution="{TYPHOON-JRW-113OBAMA-HENSEI-7567171D3CEF}" field="name" source="Obama Line Colors">小浜線色</text>
+				<text contribution="{TYPHOON-JRW-113OBAMA-HENSEI-7567171D3CEF}" field="description" source="113 series cars modified and transferred from the Kusatsu and Kosei lines when the Obama Line was electrified. Operated in 4-car formations during rush hour, with reversible transverse seating from the N40 refurbishment.">小浜線電化開業時に草津線・湖西線用の113系を改造・転用したもの。ラッシュ時に4両で運転。N40更新を受けているので転換クロスシートである。</text>
 			</locale>
 		</localizations>
 	</plug-in>

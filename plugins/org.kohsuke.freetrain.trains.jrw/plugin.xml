@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>JR西日本 車両キット</title>
+		<title>JR West Train Kit</title>
 		<author>Unknown</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.trains.trainshare" />
@@ -13,11 +13,10 @@
 		</contribution>
 		<contribution type="train" id="{105-west-hirosima-200309291117}">
 			<company>JR West</company>
-			<type>105 series</type>
-			<name>普通</name>
+			<type>105 Series</type>
+			<name>Local</name>
 			<author>iwasaki</author>
-			<description>広島・下関などで走っている電車。
-		</description>
+			<description>Electric train operating in Hiroshima, Shimonoseki, and surrounding areas.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -35,11 +34,10 @@
 		</contribution>
 		<contribution type="train" id="{kiha48-yamaguchi-200309291044}">
 			<company>JR West</company>
-			<type>KiHa 48 series</type>
-			<name>山陰本線山口地区</name>
+			<type>KiHa 48 Series</type>
+			<name>Sanin Main Line Yamaguchi District</name>
 			<author>iwasaki</author>
-			<description>山陰本線の長門市～小串間などで運転されています。
-		</description>
+			<description>Operates on sections such as Nagatoshi - Kogushi on the San'in Main Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -58,11 +56,10 @@
 		</contribution>
 		<contribution type="train" id="{9C545BB6-A759-4373-9D62-3E3E2A6F489E}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>広島</name>
+			<type>103 Series</type>
+			<name>Hiroshima</name>
 			<author>iwasaki</author>
-			<description>広島色の１０３系電車です。
-		</description>
+			<description>103 series electric train in Hiroshima livery.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -80,11 +77,10 @@
 		</contribution>
 		<contribution type="train" id="{113-westsanyo-200309301056}">
 			<company>JR West</company>
-			<type>113 series</type>
-			<name>山陽本線など</name>
+			<type>113 Series</type>
+			<name>Sanyo Main Line, etc.</name>
 			<author>iwasaki</author>
-			<description>山陽本線の普通などです。
-		</description>
+			<description>Used on Local services on the Sanyo Main Line and other routes.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -108,12 +104,10 @@
 		</contribution>
 		<contribution type="train" id="{1E0A8EAD-2345-474E-8954-09FFEF25C901}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>カナリア(高運)</name>
+			<type>103 Series</type>
+			<name>Canary (high driver's seat)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -137,12 +131,10 @@
 		</contribution>
 		<contribution type="train" id="{126EFCAE-3BD0-4A2F-9EAC-1373A0D5C91E}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>カナリア</name>
+			<type>103 Series</type>
+			<name>Canary</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -166,12 +158,10 @@
 		</contribution>
 		<contribution type="train" id="{47D5B403-16FE-4449-A673-0DF75C1CC7D9}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>カナリア(帯)</name>
+			<type>103 Series</type>
+			<name>Canary (stripe)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -195,12 +185,10 @@
 		</contribution>
 		<contribution type="train" id="{635BCE32-9A65-4586-B9F4-23790926567F}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>カナリア(高/帯)</name>
+			<type>103 Series</type>
+			<name>Canary (high/stripe)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -224,12 +212,10 @@
 		</contribution>
 		<contribution type="train" id="{D6910F49-998A-4DCA-840D-654ACEFB3B8B}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>スカイブルー</name>
+			<type>103 Series</type>
+			<name>Sky Blue</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -253,12 +239,10 @@
 		</contribution>
 		<contribution type="train" id="{2EE9B1AF-4FCD-416D-8C82-EC8EFC0CF1E9}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>スカイブルー(帯)</name>
+			<type>103 Series</type>
+			<name>Sky Blue (stripe)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -282,12 +266,10 @@
 		</contribution>
 		<contribution type="train" id="{37AA1DA0-40DB-4041-B19B-13FA223E5A12}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>ウグイス(帯)</name>
+			<type>103 Series</type>
+			<name>Uguisu (stripe)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -311,12 +293,10 @@
 		</contribution>
 		<contribution type="train" id="{7D30E5FA-A1E8-442b-9E07-8F993B5C898E}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>ウグイス</name>
+			<type>103 Series</type>
+			<name>Uguisu</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -340,12 +320,10 @@
 		</contribution>
 		<contribution type="train" id="{37B8F72F-9366-414A-AEFF-0CC2BC84496E}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>ウグイス(高運)</name>
+			<type>103 Series</type>
+			<name>Uguisu (high driver's seat)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -369,12 +347,10 @@
 		</contribution>
 		<contribution type="train" id="{FDB8C7BA-2280-4AAB-8700-75DFDFE234BA}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>ウグイス(高/帯)</name>
+			<type>103 Series</type>
+			<name>Uguisu (high/stripe)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -398,12 +374,10 @@
 		</contribution>
 		<contribution type="train" id="{D451BE6E-0B9B-4627-B284-C1BC9380E006}">
 			<company>JR West</company>
-			<type>103系(更新)</type>
-			<name>ウグイス(高運)</name>
+			<type>103 Series (refurbished)</type>
+			<name>Uguisu (high driver's seat)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -427,12 +401,10 @@
 		</contribution>
 		<contribution type="train" id="{30671293-7818-42DC-9393-91AB30F05796}">
 			<company>JR West</company>
-			<type>103系(更新)</type>
-			<name>ウグイス</name>
+			<type>103 Series (refurbished)</type>
+			<name>Uguisu</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -456,12 +428,10 @@
 		</contribution>
 		<contribution type="train" id="{757C3EA4-7222-4800-AB0B-34E137EC90BD}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>オレンジ</name>
+			<type>103 Series</type>
+			<name>Orange</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -485,12 +455,10 @@
 		</contribution>
 		<contribution type="train" id="{39C6DEAB-E46E-46AB-9D7C-DD9F5BB49B9B}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>オレンジ(帯)</name>
+			<type>103 Series</type>
+			<name>Orange (stripe)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -514,12 +482,10 @@
 		</contribution>
 		<contribution type="train" id="{4EC47FBE-50BB-4BB6-A635-F539BD7F9696}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>オレンジ(高/帯)</name>
+			<type>103 Series</type>
+			<name>Orange (high/stripe)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -543,12 +509,10 @@
 		</contribution>
 		<contribution type="train" id="{F36364AB-A04D-417B-AEDF-A6001776868E}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>オレンジ(高運)</name>
+			<type>103 Series</type>
+			<name>Orange (high driver's seat)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -572,12 +536,10 @@
 		</contribution>
 		<contribution type="train" id="{824FEBCF-DA7E-4F15-82BD-4FF84ADF2081}">
 			<company>JR West</company>
-			<type>103系(更新)</type>
-			<name>オレンジ</name>
+			<type>103 Series (refurbished)</type>
+			<name>Orange</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -601,12 +563,10 @@
 		</contribution>
 		<contribution type="train" id="{927DFD1A-BC83-4D69-9C4A-43849E32A6A3}">
 			<company>JR West</company>
-			<type>103系(更新)</type>
-			<name>オレンジ(高運)</name>
+			<type>103 Series (refurbished)</type>
+			<name>Orange (high driver's seat)</name>
 			<author>Hima</author>
-			<description>
-国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。
-		</description>
+			<description>Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -630,12 +590,10 @@
 		</contribution>
 		<contribution type="train" id="{601EB279-695B-4A1C-AC30-501BB922FCAB}">
 			<company>JR West</company>
-			<type>103-3500 series</type>
-			<name>ワインレッド</name>
+			<type>103 Series 3500 Subseries</type>
+			<name>Wine Red</name>
 			<author>Hima</author>
-			<description>
-電化された播但線にアコモ更新工事を行い２両編成化され、ニューカラーのワインレッドをまとった103系が登場した。系式が多少変わり3500番台となった。
-		</description>
+			<description>Refurbished 103 series trains reformed into 2-car formations and painted in a new wine-red livery for the electrified Bantan Line. Reclassified as the 3500 subseries.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -655,12 +613,11 @@
 		</contribution>
 		<contribution type="train" id="{D58C512B-EF18-4f09-ABD6-4548F51FC8F4}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>広島色</name>
+			<type>103 Series</type>
+			<name>Hiroshima Colors</name>
 			<author>Hima</author>
 			<speed>medium</speed>
-			<description>
-広島運転所の103系。山陽・呉・可部線を走る。広島地区のラッシュ時に威力を発揮。</description>
+			<description>103 series based at Hiroshima Depot, operating on the Sanyo, Kure, and Kabe lines. Proves its worth during Hiroshima's rush hour.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -680,12 +637,11 @@
 		</contribution>
 		<contribution type="train" id="{3CEAE6F4-3D11-4aef-B301-4D5236B380F6}">
 			<company>JR West</company>
-			<type>103 series</type>
-			<name>岡山色</name>
+			<type>103 Series</type>
+			<name>Okayama Colors</name>
 			<author>Hima</author>
 			<speed>medium</speed>
-			<description>
-岡山電車区の103系。ウグイス地に白のラインが入る。主に三原～岡山間の運用。</description>
+			<description>103 series based at Okayama Depot, painted uguisu green with a white stripe. Operates mainly between Mihara and Okayama.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -705,11 +661,11 @@
 		</contribution>
 		<contribution type="train" id="{0C7E97A3-5F15-4694-92F5-8905846A8305}">
 			<company>JR West</company>
-			<type>165 series</type>
-			<name>Shōnan livery</name>
+			<type>165 Series</type>
+			<name>Shonan Color</name>
 			<author>Min</author>
 			<speed>medium</speed>
-			<description>急行型電車。現在この色での定期運用はないはず。</description>
+			<description>Express-type electric train. Likely no longer in regular service in this livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -739,12 +695,10 @@
 		</contribution>
 		<contribution type="train" id="{AE18014C-4049-4FA8-997E-D2CEF86DDAA5}">
 			<company>JR West</company>
-			<type>221 series</type>
+			<type>221 Series</type>
 			<name />
 			<author>ima</author>
-			<description>
-JR西日本に転換された後、新快速用電車として登場した。今はその座を223系に譲り、持ち味の設備のよさをウリに各地の快速電車に使用されている。
-		</description>
+			<description>Introduced as a Special Rapid train after the transition to JR West. Having since passed that role to the 223 series, it now serves on Rapid trains across the region, capitalizing on its comfortable interior.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>115</amenity>
@@ -767,12 +721,10 @@ JR西日本に転換された後、新快速用電車として登場した。今
 		</contribution>
 		<contribution type="train" id="{74783521-233A-4e40-8CDD-296816AF2D4A}">
 			<company>JR West</company>
-			<type>113 series</type>
-			<name>Shōnan livery</name>
+			<type>113 Series</type>
+			<name>Shonan Color</name>
 			<author>Hima</author>
-			<description>
-JR西日本では主にJR京都線、嵯峨野線などで使用されている。しかし、現在走っているほぼ全ての車両は110km/h運転対応の5000番台である。
-		</description>
+			<description>Within JR West, used mainly on the JR Kyoto Line, Sagano Line, and other routes. However, nearly all cars currently in service belong to the 5000 subseries upgraded for 110 km/h operation.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -793,15 +745,15 @@ JR西日本では主にJR京都線、嵯峨野線などで使用されている�
 		</contribution>
 		<contribution type="train" id="{CACFA13E-CF0B-4aa3-BBF2-1160F39D7EEE}">
 			<company>JR West</company>
-			<type>115 series</type>
-			<name>広島色</name>
+			<type>115 Series</type>
+			<name>Hiroshima Colors</name>
 			<author>Min</author>
 			<speed>medium</speed>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
 			<amenity>95</amenity>
-			<description>主に山陽本線の、広島・山口県を走る電車。揺れるわトイレがない車両があるわ・・・。</description>
+			<description>Electric train running mainly along the Sanyo Main Line in Hiroshima and Yamaguchi prefectures. It rides roughly, and some cars don't even have restrooms...</description>
 			<speed>medium</speed>
 			<composition>
 				<body carRef="{27A33107-EBF8-445c-8E97-BBEB77A01713}" />
@@ -832,12 +784,10 @@ JR西日本では主にJR京都線、嵯峨野線などで使用されている�
 		</contribution>
 		<contribution type="train" id="{28A61792-A817-408a-8020-E60F09EDDE14}">
 			<company>JR West</company>
-			<type>281 series</type>
-			<name>はるか</name>
+			<type>281 Series</type>
+			<name>Haruka</name>
 			<author>Hima</author>
-			<description>
-関西空港開業に合わせて運転を開始する関空アクセス特急「はるか」用に製作された車両。JR京都線～梅田貨物線～大阪環状線～阪和線～関西空港線と多彩な線区を通って空港と京都を結ぶ。
-		</description>
+			<description>Built for the Kansai Airport access Limited Express "Haruka," launched to coincide with the opening of Kansai International Airport. Links Kyoto and the airport via a varied route along the JR Kyoto Line, Umeda Freight Line, Osaka Loop Line, Hanwa Line, and Kansai Airport Line.</description>
 			<triprange>long</triprange>
 			<fare>800</fare>
 			<price>56000000</price>
@@ -874,12 +824,10 @@ JR西日本では主にJR京都線、嵯峨野線などで使用されている�
 		</contribution>
 		<contribution type="train" id="{A4285FD3-A30E-46ab-A6D6-AAB0AB629E73}">
 			<company>JR West</company>
-			<type>485 series</type>
-			<name>前面ボンネット無・雷鳥</name>
+			<type>485 Series</type>
+			<name>No Front Bonnet; Raicho</name>
 			<author>Hima</author>
-			<description>
-昭和43年に登場した交直両用特急電車。登場以来数々の特急の代名詞となった。関西では主に「雷鳥」と呼ばれる。
-		</description>
+			<description>Dual-voltage (AC/DC) limited express electric train introduced in 1968. Became synonymous with numerous limited express services since its debut. In the Kansai region, it is best known as the "Raicho."</description>
 			<fare>750</fare>
 			<price>50000000</price>
 			<amenity>120</amenity>
@@ -916,12 +864,10 @@ JR西日本では主にJR京都線、嵯峨野線などで使用されている�
 		</contribution>
 		<contribution type="train" id="{34EAB05E-16BD-407f-A546-1CFC1B7EA960}">
 			<company>JR West</company>
-			<type>581/583 series</type>
-			<name>月光形</name>
+			<type>581/583 Series</type>
+			<name>Gekko Type</name>
 			<author>Hima</author>
-			<description>
-高度経済成長のさなか車両運用の効率化を図るため登場した世界で初めての電車寝台特急。愛称となった「月光」をはじめ、「ゆうづる」や「彗星」など数々の特急として運転された。現在、定期運用されるのは大阪～新潟間の急行「きたぐに」だけである。
-		</description>
+			<description>The world's first electric sleeper limited express train, introduced during Japan's rapid economic growth era to maximize rolling stock utilization. Beginning with its namesake "Gekko," it operated on numerous limited express services including "Yuzuru" and "Suisei." Currently, its only regular scheduled service is the Express "Kitaguni" between Osaka and Niigata.</description>
 			<triprange>long</triprange>
 			<fare>1100</fare>
 			<price>77000000</price>
@@ -958,12 +904,10 @@ JR西日本では主にJR京都線、嵯峨野線などで使用されている�
 		</contribution>
 		<contribution type="train" id="{590AEC5B-F34F-40df-ADD2-62CF53A7086A}">
 			<company>JR West</company>
-			<type>283 series</type>
-			<name>オーシャンアロー</name>
+			<type>283 Series</type>
+			<name>Ocean Arrow</name>
 			<author>Hima</author>
-			<description>
-京都・新大阪～新宮間の特急「オーシャンアロー」に使用されている制御振り子式特急車。併結が可能な先頭車もあり、多客期の増解結に対応している。
-		</description>
+			<description>Controlled tilting limited express train used on the "Ocean Arrow" between Kyoto / Shin-Osaka and Shingu. Includes lead cars capable of coupling to allow flexible train-length adjustments during peak travel seasons.</description>
 			<fare>800</fare>
 			<triprange>long</triprange>
 			<price>60000000</price>
@@ -1000,12 +944,10 @@ JR西日本では主にJR京都線、嵯峨野線などで使用されている�
 		</contribution>
 		<contribution type="train" id="{9DB3034D-D1C6-459c-A7ED-D169005F38E3}">
 			<company>JR West</company>
-			<type>223-0 series</type>
-			<name>関空快速、ウイング</name>
+			<type>223 Series 0 Subseries</type>
+			<name>Kansai Airport Rapid Service; Wing</name>
 			<author>Hima</author>
-			<description>
-阪神大震災によって失った車両を補うために予定よりも早く登場した車両。以前は関空特快「ウイング」に使用されていたが、現在は主に関空快速や紀州路快速として運転されている。
-		</description>
+			<description>Introduced ahead of schedule to replace rolling stock lost in the Great Hanshin Earthquake. Formerly used on the Kansai Airport Special Rapid "Wing," it now operates primarily on Kansai Airport Rapid and Kishuji Rapid services.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<triprange>middle</triprange>
@@ -1042,12 +984,10 @@ JR西日本では主にJR京都線、嵯峨野線などで使用されている�
 		</contribution>
 		<contribution type="train" id="{833B259F-DD28-4b64-9C53-1D4BBB6FB23F}">
 			<company>JR West</company>
-			<type>223-1000 series</type>
+			<type>223 Series 1000 Subseries</type>
 			<name />
 			<author>Hima</author>
-			<description>
-JR京都線の新快速を130km/hで運転するために製作された車両。座席が221系より減ったため補助座席を設けている。主に8両から12両で運転されている。
-		</description>
+			<description>Built to operate Special Rapid services on the JR Kyoto Line at 130 km/h. Fitted with fold-down auxiliary seats to make up for having fewer standard seats than the 221 series. Operates primarily in 8- to 12-car formations.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>115</amenity>
@@ -1084,16 +1024,14 @@ JR京都線の新快速を130km/hで運転するために製作された車両�
 		</contribution>
 		<contribution type="train" id="{C7E851E8-8F28-4e10-93FD-8BDABC0A7A6F}">
 			<company>JR West</company>
-			<type>500 series</type>
-			<name>500系のぞみ</name>
+			<type>500 Series</type>
+			<name>500 Series Nozomi</name>
 			<author>Kigami</author>
-			<description>
-1997年山陽新幹線でデビューし当時のフランス・TGVと並ぶ世界最高の300㎞／hでの営業運転を開始した
-先頭形状が従来新幹線より超ロングノーズになり、１５／２７ｍもの長さに達する。
-車体断面もよりチューブ化が進み、航空機を思わせる車体形状をしている。
-「グッドデザイン賞」、「1998年ブルーリボン賞」「1998年ブルネル賞奨励賞」を受賞。
-16両編成。
-		</description>
+			<description>Debuted on the Sanyo Shinkansen in 1997, entering commercial service at 300 km/h - tied with the French TGV as the fastest in the world at the time.
+Features an ultra-long nose measuring 15 m out of the 27 m lead car length, far longer than earlier Shinkansen trains.
+Its more tubular cross-section gives the body an aircraft-like profile.
+Winner of the Good Design Award, the 1998 Blue Ribbon Award, and a 1998 Brunel Award Commendation.
+16-car formation.</description>
 			<fare>1000</fare>
 			<price>100000000</price>
 			<amenity>130</amenity>
@@ -1130,12 +1068,10 @@ JR京都線の新快速を130km/hで運転するために製作された車両�
 		</contribution>
 		<contribution type="train" id="{C07DEFB7-001D-48de-9B73-79002176DFE8}">
 			<company>JR West</company>
-			<type>500 series</type>
-			<name>のぞみ</name>
+			<type>500 Series</type>
+			<name>Nozomi</name>
 			<author>1500v</author>
-			<description>
-山陽区間では最高速度300km/hで運転される、まさに超高速な列車。
-		</description>
+			<description>A truly ultra-high-speed train operating at up to 300 km/h on the Sanyo section.</description>
 			<fare>1000</fare>
 			<price>100000000</price>
 			<triprange>long</triprange>
@@ -1172,12 +1108,10 @@ JR京都線の新快速を130km/hで運転するために製作された車両�
 		</contribution>
 		<contribution type="train" id="{98F356BA-CC4A-4408-A79A-C1518259C3AD}">
 			<company>JR West</company>
-			<type>700 series</type>
-			<name>のぞみ</name>
+			<type>700 Series</type>
+			<name>Nozomi</name>
 			<author>qra_ra</author>
-			<description>
-JR東海とJR西日本の共同開発による東海道・山陽新幹線用車両。
-		</description>
+			<description>Tokaido and Sanyo Shinkansen rolling stock jointly developed by JR Central and JR West.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<triprange>long</triprange>
@@ -1214,14 +1148,12 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{3895E321-4D84-43eb-ADC4-64A52BF225D6}">
 			<company>JR West</company>
-			<type>700 series</type>
-			<name>ひかりRail Star</name>
+			<type>700 Series</type>
+			<name>Hikari Rail Star</name>
 			<author>qra_ra</author>
-			<description>
-山陽区間限定の「ひかりRail Star」用の700系E編成。8両編成。
-左右2人掛けの指定席やコンパートメント、サイレンスカーなどが特徴。
-最高速度は285km/h。
-		</description>
+			<description>700 series E formation built for the Sanyo-exclusive "Hikari Rail Star" service, in an 8-car formation.
+Features 2+2 reserved seating, private compartments, and a Silence Car.
+Maximum speed is 285 km/h.</description>
 			<fare>1000</fare>
 			<triprange>long</triprange>
 			<price>70000000</price>
@@ -1271,10 +1203,10 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{7BCF90BF-2FA5-4e88-B50D-91BBDA656C8A}">
 			<company>JR West</company>
-			<type>0 series</type>
-			<name>ひかり、こだま</name>
-			<author>きがみさん(車両：綾瀬さん)</author>
-			<description>新幹線最初の東海道・山陽新幹線用車両</description>
+			<type>0 Series</type>
+			<name>Hikari, Kodama</name>
+			<author>Kigami (rolling stock: Ayase)</author>
+			<description>The original Shinkansen rolling stock for the Tokaido and Sanyo Shinkansen.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>130</amenity>
@@ -1318,10 +1250,10 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{6CF0D819-D01C-4fb5-BAF8-B1944499582B}">
 			<company>JR West</company>
-			<type>922 series</type>
+			<type>922 Series</type>
 			<name>Dr.Yellow</name>
-			<author>きがみさん(車両：綾瀬さん)</author>
-			<description>東海道・山陽新幹線用のDr.Yellow</description>
+			<author>Kigami (rolling stock: Ayase)</author>
+			<description>Doctor Yellow inspection train for the Tokaido and Sanyo Shinkansen.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>100</amenity>
@@ -1357,10 +1289,10 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{2003-0211-KIGAMI-TrainImg-100re}">
 			<company>JR West</company>
-			<type>100 series</type>
-			<name>ひかり・こだま リニューアルカラー</name>
+			<type>100 Series</type>
+			<name>Hikari, Kodama Renewal Colors</name>
 			<author>Kigami</author>
-			<description>現役を退いた100系を改造、リニューアルして山陽新幹線区間を主に4,6両で運行されています</description>
+			<description>Retired 100 series cars rebuilt and refurbished to operate mainly in 4- and 6-car formations on the Sanyo Shinkansen.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<triprange>long</triprange>
@@ -1401,10 +1333,10 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{2003-0211-KIGAMI-TrainImg-500-900}">
 			<company>JR West</company>
-			<type>500-900 series</type>
+			<type>500 Series 900 Subseries</type>
 			<name>Win350</name>
 			<author>Kigami</author>
-			<description>JR西日本の新幹線試験車両</description>
+			<description>JR West Shinkansen experimental test train.</description>
 			<fare>1000</fare>
 			<price>100000000</price>
 			<amenity>100</amenity>
@@ -1440,10 +1372,10 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{0406060154}nanao">
 			<company>JR West</company>
-			<type>415-800 series</type>
-			<name>七尾線</name>
+			<type>415 Series 800 Subseries</type>
+			<name>Nanao Line</name>
 			<author>Hima</author>
-			<description>七尾線用415系。</description>
+			<description>415 series for the Nanao Line.</description>
 			<triprange>middle</triprange>
 			<fare>500</fare>
 			<price>35000000</price>
@@ -1458,12 +1390,12 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		<contribution type="train" id="{2003-0211-KIGAMI-TrainImg-100-Gw}">
 			<company>JR West</company>
 			<type>100 series</type>
-			<name>G編成 ひかり・こだま</name>
+			<name>G Formation Hikari / Kodama</name>
 			<author>Kigami</author>
-			<description>東海道・山陽新幹線用車両。
-当時0系のみだった新幹線に衝撃を与えた車両。
-16両編成では2階建て車両があり、そこからの景色は格別
-このG編成は、2階建てグリーン車を2両連結しています。</description>
+			<description>Tokaido and Sanyo Shinkansen rolling stock.
+Made a major impact when only the 0 series was running on the Shinkansen.
+The 16-car formation includes double-decker cars offering exceptional views.
+This G formation includes two double-decker Green Cars.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<triprange>long</triprange>
@@ -1496,12 +1428,12 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		<contribution type="train" id="{2003-0211-KIGAMI-TrainImg-100-V}">
 			<company>JR West</company>
 			<type>100 series</type>
-			<name>V編成 ひかり</name>
+			<name>V Formation Hikari</name>
 			<author>Kigami</author>
-			<description>東海道・山陽新幹線用車両。
-当時0系のみだった新幹線に衝撃を与えた車両。
-16両編成では2階建て車両があり、そこからの景色は格別。
-このV編成はグランドひかりの愛称を与えられ、2階建て食堂車とグリーン車3両を連結しています。</description>
+			<description>Tokaido and Sanyo Shinkansen rolling stock.
+Made a major impact when only the 0 series was running on the Shinkansen.
+The 16-car formation includes double-decker cars offering exceptional views.
+Nicknamed "Grand Hikari," this V formation includes a double-decker dining car and three Green Cars.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<triprange>long</triprange>
@@ -1521,132 +1453,132 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{105-west-hirosima-200309291117}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{105-west-hirosima-200309291117}" field="type" source="105 series">105系</text>
+				<text contribution="{105-west-hirosima-200309291117}" field="type" source="105 Series">105系</text>
 				<text contribution="{105-west-hirosima-200309291117}" field="author" source="iwasaki">iwasakiさん</text>
 				<text contribution="{kiha48-yamaguchi-200309291044}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{kiha48-yamaguchi-200309291044}" field="type" source="KiHa 48 series">キハ48系</text>
+				<text contribution="{kiha48-yamaguchi-200309291044}" field="type" source="KiHa 48 Series">キハ48系</text>
 				<text contribution="{kiha48-yamaguchi-200309291044}" field="author" source="iwasaki">iwasakiさん</text>
 				<text contribution="{9C545BB6-A759-4373-9D62-3E3E2A6F489E}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{9C545BB6-A759-4373-9D62-3E3E2A6F489E}" field="type" source="103 series">103系</text>
+				<text contribution="{9C545BB6-A759-4373-9D62-3E3E2A6F489E}" field="type" source="103 Series">103系</text>
 				<text contribution="{9C545BB6-A759-4373-9D62-3E3E2A6F489E}" field="author" source="iwasaki">iwasakiさん</text>
 				<text contribution="{113-westsanyo-200309301056}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{113-westsanyo-200309301056}" field="type" source="113 series">113系</text>
+				<text contribution="{113-westsanyo-200309301056}" field="type" source="113 Series">113系</text>
 				<text contribution="{113-westsanyo-200309301056}" field="author" source="iwasaki">iwasakiさん</text>
 				<text contribution="{1E0A8EAD-2345-474E-8954-09FFEF25C901}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{1E0A8EAD-2345-474E-8954-09FFEF25C901}" field="type" source="103 series">103系</text>
+				<text contribution="{1E0A8EAD-2345-474E-8954-09FFEF25C901}" field="type" source="103 Series">103系</text>
 				<text contribution="{1E0A8EAD-2345-474E-8954-09FFEF25C901}" field="author" source="Hima">暇</text>
 				<text contribution="{126EFCAE-3BD0-4A2F-9EAC-1373A0D5C91E}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{126EFCAE-3BD0-4A2F-9EAC-1373A0D5C91E}" field="type" source="103 series">103系</text>
+				<text contribution="{126EFCAE-3BD0-4A2F-9EAC-1373A0D5C91E}" field="type" source="103 Series">103系</text>
 				<text contribution="{126EFCAE-3BD0-4A2F-9EAC-1373A0D5C91E}" field="author" source="Hima">暇</text>
 				<text contribution="{47D5B403-16FE-4449-A673-0DF75C1CC7D9}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{47D5B403-16FE-4449-A673-0DF75C1CC7D9}" field="type" source="103 series">103系</text>
+				<text contribution="{47D5B403-16FE-4449-A673-0DF75C1CC7D9}" field="type" source="103 Series">103系</text>
 				<text contribution="{47D5B403-16FE-4449-A673-0DF75C1CC7D9}" field="author" source="Hima">暇</text>
 				<text contribution="{635BCE32-9A65-4586-B9F4-23790926567F}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{635BCE32-9A65-4586-B9F4-23790926567F}" field="type" source="103 series">103系</text>
+				<text contribution="{635BCE32-9A65-4586-B9F4-23790926567F}" field="type" source="103 Series">103系</text>
 				<text contribution="{635BCE32-9A65-4586-B9F4-23790926567F}" field="author" source="Hima">暇</text>
 				<text contribution="{D6910F49-998A-4DCA-840D-654ACEFB3B8B}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{D6910F49-998A-4DCA-840D-654ACEFB3B8B}" field="type" source="103 series">103系</text>
+				<text contribution="{D6910F49-998A-4DCA-840D-654ACEFB3B8B}" field="type" source="103 Series">103系</text>
 				<text contribution="{D6910F49-998A-4DCA-840D-654ACEFB3B8B}" field="author" source="Hima">暇</text>
 				<text contribution="{2EE9B1AF-4FCD-416D-8C82-EC8EFC0CF1E9}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{2EE9B1AF-4FCD-416D-8C82-EC8EFC0CF1E9}" field="type" source="103 series">103系</text>
+				<text contribution="{2EE9B1AF-4FCD-416D-8C82-EC8EFC0CF1E9}" field="type" source="103 Series">103系</text>
 				<text contribution="{2EE9B1AF-4FCD-416D-8C82-EC8EFC0CF1E9}" field="author" source="Hima">暇</text>
 				<text contribution="{37AA1DA0-40DB-4041-B19B-13FA223E5A12}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{37AA1DA0-40DB-4041-B19B-13FA223E5A12}" field="type" source="103 series">103系</text>
+				<text contribution="{37AA1DA0-40DB-4041-B19B-13FA223E5A12}" field="type" source="103 Series">103系</text>
 				<text contribution="{37AA1DA0-40DB-4041-B19B-13FA223E5A12}" field="author" source="Hima">暇</text>
 				<text contribution="{7D30E5FA-A1E8-442b-9E07-8F993B5C898E}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{7D30E5FA-A1E8-442b-9E07-8F993B5C898E}" field="type" source="103 series">103系</text>
+				<text contribution="{7D30E5FA-A1E8-442b-9E07-8F993B5C898E}" field="type" source="103 Series">103系</text>
 				<text contribution="{7D30E5FA-A1E8-442b-9E07-8F993B5C898E}" field="author" source="Hima">暇</text>
 				<text contribution="{37B8F72F-9366-414A-AEFF-0CC2BC84496E}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{37B8F72F-9366-414A-AEFF-0CC2BC84496E}" field="type" source="103 series">103系</text>
+				<text contribution="{37B8F72F-9366-414A-AEFF-0CC2BC84496E}" field="type" source="103 Series">103系</text>
 				<text contribution="{37B8F72F-9366-414A-AEFF-0CC2BC84496E}" field="author" source="Hima">暇</text>
 				<text contribution="{FDB8C7BA-2280-4AAB-8700-75DFDFE234BA}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{FDB8C7BA-2280-4AAB-8700-75DFDFE234BA}" field="type" source="103 series">103系</text>
+				<text contribution="{FDB8C7BA-2280-4AAB-8700-75DFDFE234BA}" field="type" source="103 Series">103系</text>
 				<text contribution="{FDB8C7BA-2280-4AAB-8700-75DFDFE234BA}" field="author" source="Hima">暇</text>
 				<text contribution="{D451BE6E-0B9B-4627-B284-C1BC9380E006}" field="company" source="JR West">JR西日本</text>
 				<text contribution="{D451BE6E-0B9B-4627-B284-C1BC9380E006}" field="author" source="Hima">暇</text>
 				<text contribution="{30671293-7818-42DC-9393-91AB30F05796}" field="company" source="JR West">JR西日本</text>
 				<text contribution="{30671293-7818-42DC-9393-91AB30F05796}" field="author" source="Hima">暇</text>
 				<text contribution="{757C3EA4-7222-4800-AB0B-34E137EC90BD}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{757C3EA4-7222-4800-AB0B-34E137EC90BD}" field="type" source="103 series">103系</text>
+				<text contribution="{757C3EA4-7222-4800-AB0B-34E137EC90BD}" field="type" source="103 Series">103系</text>
 				<text contribution="{757C3EA4-7222-4800-AB0B-34E137EC90BD}" field="author" source="Hima">暇</text>
 				<text contribution="{39C6DEAB-E46E-46AB-9D7C-DD9F5BB49B9B}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{39C6DEAB-E46E-46AB-9D7C-DD9F5BB49B9B}" field="type" source="103 series">103系</text>
+				<text contribution="{39C6DEAB-E46E-46AB-9D7C-DD9F5BB49B9B}" field="type" source="103 Series">103系</text>
 				<text contribution="{39C6DEAB-E46E-46AB-9D7C-DD9F5BB49B9B}" field="author" source="Hima">暇</text>
 				<text contribution="{4EC47FBE-50BB-4BB6-A635-F539BD7F9696}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{4EC47FBE-50BB-4BB6-A635-F539BD7F9696}" field="type" source="103 series">103系</text>
+				<text contribution="{4EC47FBE-50BB-4BB6-A635-F539BD7F9696}" field="type" source="103 Series">103系</text>
 				<text contribution="{4EC47FBE-50BB-4BB6-A635-F539BD7F9696}" field="author" source="Hima">暇</text>
 				<text contribution="{F36364AB-A04D-417B-AEDF-A6001776868E}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{F36364AB-A04D-417B-AEDF-A6001776868E}" field="type" source="103 series">103系</text>
+				<text contribution="{F36364AB-A04D-417B-AEDF-A6001776868E}" field="type" source="103 Series">103系</text>
 				<text contribution="{F36364AB-A04D-417B-AEDF-A6001776868E}" field="author" source="Hima">暇</text>
 				<text contribution="{824FEBCF-DA7E-4F15-82BD-4FF84ADF2081}" field="company" source="JR West">JR西日本</text>
 				<text contribution="{824FEBCF-DA7E-4F15-82BD-4FF84ADF2081}" field="author" source="Hima">暇</text>
 				<text contribution="{927DFD1A-BC83-4D69-9C4A-43849E32A6A3}" field="company" source="JR West">JR西日本</text>
 				<text contribution="{927DFD1A-BC83-4D69-9C4A-43849E32A6A3}" field="author" source="Hima">暇</text>
 				<text contribution="{601EB279-695B-4A1C-AC30-501BB922FCAB}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{601EB279-695B-4A1C-AC30-501BB922FCAB}" field="type" source="103-3500 series">103系3500番台</text>
+				<text contribution="{601EB279-695B-4A1C-AC30-501BB922FCAB}" field="type" source="103 Series 3500 Subseries">103系3500番台</text>
 				<text contribution="{601EB279-695B-4A1C-AC30-501BB922FCAB}" field="author" source="Hima">暇</text>
 				<text contribution="{D58C512B-EF18-4f09-ABD6-4548F51FC8F4}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{D58C512B-EF18-4f09-ABD6-4548F51FC8F4}" field="type" source="103 series">103系</text>
+				<text contribution="{D58C512B-EF18-4f09-ABD6-4548F51FC8F4}" field="type" source="103 Series">103系</text>
 				<text contribution="{D58C512B-EF18-4f09-ABD6-4548F51FC8F4}" field="author" source="Hima">暇</text>
 				<text contribution="{3CEAE6F4-3D11-4aef-B301-4D5236B380F6}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{3CEAE6F4-3D11-4aef-B301-4D5236B380F6}" field="type" source="103 series">103系</text>
+				<text contribution="{3CEAE6F4-3D11-4aef-B301-4D5236B380F6}" field="type" source="103 Series">103系</text>
 				<text contribution="{3CEAE6F4-3D11-4aef-B301-4D5236B380F6}" field="author" source="Hima">暇</text>
 				<text contribution="{0C7E97A3-5F15-4694-92F5-8905846A8305}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{0C7E97A3-5F15-4694-92F5-8905846A8305}" field="type" source="165 series">165系</text>
-				<text contribution="{0C7E97A3-5F15-4694-92F5-8905846A8305}" field="name" source="Shōnan livery">湘南色</text>
+				<text contribution="{0C7E97A3-5F15-4694-92F5-8905846A8305}" field="type" source="165 Series">165系</text>
+				<text contribution="{0C7E97A3-5F15-4694-92F5-8905846A8305}" field="name" source="Shonan Color">湘南色</text>
 				<text contribution="{0C7E97A3-5F15-4694-92F5-8905846A8305}" field="author" source="Min">Minさん</text>
 				<text contribution="{AE18014C-4049-4FA8-997E-D2CEF86DDAA5}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AE18014C-4049-4FA8-997E-D2CEF86DDAA5}" field="type" source="221 series">221系</text>
+				<text contribution="{AE18014C-4049-4FA8-997E-D2CEF86DDAA5}" field="type" source="221 Series">221系</text>
 				<text contribution="{AE18014C-4049-4FA8-997E-D2CEF86DDAA5}" field="author" source="ima">imaさん</text>
 				<text contribution="{74783521-233A-4e40-8CDD-296816AF2D4A}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{74783521-233A-4e40-8CDD-296816AF2D4A}" field="type" source="113 series">113系</text>
-				<text contribution="{74783521-233A-4e40-8CDD-296816AF2D4A}" field="name" source="Shōnan livery">湘南色</text>
+				<text contribution="{74783521-233A-4e40-8CDD-296816AF2D4A}" field="type" source="113 Series">113系</text>
+				<text contribution="{74783521-233A-4e40-8CDD-296816AF2D4A}" field="name" source="Shonan Color">湘南色</text>
 				<text contribution="{74783521-233A-4e40-8CDD-296816AF2D4A}" field="author" source="Hima">暇</text>
 				<text contribution="{CACFA13E-CF0B-4aa3-BBF2-1160F39D7EEE}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{CACFA13E-CF0B-4aa3-BBF2-1160F39D7EEE}" field="type" source="115 series">115系</text>
+				<text contribution="{CACFA13E-CF0B-4aa3-BBF2-1160F39D7EEE}" field="type" source="115 Series">115系</text>
 				<text contribution="{CACFA13E-CF0B-4aa3-BBF2-1160F39D7EEE}" field="author" source="Min">Minさん</text>
 				<text contribution="{28A61792-A817-408a-8020-E60F09EDDE14}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{28A61792-A817-408a-8020-E60F09EDDE14}" field="type" source="281 series">281系</text>
+				<text contribution="{28A61792-A817-408a-8020-E60F09EDDE14}" field="type" source="281 Series">281系</text>
 				<text contribution="{28A61792-A817-408a-8020-E60F09EDDE14}" field="author" source="Hima">暇</text>
 				<text contribution="{A4285FD3-A30E-46ab-A6D6-AAB0AB629E73}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{A4285FD3-A30E-46ab-A6D6-AAB0AB629E73}" field="type" source="485 series">485系</text>
+				<text contribution="{A4285FD3-A30E-46ab-A6D6-AAB0AB629E73}" field="type" source="485 Series">485系</text>
 				<text contribution="{A4285FD3-A30E-46ab-A6D6-AAB0AB629E73}" field="author" source="Hima">暇</text>
 				<text contribution="{34EAB05E-16BD-407f-A546-1CFC1B7EA960}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{34EAB05E-16BD-407f-A546-1CFC1B7EA960}" field="type" source="581/583 series">581/583系</text>
+				<text contribution="{34EAB05E-16BD-407f-A546-1CFC1B7EA960}" field="type" source="581/583 Series">581/583系</text>
 				<text contribution="{34EAB05E-16BD-407f-A546-1CFC1B7EA960}" field="author" source="Hima">暇</text>
 				<text contribution="{590AEC5B-F34F-40df-ADD2-62CF53A7086A}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{590AEC5B-F34F-40df-ADD2-62CF53A7086A}" field="type" source="283 series">283系</text>
+				<text contribution="{590AEC5B-F34F-40df-ADD2-62CF53A7086A}" field="type" source="283 Series">283系</text>
 				<text contribution="{590AEC5B-F34F-40df-ADD2-62CF53A7086A}" field="author" source="Hima">暇</text>
 				<text contribution="{9DB3034D-D1C6-459c-A7ED-D169005F38E3}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{9DB3034D-D1C6-459c-A7ED-D169005F38E3}" field="type" source="223-0 series">223系0番台</text>
+				<text contribution="{9DB3034D-D1C6-459c-A7ED-D169005F38E3}" field="type" source="223 Series 0 Subseries">223系0番台</text>
 				<text contribution="{9DB3034D-D1C6-459c-A7ED-D169005F38E3}" field="author" source="Hima">暇</text>
 				<text contribution="{833B259F-DD28-4b64-9C53-1D4BBB6FB23F}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{833B259F-DD28-4b64-9C53-1D4BBB6FB23F}" field="type" source="223-1000 series">223系1000番台</text>
+				<text contribution="{833B259F-DD28-4b64-9C53-1D4BBB6FB23F}" field="type" source="223 Series 1000 Subseries">223系1000番台</text>
 				<text contribution="{833B259F-DD28-4b64-9C53-1D4BBB6FB23F}" field="author" source="Hima">暇</text>
 				<text contribution="{C7E851E8-8F28-4e10-93FD-8BDABC0A7A6F}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{C7E851E8-8F28-4e10-93FD-8BDABC0A7A6F}" field="type" source="500 series">500系</text>
+				<text contribution="{C7E851E8-8F28-4e10-93FD-8BDABC0A7A6F}" field="type" source="500 Series">500系</text>
 				<text contribution="{C7E851E8-8F28-4e10-93FD-8BDABC0A7A6F}" field="author" source="Kigami">きがみさん</text>
 				<text contribution="{C07DEFB7-001D-48de-9B73-79002176DFE8}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{C07DEFB7-001D-48de-9B73-79002176DFE8}" field="type" source="500 series">500系</text>
+				<text contribution="{C07DEFB7-001D-48de-9B73-79002176DFE8}" field="type" source="500 Series">500系</text>
 				<text contribution="{C07DEFB7-001D-48de-9B73-79002176DFE8}" field="author" source="1500v">1500vさん</text>
 				<text contribution="{98F356BA-CC4A-4408-A79A-C1518259C3AD}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{98F356BA-CC4A-4408-A79A-C1518259C3AD}" field="type" source="700 series">700系</text>
+				<text contribution="{98F356BA-CC4A-4408-A79A-C1518259C3AD}" field="type" source="700 Series">700系</text>
 				<text contribution="{98F356BA-CC4A-4408-A79A-C1518259C3AD}" field="author" source="qra_ra">qｒa_ｒaさん</text>
 				<text contribution="{3895E321-4D84-43eb-ADC4-64A52BF225D6}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{3895E321-4D84-43eb-ADC4-64A52BF225D6}" field="type" source="700 series">700系</text>
+				<text contribution="{3895E321-4D84-43eb-ADC4-64A52BF225D6}" field="type" source="700 Series">700系</text>
 				<text contribution="{3895E321-4D84-43eb-ADC4-64A52BF225D6}" field="author" source="qra_ra">qｒa_ｒaさん</text>
 				<text contribution="{7BCF90BF-2FA5-4e88-B50D-91BBDA656C8A}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{7BCF90BF-2FA5-4e88-B50D-91BBDA656C8A}" field="type" source="0 series">0系</text>
+				<text contribution="{7BCF90BF-2FA5-4e88-B50D-91BBDA656C8A}" field="type" source="0 Series">0系</text>
 				<text contribution="{6CF0D819-D01C-4fb5-BAF8-B1944499582B}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{6CF0D819-D01C-4fb5-BAF8-B1944499582B}" field="type" source="922 series">922系</text>
+				<text contribution="{6CF0D819-D01C-4fb5-BAF8-B1944499582B}" field="type" source="922 Series">922系</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100re}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{2003-0211-KIGAMI-TrainImg-100re}" field="type" source="100 series">100系</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100re}" field="type" source="100 Series">100系</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100re}" field="author" source="Kigami">きがみ</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-500-900}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{2003-0211-KIGAMI-TrainImg-500-900}" field="type" source="500-900 series">500系900番台</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-500-900}" field="type" source="500 Series 900 Subseries">500系900番台</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-500-900}" field="author" source="Kigami">きがみ</text>
 				<text contribution="{0406060154}nanao" field="company" source="JR West">JR西日本</text>
-				<text contribution="{0406060154}nanao" field="type" source="415-800 series">415系800番台</text>
+				<text contribution="{0406060154}nanao" field="type" source="415 Series 800 Subseries">415系800番台</text>
 				<text contribution="{0406060154}nanao" field="author" source="Hima">暇</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100-Gw}" field="company" source="JR West">JR西日本</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100-Gw}" field="type" source="100 series">100系</text>
@@ -1654,6 +1586,111 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100-V}" field="company" source="JR West">JR西日本</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100-V}" field="type" source="100 series">100系</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100-V}" field="author" source="Kigami">きがみ</text>
+				<text field="title" source="JR West Train Kit">JR西日本 車両キット</text>
+				<text contribution="{0C7E97A3-5F15-4694-92F5-8905846A8305}" field="description" source="Express-type electric train. Likely no longer in regular service in this livery.">急行型電車。現在この色での定期運用はないはず。</text>
+				<text contribution="{C7E851E8-8F28-4e10-93FD-8BDABC0A7A6F}" field="name" source="500 Series Nozomi">500系のぞみ</text>
+				<text contribution="{C7E851E8-8F28-4e10-93FD-8BDABC0A7A6F}" field="description" source="Debuted on the Sanyo Shinkansen in 1997, entering commercial service at 300 km/h - tied with the French TGV as the fastest in the world at the time.&#10;Features an ultra-long nose measuring 15 m out of the 27 m lead car length, far longer than earlier Shinkansen trains.&#10;Its more tubular cross-section gives the body an aircraft-like profile.&#10;Winner of the Good Design Award, the 1998 Blue Ribbon Award, and a 1998 Brunel Award Commendation.&#10;16-car formation.">1997年山陽新幹線でデビューし当時のフランス・TGVと並ぶ世界最高の300㎞／hでの営業運転を開始した
+先頭形状が従来新幹線より超ロングノーズになり、１５／２７ｍもの長さに達する。
+車体断面もよりチューブ化が進み、航空機を思わせる車体形状をしている。
+「グッドデザイン賞」、「1998年ブルーリボン賞」「1998年ブルネル賞奨励賞」を受賞。
+16両編成。</text>
+				<text contribution="{C07DEFB7-001D-48de-9B73-79002176DFE8}" field="name" source="Nozomi">のぞみ</text>
+				<text contribution="{C07DEFB7-001D-48de-9B73-79002176DFE8}" field="description" source="A truly ultra-high-speed train operating at up to 300 km/h on the Sanyo section.">山陽区間では最高速度300km/hで運転される、まさに超高速な列車。</text>
+				<text contribution="{98F356BA-CC4A-4408-A79A-C1518259C3AD}" field="name" source="Nozomi">のぞみ</text>
+				<text contribution="{98F356BA-CC4A-4408-A79A-C1518259C3AD}" field="description" source="Tokaido and Sanyo Shinkansen rolling stock jointly developed by JR Central and JR West.">JR東海とJR西日本の共同開発による東海道・山陽新幹線用車両。</text>
+				<text contribution="{6CF0D819-D01C-4fb5-BAF8-B1944499582B}" field="description" source="Doctor Yellow inspection train for the Tokaido and Sanyo Shinkansen.">東海道・山陽新幹線用のDr.Yellow</text>
+				<text contribution="{6CF0D819-D01C-4fb5-BAF8-B1944499582B}" field="author" source="Kigami (rolling stock: Ayase)">きがみさん(車両：綾瀬さん)</text>
+				<text contribution="{7BCF90BF-2FA5-4e88-B50D-91BBDA656C8A}" field="author" source="Kigami (rolling stock: Ayase)">きがみさん(車両：綾瀬さん)</text>
+				<text contribution="{7BCF90BF-2FA5-4e88-B50D-91BBDA656C8A}" field="name" source="Hikari, Kodama">ひかり、こだま</text>
+				<text contribution="{7BCF90BF-2FA5-4e88-B50D-91BBDA656C8A}" field="description" source="The original Shinkansen rolling stock for the Tokaido and Sanyo Shinkansen.">新幹線最初の東海道・山陽新幹線用車両</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100-Gw}" field="name" source="G Formation Hikari / Kodama">G編成 ひかり・こだま</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100-Gw}" field="description" source="Tokaido and Sanyo Shinkansen rolling stock.&#10;Made a major impact when only the 0 series was running on the Shinkansen.&#10;The 16-car formation includes double-decker cars offering exceptional views.&#10;This G formation includes two double-decker Green Cars.">東海道・山陽新幹線用車両。
+当時0系のみだった新幹線に衝撃を与えた車両。
+16両編成では2階建て車両があり、そこからの景色は格別
+このG編成は、2階建てグリーン車を2両連結しています。</text>
+				<text contribution="{1E0A8EAD-2345-474E-8954-09FFEF25C901}" field="name" source="Canary (high driver's seat)">カナリア(高運)</text>
+				<text contribution="{1E0A8EAD-2345-474E-8954-09FFEF25C901}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{126EFCAE-3BD0-4A2F-9EAC-1373A0D5C91E}" field="name" source="Canary">カナリア</text>
+				<text contribution="{126EFCAE-3BD0-4A2F-9EAC-1373A0D5C91E}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{D6910F49-998A-4DCA-840D-654ACEFB3B8B}" field="name" source="Sky Blue">スカイブルー</text>
+				<text contribution="{D6910F49-998A-4DCA-840D-654ACEFB3B8B}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{7D30E5FA-A1E8-442b-9E07-8F993B5C898E}" field="name" source="Uguisu">ウグイス</text>
+				<text contribution="{7D30E5FA-A1E8-442b-9E07-8F993B5C898E}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{30671293-7818-42DC-9393-91AB30F05796}" field="name" source="Uguisu">ウグイス</text>
+				<text contribution="{30671293-7818-42DC-9393-91AB30F05796}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{30671293-7818-42DC-9393-91AB30F05796}" field="type" source="103 Series (refurbished)">103系(更新)</text>
+				<text contribution="{37B8F72F-9366-414A-AEFF-0CC2BC84496E}" field="name" source="Uguisu (high driver's seat)">ウグイス(高運)</text>
+				<text contribution="{37B8F72F-9366-414A-AEFF-0CC2BC84496E}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{D451BE6E-0B9B-4627-B284-C1BC9380E006}" field="name" source="Uguisu (high driver's seat)">ウグイス(高運)</text>
+				<text contribution="{D451BE6E-0B9B-4627-B284-C1BC9380E006}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{D451BE6E-0B9B-4627-B284-C1BC9380E006}" field="type" source="103 Series (refurbished)">103系(更新)</text>
+				<text contribution="{757C3EA4-7222-4800-AB0B-34E137EC90BD}" field="name" source="Orange">オレンジ</text>
+				<text contribution="{757C3EA4-7222-4800-AB0B-34E137EC90BD}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{824FEBCF-DA7E-4F15-82BD-4FF84ADF2081}" field="name" source="Orange">オレンジ</text>
+				<text contribution="{824FEBCF-DA7E-4F15-82BD-4FF84ADF2081}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{824FEBCF-DA7E-4F15-82BD-4FF84ADF2081}" field="type" source="103 Series (refurbished)">103系(更新)</text>
+				<text contribution="{F36364AB-A04D-417B-AEDF-A6001776868E}" field="name" source="Orange (high driver's seat)">オレンジ(高運)</text>
+				<text contribution="{F36364AB-A04D-417B-AEDF-A6001776868E}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{927DFD1A-BC83-4D69-9C4A-43849E32A6A3}" field="name" source="Orange (high driver's seat)">オレンジ(高運)</text>
+				<text contribution="{927DFD1A-BC83-4D69-9C4A-43849E32A6A3}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{927DFD1A-BC83-4D69-9C4A-43849E32A6A3}" field="type" source="103 Series (refurbished)">103系(更新)</text>
+				<text contribution="{34EAB05E-16BD-407f-A546-1CFC1B7EA960}" field="name" source="Gekko Type">月光形</text>
+				<text contribution="{34EAB05E-16BD-407f-A546-1CFC1B7EA960}" field="description" source="The world's first electric sleeper limited express train, introduced during Japan's rapid economic growth era to maximize rolling stock utilization. Beginning with its namesake &quot;Gekko,&quot; it operated on numerous limited express services including &quot;Yuzuru&quot; and &quot;Suisei.&quot; Currently, its only regular scheduled service is the Express &quot;Kitaguni&quot; between Osaka and Niigata.">高度経済成長のさなか車両運用の効率化を図るため登場した世界で初めての電車寝台特急。愛称となった「月光」をはじめ、「ゆうづる」や「彗星」など数々の特急として運転された。現在、定期運用されるのは大阪～新潟間の急行「きたぐに」だけである。</text>
+				<text contribution="{105-west-hirosima-200309291117}" field="name" source="Local">普通</text>
+				<text contribution="{105-west-hirosima-200309291117}" field="description" source="Electric train operating in Hiroshima, Shimonoseki, and surrounding areas.">広島・下関などで走っている電車。</text>
+				<text contribution="{kiha48-yamaguchi-200309291044}" field="name" source="Sanin Main Line Yamaguchi District">山陰本線山口地区</text>
+				<text contribution="{kiha48-yamaguchi-200309291044}" field="description" source="Operates on sections such as Nagatoshi - Kogushi on the San'in Main Line.">山陰本線の長門市～小串間などで運転されています。</text>
+				<text contribution="{9C545BB6-A759-4373-9D62-3E3E2A6F489E}" field="name" source="Hiroshima">広島</text>
+				<text contribution="{9C545BB6-A759-4373-9D62-3E3E2A6F489E}" field="description" source="103 series electric train in Hiroshima livery.">広島色の１０３系電車です。</text>
+				<text contribution="{113-westsanyo-200309301056}" field="name" source="Sanyo Main Line, etc.">山陽本線など</text>
+				<text contribution="{113-westsanyo-200309301056}" field="description" source="Used on Local services on the Sanyo Main Line and other routes.">山陽本線の普通などです。</text>
+				<text contribution="{47D5B403-16FE-4449-A673-0DF75C1CC7D9}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{47D5B403-16FE-4449-A673-0DF75C1CC7D9}" field="name" source="Canary (stripe)">カナリア(帯)</text>
+				<text contribution="{635BCE32-9A65-4586-B9F4-23790926567F}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{635BCE32-9A65-4586-B9F4-23790926567F}" field="name" source="Canary (high/stripe)">カナリア(高/帯)</text>
+				<text contribution="{2EE9B1AF-4FCD-416D-8C82-EC8EFC0CF1E9}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{2EE9B1AF-4FCD-416D-8C82-EC8EFC0CF1E9}" field="name" source="Sky Blue (stripe)">スカイブルー(帯)</text>
+				<text contribution="{37AA1DA0-40DB-4041-B19B-13FA223E5A12}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{37AA1DA0-40DB-4041-B19B-13FA223E5A12}" field="name" source="Uguisu (stripe)">ウグイス(帯)</text>
+				<text contribution="{FDB8C7BA-2280-4AAB-8700-75DFDFE234BA}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{FDB8C7BA-2280-4AAB-8700-75DFDFE234BA}" field="name" source="Uguisu (high/stripe)">ウグイス(高/帯)</text>
+				<text contribution="{39C6DEAB-E46E-46AB-9D7C-DD9F5BB49B9B}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{39C6DEAB-E46E-46AB-9D7C-DD9F5BB49B9B}" field="name" source="Orange (stripe)">オレンジ(帯)</text>
+				<text contribution="{4EC47FBE-50BB-4BB6-A635-F539BD7F9696}" field="description" source="Built by JNR, large numbers still remain in service with JR West. Deployed mainly on lines adjacent to the Tokaido Main Line, such as the Osaka Loop Line. Refurbished cars have also appeared, so they look set to stay in service for quite some time.">国鉄で製作された車両だが、今もJR西日本には大量に残っている。主に大阪環状線など東海道本線に隣接する各線に投入されている。アコモ改善車も出ており、まだまだ残りそうな気がする。</text>
+				<text contribution="{4EC47FBE-50BB-4BB6-A635-F539BD7F9696}" field="name" source="Orange (high/stripe)">オレンジ(高/帯)</text>
+				<text contribution="{601EB279-695B-4A1C-AC30-501BB922FCAB}" field="name" source="Wine Red">ワインレッド</text>
+				<text contribution="{601EB279-695B-4A1C-AC30-501BB922FCAB}" field="description" source="Refurbished 103 series trains reformed into 2-car formations and painted in a new wine-red livery for the electrified Bantan Line. Reclassified as the 3500 subseries.">電化された播但線にアコモ更新工事を行い２両編成化され、ニューカラーのワインレッドをまとった103系が登場した。系式が多少変わり3500番台となった。</text>
+				<text contribution="{D58C512B-EF18-4f09-ABD6-4548F51FC8F4}" field="name" source="Hiroshima Colors">広島色</text>
+				<text contribution="{D58C512B-EF18-4f09-ABD6-4548F51FC8F4}" field="description" source="103 series based at Hiroshima Depot, operating on the Sanyo, Kure, and Kabe lines. Proves its worth during Hiroshima's rush hour.">広島運転所の103系。山陽・呉・可部線を走る。広島地区のラッシュ時に威力を発揮。</text>
+				<text contribution="{CACFA13E-CF0B-4aa3-BBF2-1160F39D7EEE}" field="name" source="Hiroshima Colors">広島色</text>
+				<text contribution="{CACFA13E-CF0B-4aa3-BBF2-1160F39D7EEE}" field="description" source="Electric train running mainly along the Sanyo Main Line in Hiroshima and Yamaguchi prefectures. It rides roughly, and some cars don't even have restrooms...">主に山陽本線の、広島・山口県を走る電車。揺れるわトイレがない車両があるわ・・・。</text>
+				<text contribution="{3CEAE6F4-3D11-4aef-B301-4D5236B380F6}" field="name" source="Okayama Colors">岡山色</text>
+				<text contribution="{3CEAE6F4-3D11-4aef-B301-4D5236B380F6}" field="description" source="103 series based at Okayama Depot, painted uguisu green with a white stripe. Operates mainly between Mihara and Okayama.">岡山電車区の103系。ウグイス地に白のラインが入る。主に三原～岡山間の運用。</text>
+				<text contribution="{AE18014C-4049-4FA8-997E-D2CEF86DDAA5}" field="description" source="Introduced as a Special Rapid train after the transition to JR West. Having since passed that role to the 223 series, it now serves on Rapid trains across the region, capitalizing on its comfortable interior.">JR西日本に転換された後、新快速用電車として登場した。今はその座を223系に譲り、持ち味の設備のよさをウリに各地の快速電車に使用されている。</text>
+				<text contribution="{74783521-233A-4e40-8CDD-296816AF2D4A}" field="description" source="Within JR West, used mainly on the JR Kyoto Line, Sagano Line, and other routes. However, nearly all cars currently in service belong to the 5000 subseries upgraded for 110 km/h operation.">JR西日本では主にJR京都線、嵯峨野線などで使用されている。しかし、現在走っているほぼ全ての車両は110km/h運転対応の5000番台である。</text>
+				<text contribution="{28A61792-A817-408a-8020-E60F09EDDE14}" field="name" source="Haruka">はるか</text>
+				<text contribution="{28A61792-A817-408a-8020-E60F09EDDE14}" field="description" source='Built for the Kansai Airport access Limited Express "Haruka," launched to coincide with the opening of Kansai International Airport. Links Kyoto and the airport via a varied route along the JR Kyoto Line, Umeda Freight Line, Osaka Loop Line, Hanwa Line, and Kansai Airport Line.'>関西空港開業に合わせて運転を開始する関空アクセス特急「はるか」用に製作された車両。JR京都線～梅田貨物線～大阪環状線～阪和線～関西空港線と多彩な線区を通って空港と京都を結ぶ。</text>
+				<text contribution="{A4285FD3-A30E-46ab-A6D6-AAB0AB629E73}" field="name" source="No Front Bonnet; Raicho">前面ボンネット無・雷鳥</text>
+				<text contribution="{A4285FD3-A30E-46ab-A6D6-AAB0AB629E73}" field="description" source='Dual-voltage (AC/DC) limited express electric train introduced in 1968. Became synonymous with numerous limited express services since its debut. In the Kansai region, it is best known as the "Raicho."'>昭和43年に登場した交直両用特急電車。登場以来数々の特急の代名詞となった。関西では主に「雷鳥」と呼ばれる。</text>
+				<text contribution="{590AEC5B-F34F-40df-ADD2-62CF53A7086A}" field="name" source="Ocean Arrow">オーシャンアロー</text>
+				<text contribution="{590AEC5B-F34F-40df-ADD2-62CF53A7086A}" field="description" source='Controlled tilting limited express train used on the "Ocean Arrow" between Kyoto / Shin-Osaka and Shingu. Includes lead cars capable of coupling to allow flexible train-length adjustments during peak travel seasons.'>京都・新大阪～新宮間の特急「オーシャンアロー」に使用されている制御振り子式特急車。併結が可能な先頭車もあり、多客期の増解結に対応している。</text>
+				<text contribution="{9DB3034D-D1C6-459c-A7ED-D169005F38E3}" field="name" source="Kansai Airport Rapid Service; Wing">関空快速、ウイング</text>
+				<text contribution="{9DB3034D-D1C6-459c-A7ED-D169005F38E3}" field="description" source='Introduced ahead of schedule to replace rolling stock lost in the Great Hanshin Earthquake. Formerly used on the Kansai Airport Special Rapid "Wing," it now operates primarily on Kansai Airport Rapid and Kishuji Rapid services.'>阪神大震災によって失った車両を補うために予定よりも早く登場した車両。以前は関空特快「ウイング」に使用されていたが、現在は主に関空快速や紀州路快速として運転されている。</text>
+				<text contribution="{833B259F-DD28-4b64-9C53-1D4BBB6FB23F}" field="description" source="Built to operate Special Rapid services on the JR Kyoto Line at 130 km/h. Fitted with fold-down auxiliary seats to make up for having fewer standard seats than the 221 series. Operates primarily in 8- to 12-car formations.">JR京都線の新快速を130km/hで運転するために製作された車両。座席が221系より減ったため補助座席を設けている。主に8両から12両で運転されている。</text>
+				<text contribution="{3895E321-4D84-43eb-ADC4-64A52BF225D6}" field="name" source="Hikari Rail Star">ひかりRail Star</text>
+				<text contribution="{3895E321-4D84-43eb-ADC4-64A52BF225D6}" field="description" source='700 series E formation built for the Sanyo-exclusive "Hikari Rail Star" service, in an 8-car formation.&#10;Features 2+2 reserved seating, private compartments, and a Silence Car.&#10;Maximum speed is 285 km/h.'>山陽区間限定の「ひかりRail Star」用の700系E編成。8両編成。
+左右2人掛けの指定席やコンパートメント、サイレンスカーなどが特徴。
+最高速度は285km/h。</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100re}" field="name" source="Hikari, Kodama Renewal Colors">ひかり・こだま リニューアルカラー</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100re}" field="description" source="Retired 100 series cars rebuilt and refurbished to operate mainly in 4- and 6-car formations on the Sanyo Shinkansen.">現役を退いた100系を改造、リニューアルして山陽新幹線区間を主に4,6両で運行されています</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-500-900}" field="description" source="JR West Shinkansen experimental test train.">JR西日本の新幹線試験車両</text>
+				<text contribution="{0406060154}nanao" field="name" source="Nanao Line">七尾線</text>
+				<text contribution="{0406060154}nanao" field="description" source="415 series for the Nanao Line.">七尾線用415系。</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100-V}" field="name" source="V Formation Hikari">V編成 ひかり</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100-V}" field="description" source='Tokaido and Sanyo Shinkansen rolling stock.&#10;Made a major impact when only the 0 series was running on the Shinkansen.&#10;The 16-car formation includes double-decker cars offering exceptional views.&#10;Nicknamed "Grand Hikari," this V formation includes a double-decker dining car and three Green Cars.'>東海道・山陽新幹線用車両。
+当時0系のみだった新幹線に衝撃を与えた車両。
+16両編成では2階建て車両があり、そこからの景色は格別。
+このV編成はグランドひかりの愛称を与えられ、2階建て食堂車とグリーン車3両を連結しています。</text>
 			</locale>
 		</localizations>
 	</plug-in>

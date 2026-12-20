@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>道路(勾配道路)</title>
+		<title>Road (Slope Road)</title>
 		<!-- 林道 -->
 		<contribution type="picture" id="{FreeTrain-Shika-picture-roadslope-woodlandpath-001}">
 			<picture src="roadslope_woodlandpath_spring.png">
@@ -14,8 +14,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-roadslope-woodlandpath-001}">
 			<group>Road Accessories</group>
-			<name>勾配道路</name>
-			<design>林道(未舗装)</design>
+			<name>Slope Road</name>
+			<design>Woodland path (unpaved)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -46,8 +46,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-roadslope-woodlandpath-002}">
 			<group>Road Accessories</group>
-			<name>勾配道路</name>
-			<design>林道(舗装)</design>
+			<name>Slope Road</name>
+			<design>Woodland path (paved)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -83,7 +83,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-concrete-001-up}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>コンクリート</design>
+			<design>Concrete</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -115,7 +115,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-concrete-001-up-banister}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>コンクリート(手摺付)</design>
+			<design>Concrete (with handrail)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -147,7 +147,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-concrete-001-down}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>コンクリート</design>
+			<design>Concrete</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -179,7 +179,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-concrete-001-down-banister}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>コンクリート(手摺付)</design>
+			<design>Concrete (with handrail)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -215,7 +215,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-stonesteps-001-up}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>石段(茶)</design>
+			<design>Stone steps (brown)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -247,7 +247,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-stonesteps-001-up-banister}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>石段(茶･手摺付)</design>
+			<design>Stone steps (brown, with handrail)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -279,7 +279,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-stonesteps-001-down}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>石段(茶)</design>
+			<design>Stone steps (brown)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -311,7 +311,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-stonesteps-001-down-banister}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>石段(茶･手摺付)</design>
+			<design>Stone steps (brown, with handrail)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -347,7 +347,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-up}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>石段(灰)</design>
+			<design>Stone steps (gray)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -379,7 +379,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-up-banister}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>石段(灰･手摺付)</design>
+			<design>Stone steps (gray, with handrail)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -411,7 +411,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-down}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>石段(灰)</design>
+			<design>Stone steps (gray)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -443,7 +443,7 @@
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-down-banister}">
 			<group>Road Accessories</group>
 			<name>Stairs</name>
-			<design>石段(灰･手摺付)</design>
+			<design>Stone steps (gray, with handrail)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -479,28 +479,45 @@
 				<text contribution="{FreeTrain-Shika-structure-roadslope-woodlandpath-002}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-up}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-up}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-up}" field="design" source="Concrete">コンクリート</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-up-banister}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-up-banister}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-up-banister}" field="design" source="Concrete (with handrail)">コンクリート(手摺付)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-down}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-down}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-down}" field="design" source="Concrete">コンクリート</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-down-banister}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-down-banister}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-concrete-001-down-banister}" field="design" source="Concrete (with handrail)">コンクリート(手摺付)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-up}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-up}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-up}" field="design" source="Stone steps (brown)">石段(茶)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-up-banister}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-up-banister}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-up-banister}" field="design" source="Stone steps (brown, with handrail)">石段(茶･手摺付)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-down}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-down}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-down}" field="design" source="Stone steps (brown)">石段(茶)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-down-banister}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-down-banister}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-001-down-banister}" field="design" source="Stone steps (brown, with handrail)">石段(茶･手摺付)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-up}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-up}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-up}" field="design" source="Stone steps (gray)">石段(灰)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-up-banister}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-up-banister}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-up-banister}" field="design" source="Stone steps (gray, with handrail)">石段(灰･手摺付)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-down}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-down}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-down}" field="design" source="Stone steps (gray)">石段(灰)</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-down-banister}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-down-banister}" field="name" source="Stairs">階段</text>
+				<text contribution="{FreeTrain-Shika-structure-staircase-stonesteps-grey-001-down-banister}" field="design" source="Stone steps (gray, with handrail)">石段(灰･手摺付)</text>
+				<text field="title" source="Road (Slope Road)">道路(勾配道路)</text>
+				<text contribution="{FreeTrain-Shika-structure-roadslope-woodlandpath-001}" field="name" source="Slope Road">勾配道路</text>
+				<text contribution="{FreeTrain-Shika-structure-roadslope-woodlandpath-001}" field="design" source="Woodland path (unpaved)">林道(未舗装)</text>
+				<text contribution="{FreeTrain-Shika-structure-roadslope-woodlandpath-002}" field="name" source="Slope Road">勾配道路</text>
+				<text contribution="{FreeTrain-Shika-structure-roadslope-woodlandpath-002}" field="design" source="Woodland path (paved)">林道(舗装)</text>
 			</locale>
 		</localizations>
 	</plug-in>

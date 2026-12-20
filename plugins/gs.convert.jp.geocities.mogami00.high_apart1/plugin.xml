@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>建物総合コンバート　モガミ</title>
+    <title>Generic Structure Conversion: Mogami</title>
     <author>Riorio</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
     <depend on="jp.geocities.mogami00.high_apart1" />
     <contribution type="GenericStructure" id="{062B8F4A-F404-4B74-B40E-D8F44124A050}-gs">
-      <group>5×3高層マンション</group>
+      <group>5×3 High-Rise Condominium</group>
       <price>600000000</price>
       <size>5,3</size>
       <structure>
@@ -25,6 +25,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Riorio">りおりお</text>
+        <text field="title" source="Generic Structure Conversion: Mogami">建物総合コンバート　モガミ</text>
+        <text contribution="{062B8F4A-F404-4B74-B40E-D8F44124A050}-gs" field="group" source="5×3 High-Rise Condominium">5×3高層マンション</text>
       </locale>
     </localizations>
   </plug-in>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>鉄道施設（FreeTrain-想作館）</title>
+		<title>FreeTrain-Sousakukan, Rail facilities</title>
 		<author>haru</author>
 		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<!-- 重層高架橋脚 -->
 		<contribution type="electricPole" id="{electricPole_001-electricPole-C000-0000-4C8B212DD67q}">
-			<name>重層高架橋脚</name>
+			<name>Layered viaduct pier</name>
 			<sprite>
 				<picture src="electricPole_001.png" />
 			</sprite>
@@ -19,7 +19,7 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{electricPole_002-electricPole-C000-0000-4C8B212Dharu}">
-			<name>連絡通路</name>
+			<name>Station over-bridge</name>
 			<sprite>
 				<picture ref="{electricPole_002-picture-C000-0000-4C8B212Dharu}" />
 			</sprite>
@@ -32,9 +32,9 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{station_001-station-C001-000a-4C8B212Dharu}">
-			<name>近郊駅(右)[サーモン]</name>
+			<name>Suburban station (right) [salmon]</name>
 			<size>1,2</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -47,9 +47,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C001-000b-4C8B212Dharu}">
-			<name>近郊駅(右)[サーモン]</name>
+			<name>Suburban station (right) [salmon]</name>
 			<size>2,1</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -62,9 +62,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C001-000c-4C8B212Dharu}">
-			<name>近郊駅(右)[サーモン]</name>
+			<name>Suburban station (right) [salmon]</name>
 			<size>1,2</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -77,9 +77,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C001-000d-4C8B212Dharu}">
-			<name>近郊駅(右)[サーモン]</name>
+			<name>Suburban station (right) [salmon]</name>
 			<size>2,1</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -92,9 +92,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C001-000e-4C8B212Dharu}">
-			<name>近郊駅(左)[サーモン]</name>
+			<name>Suburban station (left) [salmon]</name>
 			<size>1,2</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -107,9 +107,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C001-000f-4C8B212Dharu}">
-			<name>近郊駅(左)[サーモン]</name>
+			<name>Suburban station (left) [salmon]</name>
 			<size>2,1</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -122,9 +122,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C001-000g-4C8B212Dharu}">
-			<name>近郊駅(左)[サーモン]</name>
+			<name>Suburban station (left) [salmon]</name>
 			<size>1,2</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -137,9 +137,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C001-000h-4C8B212Dharu}">
-			<name>近郊駅(左)[サーモン]</name>
+			<name>Suburban station (left) [salmon]</name>
 			<size>2,1</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -152,9 +152,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C002-000a-4C8B212Dharu}">
-			<name>近郊駅(右)[灰青]</name>
+			<name>Suburban station (right) [gray-blue]</name>
 			<size>1,2</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -167,9 +167,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C002-000b-4C8B212Dharu}">
-			<name>近郊駅(右)灰青]</name>
+			<name>Suburban station (right) [gray-blue]</name>
 			<size>2,1</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -182,9 +182,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C002-000c-4C8B212Dharu}">
-			<name>近郊駅(右)[灰青]</name>
+			<name>Suburban station (right) [gray-blue]</name>
 			<size>1,2</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -197,9 +197,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C002-000d-4C8B212Dharu}">
-			<name>近郊駅(右)[灰青]</name>
+			<name>Suburban station (right) [gray-blue]</name>
 			<size>2,1</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -212,9 +212,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C002-000e-4C8B212Dharu}">
-			<name>近郊駅(左)[灰青]</name>
+			<name>Suburban station (left) [gray-blue]</name>
 			<size>1,2</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -227,9 +227,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C002-000f-4C8B212Dharu}">
-			<name>近郊駅(左)[灰青]</name>
+			<name>Suburban station (left) [gray-blue]</name>
 			<size>2,1</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -242,9 +242,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C002-000g-4C8B212Dharu}">
-			<name>近郊駅(左)[灰青]</name>
+			<name>Suburban station (left) [gray-blue]</name>
 			<size>1,2</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -257,9 +257,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C002-000h-4C8B212Dharu}">
-			<name>近郊駅(左)[灰青]</name>
+			<name>Suburban station (left) [gray-blue]</name>
 			<size>2,1</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -272,9 +272,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C003-000a-4C8B212Dharu}">
-			<name>近郊駅(右)[ターメリック]</name>
+			<name>Suburban station (right) [turmeric]</name>
 			<size>1,2</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -287,9 +287,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C003-000b-4C8B212Dharu}">
-			<name>近郊駅(右)[ターメリック]</name>
+			<name>Suburban station (right) [turmeric]</name>
 			<size>2,1</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -302,9 +302,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C003-000c-4C8B212Dharu}">
-			<name>近郊駅(右)[ターメリック]</name>
+			<name>Suburban station (right) [turmeric]</name>
 			<size>1,2</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -317,9 +317,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C003-000d-4C8B212Dharu}">
-			<name>近郊駅(右)[ターメリック]</name>
+			<name>Suburban station (right) [turmeric]</name>
 			<size>2,1</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -332,9 +332,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C003-000e-4C8B212Dharu}">
-			<name>近郊駅(左)[ターメリック]</name>
+			<name>Suburban station (left) [turmeric]</name>
 			<size>1,2</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -347,9 +347,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C003-000f-4C8B212Dharu}">
-			<name>近郊駅(左)[ターメリック]</name>
+			<name>Suburban station (left) [turmeric]</name>
 			<size>2,1</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -362,9 +362,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C003-000g-4C8B212Dharu}">
-			<name>近郊駅(左)[ターメリック]</name>
+			<name>Suburban station (left) [turmeric]</name>
 			<size>1,2</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -377,9 +377,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C003-000h-4C8B212Dharu}">
-			<name>近郊駅(左)[ターメリック]</name>
+			<name>Suburban station (left) [turmeric]</name>
 			<size>2,1</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -392,9 +392,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C004-000a-4C8B212Dharu}">
-			<name>近郊駅(右)[赤茶]</name>
+			<name>Suburban station (right) [brown]</name>
 			<size>1,2</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -407,9 +407,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C004-000b-4C8B212Dharu}">
-			<name>近郊駅(右)[赤茶]</name>
+			<name>Suburban station (right) [brown]</name>
 			<size>2,1</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -422,9 +422,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C004-000c-4C8B212Dharu}">
-			<name>近郊駅(右)[赤茶]</name>
+			<name>Suburban station (right) [brown]</name>
 			<size>1,2</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -437,9 +437,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C004-000d-4C8B212Dharu}">
-			<name>近郊駅(右)[赤茶]</name>
+			<name>Suburban station (right) [brown]</name>
 			<size>2,1</size>
-			<group>近郊駅(右)</group>
+			<group>Suburban station (right)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -452,9 +452,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C004-000e-4C8B212Dharu}">
-			<name>近郊駅(左)[赤茶]</name>
+			<name>Suburban station (left) [brown]</name>
 			<size>1,2</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -467,9 +467,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C004-000f-4C8B212Dharu}">
-			<name>近郊駅(左)[赤茶]</name>
+			<name>Suburban station (left) [brown]</name>
 			<size>2,1</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -482,9 +482,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C004-000g-4C8B212Dharu}">
-			<name>近郊駅(左)[赤茶]</name>
+			<name>Suburban station (left) [brown]</name>
 			<size>1,2</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -497,9 +497,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_001-station-C004-000h-4C8B212Dharu}">
-			<name>近郊駅(左)[赤茶]</name>
+			<name>Suburban station (left) [brown]</name>
 			<size>2,1</size>
-			<group>近郊駅(左)</group>
+			<group>Suburban station (left)</group>
 			<price>23000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -518,9 +518,9 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{station_002-station-C001-000a-4C8B212Dharu}">
-			<name>地上駅舎2(赤)</name>
+			<name>Ground-level station 2 (red)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -533,9 +533,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C001-000b-4C8B212Dharu}">
-			<name>地上駅舎2(赤)</name>
+			<name>Ground-level station 2 (red)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -548,9 +548,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C001-000c-4C8B212Dharu}">
-			<name>地上駅舎2(赤)</name>
+			<name>Ground-level station 2 (red)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -563,9 +563,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C001-000d-4C8B212Dharu}">
-			<name>地上駅舎2(赤)</name>
+			<name>Ground-level station 2 (red)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -578,9 +578,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C002-000a-4C8B212Dharu}">
-			<name>地上駅舎2(青)</name>
+			<name>Ground-level station 2 (blue)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -593,9 +593,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C002-000b-4C8B212Dharu}">
-			<name>地上駅舎2(青)</name>
+			<name>Ground-level station 2 (blue)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -608,9 +608,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C002-000c-4C8B212Dharu}">
-			<name>地上駅舎2(青)</name>
+			<name>Ground-level station 2 (blue)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -623,9 +623,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C002-000d-4C8B212Dharu}">
-			<name>地上駅舎2(青)</name>
+			<name>Ground-level station 2 (blue)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -638,9 +638,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C003-000a-4C8B212Dharu}">
-			<name>地上駅舎2(黄)</name>
+			<name>Ground-level station 2 (yellow)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -653,9 +653,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C003-000b-4C8B212Dharu}">
-			<name>地上駅舎2(黄)</name>
+			<name>Ground-level station 2 (yellow)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -668,9 +668,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C003-000c-4C8B212Dharu}">
-			<name>地上駅舎2(黄)</name>
+			<name>Ground-level station 2 (yellow)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -683,9 +683,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C003-000d-4C8B212Dharu}">
-			<name>地上駅舎2(黄)</name>
+			<name>Ground-level station 2 (yellow)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -698,9 +698,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C004-000a-4C8B212Dharu}">
-			<name>地上駅舎2(緑)</name>
+			<name>Ground-level station 2 (green)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -713,9 +713,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C004-000b-4C8B212Dharu}">
-			<name>地上駅舎2(緑)</name>
+			<name>Ground-level station 2 (green)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -728,9 +728,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C004-000c-4C8B212Dharu}">
-			<name>地上駅舎2(緑)</name>
+			<name>Ground-level station 2 (green)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -743,9 +743,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C004-000d-4C8B212Dharu}">
-			<name>地上駅舎2(緑)</name>
+			<name>Ground-level station 2 (green)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -758,9 +758,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C005-000a-4C8B212Dharu}">
-			<name>地上駅舎2(プラム)</name>
+			<name>Ground-level station 2 (plum)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -773,9 +773,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C005-000b-4C8B212Dharu}">
-			<name>地上駅舎2(プラム)</name>
+			<name>Ground-level station 2 (plum)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -788,9 +788,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C005-000c-4C8B212Dharu}">
-			<name>地上駅舎2(プラム)</name>
+			<name>Ground-level station 2 (plum)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -803,9 +803,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C005-000d-4C8B212Dharu}">
-			<name>地上駅舎2(プラム)</name>
+			<name>Ground-level station 2 (plum)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -818,9 +818,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C006-000a-4C8B212Dharu}">
-			<name>地上駅舎2(茶)</name>
+			<name>Ground-level station 2 (brown)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -833,9 +833,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C006-000b-4C8B212Dharu}">
-			<name>地上駅舎2(茶)</name>
+			<name>Ground-level station 2 (brown)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -848,9 +848,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C006-000c-4C8B212Dharu}">
-			<name>地上駅舎2(茶)</name>
+			<name>Ground-level station 2 (brown)</name>
 			<size>1,3</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -863,9 +863,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_002-station-C006-000d-4C8B212Dharu}">
-			<name>地上駅舎2(茶)</name>
+			<name>Ground-level station 2 (brown)</name>
 			<size>3,1</size>
-			<group>Ground-level station building 2</group>
+			<group>Ground-level station 2</group>
 			<price>28000000</price>
 			<height>1</height>
 			<operationCost>20000000</operationCost>
@@ -884,9 +884,9 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{station_003-station-C001-000a-4C8B212Dharu}">
-			<name>地上駅舎3(wine)</name>
+			<name>Ground-level station 3 (wine)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -899,9 +899,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C001-000b-4C8B212Dharu}">
-			<name>地上駅舎3(wine)</name>
+			<name>Ground-level station 3 (wine)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -914,9 +914,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C001-000c-4C8B212Dharu}">
-			<name>地上駅舎3(wine)</name>
+			<name>Ground-level station 3 (wine)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -929,9 +929,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C001-000d-4C8B212Dharu}">
-			<name>地上駅舎3(wine)</name>
+			<name>Ground-level station 3 (wine)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -944,9 +944,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C002-000a-4C8B212Dharu}">
-			<name>地上駅舎3(peacock blue)</name>
+			<name>Ground-level station 3 (peacock blue)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -959,9 +959,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C002-000b-4C8B212Dharu}">
-			<name>地上駅舎3(peacock blue)</name>
+			<name>Ground-level station 3 (peacock blue)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -974,9 +974,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C002-000c-4C8B212Dharu}">
-			<name>地上駅舎3(peacock blue)</name>
+			<name>Ground-level station 3 (peacock blue)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -989,9 +989,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C002-000d-4C8B212Dharu}">
-			<name>地上駅舎3(peacock blue)</name>
+			<name>Ground-level station 3 (peacock blue)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1004,9 +1004,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C003-000a-4C8B212Dharu}">
-			<name>地上駅舎3(teal green)</name>
+			<name>Ground-level station 3 (teal green)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1019,9 +1019,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C003-000b-4C8B212Dharu}">
-			<name>地上駅舎3(teal green)</name>
+			<name>Ground-level station 3 (teal green)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1034,9 +1034,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C003-000c-4C8B212Dharu}">
-			<name>地上駅舎3(teal green)</name>
+			<name>Ground-level station 3 (teal green)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1049,9 +1049,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C003-000d-4C8B212Dharu}">
-			<name>地上駅舎3(teal green)</name>
+			<name>Ground-level station 3 (teal green)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1064,9 +1064,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C004-000a-4C8B212Dharu}">
-			<name>地上駅舎3(sepia)</name>
+			<name>Ground-level station 3 (sepia)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1079,9 +1079,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C004-000b-4C8B212Dharu}">
-			<name>地上駅舎3(sepia)</name>
+			<name>Ground-level station 3 (sepia)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1094,9 +1094,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C004-000c-4C8B212Dharu}">
-			<name>地上駅舎3(sepia)</name>
+			<name>Ground-level station 3 (sepia)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1109,9 +1109,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C004-000d-4C8B212Dharu}">
-			<name>地上駅舎3(sepia)</name>
+			<name>Ground-level station 3 (sepia)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1124,9 +1124,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C005-000a-4C8B212Dharu}">
-			<name>地上駅舎3(red)</name>
+			<name>Ground-level station 3 (red)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1139,9 +1139,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C005-000b-4C8B212Dharu}">
-			<name>地上駅舎3(red)</name>
+			<name>Ground-level station 3 (red)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1154,9 +1154,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C005-000c-4C8B212Dharu}">
-			<name>地上駅舎3(red)</name>
+			<name>Ground-level station 3 (red)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1169,9 +1169,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C005-000d-4C8B212Dharu}">
-			<name>地上駅舎3(red)</name>
+			<name>Ground-level station 3 (red)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1184,9 +1184,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C006-000a-4C8B212Dharu}">
-			<name>地上駅舎3(mint blue)</name>
+			<name>Ground-level station 3 (mint blue)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1199,9 +1199,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C006-000b-4C8B212Dharu}">
-			<name>地上駅舎3(mint blue)</name>
+			<name>Ground-level station 3 (mint blue)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1214,9 +1214,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C006-000c-4C8B212Dharu}">
-			<name>地上駅舎3(mint blue)</name>
+			<name>Ground-level station 3 (mint blue)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1229,9 +1229,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C006-000d-4C8B212Dharu}">
-			<name>地上駅舎3(mint blue)</name>
+			<name>Ground-level station 3 (mint blue)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1244,9 +1244,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C007-000a-4C8B212Dharu}">
-			<name>地上駅舎3(yellow ocher)</name>
+			<name>Ground-level station 3 (yellow ocher)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1259,9 +1259,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C007-000b-4C8B212Dharu}">
-			<name>地上駅舎3(yellow ocher)</name>
+			<name>Ground-level station 3 (yellow ocher)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1274,9 +1274,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C007-000c-4C8B212Dharu}">
-			<name>地上駅舎3(yellow ocher)</name>
+			<name>Ground-level station 3 (yellow ocher)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1289,9 +1289,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C007-000d-4C8B212Dharu}">
-			<name>地上駅舎3(yellow ocher)</name>
+			<name>Ground-level station 3 (yellow ocher)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1304,9 +1304,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C008-000a-4C8B212Dharu}">
-			<name>地上駅舎3(olive green)</name>
+			<name>Ground-level station 3 (olive green)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1319,9 +1319,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C008-000b-4C8B212Dharu}">
-			<name>地上駅舎3(olive green)</name>
+			<name>Ground-level station 3 (olive green)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1334,9 +1334,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C008-000c-4C8B212Dharu}">
-			<name>地上駅舎3(olive green)</name>
+			<name>Ground-level station 3 (olive green)</name>
 			<size>1,2</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1349,9 +1349,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_003-station-C008-000d-4C8B212Dharu}">
-			<name>地上駅舎3(olive green)</name>
+			<name>Ground-level station 3 (olive green)</name>
 			<size>2,1</size>
-			<group>Ground-level station building 3</group>
+			<group>Ground-level station 3</group>
 			<price>18000000</price>
 			<height>1</height>
 			<operationCost>8000000</operationCost>
@@ -1370,9 +1370,9 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{station_004-station-C001-000a-4C8B212Dharu}">
-			<name>地上駅舎4(茶)</name>
+			<name>Ground-level station 4 (brown)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1385,9 +1385,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C001-000b-4C8B212Dharu}">
-			<name>地上駅舎4(茶)</name>
+			<name>Ground-level station 4 (brown)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1400,9 +1400,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C001-000c-4C8B212Dharu}">
-			<name>地上駅舎4(茶)</name>
+			<name>Ground-level station 4 (brown)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1415,9 +1415,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C001-000d-4C8B212Dharu}">
-			<name>地上駅舎4(茶)</name>
+			<name>Ground-level station 4 (brown)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1430,9 +1430,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C002-000a-4C8B212Dharu}">
-			<name>地上駅舎4(北海道)</name>
+			<name>Ground-level station 4 (Hokkaido)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1445,9 +1445,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C002-000b-4C8B212Dharu}">
-			<name>地上駅舎4(北海道)</name>
+			<name>Ground-level station 4 (Hokkaido)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1460,9 +1460,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C002-000c-4C8B212Dharu}">
-			<name>地上駅舎4(北海道)</name>
+			<name>Ground-level station 4 (Hokkaido)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1475,9 +1475,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C002-000d-4C8B212Dharu}">
-			<name>地上駅舎4(北海道)</name>
+			<name>Ground-level station 4 (Hokkaido)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1490,9 +1490,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C003-000a-4C8B212Dharu}">
-			<name>地上駅舎4(東日本)</name>
+			<name>Ground-level station 4 (East Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1505,9 +1505,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C003-000b-4C8B212Dharu}">
-			<name>地上駅舎4(東日本)</name>
+			<name>Ground-level station 4 (East Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1520,9 +1520,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C003-000c-4C8B212Dharu}">
-			<name>地上駅舎4(東日本)</name>
+			<name>Ground-level station 4 (East Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1535,9 +1535,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C003-000d-4C8B212Dharu}">
-			<name>地上駅舎4(東日本)</name>
+			<name>Ground-level station 4 (East Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1550,9 +1550,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C004-000a-4C8B212Dharu}">
-			<name>地上駅舎4(東海)</name>
+			<name>Ground-level station 4 (Central Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1565,9 +1565,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C004-000b-4C8B212Dharu}">
-			<name>地上駅舎4(東海)</name>
+			<name>Ground-level station 4 (Central Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1580,9 +1580,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C004-000c-4C8B212Dharu}">
-			<name>地上駅舎4(東海)</name>
+			<name>Ground-level station 4 (Central Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1595,9 +1595,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C004-000d-4C8B212Dharu}">
-			<name>地上駅舎4(東海)</name>
+			<name>Ground-level station 4 (Central Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1610,9 +1610,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C005-000a-4C8B212Dharu}">
-			<name>地上駅舎4(西日本)</name>
+			<name>Ground-level station 4 (West Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1625,9 +1625,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C005-000b-4C8B212Dharu}">
-			<name>地上駅舎4(西日本)</name>
+			<name>Ground-level station 4 (West Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1640,9 +1640,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C005-000c-4C8B212Dharu}">
-			<name>地上駅舎4(西日本)</name>
+			<name>Ground-level station 4 (West Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1655,9 +1655,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C005-000d-4C8B212Dharu}">
-			<name>地上駅舎4(西日本)</name>
+			<name>Ground-level station 4 (West Japan)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1670,9 +1670,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C006-000a-4C8B212Dharu}">
-			<name>地上駅舎4(四国)</name>
+			<name>Ground-level station 4 (Shikoku)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1685,9 +1685,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C006-000b-4C8B212Dharu}">
-			<name>地上駅舎4(四国)</name>
+			<name>Ground-level station 4 (Shikoku)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1700,9 +1700,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C006-000c-4C8B212Dharu}">
-			<name>地上駅舎4(四国)</name>
+			<name>Ground-level station 4 (Shikoku)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1715,9 +1715,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C006-000d-4C8B212Dharu}">
-			<name>地上駅舎4(四国)</name>
+			<name>Ground-level station 4 (Shikoku)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1730,9 +1730,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C007-000a-4C8B212Dharu}">
-			<name>地上駅舎4(九州)</name>
+			<name>Ground-level station 4 (Kyushu)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1745,9 +1745,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C007-000b-4C8B212Dharu}">
-			<name>地上駅舎4(九州)</name>
+			<name>Ground-level station 4 (Kyushu)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1760,9 +1760,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C007-000c-4C8B212Dharu}">
-			<name>地上駅舎4(九州)</name>
+			<name>Ground-level station 4 (Kyushu)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1775,9 +1775,9 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{station_004-station-C007-000d-4C8B212Dharu}">
-			<name>地上駅舎4(九州)</name>
+			<name>Ground-level station 4 (Kyushu)</name>
 			<size>1,1</size>
-			<group>Ground-level station building 4</group>
+			<group>Ground-level station 4</group>
 			<price>5000000</price>
 			<height>1</height>
 			<operationCost>3000000</operationCost>
@@ -1791,90 +1791,241 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{station_002-station-C001-000a-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C001-000b-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C001-000c-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C001-000d-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C002-000a-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C002-000b-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C002-000c-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C002-000d-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C003-000a-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C003-000b-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C003-000c-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C003-000d-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C004-000a-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C004-000b-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C004-000c-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C004-000d-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C005-000a-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C005-000b-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C005-000c-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C005-000d-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C006-000a-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C006-000b-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C006-000c-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_002-station-C006-000d-4C8B212Dharu}" field="group" source="Ground-level station building 2">地上駅舎2</text>
-				<text contribution="{station_003-station-C001-000a-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C001-000b-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C001-000c-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C001-000d-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C002-000a-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C002-000b-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C002-000c-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C002-000d-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C003-000a-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C003-000b-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C003-000c-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C003-000d-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C004-000a-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C004-000b-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C004-000c-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C004-000d-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C005-000a-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C005-000b-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C005-000c-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C005-000d-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C006-000a-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C006-000b-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C006-000c-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C006-000d-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C007-000a-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C007-000b-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C007-000c-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C007-000d-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C008-000a-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C008-000b-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C008-000c-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_003-station-C008-000d-4C8B212Dharu}" field="group" source="Ground-level station building 3">地上駅舎3</text>
-				<text contribution="{station_004-station-C001-000a-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C001-000b-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C001-000c-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C001-000d-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C002-000a-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C002-000b-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C002-000c-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C002-000d-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C003-000a-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C003-000b-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C003-000c-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C003-000d-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C004-000a-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C004-000b-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C004-000c-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C004-000d-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C005-000a-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C005-000b-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C005-000c-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C005-000d-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C006-000a-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C006-000b-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C006-000c-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C006-000d-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C007-000a-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C007-000b-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C007-000c-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
-				<text contribution="{station_004-station-C007-000d-4C8B212Dharu}" field="group" source="Ground-level station building 4">地上駅舎4</text>
+				<text contribution="{station_002-station-C001-000a-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C001-000b-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C001-000c-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C001-000d-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C002-000a-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C002-000b-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C002-000c-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C002-000d-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C003-000a-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C003-000b-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C003-000c-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C003-000d-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C004-000a-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C004-000b-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C004-000c-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C004-000d-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C005-000a-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C005-000b-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C005-000c-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C005-000d-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C006-000a-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C006-000b-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C006-000c-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_002-station-C006-000d-4C8B212Dharu}" field="group" source="Ground-level station 2">地上駅舎2</text>
+				<text contribution="{station_003-station-C001-000a-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C001-000b-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C001-000c-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C001-000d-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C002-000a-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C002-000b-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C002-000c-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C002-000d-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C003-000a-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C003-000b-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C003-000c-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C003-000d-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C004-000a-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C004-000b-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C004-000c-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C004-000d-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C005-000a-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C005-000b-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C005-000c-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C005-000d-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C006-000a-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C006-000b-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C006-000c-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C006-000d-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C007-000a-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C007-000b-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C007-000c-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C007-000d-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C008-000a-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C008-000b-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C008-000c-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_003-station-C008-000d-4C8B212Dharu}" field="group" source="Ground-level station 3">地上駅舎3</text>
+				<text contribution="{station_004-station-C001-000a-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C001-000b-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C001-000c-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C001-000d-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C002-000a-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C002-000b-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C002-000c-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C002-000d-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C003-000a-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C003-000b-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C003-000c-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C003-000d-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C004-000a-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C004-000b-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C004-000c-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C004-000d-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C005-000a-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C005-000b-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C005-000c-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C005-000d-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C006-000a-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C006-000b-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C006-000c-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C006-000d-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C007-000a-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C007-000b-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C007-000c-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text contribution="{station_004-station-C007-000d-4C8B212Dharu}" field="group" source="Ground-level station 4">地上駅舎4</text>
+				<text field="title" source="FreeTrain-Sousakukan, Rail facilities">鉄道施設（FreeTrain-想作館）</text>
+				<text contribution="{electricPole_001-electricPole-C000-0000-4C8B212DD67q}" field="name" source="Layered viaduct pier">重層高架橋脚</text>
+				<text contribution="{electricPole_002-electricPole-C000-0000-4C8B212Dharu}" field="name" source="Station over-bridge">連絡通路</text>
+				<text contribution="{station_001-station-C001-000a-4C8B212Dharu}" field="name" source="Suburban station (right) [salmon]">近郊駅(右)[サーモン]</text>
+				<text contribution="{station_001-station-C001-000a-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C001-000b-4C8B212Dharu}" field="name" source="Suburban station (right) [salmon]">近郊駅(右)[サーモン]</text>
+				<text contribution="{station_001-station-C001-000b-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C001-000c-4C8B212Dharu}" field="name" source="Suburban station (right) [salmon]">近郊駅(右)[サーモン]</text>
+				<text contribution="{station_001-station-C001-000c-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C001-000d-4C8B212Dharu}" field="name" source="Suburban station (right) [salmon]">近郊駅(右)[サーモン]</text>
+				<text contribution="{station_001-station-C001-000d-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C002-000a-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C002-000a-4C8B212Dharu}" field="name" source="Suburban station (right) [gray-blue]">近郊駅(右)[灰青]</text>
+				<text contribution="{station_001-station-C002-000b-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C002-000b-4C8B212Dharu}" field="name" source="Suburban station (right) [gray-blue]">近郊駅(右)灰青]</text>
+				<text contribution="{station_001-station-C002-000c-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C002-000c-4C8B212Dharu}" field="name" source="Suburban station (right) [gray-blue]">近郊駅(右)[灰青]</text>
+				<text contribution="{station_001-station-C002-000d-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C002-000d-4C8B212Dharu}" field="name" source="Suburban station (right) [gray-blue]">近郊駅(右)[灰青]</text>
+				<text contribution="{station_001-station-C003-000a-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C003-000a-4C8B212Dharu}" field="name" source="Suburban station (right) [turmeric]">近郊駅(右)[ターメリック]</text>
+				<text contribution="{station_001-station-C003-000b-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C003-000b-4C8B212Dharu}" field="name" source="Suburban station (right) [turmeric]">近郊駅(右)[ターメリック]</text>
+				<text contribution="{station_001-station-C003-000c-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C003-000c-4C8B212Dharu}" field="name" source="Suburban station (right) [turmeric]">近郊駅(右)[ターメリック]</text>
+				<text contribution="{station_001-station-C003-000d-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C003-000d-4C8B212Dharu}" field="name" source="Suburban station (right) [turmeric]">近郊駅(右)[ターメリック]</text>
+				<text contribution="{station_001-station-C004-000a-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C004-000a-4C8B212Dharu}" field="name" source="Suburban station (right) [brown]">近郊駅(右)[赤茶]</text>
+				<text contribution="{station_001-station-C004-000b-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C004-000b-4C8B212Dharu}" field="name" source="Suburban station (right) [brown]">近郊駅(右)[赤茶]</text>
+				<text contribution="{station_001-station-C004-000c-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C004-000c-4C8B212Dharu}" field="name" source="Suburban station (right) [brown]">近郊駅(右)[赤茶]</text>
+				<text contribution="{station_001-station-C004-000d-4C8B212Dharu}" field="group" source="Suburban station (right)">近郊駅(右)</text>
+				<text contribution="{station_001-station-C004-000d-4C8B212Dharu}" field="name" source="Suburban station (right) [brown]">近郊駅(右)[赤茶]</text>
+				<text contribution="{station_001-station-C001-000e-4C8B212Dharu}" field="name" source="Suburban station (left) [salmon]">近郊駅(左)[サーモン]</text>
+				<text contribution="{station_001-station-C001-000e-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C001-000f-4C8B212Dharu}" field="name" source="Suburban station (left) [salmon]">近郊駅(左)[サーモン]</text>
+				<text contribution="{station_001-station-C001-000f-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C001-000g-4C8B212Dharu}" field="name" source="Suburban station (left) [salmon]">近郊駅(左)[サーモン]</text>
+				<text contribution="{station_001-station-C001-000g-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C001-000h-4C8B212Dharu}" field="name" source="Suburban station (left) [salmon]">近郊駅(左)[サーモン]</text>
+				<text contribution="{station_001-station-C001-000h-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C002-000e-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C002-000e-4C8B212Dharu}" field="name" source="Suburban station (left) [gray-blue]">近郊駅(左)[灰青]</text>
+				<text contribution="{station_001-station-C002-000f-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C002-000f-4C8B212Dharu}" field="name" source="Suburban station (left) [gray-blue]">近郊駅(左)[灰青]</text>
+				<text contribution="{station_001-station-C002-000g-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C002-000g-4C8B212Dharu}" field="name" source="Suburban station (left) [gray-blue]">近郊駅(左)[灰青]</text>
+				<text contribution="{station_001-station-C002-000h-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C002-000h-4C8B212Dharu}" field="name" source="Suburban station (left) [gray-blue]">近郊駅(左)[灰青]</text>
+				<text contribution="{station_001-station-C003-000e-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C003-000e-4C8B212Dharu}" field="name" source="Suburban station (left) [turmeric]">近郊駅(左)[ターメリック]</text>
+				<text contribution="{station_001-station-C003-000f-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C003-000f-4C8B212Dharu}" field="name" source="Suburban station (left) [turmeric]">近郊駅(左)[ターメリック]</text>
+				<text contribution="{station_001-station-C003-000g-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C003-000g-4C8B212Dharu}" field="name" source="Suburban station (left) [turmeric]">近郊駅(左)[ターメリック]</text>
+				<text contribution="{station_001-station-C003-000h-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C003-000h-4C8B212Dharu}" field="name" source="Suburban station (left) [turmeric]">近郊駅(左)[ターメリック]</text>
+				<text contribution="{station_001-station-C004-000e-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C004-000e-4C8B212Dharu}" field="name" source="Suburban station (left) [brown]">近郊駅(左)[赤茶]</text>
+				<text contribution="{station_001-station-C004-000f-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C004-000f-4C8B212Dharu}" field="name" source="Suburban station (left) [brown]">近郊駅(左)[赤茶]</text>
+				<text contribution="{station_001-station-C004-000g-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C004-000g-4C8B212Dharu}" field="name" source="Suburban station (left) [brown]">近郊駅(左)[赤茶]</text>
+				<text contribution="{station_001-station-C004-000h-4C8B212Dharu}" field="group" source="Suburban station (left)">近郊駅(左)</text>
+				<text contribution="{station_001-station-C004-000h-4C8B212Dharu}" field="name" source="Suburban station (left) [brown]">近郊駅(左)[赤茶]</text>
+				<text contribution="{station_002-station-C001-000a-4C8B212Dharu}" field="name" source="Ground-level station 2 (red)">地上駅舎2(赤)</text>
+				<text contribution="{station_002-station-C001-000b-4C8B212Dharu}" field="name" source="Ground-level station 2 (red)">地上駅舎2(赤)</text>
+				<text contribution="{station_002-station-C001-000c-4C8B212Dharu}" field="name" source="Ground-level station 2 (red)">地上駅舎2(赤)</text>
+				<text contribution="{station_002-station-C001-000d-4C8B212Dharu}" field="name" source="Ground-level station 2 (red)">地上駅舎2(赤)</text>
+				<text contribution="{station_002-station-C002-000a-4C8B212Dharu}" field="name" source="Ground-level station 2 (blue)">地上駅舎2(青)</text>
+				<text contribution="{station_002-station-C002-000b-4C8B212Dharu}" field="name" source="Ground-level station 2 (blue)">地上駅舎2(青)</text>
+				<text contribution="{station_002-station-C002-000c-4C8B212Dharu}" field="name" source="Ground-level station 2 (blue)">地上駅舎2(青)</text>
+				<text contribution="{station_002-station-C002-000d-4C8B212Dharu}" field="name" source="Ground-level station 2 (blue)">地上駅舎2(青)</text>
+				<text contribution="{station_002-station-C003-000a-4C8B212Dharu}" field="name" source="Ground-level station 2 (yellow)">地上駅舎2(黄)</text>
+				<text contribution="{station_002-station-C003-000b-4C8B212Dharu}" field="name" source="Ground-level station 2 (yellow)">地上駅舎2(黄)</text>
+				<text contribution="{station_002-station-C003-000c-4C8B212Dharu}" field="name" source="Ground-level station 2 (yellow)">地上駅舎2(黄)</text>
+				<text contribution="{station_002-station-C003-000d-4C8B212Dharu}" field="name" source="Ground-level station 2 (yellow)">地上駅舎2(黄)</text>
+				<text contribution="{station_002-station-C004-000a-4C8B212Dharu}" field="name" source="Ground-level station 2 (green)">地上駅舎2(緑)</text>
+				<text contribution="{station_002-station-C004-000b-4C8B212Dharu}" field="name" source="Ground-level station 2 (green)">地上駅舎2(緑)</text>
+				<text contribution="{station_002-station-C004-000c-4C8B212Dharu}" field="name" source="Ground-level station 2 (green)">地上駅舎2(緑)</text>
+				<text contribution="{station_002-station-C004-000d-4C8B212Dharu}" field="name" source="Ground-level station 2 (green)">地上駅舎2(緑)</text>
+				<text contribution="{station_002-station-C005-000a-4C8B212Dharu}" field="name" source="Ground-level station 2 (plum)">地上駅舎2(プラム)</text>
+				<text contribution="{station_002-station-C005-000b-4C8B212Dharu}" field="name" source="Ground-level station 2 (plum)">地上駅舎2(プラム)</text>
+				<text contribution="{station_002-station-C005-000c-4C8B212Dharu}" field="name" source="Ground-level station 2 (plum)">地上駅舎2(プラム)</text>
+				<text contribution="{station_002-station-C005-000d-4C8B212Dharu}" field="name" source="Ground-level station 2 (plum)">地上駅舎2(プラム)</text>
+				<text contribution="{station_002-station-C006-000a-4C8B212Dharu}" field="name" source="Ground-level station 2 (brown)">地上駅舎2(茶)</text>
+				<text contribution="{station_002-station-C006-000b-4C8B212Dharu}" field="name" source="Ground-level station 2 (brown)">地上駅舎2(茶)</text>
+				<text contribution="{station_002-station-C006-000c-4C8B212Dharu}" field="name" source="Ground-level station 2 (brown)">地上駅舎2(茶)</text>
+				<text contribution="{station_002-station-C006-000d-4C8B212Dharu}" field="name" source="Ground-level station 2 (brown)">地上駅舎2(茶)</text>
+				<text contribution="{station_003-station-C001-000a-4C8B212Dharu}" field="name" source="Ground-level station 3 (wine)">地上駅舎3(wine)</text>
+				<text contribution="{station_003-station-C001-000b-4C8B212Dharu}" field="name" source="Ground-level station 3 (wine)">地上駅舎3(wine)</text>
+				<text contribution="{station_003-station-C001-000c-4C8B212Dharu}" field="name" source="Ground-level station 3 (wine)">地上駅舎3(wine)</text>
+				<text contribution="{station_003-station-C001-000d-4C8B212Dharu}" field="name" source="Ground-level station 3 (wine)">地上駅舎3(wine)</text>
+				<text contribution="{station_003-station-C002-000a-4C8B212Dharu}" field="name" source="Ground-level station 3 (peacock blue)">地上駅舎3(peacock blue)</text>
+				<text contribution="{station_003-station-C002-000b-4C8B212Dharu}" field="name" source="Ground-level station 3 (peacock blue)">地上駅舎3(peacock blue)</text>
+				<text contribution="{station_003-station-C002-000c-4C8B212Dharu}" field="name" source="Ground-level station 3 (peacock blue)">地上駅舎3(peacock blue)</text>
+				<text contribution="{station_003-station-C002-000d-4C8B212Dharu}" field="name" source="Ground-level station 3 (peacock blue)">地上駅舎3(peacock blue)</text>
+				<text contribution="{station_003-station-C003-000a-4C8B212Dharu}" field="name" source="Ground-level station 3 (teal green)">地上駅舎3(teal green)</text>
+				<text contribution="{station_003-station-C003-000b-4C8B212Dharu}" field="name" source="Ground-level station 3 (teal green)">地上駅舎3(teal green)</text>
+				<text contribution="{station_003-station-C003-000c-4C8B212Dharu}" field="name" source="Ground-level station 3 (teal green)">地上駅舎3(teal green)</text>
+				<text contribution="{station_003-station-C003-000d-4C8B212Dharu}" field="name" source="Ground-level station 3 (teal green)">地上駅舎3(teal green)</text>
+				<text contribution="{station_003-station-C004-000a-4C8B212Dharu}" field="name" source="Ground-level station 3 (sepia)">地上駅舎3(sepia)</text>
+				<text contribution="{station_003-station-C004-000b-4C8B212Dharu}" field="name" source="Ground-level station 3 (sepia)">地上駅舎3(sepia)</text>
+				<text contribution="{station_003-station-C004-000c-4C8B212Dharu}" field="name" source="Ground-level station 3 (sepia)">地上駅舎3(sepia)</text>
+				<text contribution="{station_003-station-C004-000d-4C8B212Dharu}" field="name" source="Ground-level station 3 (sepia)">地上駅舎3(sepia)</text>
+				<text contribution="{station_003-station-C005-000a-4C8B212Dharu}" field="name" source="Ground-level station 3 (red)">地上駅舎3(red)</text>
+				<text contribution="{station_003-station-C005-000b-4C8B212Dharu}" field="name" source="Ground-level station 3 (red)">地上駅舎3(red)</text>
+				<text contribution="{station_003-station-C005-000c-4C8B212Dharu}" field="name" source="Ground-level station 3 (red)">地上駅舎3(red)</text>
+				<text contribution="{station_003-station-C005-000d-4C8B212Dharu}" field="name" source="Ground-level station 3 (red)">地上駅舎3(red)</text>
+				<text contribution="{station_003-station-C006-000a-4C8B212Dharu}" field="name" source="Ground-level station 3 (mint blue)">地上駅舎3(mint blue)</text>
+				<text contribution="{station_003-station-C006-000b-4C8B212Dharu}" field="name" source="Ground-level station 3 (mint blue)">地上駅舎3(mint blue)</text>
+				<text contribution="{station_003-station-C006-000c-4C8B212Dharu}" field="name" source="Ground-level station 3 (mint blue)">地上駅舎3(mint blue)</text>
+				<text contribution="{station_003-station-C006-000d-4C8B212Dharu}" field="name" source="Ground-level station 3 (mint blue)">地上駅舎3(mint blue)</text>
+				<text contribution="{station_003-station-C007-000a-4C8B212Dharu}" field="name" source="Ground-level station 3 (yellow ocher)">地上駅舎3(yellow ocher)</text>
+				<text contribution="{station_003-station-C007-000b-4C8B212Dharu}" field="name" source="Ground-level station 3 (yellow ocher)">地上駅舎3(yellow ocher)</text>
+				<text contribution="{station_003-station-C007-000c-4C8B212Dharu}" field="name" source="Ground-level station 3 (yellow ocher)">地上駅舎3(yellow ocher)</text>
+				<text contribution="{station_003-station-C007-000d-4C8B212Dharu}" field="name" source="Ground-level station 3 (yellow ocher)">地上駅舎3(yellow ocher)</text>
+				<text contribution="{station_003-station-C008-000a-4C8B212Dharu}" field="name" source="Ground-level station 3 (olive green)">地上駅舎3(olive green)</text>
+				<text contribution="{station_003-station-C008-000b-4C8B212Dharu}" field="name" source="Ground-level station 3 (olive green)">地上駅舎3(olive green)</text>
+				<text contribution="{station_003-station-C008-000c-4C8B212Dharu}" field="name" source="Ground-level station 3 (olive green)">地上駅舎3(olive green)</text>
+				<text contribution="{station_003-station-C008-000d-4C8B212Dharu}" field="name" source="Ground-level station 3 (olive green)">地上駅舎3(olive green)</text>
+				<text contribution="{station_004-station-C001-000a-4C8B212Dharu}" field="name" source="Ground-level station 4 (brown)">地上駅舎4(茶)</text>
+				<text contribution="{station_004-station-C001-000b-4C8B212Dharu}" field="name" source="Ground-level station 4 (brown)">地上駅舎4(茶)</text>
+				<text contribution="{station_004-station-C001-000c-4C8B212Dharu}" field="name" source="Ground-level station 4 (brown)">地上駅舎4(茶)</text>
+				<text contribution="{station_004-station-C001-000d-4C8B212Dharu}" field="name" source="Ground-level station 4 (brown)">地上駅舎4(茶)</text>
+				<text contribution="{station_004-station-C002-000a-4C8B212Dharu}" field="name" source="Ground-level station 4 (Hokkaido)">地上駅舎4(北海道)</text>
+				<text contribution="{station_004-station-C002-000b-4C8B212Dharu}" field="name" source="Ground-level station 4 (Hokkaido)">地上駅舎4(北海道)</text>
+				<text contribution="{station_004-station-C002-000c-4C8B212Dharu}" field="name" source="Ground-level station 4 (Hokkaido)">地上駅舎4(北海道)</text>
+				<text contribution="{station_004-station-C002-000d-4C8B212Dharu}" field="name" source="Ground-level station 4 (Hokkaido)">地上駅舎4(北海道)</text>
+				<text contribution="{station_004-station-C003-000a-4C8B212Dharu}" field="name" source="Ground-level station 4 (East Japan)">地上駅舎4(東日本)</text>
+				<text contribution="{station_004-station-C003-000b-4C8B212Dharu}" field="name" source="Ground-level station 4 (East Japan)">地上駅舎4(東日本)</text>
+				<text contribution="{station_004-station-C003-000c-4C8B212Dharu}" field="name" source="Ground-level station 4 (East Japan)">地上駅舎4(東日本)</text>
+				<text contribution="{station_004-station-C003-000d-4C8B212Dharu}" field="name" source="Ground-level station 4 (East Japan)">地上駅舎4(東日本)</text>
+				<text contribution="{station_004-station-C004-000a-4C8B212Dharu}" field="name" source="Ground-level station 4 (Central Japan)">地上駅舎4(東海)</text>
+				<text contribution="{station_004-station-C004-000b-4C8B212Dharu}" field="name" source="Ground-level station 4 (Central Japan)">地上駅舎4(東海)</text>
+				<text contribution="{station_004-station-C004-000c-4C8B212Dharu}" field="name" source="Ground-level station 4 (Central Japan)">地上駅舎4(東海)</text>
+				<text contribution="{station_004-station-C004-000d-4C8B212Dharu}" field="name" source="Ground-level station 4 (Central Japan)">地上駅舎4(東海)</text>
+				<text contribution="{station_004-station-C005-000a-4C8B212Dharu}" field="name" source="Ground-level station 4 (West Japan)">地上駅舎4(西日本)</text>
+				<text contribution="{station_004-station-C005-000b-4C8B212Dharu}" field="name" source="Ground-level station 4 (West Japan)">地上駅舎4(西日本)</text>
+				<text contribution="{station_004-station-C005-000c-4C8B212Dharu}" field="name" source="Ground-level station 4 (West Japan)">地上駅舎4(西日本)</text>
+				<text contribution="{station_004-station-C005-000d-4C8B212Dharu}" field="name" source="Ground-level station 4 (West Japan)">地上駅舎4(西日本)</text>
+				<text contribution="{station_004-station-C006-000a-4C8B212Dharu}" field="name" source="Ground-level station 4 (Shikoku)">地上駅舎4(四国)</text>
+				<text contribution="{station_004-station-C006-000b-4C8B212Dharu}" field="name" source="Ground-level station 4 (Shikoku)">地上駅舎4(四国)</text>
+				<text contribution="{station_004-station-C006-000c-4C8B212Dharu}" field="name" source="Ground-level station 4 (Shikoku)">地上駅舎4(四国)</text>
+				<text contribution="{station_004-station-C006-000d-4C8B212Dharu}" field="name" source="Ground-level station 4 (Shikoku)">地上駅舎4(四国)</text>
+				<text contribution="{station_004-station-C007-000a-4C8B212Dharu}" field="name" source="Ground-level station 4 (Kyushu)">地上駅舎4(九州)</text>
+				<text contribution="{station_004-station-C007-000b-4C8B212Dharu}" field="name" source="Ground-level station 4 (Kyushu)">地上駅舎4(九州)</text>
+				<text contribution="{station_004-station-C007-000c-4C8B212Dharu}" field="name" source="Ground-level station 4 (Kyushu)">地上駅舎4(九州)</text>
+				<text contribution="{station_004-station-C007-000d-4C8B212Dharu}" field="name" source="Ground-level station 4 (Kyushu)">地上駅舎4(九州)</text>
 			</locale>
 		</localizations>
 	</plug-in>

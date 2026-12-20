@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Half-voxel Houses</title>
+		<title>Half-tile houses</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{4C6004F7-F92F-40B7-C477-EEF24FD4231E}">
 			<picture src="smallhouses3.png" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-0">
-			<group>Half-voxel buildings</group>
-			<subgroup>Flat-roofed houses</subgroup>
-			<name>Two-story reinforced-concrete house</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Flat roof house</subgroup>
+			<name>RC two-story</name>
 			<price>4500000</price>
 			<height>1</height>
 			<population>
@@ -27,9 +27,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-1">
-			<group>Half-voxel buildings</group>
-			<subgroup>Flat-roofed houses</subgroup>
-			<name>Three-story reinforced-concrete house A</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Flat roof house</subgroup>
+			<name>RC three-story A</name>
 			<price>5500000</price>
 			<height>1</height>
 			<population>
@@ -47,9 +47,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-4">
-			<group>Half-voxel buildings</group>
-			<subgroup>Flat-roofed houses</subgroup>
-			<name>Three-story reinforced-concrete house B</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Flat roof house</subgroup>
+			<name>RC three-story B</name>
 			<price>5500000</price>
 			<height>1</height>
 			<population>
@@ -67,9 +67,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-2">
-			<group>Half-voxel buildings</group>
-			<subgroup>Flat-roofed houses</subgroup>
-			<name>Three-story steel-frame house A</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Flat roof house</subgroup>
+			<name>Steel three-story A</name>
 			<price>6000000</price>
 			<height>1</height>
 			<population>
@@ -87,9 +87,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-3">
-			<group>Half-voxel buildings</group>
-			<subgroup>Flat-roofed houses</subgroup>
-			<name>Three-story steel-frame house B</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Flat roof house</subgroup>
+			<name>Steel three-story B</name>
 			<price>6000000</price>
 			<height>1</height>
 			<population>
@@ -107,9 +107,9 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-5">
-			<group>Half-voxel buildings</group>
-			<subgroup>Flat-roofed houses</subgroup>
-			<name>Three-story flat-roofed steel-frame house C</name>
+			<group>Half-tile buildings</group>
+			<subgroup>Flat roof house</subgroup>
+			<name>Flat-roof steel three-story C</name>
 			<price>6000000</price>
 			<height>1</height>
 			<population>
@@ -128,26 +128,26 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Half-voxel Houses">半ボクセル住宅</text>
+				<text field="title" source="Half-tile houses">半ボクセル住宅</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-0" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-0" field="subgroup" source="Flat-roofed houses">平屋根住宅</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-0" field="name" source="Two-story reinforced-concrete house">RC造二階建て</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-1" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-1" field="subgroup" source="Flat-roofed houses">平屋根住宅</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-1" field="name" source="Three-story reinforced-concrete house A">RC造三階建A</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-4" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-4" field="subgroup" source="Flat-roofed houses">平屋根住宅</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-4" field="name" source="Three-story reinforced-concrete house B">RC造三階建てB</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-2" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-2" field="subgroup" source="Flat-roofed houses">平屋根住宅</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-2" field="name" source="Three-story steel-frame house A">S造三階建てA</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-3" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-3" field="subgroup" source="Flat-roofed houses">平屋根住宅</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-3" field="name" source="Three-story steel-frame house B">S造三階建てB</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-5" field="group" source="Half-voxel buildings">半ボクセル建築</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-5" field="subgroup" source="Flat-roofed houses">平屋根住宅</text>
-				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-5" field="name" source="Three-story flat-roofed steel-frame house C">平屋根S造三階建てC</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-0" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-0" field="subgroup" source="Flat roof house">平屋根住宅</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-0" field="name" source="RC two-story">RC造二階建て</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-1" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-1" field="subgroup" source="Flat roof house">平屋根住宅</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-1" field="name" source="RC three-story A">RC造三階建A</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-4" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-4" field="subgroup" source="Flat roof house">平屋根住宅</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-4" field="name" source="RC three-story B">RC造三階建てB</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-2" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-2" field="subgroup" source="Flat roof house">平屋根住宅</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-2" field="name" source="Steel three-story A">S造三階建てA</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-3" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-3" field="subgroup" source="Flat roof house">平屋根住宅</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-3" field="name" source="Steel three-story B">S造三階建てB</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-5" field="group" source="Half-tile buildings">半ボクセル建築</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-5" field="subgroup" source="Flat roof house">平屋根住宅</text>
+				<text contribution="{0D38E912-C4E3-48DF-C477-2F9C1D332FFE}-5" field="name" source="Flat-roof steel three-story C">平屋根S造三階建てC</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>常磐パック</title>
+    <title>Joban Pack</title>
     <author>Kita no Kisha-ya</author>
     <homepage>karlos427@hotmail.com</homepage>
     <!-- 203系先頭車 -->
@@ -130,10 +130,9 @@
     <contribution type="train" id="{69ADC1FD-A7A8-4963-B63C-C66852-203-W}">
       <company>JR East</company>
       <type>203 series</type>
-      <name>常磐緩行線</name>
+      <name>Joban Local Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>現在の常磐緩行線の主役。201系がベース。100番代以降は205系に準じた台車を履いている。
-</description>
+      <description>The current mainstay of the Joban Local Line, based on the 201 series. Units from the 100 subseries onward ride on bogies based on those of the 205 series.</description>
       <fare>400</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -148,10 +147,9 @@
     <contribution type="train" id="{69ADC1FD-A7A8-4963-B63C-C66-207900-W}">
       <company>JR East</company>
       <type>207-900 series</type>
-      <name>常磐緩行線</name>
+      <name>Joban Local Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧国鉄唯一のVVVFインバータ制御車。205系をベースにしているが、あまりにも高価なため導入は試作一編成のみにとどまった。
-</description>
+      <description>JNR's sole VVVF inverter-controlled train. Based on the 205 series, it was so expensive that production stopped at a single prototype formation.</description>
       <fare>400</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -166,10 +164,9 @@
     <contribution type="train" id="{69ADC1FD-A7A8-4963-B63C-C6-2091000-W}">
       <company>JR East</company>
       <type>209-1000 series</type>
-      <name>常磐緩行線</name>
+      <name>Joban Local Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>輸送力増強を目的にして二編成が導入された、常磐緩行線の新顔。E231導入後ではあったものの209系をベースとしている。
-</description>
+      <description>A newcomer on the Joban Local Line, with two formations introduced to boost transport capacity. Despite arriving after the E231 series, it is based on the 209 series.</description>
       <fare>400</fare>
       <price>25000000</price>
       <amenity>100</amenity>
@@ -184,10 +181,9 @@
     <contribution type="train" id="{69ADC1FD-A7A8-4963-B63C-C6685-E531-W}">
       <company>JR East</company>
       <type>E531 series</type>
-      <name>常磐快速</name>
+      <name>Joban Rapid</name>
       <author>Kita no Kisha-ya</author>
-      <description>2005年から導入が開始される、常磐線の新顔。E231系の近郊型をベースとし、交直流区間直通・130km/h走行を可能にする。
-</description>
+      <description>The new face of the Joban Line, entering service from 2005. Based on the suburban E231 series, it enables through operation across AC/DC sections and speeds up to 130 km/h.</description>
       <fare>500</fare>
       <price>38000000</price>
       <amenity>100</amenity>
@@ -202,11 +198,10 @@
     </contribution>
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-E531G}">
       <company>JR East</company>
-      <type>E531系(グリーン車組み込み編成)</type>
-      <name>常磐快速</name>
+      <type>E531 series (Green Car formation)</type>
+      <name>Joban Rapid</name>
       <author>Kita no Kisha-ya</author>
-      <description>TXの開業に対抗し、常磐快速のE531系にもWデッカーのグリーン車組み込みが始まった。こちらは忠実の編成に従っています。
-</description>
+      <description>To compete with the opening of the Tsukuba Express (TX), double-decker Green Cars began to be added to Joban Rapid E531 series trains as well. This version follows the real-world formation faithfully.</description>
       <fare>550</fare>
       <triprange>middle</triprange>
       <price>40000000</price>
@@ -240,6 +235,18 @@
         <text contribution="{69ADC1FD-A7A8-4963-B63C-C6685-E531-W}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-E531G}" field="company" source="JR East">JR東日本</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-E531G}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Joban Pack">常磐パック</text>
+        <text contribution="{69ADC1FD-A7A8-4963-B63C-C66852-203-W}" field="name" source="Joban Local Line">常磐緩行線</text>
+        <text contribution="{69ADC1FD-A7A8-4963-B63C-C66852-203-W}" field="description" source="The current mainstay of the Joban Local Line, based on the 201 series. Units from the 100 subseries onward ride on bogies based on those of the 205 series.">現在の常磐緩行線の主役。201系がベース。100番代以降は205系に準じた台車を履いている。</text>
+        <text contribution="{69ADC1FD-A7A8-4963-B63C-C66-207900-W}" field="name" source="Joban Local Line">常磐緩行線</text>
+        <text contribution="{69ADC1FD-A7A8-4963-B63C-C66-207900-W}" field="description" source="JNR's sole VVVF inverter-controlled train. Based on the 205 series, it was so expensive that production stopped at a single prototype formation.">旧国鉄唯一のVVVFインバータ制御車。205系をベースにしているが、あまりにも高価なため導入は試作一編成のみにとどまった。</text>
+        <text contribution="{69ADC1FD-A7A8-4963-B63C-C6-2091000-W}" field="name" source="Joban Local Line">常磐緩行線</text>
+        <text contribution="{69ADC1FD-A7A8-4963-B63C-C6-2091000-W}" field="description" source="A newcomer on the Joban Local Line, with two formations introduced to boost transport capacity. Despite arriving after the E231 series, it is based on the 209 series.">輸送力増強を目的にして二編成が導入された、常磐緩行線の新顔。E231導入後ではあったものの209系をベースとしている。</text>
+        <text contribution="{69ADC1FD-A7A8-4963-B63C-C6685-E531-W}" field="name" source="Joban Rapid">常磐快速</text>
+        <text contribution="{69ADC1FD-A7A8-4963-B63C-C6685-E531-W}" field="description" source="The new face of the Joban Line, entering service from 2005. Based on the suburban E231 series, it enables through operation across AC/DC sections and speeds up to 130 km/h.">2005年から導入が開始される、常磐線の新顔。E231系の近郊型をベースとし、交直流区間直通・130km/h走行を可能にする。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E531G}" field="name" source="Joban Rapid">常磐快速</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E531G}" field="description" source="To compete with the opening of the Tsukuba Express (TX), double-decker Green Cars began to be added to Joban Rapid E531 series trains as well. This version follows the real-world formation faithfully.">TXの開業に対抗し、常磐快速のE531系にもWデッカーのグリーン車組み込みが始まった。こちらは忠実の編成に従っています。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E531G}" field="type" source="E531 series (Green Car formation)">E531系(グリーン車組み込み編成)</text>
       </locale>
     </localizations>
   </plug-in>

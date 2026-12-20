@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>滑走路</title>
+		<title>Runways</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{DE960968-07D0-4D16-C477-E40744A9F69F}-S1a">
@@ -36,8 +36,8 @@
 		</contribution>
 		<!--滑走路（タイヤ跡付き）-->
 		<contribution type="GenericStructure" id="{0D5808D6-787C-4498-C477-EE5C79ECE244}-S0">
-			<group>滑走路(タイヤ跡)</group>
-			<design>設地点標識</design>
+			<group>Runways (tire tracks)</group>
+			<design>Fixed distance marking</design>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -54,8 +54,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0D5808D6-787C-4498-C477-EE5C79ECE244}-S1">
-			<group>滑走路(タイヤ跡)</group>
-			<design>設地帯標識</design>
+			<group>Runways (tire tracks)</group>
+			<design>Touchdown zone marking</design>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -72,7 +72,7 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0D5808D6-787C-4498-C477-EE5C79ECE244}-S2">
-			<group>滑走路(タイヤ跡)</group>
+			<group>Runways (tire tracks)</group>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -91,7 +91,7 @@
 		<!--滑走路（タイヤ跡なし）-->
 		<contribution type="GenericStructure" id="{8755ECDC-6A76-46AA-C477-3ACFCFA1202B}-S0">
 			<group>Runways</group>
-			<design>設地点標識</design>
+			<design>Fixed distance marking</design>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -109,7 +109,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{8755ECDC-6A76-46AA-C477-3ACFCFA1202B}-S1">
 			<group>Runways</group>
-			<design>設地帯標識</design>
+			<design>Touchdown zone marking</design>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -145,7 +145,7 @@
 		<!--滑走路先端-->
 		<contribution type="GenericStructure" id="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S0">
 			<group>Runways</group>
-			<design>末端標識</design>
+			<design>Threshold marking 2</design>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -169,7 +169,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S1">
 			<group>Runways</group>
-			<design>指示標識</design>
+			<design>Designation marking</design>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -193,7 +193,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S2">
 			<group>Runways</group>
-			<design>先端標識</design>
+			<design>Threshold marking 1</design>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -217,8 +217,8 @@
 		</contribution>
 		<!--タイヤ跡-->
 		<contribution type="GenericStructure" id="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S12">
-			<group>滑走路(タイヤ跡)</group>
-			<design>途切れパターン</design>
+			<group>Runways (tire tracks)</group>
+			<design>End of tire tracks</design>
 			<price>1000000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -242,8 +242,8 @@
 		</contribution>
 		<!--進入燈-->
 		<contribution type="GenericStructure" id="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S00">
-			<group>滑走路進入燈</group>
-			<design>芝生Ａ</design>
+			<group>Runway Approach Lights</group>
+			<design>Grassland A</design>
 			<price>150000</price>
 			<size>2,4</size>
 			<height>1</height>
@@ -266,8 +266,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S04">
-			<group>滑走路進入燈</group>
-			<design>芝生Ｂ</design>
+			<group>Runway Approach Lights</group>
+			<design>Grassland B</design>
 			<price>150000</price>
 			<size>2,4</size>
 			<height>1</height>
@@ -290,8 +290,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S10">
-			<group>滑走路進入燈</group>
-			<design>芝生Ｃ</design>
+			<group>Runway Approach Lights</group>
+			<design>Grassland C</design>
 			<price>150000</price>
 			<size>2,4</size>
 			<height>1</height>
@@ -314,8 +314,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S11">
-			<group>滑走路進入燈</group>
-			<design>芝生Ｄ</design>
+			<group>Runway Approach Lights</group>
+			<design>Grassland D</design>
 			<price>150000</price>
 			<size>2,4</size>
 			<height>1</height>
@@ -338,8 +338,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S12">
-			<group>滑走路進入燈</group>
-			<design>水上</design>
+			<group>Runway Approach Lights</group>
+			<design>Water</design>
 			<price>150000</price>
 			<size>2,4</size>
 			<height>1</height>
@@ -363,8 +363,8 @@
 		</contribution>
 		<!--過走帯-->
 		<contribution type="GenericStructure" id="{31F65668-5D60-4F47-C477-0025430882BB}}-S00">
-			<group>滑走路進入燈</group>
-			<design>過走帯Ａ</design>
+			<group>Runway Approach Lights</group>
+			<design>Overrun area A</design>
 			<price>350000</price>
 			<size>2,4</size>
 			<height>1</height>
@@ -387,8 +387,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{31F65668-5D60-4F47-C477-0025430882BB}}-S01">
-			<group>滑走路進入燈</group>
-			<design>過走帯Ｂ</design>
+			<group>Runway Approach Lights</group>
+			<design>Overrun area B</design>
 			<price>350000</price>
 			<size>2,4</size>
 			<height>1</height>
@@ -411,8 +411,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{31F65668-5D60-4F47-C477-0025430882BB}}-S02">
-			<group>滑走路進入燈</group>
-			<design>過走帯Ｃ</design>
+			<group>Runway Approach Lights</group>
+			<design>Overrun area C</design>
 			<price>350000</price>
 			<size>2,4</size>
 			<height>1</height>
@@ -438,11 +438,40 @@
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
 				<text contribution="{8755ECDC-6A76-46AA-C477-3ACFCFA1202B}-S0" field="group" source="Runways">滑走路</text>
+				<text contribution="{8755ECDC-6A76-46AA-C477-3ACFCFA1202B}-S0" field="design" source="Fixed distance marking">設地点標識</text>
 				<text contribution="{8755ECDC-6A76-46AA-C477-3ACFCFA1202B}-S1" field="group" source="Runways">滑走路</text>
+				<text contribution="{8755ECDC-6A76-46AA-C477-3ACFCFA1202B}-S1" field="design" source="Touchdown zone marking">設地帯標識</text>
 				<text contribution="{8755ECDC-6A76-46AA-C477-3ACFCFA1202B}-S2" field="group" source="Runways">滑走路</text>
 				<text contribution="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S0" field="group" source="Runways">滑走路</text>
+				<text contribution="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S0" field="design" source="Threshold marking 2">末端標識</text>
 				<text contribution="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S1" field="group" source="Runways">滑走路</text>
+				<text contribution="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S1" field="design" source="Designation marking">指示標識</text>
 				<text contribution="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S2" field="group" source="Runways">滑走路</text>
+				<text contribution="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S2" field="design" source="Threshold marking 1">先端標識</text>
+				<text field="title" source="Runways">滑走路</text>
+				<text contribution="{0D5808D6-787C-4498-C477-EE5C79ECE244}-S0" field="group" source="Runways (tire tracks)">滑走路(タイヤ跡)</text>
+				<text contribution="{0D5808D6-787C-4498-C477-EE5C79ECE244}-S0" field="design" source="Fixed distance marking">設地点標識</text>
+				<text contribution="{0D5808D6-787C-4498-C477-EE5C79ECE244}-S1" field="group" source="Runways (tire tracks)">滑走路(タイヤ跡)</text>
+				<text contribution="{0D5808D6-787C-4498-C477-EE5C79ECE244}-S1" field="design" source="Touchdown zone marking">設地帯標識</text>
+				<text contribution="{0D5808D6-787C-4498-C477-EE5C79ECE244}-S2" field="group" source="Runways (tire tracks)">滑走路(タイヤ跡)</text>
+				<text contribution="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S12" field="group" source="Runways (tire tracks)">滑走路(タイヤ跡)</text>
+				<text contribution="{5F1C1092-23ED-410B-C477-036FE255FC6E}-S12" field="design" source="End of tire tracks">途切れパターン</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S00" field="group" source="Runway Approach Lights">滑走路進入燈</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S00" field="design" source="Grassland A">芝生Ａ</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S04" field="group" source="Runway Approach Lights">滑走路進入燈</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S04" field="design" source="Grassland B">芝生Ｂ</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S10" field="group" source="Runway Approach Lights">滑走路進入燈</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S10" field="design" source="Grassland C">芝生Ｃ</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S11" field="group" source="Runway Approach Lights">滑走路進入燈</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S11" field="design" source="Grassland D">芝生Ｄ</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S12" field="group" source="Runway Approach Lights">滑走路進入燈</text>
+				<text contribution="{2B1C7FD8-1F38-4B7C-C477-5A7DCFD577F9}-S12" field="design" source="Water">水上</text>
+				<text contribution="{31F65668-5D60-4F47-C477-0025430882BB}}-S00" field="group" source="Runway Approach Lights">滑走路進入燈</text>
+				<text contribution="{31F65668-5D60-4F47-C477-0025430882BB}}-S00" field="design" source="Overrun area A">過走帯Ａ</text>
+				<text contribution="{31F65668-5D60-4F47-C477-0025430882BB}}-S01" field="group" source="Runway Approach Lights">滑走路進入燈</text>
+				<text contribution="{31F65668-5D60-4F47-C477-0025430882BB}}-S01" field="design" source="Overrun area B">過走帯Ｂ</text>
+				<text contribution="{31F65668-5D60-4F47-C477-0025430882BB}}-S02" field="group" source="Runway Approach Lights">滑走路進入燈</text>
+				<text contribution="{31F65668-5D60-4F47-C477-0025430882BB}}-S02" field="design" source="Overrun area C">過走帯Ｃ</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -35,7 +35,7 @@
 		</contribution>
 		<!--完成版-->
 		<contribution type="GenericStructure" id="{4208F565-4799-4FCE-C477-116FD3755F84}">
-			<group>コースター(完成品)</group>
+			<group>Roller coaster (assembled)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -95,7 +95,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{A98B0FD5-C9FD-4800-C477-4750BBA17CA1}">
-			<group>コースター(完成品)</group>
+			<group>Roller coaster (assembled)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -156,7 +156,7 @@
 		</contribution>
 		<!--直線・坂-->
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-str">
-			<group>コースターA(直線・坂)</group>
+			<group>Roller coaster A (straight, slope)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -165,7 +165,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>水平直進</design>
+			<design>Horizontal straight</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -220,7 +220,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-slp">
-			<group>コースターA(直線・坂)</group>
+			<group>Roller coaster A (straight, slope)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -229,7 +229,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>スロープ</design>
+			<design>Slope</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -306,7 +306,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-top">
-			<group>コースターA(直線・坂)</group>
+			<group>Roller coaster A (straight, slope)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -315,7 +315,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>スロープ[峠]</design>
+			<design>Slope peak</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -392,7 +392,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-btm">
-			<group>コースターA(直線・坂)</group>
+			<group>Roller coaster A (straight, slope)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -401,7 +401,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>スロープ[谷]</design>
+			<design>Slope bottom</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -479,7 +479,7 @@
 		</contribution>
 		<!--特殊-->
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-vlp">
-			<group>コースターA(特殊)</group>
+			<group>Roller coaster A (special)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -492,7 +492,7 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<design>垂直ループ</design>
+			<design>Vertical loop</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -547,7 +547,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-csw">
-			<group>コースターA(特殊)</group>
+			<group>Roller coaster A (special)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -560,7 +560,7 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<design>コークスクリュー</design>
+			<design>Corkscrew</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -638,7 +638,7 @@
 		</contribution>
 		<!--カーブ-->
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-scv">
-			<group>コースターA(カーブ)</group>
+			<group>Roller coaster A (curve)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -647,7 +647,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>小カーブ</design>
+			<design>Small curve</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -724,7 +724,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-lcv">
-			<group>コースターA(カーブ)</group>
+			<group>Roller coaster A (curve)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -733,7 +733,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>大カーブ</design>
+			<design>Big curve</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -810,7 +810,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-S">
-			<group>コースターA(カーブ)</group>
+			<group>Roller coaster A (curve)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -819,7 +819,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>Ｓ字カーブ</design>
+			<design>S-curve</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -896,7 +896,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1tL">
-			<group>コースターA(カーブ)</group>
+			<group>Roller coaster A (curve)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -905,7 +905,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>一回転[左]</design>
+			<design>Single circle [left]</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -982,7 +982,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1tR">
-			<group>コースターA(カーブ)</group>
+			<group>Roller coaster A (curve)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -991,7 +991,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>一回転[右]</design>
+			<design>Single circle [right]</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -1068,7 +1068,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1.5tL">
-			<group>コースターA(カーブ)</group>
+			<group>Roller coaster A (curve)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -1077,7 +1077,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>一回転半[左]</design>
+			<design>One and a half circles [left]</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -1154,7 +1154,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1.5tR">
-			<group>コースターA(カーブ)</group>
+			<group>Roller coaster A (curve)</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -1163,7 +1163,7 @@
 			<minHeight>1</minHeight>
 			<maxHeight>5</maxHeight>
 			<computerCannotBuild />
-			<design>一回転半[右]</design>
+			<design>One and a half circles [right]</design>
 			<spriteType name="hueTransform">
 				<map from="0,*,0" to="255,255,255" />
 			</spriteType>
@@ -1241,7 +1241,7 @@
 		</contribution>
 		<!--乗り場-->
 		<contribution type="GenericStructure" id="{36CA7352-20C2-43DD-C477-80CC7BDB509E}">
-			<group>コースター乗り場</group>
+			<group>Roller coaster stop</group>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -1297,6 +1297,35 @@
 			<locale lang="ja">
 				<text field="title" source="Roller coaster">ジェットコースター</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text contribution="{4208F565-4799-4FCE-C477-116FD3755F84}" field="group" source="Roller coaster (assembled)">コースター(完成品)</text>
+				<text contribution="{A98B0FD5-C9FD-4800-C477-4750BBA17CA1}" field="group" source="Roller coaster (assembled)">コースター(完成品)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-str" field="group" source="Roller coaster A (straight, slope)">コースターA(直線・坂)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-str" field="design" source="Horizontal straight">水平直進</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-slp" field="group" source="Roller coaster A (straight, slope)">コースターA(直線・坂)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-slp" field="design" source="Slope">スロープ</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-top" field="group" source="Roller coaster A (straight, slope)">コースターA(直線・坂)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-top" field="design" source="Slope peak">スロープ[峠]</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-btm" field="group" source="Roller coaster A (straight, slope)">コースターA(直線・坂)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-btm" field="design" source="Slope bottom">スロープ[谷]</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-vlp" field="group" source="Roller coaster A (special)">コースターA(特殊)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-vlp" field="design" source="Vertical loop">垂直ループ</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-csw" field="group" source="Roller coaster A (special)">コースターA(特殊)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-csw" field="design" source="Corkscrew">コークスクリュー</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-scv" field="group" source="Roller coaster A (curve)">コースターA(カーブ)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-scv" field="design" source="Small curve">小カーブ</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-lcv" field="group" source="Roller coaster A (curve)">コースターA(カーブ)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-lcv" field="design" source="Big curve">大カーブ</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-S" field="group" source="Roller coaster A (curve)">コースターA(カーブ)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-S" field="design" source="S-curve">Ｓ字カーブ</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1tL" field="group" source="Roller coaster A (curve)">コースターA(カーブ)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1tL" field="design" source="Single circle [left]">一回転[左]</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1tR" field="group" source="Roller coaster A (curve)">コースターA(カーブ)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1tR" field="design" source="Single circle [right]">一回転[右]</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1.5tL" field="group" source="Roller coaster A (curve)">コースターA(カーブ)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1.5tL" field="design" source="One and a half circles [left]">一回転半[左]</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1.5tR" field="group" source="Roller coaster A (curve)">コースターA(カーブ)</text>
+				<text contribution="{AEF3C1A8-53AB-4CC3-C477-645328980ABE}-1.5tR" field="design" source="One and a half circles [right]">一回転半[右]</text>
+				<text contribution="{36CA7352-20C2-43DD-C477-80CC7BDB509E}" field="group" source="Roller coaster stop">コースター乗り場</text>
 			</locale>
 		</localizations>
 	</plug-in>

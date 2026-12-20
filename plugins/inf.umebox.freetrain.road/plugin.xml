@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>コンクリート</title>
+		<title>Concrete pavement</title>
 		<author>Nanashi</author>
 		<homepage />
 		<contribution type="road" id="{8DB8W0Q2-B695-4YD1-7694-9706FDF6FB8M}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
-			<name>コンクリート</name>
-			<description>コンクリート</description>
+			<name>Concrete pavement</name>
+			<description>Concrete pavement</description>
 			<picture src="con_road_a.png">
 				<override when="night" src="con_road_b.png" />
 			</picture>
@@ -15,6 +15,9 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Nanashi">名無し</text>
+				<text field="title" source="Concrete pavement">コンクリート</text>
+				<text contribution="{8DB8W0Q2-B695-4YD1-7694-9706FDF6FB8M}" field="name" source="Concrete pavement">コンクリート</text>
+				<text contribution="{8DB8W0Q2-B695-4YD1-7694-9706FDF6FB8M}" field="description" source="Concrete pavement">コンクリート</text>
 			</locale>
 		</localizations>
 	</plug-in>

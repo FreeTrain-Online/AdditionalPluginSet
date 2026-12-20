@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　ゆうあ建設</title>
+		<title>Generic Structure Conversion: Yua Construction</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="yualove.freetrain.structure.2k" />
@@ -24,6 +24,7 @@
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
 				<text contribution="{D50BA778-25F4-465B-8A73-4C15F8772362}-gs" field="name" source="Fire station">消防署</text>
+				<text field="title" source="Generic Structure Conversion: Yua Construction">建物総合コンバート　ゆうあ建設</text>
 			</locale>
 		</localizations>
 	</plug-in>

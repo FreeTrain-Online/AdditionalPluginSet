@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>建物(研究施設)</title>
+		<title>Buildings (Research)</title>
 		<!-- 観測所 -->
 		<!-- 天体観測所(1x1) -->
 		<contribution type="picture" id="{FreeTrain-Shika-picture-structure-astronomicalobservatory-001}">
@@ -13,8 +13,8 @@
 		<!-- 天体観測所(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-astronomicalobservatory-001a}">
 			<group>Astronomical Observatories</group>
-			<name>天体観測所(1x1)</name>
-			<design>天体望遠鏡ドームA</design>
+			<name>Astronomical observatory (1×1)</name>
+			<design>Astronomical telescope dome A</design>
 			<structure>
 				<category byid="209002" />
 			</structure>
@@ -56,8 +56,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-astronomicalobservatory-001b}">
 			<group>Astronomical Observatories</group>
-			<name>天体観測所(1x1)</name>
-			<design>天体望遠鏡ドームB</design>
+			<name>Astronomical observatory (1×1)</name>
+			<design>Astronomical telescope dome B</design>
 			<structure>
 				<category byid="209002" />
 			</structure>
@@ -99,8 +99,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-astronomicalobservatory-001c}">
 			<group>Astronomical Observatories</group>
-			<name>天体観測所(1x1)</name>
-			<design>天体望遠鏡ドームC</design>
+			<name>Astronomical observatory (1×1)</name>
+			<design>Astronomical telescope dome C</design>
 			<structure>
 				<category byid="209002" />
 			</structure>
@@ -142,8 +142,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-astronomicalobservatory-001d}">
 			<group>Astronomical Observatories</group>
-			<name>天体観測所(1x1)</name>
-			<design>天体望遠鏡ドームD</design>
+			<name>Astronomical observatory (1×1)</name>
+			<design>Astronomical telescope dome D</design>
 			<structure>
 				<category byid="209002" />
 			</structure>
@@ -192,8 +192,8 @@
 		<!-- 天体観測所(2x2) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-astronomicalobservatory-002a}">
 			<group>Astronomical Observatories</group>
-			<name>天体観測所(2x2)</name>
-			<design>大口径天体望遠鏡ドームA</design>
+			<name>Astronomical observatory (2×2)</name>
+			<design>Large astronomical telescope dome A</design>
 			<structure>
 				<category byid="209002" />
 			</structure>
@@ -236,8 +236,8 @@
 		<!-- 天体観測所(2x2) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-astronomicalobservatory-002b}">
 			<group>Astronomical Observatories</group>
-			<name>天体観測所(2x2)</name>
-			<design>大口径天体望遠鏡ドームB</design>
+			<name>Astronomical observatory (2×2)</name>
+			<design>Large astronomical telescope dome B</design>
 			<structure>
 				<category byid="209002" />
 			</structure>
@@ -286,6 +286,19 @@
 				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001d}" field="group" source="Astronomical Observatories">天体観測所</text>
 				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-002a}" field="group" source="Astronomical Observatories">天体観測所</text>
 				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-002b}" field="group" source="Astronomical Observatories">天体観測所</text>
+				<text field="title" source="Buildings (Research)">建物(研究施設)</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001a}" field="name" source="Astronomical observatory (1×1)">天体観測所(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001a}" field="design" source="Astronomical telescope dome A">天体望遠鏡ドームA</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001b}" field="name" source="Astronomical observatory (1×1)">天体観測所(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001b}" field="design" source="Astronomical telescope dome B">天体望遠鏡ドームB</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001c}" field="name" source="Astronomical observatory (1×1)">天体観測所(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001c}" field="design" source="Astronomical telescope dome C">天体望遠鏡ドームC</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001d}" field="name" source="Astronomical observatory (1×1)">天体観測所(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-001d}" field="design" source="Astronomical telescope dome D">天体望遠鏡ドームD</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-002a}" field="name" source="Astronomical observatory (2×2)">天体観測所(2x2)</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-002a}" field="design" source="Large astronomical telescope dome A">大口径天体望遠鏡ドームA</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-002b}" field="name" source="Astronomical observatory (2×2)">天体観測所(2x2)</text>
+				<text contribution="{FreeTrain-Shika-structure-astronomicalobservatory-002b}" field="design" source="Large astronomical telescope dome B">大口径天体望遠鏡ドームB</text>
 			</locale>
 		</localizations>
 	</plug-in>

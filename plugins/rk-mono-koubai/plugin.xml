@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>地表</title>
+		<title>Ground Surface</title>
 		<author>rk</author>
 		<homepage />
 		<contribution type="road" id="{rk-MONO-001-001a}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="railballast" />
-			<name>モノレール(レール)</name>
-			<description>モノレール</description>
+			<name>Monorail (Rail)</name>
+			<description>Monorail</description>
 			<picture src="mono.png" size="32,32" offset="16">
 		</picture>
 			<category byid="81" />
@@ -15,8 +15,8 @@
 		<contribution type="road" id="{rk-m00A009-FENCE-PICTURE-1001}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>モノレール(車止め)</name>
-			<description>モノレール</description>
+			<name>Monorail (Buffer Stop)</name>
+			<description>Monorail</description>
 			<picture src="mono-end.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
@@ -45,7 +45,7 @@
 			<picture src="m008.png" />
 		</contribution>
 		<contribution type="land" id="{rk-m00A001-FENCE-PICTURE-1001}">
-			<group>モノレール勾配</group>
+			<group>Monorail Gradient</group>
 			<name>Gradient 01</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -56,10 +56,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-m00A002-FENCE-PICTURE-1001}">
-			<group>モノレール勾配</group>
+			<group>Monorail Gradient</group>
 			<name>Gradient 02</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -70,10 +70,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-m00A003-FENCE-PICTURE-1001}">
-			<group>モノレール勾配</group>
+			<group>Monorail Gradient</group>
 			<name>Gradient 03</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -84,10 +84,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-m00A004-FENCE-PICTURE-1001}">
-			<group>モノレール勾配</group>
+			<group>Monorail Gradient</group>
 			<name>Gradient 04</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -98,10 +98,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-m00A005-FENCE-PICTURE-1001}">
-			<group>モノレール勾配</group>
+			<group>Monorail Gradient</group>
 			<name>Gradient 01</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -112,10 +112,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-m00A006-FENCE-PICTURE-1001}">
-			<group>モノレール勾配</group>
+			<group>Monorail Gradient</group>
 			<name>Gradient 02</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -126,10 +126,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-m00A007-FENCE-PICTURE-1001}">
-			<group>モノレール勾配</group>
+			<group>Monorail Gradient</group>
 			<name>Gradient 03</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -140,10 +140,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-m00A008-FENCE-PICTURE-1001}">
-			<group>モノレール勾配</group>
+			<group>Monorail Gradient</group>
 			<name>Gradient 08</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -154,7 +154,7 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
@@ -166,6 +166,19 @@
 				<text contribution="{rk-m00A006-FENCE-PICTURE-1001}" field="name" source="Gradient 02">勾配02</text>
 				<text contribution="{rk-m00A007-FENCE-PICTURE-1001}" field="name" source="Gradient 03">勾配03</text>
 				<text contribution="{rk-m00A008-FENCE-PICTURE-1001}" field="name" source="Gradient 08">勾配08</text>
+				<text field="title" source="Ground Surface">地表</text>
+				<text contribution="{rk-MONO-001-001a}" field="name" source="Monorail (Rail)">モノレール(レール)</text>
+				<text contribution="{rk-MONO-001-001a}" field="description" source="Monorail">モノレール</text>
+				<text contribution="{rk-m00A009-FENCE-PICTURE-1001}" field="description" source="Monorail">モノレール</text>
+				<text contribution="{rk-m00A009-FENCE-PICTURE-1001}" field="name" source="Monorail (Buffer Stop)">モノレール(車止め)</text>
+				<text contribution="{rk-m00A001-FENCE-PICTURE-1001}" field="group" source="Monorail Gradient">モノレール勾配</text>
+				<text contribution="{rk-m00A002-FENCE-PICTURE-1001}" field="group" source="Monorail Gradient">モノレール勾配</text>
+				<text contribution="{rk-m00A003-FENCE-PICTURE-1001}" field="group" source="Monorail Gradient">モノレール勾配</text>
+				<text contribution="{rk-m00A004-FENCE-PICTURE-1001}" field="group" source="Monorail Gradient">モノレール勾配</text>
+				<text contribution="{rk-m00A005-FENCE-PICTURE-1001}" field="group" source="Monorail Gradient">モノレール勾配</text>
+				<text contribution="{rk-m00A006-FENCE-PICTURE-1001}" field="group" source="Monorail Gradient">モノレール勾配</text>
+				<text contribution="{rk-m00A007-FENCE-PICTURE-1001}" field="group" source="Monorail Gradient">モノレール勾配</text>
+				<text contribution="{rk-m00A008-FENCE-PICTURE-1001}" field="group" source="Monorail Gradient">モノレール勾配</text>
 			</locale>
 		</localizations>
 	</plug-in>

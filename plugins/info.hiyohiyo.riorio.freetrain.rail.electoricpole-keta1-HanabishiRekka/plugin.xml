@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>架線柱タイプ桁</title>
+		<title>Overhead-Line Pole Type Girders</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
@@ -35,70 +35,70 @@
 			<picture src="keta10.png" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6001-9C5A-D0EA1049D28D}">
-			<name>斜橋桁A</name>
+			<name>Skew Bridge Girder A</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5001-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6002-9C5A-D0EA1049D28D}">
-			<name>斜橋桁B</name>
+			<name>Skew Bridge Girder B</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5002-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6003-9C5A-D0EA1049D28D}">
-			<name>斜橋桁C</name>
+			<name>Skew Bridge Girder C</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5003-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6004-9C5A-D0EA1049D28D}">
-			<name>斜橋桁D</name>
+			<name>Skew Bridge Girder D</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5004-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6005-9C5A-D0EA1049D28D}">
-			<name>斜橋桁E</name>
+			<name>Skew Bridge Girder E</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5005-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6006-9C5A-D0EA1049D28D}">
-			<name>斜橋桁F</name>
+			<name>Skew Bridge Girder F</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5006-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6007-9C5A-D0EA1049D28D}">
-			<name>斜橋桁G複</name>
+			<name>Skew Bridge Girder G (Double-Track)</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5007-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6008-9C5A-D0EA1049D28D}">
-			<name>斜橋桁H複</name>
+			<name>Skew Bridge Girder H (Double-Track)</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5008-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6009-9C5A-D0EA1049D28D}">
-			<name>斜橋桁I複</name>
+			<name>Skew Bridge Girder I (Double-Track)</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5009-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-slice-1EF4-6010-9C5A-D0EA1049D28D}">
-			<name>斜橋桁J複</name>
+			<name>Skew Bridge Girder J (Double-Track)</name>
 			<sprite>
 				<picture ref="{riorio-ep-slice-1EF4-5010-9C5A-D0EA1049D28D}" />
 			</sprite>
@@ -107,6 +107,17 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
+				<text field="title" source="Overhead-Line Pole Type Girders">架線柱タイプ桁</text>
+				<text contribution="{riorio-ep-slice-1EF4-6001-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder A">斜橋桁A</text>
+				<text contribution="{riorio-ep-slice-1EF4-6002-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder B">斜橋桁B</text>
+				<text contribution="{riorio-ep-slice-1EF4-6003-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder C">斜橋桁C</text>
+				<text contribution="{riorio-ep-slice-1EF4-6004-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder D">斜橋桁D</text>
+				<text contribution="{riorio-ep-slice-1EF4-6005-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder E">斜橋桁E</text>
+				<text contribution="{riorio-ep-slice-1EF4-6006-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder F">斜橋桁F</text>
+				<text contribution="{riorio-ep-slice-1EF4-6007-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder G (Double-Track)">斜橋桁G複</text>
+				<text contribution="{riorio-ep-slice-1EF4-6008-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder H (Double-Track)">斜橋桁H複</text>
+				<text contribution="{riorio-ep-slice-1EF4-6009-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder I (Double-Track)">斜橋桁I複</text>
+				<text contribution="{riorio-ep-slice-1EF4-6010-9C5A-D0EA1049D28D}" field="name" source="Skew Bridge Girder J (Double-Track)">斜橋桁J複</text>
 			</locale>
 		</localizations>
 	</plug-in>

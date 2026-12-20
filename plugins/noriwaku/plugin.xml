@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>桁</title>
-		<author>Rekka Hanabishi</author>
+		<title>Girder</title>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="commercial" id="{rk-0001-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>5000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -12,10 +12,10 @@
 				<picture src="noriwaku01.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0002-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -23,10 +23,10 @@
 				<picture src="noriwaku02.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0003-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -34,10 +34,10 @@
 				<picture src="noriwaku03.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0004-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -45,10 +45,10 @@
 				<picture src="noriwaku04.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0005-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -56,10 +56,10 @@
 				<picture src="noriwaku05.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0006-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -67,10 +67,10 @@
 				<picture src="noriwaku06.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0007-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -78,10 +78,10 @@
 				<picture src="noriwaku07.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0008-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -89,10 +89,10 @@
 				<picture src="noriwaku08.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0009-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -100,10 +100,10 @@
 				<picture src="noriwaku09.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0010-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -111,10 +111,10 @@
 				<picture src="noriwaku10.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0011-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -122,10 +122,10 @@
 				<picture src="noriwaku11.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="commercial" id="{rk-0012-A0036A6ECDEB}">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>500</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -133,11 +133,24 @@
 				<picture src="noriwaku12.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text field="title" source="Girder">桁</text>
+				<text contribution="{rk-0001-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0002-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0003-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0004-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0005-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0006-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0007-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0008-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0009-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0010-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0011-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0012-A0036A6ECDEB}" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
 			</locale>
 		</localizations>
 	</plug-in>

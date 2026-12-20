@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>都市部型分譲マンション</title>
+    <title>Urban Condominium</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{FF38347E-DC40-406B-ABAB-86E84704B9D6}">
       <picture src="manshyon.png" />
     </contribution>
     <contribution type="commercial" id="{9D6EAF63-19A7-4E51-A313-C7E2067D105E}">
-      <group>都市部型分譲マンション2</group>
+      <group>Urban Condominium 2</group>
       <price>3000</price>
       <size>2,2</size>
       <structure>
@@ -22,11 +22,13 @@
         <picture ref="{FF38347E-DC40-406B-ABAB-86E84704B9D6}" />
       </sprite>
 　<computerCannotBuild />
-      <category byid="00" />
+      <category byid="010401" />
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Urban Condominium">都市部型分譲マンション</text>
+        <text contribution="{9D6EAF63-19A7-4E51-A313-C7E2067D105E}" field="group" source="Urban Condominium 2">都市部型分譲マンション2</text>
       </locale>
     </localizations>
   </plug-in>

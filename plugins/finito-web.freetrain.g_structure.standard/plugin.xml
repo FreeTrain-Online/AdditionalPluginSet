@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>FreeTrainExAVer用建物総合(建築)</title>
+		<title>Generic Structures for FreeTrainExAVer (Buildings)</title>
 		<author>HEUER</author>
 		<homepage>http://freetrain.finito-web.com/</homepage>
 		<!-- 風力発電所 -->
@@ -27,7 +27,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0001-WINDMILL-STRUCTURE-0002}">
-			<name>風力発電用風車</name>
+			<name>Wind farm windmill</name>
 			<structure>
 				<category byid="219003" />
 			</structure>
@@ -42,7 +42,7 @@
 				<map from="251,49,59" to="186,186,186" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<sprite origin="256,0" offset="64">
 				<picture ref="{HEUER-0001-WINDMILL-PICTURE-0004}" />
 			</sprite>
@@ -52,7 +52,7 @@
 			<category byid="219003" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0001-WINDMILL-STRUCTURE-0003}">
-			<name>風力発電用風車</name>
+			<name>Wind farm windmill</name>
 			<structure>
 				<category byid="219003" />
 			</structure>
@@ -67,7 +67,7 @@
 				<map from="251,49,59" to="186,186,186" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<sprite origin="0,0" offset="64">
 				<picture ref="{HEUER-0001-WINDMILL-PICTURE-0003}" />
 			</sprite>
@@ -77,7 +77,7 @@
 			<category byid="219003" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0001-WINDMILL-STRUCTURE-0004}">
-			<name>風力発電用風車</name>
+			<name>Wind farm windmill</name>
 			<structure>
 				<category byid="219003" />
 			</structure>
@@ -92,7 +92,7 @@
 				<map from="251,49,59" to="186,186,186" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<sprite origin="128,0" offset="64">
 				<picture ref="{HEUER-0001-WINDMILL-PICTURE-0002}" />
 			</sprite>
@@ -102,7 +102,7 @@
 			<category byid="219003" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0001-WINDMILL-STRUCTURE-0001}">
-			<name>風力発電用風車</name>
+			<name>Wind farm windmill</name>
 			<structure>
 				<category byid="219003" />
 			</structure>
@@ -117,7 +117,7 @@
 				<map from="251,49,59" to="186,186,186" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<sprite origin="0,0" offset="64">
 				<picture ref="{HEUER-0001-WINDMILL-PICTURE-0001}" />
 			</sprite>
@@ -127,7 +127,7 @@
 			<category byid="219003" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0001-WINDMILL-STRUCTURE-0005}">
-			<name>風力発電用風車</name>
+			<name>Wind farm windmill</name>
 			<structure>
 				<category byid="219003" />
 			</structure>
@@ -142,7 +142,7 @@
 				<map from="251,49,59" to="186,186,186" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<sprite origin="128,0" offset="64">
 				<picture ref="{HEUER-0001-WINDMILL-PICTURE-0003}" />
 			</sprite>
@@ -163,7 +163,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0002-BUTURYU-STRUCTURE-0001}">
-			<name>物流センター</name>
+			<name>Distribution center</name>
 			<structure>
 				<category byid="2904" />
 			</structure>
@@ -262,7 +262,7 @@
 			<category byid="2904" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0002-BUTURYU-STRUCTURE-0002}">
-			<name>物流センター</name>
+			<name>Distribution center</name>
 			<structure>
 				<category byid="2904" />
 			</structure>
@@ -361,7 +361,7 @@
 			<category byid="2904" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0002-BUTURYU-STRUCTURE-0003}">
-			<name>物流センター</name>
+			<name>Distribution center</name>
 			<structure>
 				<category byid="2904" />
 			</structure>
@@ -379,7 +379,7 @@
 			<category byid="2904" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0002-BUTURYU-STRUCTURE-0004}">
-			<name>物流センター</name>
+			<name>Distribution center</name>
 			<structure>
 				<category byid="2904" />
 			</structure>
@@ -397,7 +397,7 @@
 			<category byid="2904" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0002-BUTURYU-STRUCTURE-0005}">
-			<name>物流センター</name>
+			<name>Distribution center</name>
 			<structure>
 				<category byid="2904" />
 			</structure>
@@ -424,11 +424,11 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-OILTANK-STRUCTURE-0001}">
-			<name>Oil tank</name>
+			<name>Oil Tank</name>
 			<structure>
 				<category byid="218001" />
 			</structure>
-			<design>地上式(大)</design>
+			<design>Above-ground (large)</design>
 			<size>3,3</size>
 			<height>2</height>
 			<computerCannotBuild />
@@ -443,11 +443,11 @@
 			<category byid="218001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-OILTANK-STRUCTURE-0002}">
-			<name>Oil tank</name>
+			<name>Oil Tank</name>
 			<structure>
 				<category byid="218001" />
 			</structure>
-			<design>地上式(大)</design>
+			<design>Above-ground (large)</design>
 			<size>3,3</size>
 			<height>2</height>
 			<computerCannotBuild />
@@ -462,11 +462,11 @@
 			<category byid="218001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-OILTANK-STRUCTURE-0003}">
-			<name>Oil tank</name>
+			<name>Oil Tank</name>
 			<structure>
 				<category byid="218001" />
 			</structure>
-			<design>地上式(大)</design>
+			<design>Above-ground (large)</design>
 			<size>3,3</size>
 			<height>2</height>
 			<computerCannotBuild />
@@ -481,11 +481,11 @@
 			<category byid="218001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-OILTANK-STRUCTURE-0004}">
-			<name>Oil tank</name>
+			<name>Oil Tank</name>
 			<structure>
 				<category byid="218001" />
 			</structure>
-			<design>地上式(中)</design>
+			<design>Above-ground (medium)</design>
 			<size>3,3</size>
 			<height>2</height>
 			<computerCannotBuild />
@@ -500,11 +500,11 @@
 			<category byid="218001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-OILTANK-STRUCTURE-0005}">
-			<name>Oil tank</name>
+			<name>Oil Tank</name>
 			<structure>
 				<category byid="218001" />
 			</structure>
-			<design>地上式(中)</design>
+			<design>Above-ground (medium)</design>
 			<size>3,3</size>
 			<height>2</height>
 			<computerCannotBuild />
@@ -519,11 +519,11 @@
 			<category byid="218001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-OILTANK-STRUCTURE-0006}">
-			<name>Oil tank</name>
+			<name>Oil Tank</name>
 			<structure>
 				<category byid="218001" />
 			</structure>
-			<design>地上式(小)</design>
+			<design>Above-ground (small)</design>
 			<size>2,2</size>
 			<height>2</height>
 			<price>500000000</price>
@@ -538,11 +538,11 @@
 			<category byid="218001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-OILTANK-STRUCTURE-0007}">
-			<name>Oil tank</name>
+			<name>Oil Tank</name>
 			<structure>
 				<category byid="218001" />
 			</structure>
-			<design>地上式(小)</design>
+			<design>Above-ground (small)</design>
 			<size>2,2</size>
 			<height>2</height>
 			<price>500000000</price>
@@ -557,11 +557,11 @@
 			<category byid="218001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-OILTANK-STRUCTURE-0008}">
-			<name>Oil tank</name>
+			<name>Oil Tank</name>
 			<structure>
 				<category byid="218001" />
 			</structure>
-			<design>地中式</design>
+			<design>Underground</design>
 			<size>3,3</size>
 			<height>1</height>
 			<price>1000000000</price>
@@ -584,7 +584,7 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-GASTANK-STRUCTURE-0001}">
-			<name>Gas Tanks</name>
+			<name>Gas Tank</name>
 			<structure>
 				<category byid="218002" />
 			</structure>
@@ -602,7 +602,7 @@
 			<category byid="218002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-GASTANK-STRUCTURE-0002}">
-			<name>Gas Tanks</name>
+			<name>Gas Tank</name>
 			<structure>
 				<category byid="218002" />
 			</structure>
@@ -620,7 +620,7 @@
 			<category byid="218002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-GASTANK-STRUCTURE-0003}">
-			<name>Gas Tanks</name>
+			<name>Gas Tank</name>
 			<structure>
 				<category byid="218002" />
 			</structure>
@@ -643,8 +643,8 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-WATERTANK-STRUCTURE-0001}">
-			<design>コンクリート製(大)</design>
-			<name>配水池</name>
+			<design>Concrete (large)</design>
+			<name>Water Distribution Reservoir</name>
 			<structure>
 				<category byid="708002" />
 			</structure>
@@ -711,8 +711,8 @@
 			<category byid="708002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-WATERTANK-STRUCTURE-0002}">
-			<design>鋼製(大)</design>
-			<name>配水池</name>
+			<design>Steel (large)</design>
+			<name>Water Distribution Reservoir</name>
 			<structure>
 				<category byid="708002" />
 			</structure>
@@ -757,11 +757,11 @@
 			<category byid="708002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-WATERTANK-STRUCTURE-0003}">
-			<name>配水池</name>
+			<name>Water Distribution Reservoir</name>
 			<structure>
 				<category byid="708002" />
 			</structure>
-			<design>コンクリート製(小)</design>
+			<design>Concrete (small)</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>40000000</price>
@@ -799,11 +799,11 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0003-WPP-STRUCTURE-0001}">
-			<name>Filtration Plants</name>
+			<name>Filtration plant</name>
 			<structure>
 				<category byid="708001" />
 			</structure>
-			<design>簡易浄水場</design>
+			<design>Simple filtration plant</design>
 			<size>1,2</size>
 			<height>1</height>
 			<price>20000000</price>
@@ -868,7 +868,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0001}">
-			<name>防波堤</name>
+			<name>Breakwater</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -891,7 +891,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0002}">
-			<name>防波堤</name>
+			<name>Breakwater</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -914,7 +914,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0003}">
-			<name>防波堤</name>
+			<name>Breakwater</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -937,7 +937,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0004}">
-			<name>防波堤(雛壇風)</name>
+			<name>Breakwater (terraced)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -960,7 +960,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0005}">
-			<name>防波堤(雛壇風)</name>
+			<name>Breakwater (terraced)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -983,7 +983,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0006}">
-			<name>防波堤(雛壇風)</name>
+			<name>Breakwater (terraced)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1006,7 +1006,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0007}">
-			<name>防波堤(雛壇風)</name>
+			<name>Breakwater (terraced)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1029,7 +1029,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0008}">
-			<name>防波堤(雛壇風)</name>
+			<name>Breakwater (terraced)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1052,7 +1052,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0009}">
-			<name>防波堤(砂浜)</name>
+			<name>Breakwater (Sandy Beach)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1060,7 +1060,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>海･砂浜･直線</design>
+			<design>Sea/sandy beach/straight</design>
 			<sprite origin="0,16" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1076,7 +1076,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0010}">
-			<name>防波堤(砂浜)</name>
+			<name>Breakwater (Sandy Beach)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1084,7 +1084,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>海･砂浜･凸曲</design>
+			<design>Sea/sandy beach/convex curve</design>
 			<sprite origin="0,48" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1100,7 +1100,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0011}">
-			<name>防波堤(砂浜)</name>
+			<name>Breakwater (Sandy Beach)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1108,7 +1108,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>海･砂浜･凹曲</design>
+			<design>Sea/sandy beach/concave curve</design>
 			<sprite origin="0,80" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1124,7 +1124,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0012}">
-			<name>防波堤(砂浜)</name>
+			<name>Breakwater (Sandy Beach)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1132,7 +1132,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>砂浜のみ･直線</design>
+			<design>Sandy beach only/straight</design>
 			<sprite origin="0,112" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1148,7 +1148,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0013}">
-			<name>防波堤(砂浜)</name>
+			<name>Breakwater (Sandy Beach)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1156,7 +1156,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>砂浜のみ･凸曲</design>
+			<design>Sandy beach only/convex curve</design>
 			<sprite origin="0,144" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1172,7 +1172,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0014}">
-			<name>防波堤(砂浜)</name>
+			<name>Breakwater (Sandy Beach)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1180,7 +1180,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>砂浜のみ･凹曲</design>
+			<design>Sandy beach only/concave curve</design>
 			<sprite origin="0,176" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1196,7 +1196,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0015}">
-			<name>防波堤(波消ブロック)</name>
+			<name>Breakwater (Wave-Dissipating Blocks)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1204,7 +1204,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>海･ﾌﾞﾛｯｸ･直線</design>
+			<design>Sea/blocks/straight</design>
 			<sprite origin="0,208" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1220,7 +1220,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0016}">
-			<name>防波堤(波消ブロック)</name>
+			<name>Breakwater (Wave-Dissipating Blocks)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1228,7 +1228,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>海･ﾌﾞﾛｯｸ･凸曲</design>
+			<design>Sea/blocks/convex curve</design>
 			<sprite origin="0,240" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1244,7 +1244,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0017}">
-			<name>防波堤(波消ブロック)</name>
+			<name>Breakwater (Wave-Dissipating Blocks)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1252,7 +1252,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>海･ﾌﾞﾛｯｸ･凹曲</design>
+			<design>Sea/blocks/concave curve</design>
 			<sprite origin="0,272" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1268,7 +1268,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0018}">
-			<name>防波堤(波消ブロック)</name>
+			<name>Breakwater (Wave-Dissipating Blocks)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1276,7 +1276,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>ﾌﾞﾛｯｸのみ･直線</design>
+			<design>Blocks only/straight</design>
 			<sprite origin="0,304" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1292,7 +1292,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0019}">
-			<name>防波堤(波消ブロック)</name>
+			<name>Breakwater (Wave-Dissipating Blocks)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1300,7 +1300,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>ﾌﾞﾛｯｸのみ･凸曲</design>
+			<design>Blocks only/convex curve</design>
 			<sprite origin="0,336" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1316,7 +1316,7 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-BREAKWATER-STRUCTURE-0020}">
-			<name>防波堤(波消ブロック)</name>
+			<name>Breakwater (Wave-Dissipating Blocks)</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
@@ -1324,7 +1324,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>ﾌﾞﾛｯｸのみ･凹曲</design>
+			<design>Blocks only/concave curve</design>
 			<sprite origin="0,368" offset="0">
 				<picture ref="{HEUER-0004-BREAKWATER-PICTURE-0003}" />
 			</sprite>
@@ -1340,14 +1340,14 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-DAM-STRUCTURE-0001}">
-			<name>砂防ダム</name>
+			<name>Barrier to prevent landslides</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
 			<price>3000000</price>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>砂防堰堤</design>
+			<design>Erosion control dam</design>
 			<size>1,2</size>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{HEUER-0004-DAM-PICTURE-0001}" />
@@ -1364,14 +1364,14 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-DAM-STRUCTURE-0002}">
-			<name>砂防ダム</name>
+			<name>Barrier to prevent landslides</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
 			<price>3000000</price>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>床固工群</design>
+			<design>Groundsills</design>
 			<size>4,1</size>
 			<sprite origin="0,0" offset="40">
 				<picture ref="{HEUER-0004-DAM-PICTURE-0002}" />
@@ -1388,14 +1388,14 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-DAM-STRUCTURE-0003}">
-			<name>砂防ダム</name>
+			<name>Barrier to prevent landslides</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
 			<price>3000000</price>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>床固工群</design>
+			<design>Groundsills</design>
 			<size>4,1</size>
 			<sprite origin="80,0" offset="40">
 				<picture ref="{HEUER-0004-DAM-PICTURE-0002}" />
@@ -1412,14 +1412,14 @@
 			<category byid="8210" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-DAM-STRUCTURE-0004}">
-			<name>砂防ダム</name>
+			<name>Barrier to prevent landslides</name>
 			<structure>
 				<category byid="8210" />
 			</structure>
 			<price>3000000</price>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>床固工群</design>
+			<design>Groundsills</design>
 			<size>4,1</size>
 			<sprite origin="160,0" offset="40">
 				<picture ref="{HEUER-0004-DAM-PICTURE-0002}" />
@@ -1462,7 +1462,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-FRAME-STRUCTURE-0001}">
-			<name>法枠</name>
+			<name>Slope Cribwork</name>
 			<structure>
 				<category byid="8230" />
 			</structure>
@@ -1470,7 +1470,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>直線</design>
+			<design>Straight</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0001}" />
 			</sprite>
@@ -1486,7 +1486,7 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-FRAME-STRUCTURE-0002}">
-			<name>法枠</name>
+			<name>Slope Cribwork</name>
 			<structure>
 				<category byid="8230" />
 			</structure>
@@ -1494,7 +1494,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>直線(植栽)</design>
+			<design>Straight (planted)</design>
 			<sprite origin="0,32" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0001}" />
 			</sprite>
@@ -1510,7 +1510,7 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-FRAME-STRUCTURE-0003}">
-			<name>法枠</name>
+			<name>Slope Cribwork</name>
 			<structure>
 				<category byid="8230" />
 			</structure>
@@ -1518,7 +1518,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>凸曲</design>
+			<design>Convex curve</design>
 			<sprite origin="64,0" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0001}" />
 			</sprite>
@@ -1534,7 +1534,7 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-FRAME-STRUCTURE-0004}">
-			<name>法枠</name>
+			<name>Slope Cribwork</name>
 			<structure>
 				<category byid="8230" />
 			</structure>
@@ -1542,7 +1542,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>凸曲(植栽)</design>
+			<design>Convex curve (planted)</design>
 			<sprite origin="64,32" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0001}" />
 			</sprite>
@@ -1558,7 +1558,7 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-FRAME-STRUCTURE-0005}">
-			<name>法枠</name>
+			<name>Slope Cribwork</name>
 			<structure>
 				<category byid="8230" />
 			</structure>
@@ -1566,7 +1566,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>凹曲</design>
+			<design>Concave curve</design>
 			<sprite origin="160,0" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0001}" />
 			</sprite>
@@ -1582,7 +1582,7 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-FRAME-STRUCTURE-0006}">
-			<name>法枠</name>
+			<name>Slope Cribwork</name>
 			<structure>
 				<category byid="8230" />
 			</structure>
@@ -1590,7 +1590,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>凹曲(植栽)</design>
+			<design>Concave curve (planted)</design>
 			<sprite origin="160,32" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0001}" />
 			</sprite>
@@ -1614,7 +1614,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/草原</design>
+			<design>Normal/grassland</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1638,7 +1638,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/草原</design>
+			<design>Planted/grassland</design>
 			<sprite origin="96,0" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1662,7 +1662,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/山肌</design>
+			<design>Normal/mountain</design>
 			<sprite origin="0,32" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1686,7 +1686,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/山肌</design>
+			<design>Planted/mountain</design>
 			<sprite origin="96,32" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1710,7 +1710,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/砂利</design>
+			<design>Normal/gravel</design>
 			<sprite origin="0,256" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1734,7 +1734,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/砂利</design>
+			<design>Planted/gravel</design>
 			<sprite origin="96,256" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1758,7 +1758,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/砂浜</design>
+			<design>Normal/sandy beach</design>
 			<sprite origin="0,288" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1782,7 +1782,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/砂浜</design>
+			<design>Planted/sandy beach</design>
 			<sprite origin="96,288" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1806,7 +1806,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/水面</design>
+			<design>Normal/water</design>
 			<sprite origin="0,320" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1830,7 +1830,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/水面</design>
+			<design>Planted/water</design>
 			<sprite origin="96,320" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1854,7 +1854,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/アスファルト</design>
+			<design>Normal/asphalt</design>
 			<sprite origin="0,64" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1878,7 +1878,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/アスファルト</design>
+			<design>Planted/asphalt</design>
 			<sprite origin="96,64" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1902,7 +1902,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/一車線</design>
+			<design>Normal/one lane</design>
 			<sprite origin="0,96" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1926,7 +1926,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/一車線</design>
+			<design>Planted/one lane</design>
 			<sprite origin="96,96" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1950,7 +1950,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/白破線</design>
+			<design>Normal/white dashed</design>
 			<sprite origin="0,128" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1974,7 +1974,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/白破線</design>
+			<design>Planted/white dashed</design>
 			<sprite origin="96,128" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -1998,7 +1998,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/橙実線</design>
+			<design>Normal/orange solid</design>
 			<sprite origin="0,160" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2022,7 +2022,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/橙実線</design>
+			<design>Planted/orange solid</design>
 			<sprite origin="96,160" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2046,7 +2046,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/バラスト/砂利</design>
+			<design>Normal/ballast/gravel</design>
 			<sprite origin="0,192" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2070,7 +2070,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/バラスト/砂利</design>
+			<design>Planted/ballast/gravel</design>
 			<sprite origin="96,192" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2094,7 +2094,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/バラスト/草原</design>
+			<design>Normal/ballast/grassland</design>
 			<sprite origin="0,224" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2118,7 +2118,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/バラスト/草原</design>
+			<design>Planted/ballast/grassland</design>
 			<sprite origin="96,224" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2142,7 +2142,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/草原</design>
+			<design>Normal/grassland</design>
 			<sprite origin="192,0" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2166,7 +2166,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/草原</design>
+			<design>Planted/grassland</design>
 			<sprite origin="320,0" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2190,7 +2190,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/山肌</design>
+			<design>Normal/mountain</design>
 			<sprite origin="192,32" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2214,7 +2214,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/山肌</design>
+			<design>Planted/mountain</design>
 			<sprite origin="320,32" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2238,7 +2238,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/砂利</design>
+			<design>Normal/gravel</design>
 			<sprite origin="192,256" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2262,7 +2262,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/砂利</design>
+			<design>Planted/gravel</design>
 			<sprite origin="320,256" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2286,7 +2286,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/砂浜</design>
+			<design>Normal/sandy beach</design>
 			<sprite origin="192,288" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2310,7 +2310,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/砂浜</design>
+			<design>Planted/sandy beach</design>
 			<sprite origin="320,288" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2334,7 +2334,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/水面</design>
+			<design>Normal/water</design>
 			<sprite origin="192,320" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2358,7 +2358,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/水面</design>
+			<design>Planted/water</design>
 			<sprite origin="320,320" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2382,7 +2382,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/アスファルト</design>
+			<design>Normal/asphalt</design>
 			<sprite origin="192,64" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2406,7 +2406,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/アスファルト</design>
+			<design>Planted/asphalt</design>
 			<sprite origin="320,64" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2430,7 +2430,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/一車線</design>
+			<design>Normal/one lane</design>
 			<sprite origin="192,96" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2454,7 +2454,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/一車線</design>
+			<design>Planted/one lane</design>
 			<sprite origin="320,96" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2478,7 +2478,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/白破線</design>
+			<design>Normal/white dashed</design>
 			<sprite origin="192,128" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2502,7 +2502,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/白破線</design>
+			<design>Planted/white dashed</design>
 			<sprite origin="320,128" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2526,7 +2526,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/橙実線</design>
+			<design>Normal/orange solid</design>
 			<sprite origin="192,160" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2550,7 +2550,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/橙実線</design>
+			<design>Planted/orange solid</design>
 			<sprite origin="320,160" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2574,7 +2574,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/バラスト/砂利</design>
+			<design>Normal/ballast/gravel</design>
 			<sprite origin="192,192" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2598,7 +2598,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/バラスト/砂利</design>
+			<design>Planted/ballast/gravel</design>
 			<sprite origin="320,192" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2622,7 +2622,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常/バラスト/草原</design>
+			<design>Normal/ballast/grassland</design>
 			<sprite origin="192,224" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2646,7 +2646,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>植栽/バラスト/草原</design>
+			<design>Planted/ballast/grassland</design>
 			<sprite origin="320,224" offset="16">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0003}" />
 			</sprite>
@@ -2662,7 +2662,7 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-FRAME-STRUCTURE-0051}">
-			<name>法枠γ</name>
+			<name>Slope Cribwork Gamma</name>
 			<structure>
 				<category byid="8230" />
 			</structure>
@@ -2670,7 +2670,7 @@
 			<size>1,1</size>
 			<height>2</height>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<sprite origin="0,0" offset="32">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0004}" />
 			</sprite>
@@ -2686,7 +2686,7 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0004-FRAME-STRUCTURE-0052}">
-			<name>法枠γ</name>
+			<name>Slope Cribwork Gamma</name>
 			<structure>
 				<category byid="8230" />
 			</structure>
@@ -2694,7 +2694,7 @@
 			<size>1,1</size>
 			<height>2</height>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<sprite origin="128,0" offset="32">
 				<picture ref="{HEUER-0004-FRAME-PICTURE-0004}" />
 			</sprite>
@@ -2715,7 +2715,7 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0007-CONDO-STRUCTURE-0001}">
-			<name>分譲マンション(3x3)</name>
+			<name>Condominiums (3×3)</name>
 			<structure>
 				<category byid="010401" />
 			</structure>
@@ -2753,7 +2753,7 @@
 			<category byid="010401" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0007-CONDO-STRUCTURE-0002}">
-			<name>分譲マンション(3x2)</name>
+			<name>Condominiums (3×2)</name>
 			<structure>
 				<category byid="010401" />
 			</structure>
@@ -2897,7 +2897,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -2959,7 +2959,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -2994,7 +2994,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -3029,7 +3029,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -3113,7 +3113,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -3175,7 +3175,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -3210,7 +3210,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -3245,7 +3245,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -3329,7 +3329,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -3391,7 +3391,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -3426,7 +3426,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -3461,7 +3461,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -3545,7 +3545,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -3607,7 +3607,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -3642,7 +3642,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -3677,7 +3677,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -3761,7 +3761,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -3845,7 +3845,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<pictures>
 				<top origin="96,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -3929,7 +3929,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -4013,7 +4013,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<pictures>
 				<top origin="96,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -4070,7 +4070,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -4127,7 +4127,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<pictures>
 				<top origin="96,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -4211,7 +4211,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -4273,7 +4273,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
@@ -4308,7 +4308,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<pictures>
 				<top origin="0,0" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -4343,7 +4343,7 @@
 			<minHeight>2</minHeight>
 			<maxHeight>4</maxHeight>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<pictures>
 				<top origin="0,32" offset="16">
 					<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
@@ -4391,7 +4391,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0011}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -4426,7 +4426,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -4436,7 +4436,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0012}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -4471,7 +4471,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<sprite origin="0,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -4489,7 +4489,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0102}" />
 			</sprite>
@@ -4507,7 +4507,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>通常</design>
+			<design>Normal</design>
 			<sprite origin="0,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0102}" />
 			</sprite>
@@ -4523,7 +4523,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0013}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -4558,7 +4558,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<sprite origin="64,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
 			</sprite>
@@ -4568,7 +4568,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0014}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -4603,7 +4603,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<sprite origin="64,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
 			</sprite>
@@ -4621,7 +4621,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<sprite origin="32,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
 			</sprite>
@@ -4639,7 +4639,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>水面</design>
+			<design>Water</design>
 			<sprite origin="32,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
 			</sprite>
@@ -4655,7 +4655,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0015}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -4690,7 +4690,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<sprite origin="64,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -4700,7 +4700,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0016}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -4735,7 +4735,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<sprite origin="64,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -4753,7 +4753,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<sprite origin="64,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0102}" />
 			</sprite>
@@ -4771,7 +4771,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>草原</design>
+			<design>Grassland</design>
 			<sprite origin="64,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0102}" />
 			</sprite>
@@ -4787,7 +4787,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0017}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -4822,7 +4822,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<sprite origin="32,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -4832,7 +4832,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0018}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -4867,7 +4867,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<sprite origin="32,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -4885,7 +4885,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<sprite origin="32,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0102}" />
 			</sprite>
@@ -4903,7 +4903,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>山肌</design>
+			<design>Mountain</design>
 			<sprite origin="32,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0102}" />
 			</sprite>
@@ -4954,7 +4954,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<sprite origin="0,128" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -5005,7 +5005,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<sprite origin="0,160" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -5056,7 +5056,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<sprite origin="0,64" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -5107,7 +5107,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<sprite origin="0,96" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -5131,7 +5131,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<sprite origin="128,64" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -5155,7 +5155,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>山肌(斜面)</design>
+			<design>Mountain (slope)</design>
 			<sprite origin="128,128" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0002}" />
 			</sprite>
@@ -5171,7 +5171,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0019}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -5206,7 +5206,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<sprite origin="192,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
 			</sprite>
@@ -5216,7 +5216,7 @@
 			<category byid="82" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0010-BRIDGEPIER-STRUCTURE-0020}">
-			<name>Pier</name>
+			<name>Bridge pier</name>
 			<structure>
 				<category byid="82" />
 			</structure>
@@ -5251,7 +5251,7 @@
 				<map from="39,62,69" to="55,54,66" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<sprite origin="192,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0001}" />
 			</sprite>
@@ -5269,7 +5269,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<sprite origin="64,0" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
 			</sprite>
@@ -5287,7 +5287,7 @@
 			<size>1,1</size>
 			<height>1</height>
 			<computerCannotBuild />
-			<design>アスファルト</design>
+			<design>Asphalt</design>
 			<sprite origin="64,32" offset="16">
 				<picture ref="{HEUER-0010-BRIDGEPIER-PICTURE-0101}" />
 			</sprite>
@@ -5313,11 +5313,11 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0011-DSCHOOL-STRUCTURE-0001}">
-			<name>自動車学校</name>
+			<name>Driving school</name>
 			<structure>
 				<category byid="7004" />
 			</structure>
-			<design>コース</design>
+			<design>Course</design>
 			<price>20000000</price>
 			<size>5,6</size>
 			<height>1</height>
@@ -5342,11 +5342,11 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0011-DSCHOOL-STRUCTURE-0002}">
 			<size>1,6</size>
-			<name>自動車学校</name>
+			<name>Driving school</name>
 			<structure>
 				<category byid="7004" />
 			</structure>
-			<design>校舎兼車庫</design>
+			<design>School building and garage</design>
 			<price>30000000</price>
 			<height>1</height>
 			<population>
@@ -5388,11 +5388,11 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0011-DSCHOOL-STRUCTURE-0003}">
 			<size>1,5</size>
-			<name>自動車学校</name>
+			<name>Driving school</name>
 			<structure>
 				<category byid="7004" />
 			</structure>
-			<design>校舎兼車庫</design>
+			<design>School building and garage</design>
 			<price>30000000</price>
 			<height>1</height>
 			<population>
@@ -5438,12 +5438,12 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-0012-CE-STRUCTURE-0001}">
-			<name>カントリーエレベーター</name>
+			<name>Country elevator</name>
 			<structure>
 				<category byid="30" />
 				<category hide="true" byid="2901" />
 			</structure>
-			<design>大規模共同乾燥施設</design>
+			<design>Large communal drying facility</design>
 			<price>270000000</price>
 			<size>4,2</size>
 			<height>3</height>
@@ -5544,7 +5544,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>消防本部</design>
+			<design>Fire headquarters</design>
 			<size>2,2</size>
 			<height>3</height>
 			<price>430000000</price>
@@ -5590,7 +5590,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>出張所</design>
+			<design>Branch station</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>40000000</price>
@@ -5636,7 +5636,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>出張所</design>
+			<design>Branch station</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>40000000</price>
@@ -5682,7 +5682,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>車庫</design>
+			<design>Garage</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>20000000</price>
@@ -5728,7 +5728,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>車庫</design>
+			<design>Garage</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>20000000</price>
@@ -5774,7 +5774,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>消防団詰所</design>
+			<design>Volunteer fire brigade station</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>15000000</price>
@@ -5820,7 +5820,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>消防団詰所</design>
+			<design>Volunteer fire brigade station</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>15000000</price>
@@ -5871,7 +5871,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>警察署</design>
+			<design>Police station</design>
 			<size>2,2</size>
 			<height>3</height>
 			<price>270000000</price>
@@ -5917,7 +5917,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>交番</design>
+			<design>Police box</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>16000000</price>
@@ -5963,7 +5963,7 @@
 				<map from="0,0,*" to="225,245,230" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>交番</design>
+			<design>Police box</design>
 			<size>1,1</size>
 			<height>1</height>
 			<price>15000000</price>
@@ -5991,11 +5991,11 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-1601-BS-STRUCTURE-0001}">
-			<name>基地局</name>
+			<name>Cell Tower</name>
 			<structure>
 				<category byid="1190" />
 			</structure>
-			<design>携帯電話基地局</design>
+			<design>Cell phone base station</design>
 			<size>1,1</size>
 			<computerCannotBuild />
 			<height>4</height>
@@ -6019,11 +6019,11 @@
 			<category byid="1190" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-1602-BS-STRUCTURE-0001}">
-			<name>基地局</name>
+			<name>Cell Tower</name>
 			<structure>
 				<category byid="1190" />
 			</structure>
-			<design>携帯電話基地局</design>
+			<design>Cell phone base station</design>
 			<size>1,1</size>
 			<computerCannotBuild />
 			<height>5</height>
@@ -6047,11 +6047,11 @@
 			<category byid="1190" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-1603-BS-STRUCTURE-0001}">
-			<name>基地局</name>
+			<name>Cell Tower</name>
 			<structure>
 				<category byid="1190" />
 			</structure>
-			<design>携帯電話基地局</design>
+			<design>Cell phone base station</design>
 			<size>1,1</size>
 			<computerCannotBuild />
 			<height>4</height>
@@ -6075,11 +6075,11 @@
 			<category byid="1190" />
 		</contribution>
 		<contribution type="GenericStructure" id="{HEUER-1604-BS-STRUCTURE-0001}">
-			<name>基地局</name>
+			<name>Cell Tower</name>
 			<structure>
 				<category byid="1190" />
 			</structure>
-			<design>携帯電話基地局</design>
+			<design>Cell phone base station</design>
 			<size>1,1</size>
 			<computerCannotBuild />
 			<height>5</height>
@@ -6521,7 +6521,7 @@
 				<map from="0,0,*" to="75,65,61" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<height>1</height>
 			<sprite origin="0,0" offset="32">
 				<picture ref="{HEUER-1702-ROCKS-PICTURE-0001}" />
@@ -6569,7 +6569,7 @@
 				<map from="0,0,*" to="75,65,61" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<height>1</height>
 			<sprite origin="128,0" offset="32">
 				<picture ref="{HEUER-1702-ROCKS-PICTURE-0001}" />
@@ -6617,7 +6617,7 @@
 				<map from="0,0,*" to="75,65,61" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<height>1</height>
 			<sprite origin="256,0" offset="32">
 				<picture ref="{HEUER-1702-ROCKS-PICTURE-0001}" />
@@ -6665,7 +6665,7 @@
 				<map from="0,0,*" to="75,65,61" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<height>1</height>
 			<sprite origin="384,0" offset="32">
 				<picture ref="{HEUER-1702-ROCKS-PICTURE-0001}" />
@@ -6713,7 +6713,7 @@
 				<map from="0,0,*" to="75,65,61" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<height>1</height>
 			<sprite origin="512,0" offset="32">
 				<picture ref="{HEUER-1702-ROCKS-PICTURE-0001}" />
@@ -6761,7 +6761,7 @@
 				<map from="0,0,*" to="75,65,61" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<height>2</height>
 			<sprite origin="640,0" offset="32">
 				<picture ref="{HEUER-1702-ROCKS-PICTURE-0001}" />
@@ -6809,7 +6809,7 @@
 				<map from="0,0,*" to="75,65,61" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<height>2</height>
 			<sprite origin="768,0" offset="32">
 				<picture ref="{HEUER-1702-ROCKS-PICTURE-0001}" />
@@ -6857,7 +6857,7 @@
 				<map from="0,0,*" to="75,65,61" />
 			</spriteType>
 			<computerCannotBuild />
-			<design>植栽</design>
+			<design>Planted</design>
 			<height>2</height>
 			<sprite origin="896,0" offset="32">
 				<picture ref="{HEUER-1702-ROCKS-PICTURE-0001}" />
@@ -6882,10 +6882,10 @@
 			</picture>
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1501-HVF-STRUCTURE-0001}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Flower beds</subgroup>
 			<height>1</height>
-			<name>小</name>
+			<name>Small</name>
 			<price>200000</price>
 			<sprite>
 				<picture ref="{HEUER-1501-HVF-PICTURE-0001}" />
@@ -6895,13 +6895,13 @@
 				<pattern direction="east" side="either" origin="48,0" />
 				<pattern direction="north" side="either" origin="72,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1501-HVF-STRUCTURE-0002}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Flower beds</subgroup>
 			<height>1</height>
-			<name>小</name>
+			<name>Small</name>
 			<price>200000</price>
 			<sprite>
 				<picture ref="{HEUER-1501-HVF-PICTURE-0001}" />
@@ -6911,13 +6911,13 @@
 				<pattern direction="east" side="either" origin="48,24" />
 				<pattern direction="north" side="either" origin="72,24" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1501-HVF-STRUCTURE-0003}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Flower beds</subgroup>
 			<height>1</height>
-			<name>小</name>
+			<name>Small</name>
 			<price>200000</price>
 			<sprite>
 				<picture ref="{HEUER-1501-HVF-PICTURE-0001}" />
@@ -6927,13 +6927,13 @@
 				<pattern direction="east" side="either" origin="48,48" />
 				<pattern direction="north" side="either" origin="72,48" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1501-HVF-STRUCTURE-0004}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Flower beds</subgroup>
 			<height>1</height>
-			<name>大</name>
+			<name>Large</name>
 			<price>300000</price>
 			<sprite>
 				<picture ref="{HEUER-1501-HVF-PICTURE-0001}" />
@@ -6943,13 +6943,13 @@
 				<pattern direction="east" side="either" origin="48,72" />
 				<pattern direction="north" side="either" origin="72,72" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1501-HVF-STRUCTURE-0005}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Flower beds</subgroup>
 			<height>1</height>
-			<name>大</name>
+			<name>Large</name>
 			<price>300000</price>
 			<sprite>
 				<picture ref="{HEUER-1501-HVF-PICTURE-0001}" />
@@ -6959,13 +6959,13 @@
 				<pattern direction="east" side="either" origin="48,96" />
 				<pattern direction="north" side="either" origin="72,96" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1501-HVF-STRUCTURE-0006}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Flower beds</subgroup>
 			<height>1</height>
-			<name>芝</name>
+			<name>Lawn</name>
 			<price>150000</price>
 			<sprite>
 				<picture ref="{HEUER-1501-HVF-PICTURE-0001}" />
@@ -6974,7 +6974,7 @@
 				<pattern direction="east" side="either" origin="48,120" />
 				<pattern direction="north" side="either" origin="72,120" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<!-- 半ボクセル水路 -->
 		<contribution type="picture" id="{HEUER-1502-HVM-PICTURE-0001}">
@@ -6985,10 +6985,10 @@
 			</picture>
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0001}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
-			<name>直線</name>
+			<name>Straight</name>
 			<price>300000</price>
 			<sprite>
 				<picture ref="{HEUER-1502-HVM-PICTURE-0001}" />
@@ -6997,13 +6997,13 @@
 				<pattern direction="east" side="either" origin="48,0" />
 				<pattern direction="north" side="either" origin="72,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0002}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
-			<name>直線</name>
+			<name>Straight</name>
 			<price>150000</price>
 			<sprite>
 				<picture ref="{HEUER-1502-HVM-PICTURE-0001}" />
@@ -7012,10 +7012,10 @@
 				<pattern direction="east" side="either" origin="48,24" />
 				<pattern direction="north" side="either" origin="72,24" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0003}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
 			<name>Curve</name>
@@ -7027,10 +7027,10 @@
 				<pattern direction="east" side="either" origin="48,48" />
 				<pattern direction="north" side="either" origin="72,48" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0004}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
 			<name>Curve</name>
@@ -7042,10 +7042,10 @@
 				<pattern direction="east" side="either" origin="48,72" />
 				<pattern direction="north" side="either" origin="72,72" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0005}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
 			<name>Curve</name>
@@ -7057,10 +7057,10 @@
 				<pattern direction="east" side="either" origin="48,96" />
 				<pattern direction="north" side="either" origin="72,96" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0006}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
 			<name>Curve</name>
@@ -7072,13 +7072,13 @@
 				<pattern direction="east" side="either" origin="48,120" />
 				<pattern direction="north" side="either" origin="72,120" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0007}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
-			<name>三叉路</name>
+			<name>T-Junction</name>
 			<price>350000</price>
 			<sprite>
 				<picture ref="{HEUER-1502-HVM-PICTURE-0001}" />
@@ -7087,13 +7087,13 @@
 				<pattern direction="east" side="either" origin="48,144" />
 				<pattern direction="north" side="either" origin="72,144" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0008}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
-			<name>三叉路</name>
+			<name>T-Junction</name>
 			<price>350000</price>
 			<sprite>
 				<picture ref="{HEUER-1502-HVM-PICTURE-0001}" />
@@ -7102,13 +7102,13 @@
 				<pattern direction="east" side="either" origin="48,168" />
 				<pattern direction="north" side="either" origin="72,168" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1502-HVM-STRUCTURE-0009}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Water channels</subgroup>
 			<height>1</height>
-			<name>十字路</name>
+			<name>4-Way Junction</name>
 			<price>400000</price>
 			<sprite>
 				<picture ref="{HEUER-1502-HVM-PICTURE-0001}" />
@@ -7117,7 +7117,7 @@
 				<pattern direction="east" side="either" origin="48,192" />
 				<pattern direction="north" side="either" origin="72,192" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<!-- 半ボクセル樹木 -->
 		<contribution type="picture" id="{HEUER-1503-HVT-PICTURE-0001}">
@@ -7128,10 +7128,10 @@
 			</picture>
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1503-HVT-STRUCTURE-0001}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Trees</subgroup>
 			<height>1</height>
-			<name>植木</name>
+			<name>Planted Trees</name>
 			<price>500000</price>
 			<sprite>
 				<picture ref="{HEUER-1503-HVT-PICTURE-0001}" />
@@ -7140,13 +7140,13 @@
 				<pattern direction="east" side="either" origin="48,0" />
 				<pattern direction="north" side="either" origin="72,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1503-HVT-STRUCTURE-0002}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Trees</subgroup>
 			<height>1</height>
-			<name>植木</name>
+			<name>Planted Trees</name>
 			<price>600000</price>
 			<sprite>
 				<picture ref="{HEUER-1503-HVT-PICTURE-0001}" />
@@ -7155,13 +7155,13 @@
 				<pattern direction="east" side="either" origin="48,24" />
 				<pattern direction="north" side="either" origin="72,24" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1503-HVT-STRUCTURE-0003}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Trees</subgroup>
 			<height>1</height>
-			<name>庭木</name>
+			<name>Garden Trees</name>
 			<price>1000000</price>
 			<sprite>
 				<picture ref="{HEUER-1503-HVT-PICTURE-0001}" />
@@ -7170,13 +7170,13 @@
 				<pattern direction="east" side="either" origin="48,48" />
 				<pattern direction="north" side="either" origin="72,48" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1503-HVT-STRUCTURE-0004}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Trees</subgroup>
 			<height>1</height>
-			<name>庭木</name>
+			<name>Garden Trees</name>
 			<price>1200000</price>
 			<sprite>
 				<picture ref="{HEUER-1503-HVT-PICTURE-0001}" />
@@ -7185,13 +7185,13 @@
 				<pattern direction="east" side="either" origin="48,72" />
 				<pattern direction="north" side="either" origin="72,72" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1503-HVT-STRUCTURE-0005}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Trees</subgroup>
 			<height>1</height>
-			<name>庭木</name>
+			<name>Garden Trees</name>
 			<price>1000000</price>
 			<sprite>
 				<picture ref="{HEUER-1503-HVT-PICTURE-0001}" />
@@ -7200,13 +7200,13 @@
 				<pattern direction="east" side="either" origin="48,96" />
 				<pattern direction="north" side="either" origin="72,96" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1503-HVT-STRUCTURE-0006}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Trees</subgroup>
 			<height>1</height>
-			<name>庭木</name>
+			<name>Garden Trees</name>
 			<price>1200000</price>
 			<sprite>
 				<picture ref="{HEUER-1503-HVT-PICTURE-0001}" />
@@ -7215,7 +7215,7 @@
 				<pattern direction="east" side="either" origin="48,120" />
 				<pattern direction="north" side="either" origin="72,120" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5040" />
 		</contribution>
 		<!-- 半ボクセル階段 -->
 		<contribution type="picture" id="{HEUER-1504-HVS-PICTURE-0001}">
@@ -7223,7 +7223,7 @@
 		</picture>
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1504-HVS-STRUCTURE-0001}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Stairs</subgroup>
 			<height>2</height>
 			<name>A</name>
@@ -7236,10 +7236,10 @@
 				<pattern direction="east" side="either" origin="48,0" />
 				<pattern direction="north" side="either" origin="72,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1504-HVS-STRUCTURE-0002}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Stairs</subgroup>
 			<height>2</height>
 			<name>B</name>
@@ -7252,7 +7252,7 @@
 				<pattern direction="east" side="either" origin="144,0" />
 				<pattern direction="north" side="either" origin="168,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<!-- 半ボクセル斜面 -->
 		<contribution type="picture" id="{HEUER-1505-HVM-PICTURE-0001}">
@@ -7263,7 +7263,7 @@
 			</picture>
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1505-HVM-STRUCTURE-0001}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Slopes</subgroup>
 			<height>2</height>
 			<name>Exposed rock</name>
@@ -7276,13 +7276,13 @@
 				<pattern direction="east" side="either" origin="48,0" />
 				<pattern direction="north" side="either" origin="72,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="851030" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1505-HVM-STRUCTURE-0002}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Slopes</subgroup>
 			<height>2</height>
-			<name>山肌/雑草</name>
+			<name>Mountainside / Weeds</name>
 			<price>650000</price>
 			<sprite>
 				<picture ref="{HEUER-1505-HVM-PICTURE-0001}" />
@@ -7292,13 +7292,13 @@
 				<pattern direction="east" side="either" origin="96,0" />
 				<pattern direction="north" side="either" origin="120,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{HEUER-1505-HVM-STRUCTURE-0003}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Slopes</subgroup>
 			<height>2</height>
-			<name>法枠</name>
+			<name>Slope Cribwork</name>
 			<price>750000</price>
 			<sprite>
 				<picture ref="{HEUER-1505-HVM-PICTURE-0001}" />
@@ -7308,130 +7308,245 @@
 				<pattern direction="east" side="either" origin="144,0" />
 				<pattern direction="north" side="either" origin="168,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8230" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0001}" field="name" source="Oil tank">石油タンク</text>
-				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0002}" field="name" source="Oil tank">石油タンク</text>
-				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0003}" field="name" source="Oil tank">石油タンク</text>
-				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0004}" field="name" source="Oil tank">石油タンク</text>
-				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0005}" field="name" source="Oil tank">石油タンク</text>
-				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0006}" field="name" source="Oil tank">石油タンク</text>
-				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0007}" field="name" source="Oil tank">石油タンク</text>
-				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0008}" field="name" source="Oil tank">石油タンク</text>
-				<text contribution="{HEUER-0003-GASTANK-STRUCTURE-0001}" field="name" source="Gas Tanks">ガスタンク</text>
-				<text contribution="{HEUER-0003-GASTANK-STRUCTURE-0002}" field="name" source="Gas Tanks">ガスタンク</text>
-				<text contribution="{HEUER-0003-GASTANK-STRUCTURE-0003}" field="name" source="Gas Tanks">ガスタンク</text>
-				<text contribution="{HEUER-0003-WPP-STRUCTURE-0001}" field="name" source="Filtration Plants">浄水場</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0001}" field="name" source="Oil Tank">石油タンク</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0001}" field="design" source="Above-ground (large)">地上式(大)</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0002}" field="name" source="Oil Tank">石油タンク</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0002}" field="design" source="Above-ground (large)">地上式(大)</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0003}" field="name" source="Oil Tank">石油タンク</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0003}" field="design" source="Above-ground (large)">地上式(大)</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0004}" field="name" source="Oil Tank">石油タンク</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0004}" field="design" source="Above-ground (medium)">地上式(中)</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0005}" field="name" source="Oil Tank">石油タンク</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0005}" field="design" source="Above-ground (medium)">地上式(中)</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0006}" field="name" source="Oil Tank">石油タンク</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0006}" field="design" source="Above-ground (small)">地上式(小)</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0007}" field="name" source="Oil Tank">石油タンク</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0007}" field="design" source="Above-ground (small)">地上式(小)</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0008}" field="name" source="Oil Tank">石油タンク</text>
+				<text contribution="{HEUER-0003-OILTANK-STRUCTURE-0008}" field="design" source="Underground">地中式</text>
+				<text contribution="{HEUER-0003-GASTANK-STRUCTURE-0001}" field="name" source="Gas Tank">ガスタンク</text>
+				<text contribution="{HEUER-0003-GASTANK-STRUCTURE-0002}" field="name" source="Gas Tank">ガスタンク</text>
+				<text contribution="{HEUER-0003-GASTANK-STRUCTURE-0003}" field="name" source="Gas Tank">ガスタンク</text>
+				<text contribution="{HEUER-0003-WPP-STRUCTURE-0001}" field="name" source="Filtration plant">浄水場</text>
+				<text contribution="{HEUER-0003-WPP-STRUCTURE-0001}" field="design" source="Simple filtration plant">簡易浄水場</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0011}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0011}" field="design" source="Normal/grassland">通常/草原</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0012}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0012}" field="design" source="Planted/grassland">植栽/草原</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0013}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0013}" field="design" source="Normal/mountain">通常/山肌</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0014}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0014}" field="design" source="Planted/mountain">植栽/山肌</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00141}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00141}" field="design" source="Normal/gravel">通常/砂利</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00142}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00142}" field="design" source="Planted/gravel">植栽/砂利</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00143}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00143}" field="design" source="Normal/sandy beach">通常/砂浜</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00144}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00144}" field="design" source="Planted/sandy beach">植栽/砂浜</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00145}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00145}" field="design" source="Normal/water">通常/水面</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00146}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00146}" field="design" source="Planted/water">植栽/水面</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0015}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0015}" field="design" source="Normal/asphalt">通常/アスファルト</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0016}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0016}" field="design" source="Planted/asphalt">植栽/アスファルト</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0017}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0017}" field="design" source="Normal/one lane">通常/一車線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0018}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0018}" field="design" source="Planted/one lane">植栽/一車線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0019}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0019}" field="design" source="Normal/white dashed">通常/白破線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0020}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0020}" field="design" source="Planted/white dashed">植栽/白破線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0021}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0021}" field="design" source="Normal/orange solid">通常/橙実線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0022}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0022}" field="design" source="Planted/orange solid">植栽/橙実線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0023}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0023}" field="design" source="Normal/ballast/gravel">通常/バラスト/砂利</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0024}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0024}" field="design" source="Planted/ballast/gravel">植栽/バラスト/砂利</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0025}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0025}" field="design" source="Normal/ballast/grassland">通常/バラスト/草原</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0026}" field="name" source="Slope protection grid α">法枠α</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0026}" field="design" source="Planted/ballast/grassland">植栽/バラスト/草原</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0031}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0031}" field="design" source="Normal/grassland">通常/草原</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0032}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0032}" field="design" source="Planted/grassland">植栽/草原</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0033}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0033}" field="design" source="Normal/mountain">通常/山肌</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0034}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0034}" field="design" source="Planted/mountain">植栽/山肌</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00341}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00341}" field="design" source="Normal/gravel">通常/砂利</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00342}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00342}" field="design" source="Planted/gravel">植栽/砂利</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00343}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00343}" field="design" source="Normal/sandy beach">通常/砂浜</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00344}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00344}" field="design" source="Planted/sandy beach">植栽/砂浜</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00345}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00345}" field="design" source="Normal/water">通常/水面</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00346}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-00346}" field="design" source="Planted/water">植栽/水面</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0035}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0035}" field="design" source="Normal/asphalt">通常/アスファルト</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0036}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0036}" field="design" source="Planted/asphalt">植栽/アスファルト</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0037}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0037}" field="design" source="Normal/one lane">通常/一車線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0038}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0038}" field="design" source="Planted/one lane">植栽/一車線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0039}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0039}" field="design" source="Normal/white dashed">通常/白破線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0040}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0040}" field="design" source="Planted/white dashed">植栽/白破線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0041}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0041}" field="design" source="Normal/orange solid">通常/橙実線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0042}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0042}" field="design" source="Planted/orange solid">植栽/橙実線</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0043}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0043}" field="design" source="Normal/ballast/gravel">通常/バラスト/砂利</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0044}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0044}" field="design" source="Planted/ballast/gravel">植栽/バラスト/砂利</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0045}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0045}" field="design" source="Normal/ballast/grassland">通常/バラスト/草原</text>
 				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0046}" field="name" source="Slope protection grid β">法枠β</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0046}" field="design" source="Planted/ballast/grassland">植栽/バラスト/草原</text>
 				<text contribution="{HEUER-0008-PLANT-STRUCTURE-0001}" field="name" source="Thermal Power Plants">火力発電所</text>
 				<text contribution="{HEUER-0008-PLANT-STRUCTURE-0002}" field="name" source="Thermal Power Plants">火力発電所</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0001}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0001}" field="design" source="Normal">通常</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0002}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0002}" field="design" source="Normal">通常</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0101}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0101}" field="design" source="Normal">通常</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0201}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0201}" field="design" source="Normal">通常</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0003}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0003}" field="design" source="Water">水面</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0004}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0004}" field="design" source="Water">水面</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0102}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0102}" field="design" source="Water">水面</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0202}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0202}" field="design" source="Water">水面</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0005}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0005}" field="design" source="Grassland">草原</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0006}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0006}" field="design" source="Grassland">草原</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0103}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0103}" field="design" source="Grassland">草原</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0203}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0203}" field="design" source="Grassland">草原</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0007}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0007}" field="design" source="Mountain">山肌</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0008}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0008}" field="design" source="Mountain">山肌</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0104}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0104}" field="design" source="Mountain">山肌</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0204}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0204}" field="design" source="Mountain">山肌</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00071}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00071}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00072}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00072}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00081}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00081}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00082}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00082}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-01041}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-01041}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-01042}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-01042}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0009}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0009}" field="design" source="Asphalt">アスファルト</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0010}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0010}" field="design" source="Asphalt">アスファルト</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0105}" field="name" source="Tall pier">高橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0105}" field="design" source="Asphalt">アスファルト</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0205}" field="name" source="Tall pier">高橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0011}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0012}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0205}" field="design" source="Asphalt">アスファルト</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0011}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0011}" field="design" source="Normal">通常</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0012}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0012}" field="design" source="Normal">通常</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0106}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0106}" field="design" source="Normal">通常</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0206}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0013}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0014}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0206}" field="design" source="Normal">通常</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0013}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0013}" field="design" source="Water">水面</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0014}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0014}" field="design" source="Water">水面</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0107}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0107}" field="design" source="Water">水面</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0207}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0015}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0016}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0207}" field="design" source="Water">水面</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0015}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0015}" field="design" source="Grassland">草原</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0016}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0016}" field="design" source="Grassland">草原</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0108}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0108}" field="design" source="Grassland">草原</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0208}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0017}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0018}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0208}" field="design" source="Grassland">草原</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0017}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0017}" field="design" source="Mountain">山肌</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0018}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0018}" field="design" source="Mountain">山肌</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0109}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0109}" field="design" source="Mountain">山肌</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0209}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0209}" field="design" source="Mountain">山肌</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00171}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00171}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00172}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00172}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00181}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00181}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00182}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-00182}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-01191}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-01191}" field="design" source="Mountain (slope)">山肌(斜面)</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-01192}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0019}" field="name" source="Pier">橋脚</text>
-				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0020}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-01192}" field="design" source="Mountain (slope)">山肌(斜面)</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0019}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0019}" field="design" source="Asphalt">アスファルト</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0020}" field="name" source="Bridge pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0020}" field="design" source="Asphalt">アスファルト</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0110}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0110}" field="design" source="Asphalt">アスファルト</text>
 				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0210}" field="name" source="Pier">橋脚</text>
+				<text contribution="{HEUER-0010-BRIDGEPIER-STRUCTURE-0210}" field="design" source="Asphalt">アスファルト</text>
 				<text contribution="{HEUER-1301-FD-STRUCTURE-0001}" field="name" source="Fire station">消防署</text>
+				<text contribution="{HEUER-1301-FD-STRUCTURE-0001}" field="design" source="Fire headquarters">消防本部</text>
 				<text contribution="{HEUER-1301-FD-STRUCTURE-0002}" field="name" source="Fire station">消防署</text>
+				<text contribution="{HEUER-1301-FD-STRUCTURE-0002}" field="design" source="Branch station">出張所</text>
 				<text contribution="{HEUER-1301-FD-STRUCTURE-0003}" field="name" source="Fire station">消防署</text>
+				<text contribution="{HEUER-1301-FD-STRUCTURE-0003}" field="design" source="Branch station">出張所</text>
 				<text contribution="{HEUER-1301-FD-STRUCTURE-0004}" field="name" source="Fire station">消防署</text>
+				<text contribution="{HEUER-1301-FD-STRUCTURE-0004}" field="design" source="Garage">車庫</text>
 				<text contribution="{HEUER-1301-FD-STRUCTURE-0005}" field="name" source="Fire station">消防署</text>
+				<text contribution="{HEUER-1301-FD-STRUCTURE-0005}" field="design" source="Garage">車庫</text>
 				<text contribution="{HEUER-1301-FD-STRUCTURE-0006}" field="name" source="Fire station">消防署</text>
+				<text contribution="{HEUER-1301-FD-STRUCTURE-0006}" field="design" source="Volunteer fire brigade station">消防団詰所</text>
 				<text contribution="{HEUER-1301-FD-STRUCTURE-0007}" field="name" source="Fire station">消防署</text>
+				<text contribution="{HEUER-1301-FD-STRUCTURE-0007}" field="design" source="Volunteer fire brigade station">消防団詰所</text>
 				<text contribution="{HEUER-1401-PD-STRUCTURE-0001}" field="name" source="Police Stations">警察署</text>
+				<text contribution="{HEUER-1401-PD-STRUCTURE-0001}" field="design" source="Police station">警察署</text>
 				<text contribution="{HEUER-1401-PD-STRUCTURE-0004}" field="name" source="Police Stations">警察署</text>
+				<text contribution="{HEUER-1401-PD-STRUCTURE-0004}" field="design" source="Police box">交番</text>
 				<text contribution="{HEUER-1401-PD-STRUCTURE-0005}" field="name" source="Police Stations">警察署</text>
+				<text contribution="{HEUER-1401-PD-STRUCTURE-0005}" field="design" source="Police box">交番</text>
 				<text contribution="{HEUER-1701-ROCKS-STRUCTURE-0001}" field="name" source="Natural rock">自然岩</text>
 				<text contribution="{HEUER-1701-ROCKS-STRUCTURE-0002}" field="name" source="Natural rock">自然岩</text>
 				<text contribution="{HEUER-1701-ROCKS-STRUCTURE-0011}" field="name" source="Natural rock">自然岩</text>
@@ -7441,70 +7556,193 @@
 				<text contribution="{HEUER-1701-ROCKS-STRUCTURE-0015}" field="name" source="Natural rock">自然岩</text>
 				<text contribution="{HEUER-1701-ROCKS-STRUCTURE-0016}" field="name" source="Natural rock">自然岩</text>
 				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0001}" field="name" source="Natural rock">自然岩</text>
+				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0001}" field="design" source="Planted">植栽</text>
 				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0002}" field="name" source="Natural rock">自然岩</text>
+				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0002}" field="design" source="Planted">植栽</text>
 				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0011}" field="name" source="Natural rock">自然岩</text>
+				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0011}" field="design" source="Planted">植栽</text>
 				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0012}" field="name" source="Natural rock">自然岩</text>
+				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0012}" field="design" source="Planted">植栽</text>
 				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0013}" field="name" source="Natural rock">自然岩</text>
+				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0013}" field="design" source="Planted">植栽</text>
 				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0014}" field="name" source="Natural rock">自然岩</text>
+				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0014}" field="design" source="Planted">植栽</text>
 				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0015}" field="name" source="Natural rock">自然岩</text>
+				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0015}" field="design" source="Planted">植栽</text>
 				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0016}" field="name" source="Natural rock">自然岩</text>
-				<text contribution="{HEUER-1501-HVF-STRUCTURE-0001}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1702-ROCKS-STRUCTURE-0016}" field="design" source="Planted">植栽</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0001}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1501-HVF-STRUCTURE-0001}" field="subgroup" source="Flower beds">花壇</text>
-				<text contribution="{HEUER-1501-HVF-STRUCTURE-0002}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0002}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1501-HVF-STRUCTURE-0002}" field="subgroup" source="Flower beds">花壇</text>
-				<text contribution="{HEUER-1501-HVF-STRUCTURE-0003}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0003}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1501-HVF-STRUCTURE-0003}" field="subgroup" source="Flower beds">花壇</text>
-				<text contribution="{HEUER-1501-HVF-STRUCTURE-0004}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0004}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1501-HVF-STRUCTURE-0004}" field="subgroup" source="Flower beds">花壇</text>
-				<text contribution="{HEUER-1501-HVF-STRUCTURE-0005}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0005}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1501-HVF-STRUCTURE-0005}" field="subgroup" source="Flower beds">花壇</text>
-				<text contribution="{HEUER-1501-HVF-STRUCTURE-0006}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0006}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1501-HVF-STRUCTURE-0006}" field="subgroup" source="Flower beds">花壇</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0001}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0001}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0001}" field="subgroup" source="Water channels">水路</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0002}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0002}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0002}" field="subgroup" source="Water channels">水路</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0003}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0003}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0003}" field="subgroup" source="Water channels">水路</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0003}" field="name" source="Curve">カーブ</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0004}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0004}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0004}" field="subgroup" source="Water channels">水路</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0004}" field="name" source="Curve">カーブ</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0005}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0005}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0005}" field="subgroup" source="Water channels">水路</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0005}" field="name" source="Curve">カーブ</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0006}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0006}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0006}" field="subgroup" source="Water channels">水路</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0006}" field="name" source="Curve">カーブ</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0007}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0007}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0007}" field="subgroup" source="Water channels">水路</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0008}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0008}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0008}" field="subgroup" source="Water channels">水路</text>
-				<text contribution="{HEUER-1502-HVM-STRUCTURE-0009}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0009}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1502-HVM-STRUCTURE-0009}" field="subgroup" source="Water channels">水路</text>
-				<text contribution="{HEUER-1503-HVT-STRUCTURE-0001}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0001}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1503-HVT-STRUCTURE-0001}" field="subgroup" source="Trees">樹木</text>
-				<text contribution="{HEUER-1503-HVT-STRUCTURE-0002}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0002}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1503-HVT-STRUCTURE-0002}" field="subgroup" source="Trees">樹木</text>
-				<text contribution="{HEUER-1503-HVT-STRUCTURE-0003}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0003}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1503-HVT-STRUCTURE-0003}" field="subgroup" source="Trees">樹木</text>
-				<text contribution="{HEUER-1503-HVT-STRUCTURE-0004}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0004}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1503-HVT-STRUCTURE-0004}" field="subgroup" source="Trees">樹木</text>
-				<text contribution="{HEUER-1503-HVT-STRUCTURE-0005}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0005}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1503-HVT-STRUCTURE-0005}" field="subgroup" source="Trees">樹木</text>
-				<text contribution="{HEUER-1503-HVT-STRUCTURE-0006}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0006}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1503-HVT-STRUCTURE-0006}" field="subgroup" source="Trees">樹木</text>
-				<text contribution="{HEUER-1504-HVS-STRUCTURE-0001}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1504-HVS-STRUCTURE-0001}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1504-HVS-STRUCTURE-0001}" field="subgroup" source="Stairs">階段</text>
-				<text contribution="{HEUER-1504-HVS-STRUCTURE-0002}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1504-HVS-STRUCTURE-0002}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1504-HVS-STRUCTURE-0002}" field="subgroup" source="Stairs">階段</text>
-				<text contribution="{HEUER-1505-HVM-STRUCTURE-0001}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1505-HVM-STRUCTURE-0001}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1505-HVM-STRUCTURE-0001}" field="subgroup" source="Slopes">斜面</text>
 				<text contribution="{HEUER-1505-HVM-STRUCTURE-0001}" field="name" source="Exposed rock">山肌</text>
-				<text contribution="{HEUER-1505-HVM-STRUCTURE-0002}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1505-HVM-STRUCTURE-0002}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1505-HVM-STRUCTURE-0002}" field="subgroup" source="Slopes">斜面</text>
-				<text contribution="{HEUER-1505-HVM-STRUCTURE-0003}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{HEUER-1505-HVM-STRUCTURE-0003}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{HEUER-1505-HVM-STRUCTURE-0003}" field="subgroup" source="Slopes">斜面</text>
+				<text field="title" source="Generic Structures for FreeTrainExAVer (Buildings)">FreeTrainExAVer用建物総合(建築)</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0002}" field="name" source="Wind farm windmill">風力発電用風車</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0002}" field="design" source="Normal">通常</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0003}" field="name" source="Wind farm windmill">風力発電用風車</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0003}" field="design" source="Water">水面</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0004}" field="name" source="Wind farm windmill">風力発電用風車</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0004}" field="design" source="Grassland">草原</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0001}" field="name" source="Wind farm windmill">風力発電用風車</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0001}" field="design" source="Mountain">山肌</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0005}" field="name" source="Wind farm windmill">風力発電用風車</text>
+				<text contribution="{HEUER-0001-WINDMILL-STRUCTURE-0005}" field="design" source="Asphalt">アスファルト</text>
+				<text contribution="{HEUER-0002-BUTURYU-STRUCTURE-0001}" field="name" source="Distribution center">物流センター</text>
+				<text contribution="{HEUER-0002-BUTURYU-STRUCTURE-0002}" field="name" source="Distribution center">物流センター</text>
+				<text contribution="{HEUER-0002-BUTURYU-STRUCTURE-0003}" field="name" source="Distribution center">物流センター</text>
+				<text contribution="{HEUER-0002-BUTURYU-STRUCTURE-0004}" field="name" source="Distribution center">物流センター</text>
+				<text contribution="{HEUER-0002-BUTURYU-STRUCTURE-0005}" field="name" source="Distribution center">物流センター</text>
+				<text contribution="{HEUER-0003-WATERTANK-STRUCTURE-0001}" field="name" source="Water Distribution Reservoir">配水池</text>
+				<text contribution="{HEUER-0003-WATERTANK-STRUCTURE-0001}" field="design" source="Concrete (large)">コンクリート製(大)</text>
+				<text contribution="{HEUER-0003-WATERTANK-STRUCTURE-0002}" field="name" source="Water Distribution Reservoir">配水池</text>
+				<text contribution="{HEUER-0003-WATERTANK-STRUCTURE-0002}" field="design" source="Steel (large)">鋼製(大)</text>
+				<text contribution="{HEUER-0003-WATERTANK-STRUCTURE-0003}" field="name" source="Water Distribution Reservoir">配水池</text>
+				<text contribution="{HEUER-0003-WATERTANK-STRUCTURE-0003}" field="design" source="Concrete (small)">コンクリート製(小)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0001}" field="name" source="Breakwater">防波堤</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0002}" field="name" source="Breakwater">防波堤</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0003}" field="name" source="Breakwater">防波堤</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0004}" field="name" source="Breakwater (terraced)">防波堤(雛壇風)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0005}" field="name" source="Breakwater (terraced)">防波堤(雛壇風)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0006}" field="name" source="Breakwater (terraced)">防波堤(雛壇風)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0007}" field="name" source="Breakwater (terraced)">防波堤(雛壇風)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0008}" field="name" source="Breakwater (terraced)">防波堤(雛壇風)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0009}" field="name" source="Breakwater (Sandy Beach)">防波堤(砂浜)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0009}" field="design" source="Sea/sandy beach/straight">海･砂浜･直線</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0010}" field="name" source="Breakwater (Sandy Beach)">防波堤(砂浜)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0010}" field="design" source="Sea/sandy beach/convex curve">海･砂浜･凸曲</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0011}" field="name" source="Breakwater (Sandy Beach)">防波堤(砂浜)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0011}" field="design" source="Sea/sandy beach/concave curve">海･砂浜･凹曲</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0012}" field="name" source="Breakwater (Sandy Beach)">防波堤(砂浜)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0012}" field="design" source="Sandy beach only/straight">砂浜のみ･直線</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0013}" field="name" source="Breakwater (Sandy Beach)">防波堤(砂浜)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0013}" field="design" source="Sandy beach only/convex curve">砂浜のみ･凸曲</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0014}" field="name" source="Breakwater (Sandy Beach)">防波堤(砂浜)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0014}" field="design" source="Sandy beach only/concave curve">砂浜のみ･凹曲</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0015}" field="name" source="Breakwater (Wave-Dissipating Blocks)">防波堤(波消ブロック)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0015}" field="design" source="Sea/blocks/straight">海･ﾌﾞﾛｯｸ･直線</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0016}" field="name" source="Breakwater (Wave-Dissipating Blocks)">防波堤(波消ブロック)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0016}" field="design" source="Sea/blocks/convex curve">海･ﾌﾞﾛｯｸ･凸曲</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0017}" field="name" source="Breakwater (Wave-Dissipating Blocks)">防波堤(波消ブロック)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0017}" field="design" source="Sea/blocks/concave curve">海･ﾌﾞﾛｯｸ･凹曲</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0018}" field="name" source="Breakwater (Wave-Dissipating Blocks)">防波堤(波消ブロック)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0018}" field="design" source="Blocks only/straight">ﾌﾞﾛｯｸのみ･直線</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0019}" field="name" source="Breakwater (Wave-Dissipating Blocks)">防波堤(波消ブロック)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0019}" field="design" source="Blocks only/convex curve">ﾌﾞﾛｯｸのみ･凸曲</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0020}" field="name" source="Breakwater (Wave-Dissipating Blocks)">防波堤(波消ブロック)</text>
+				<text contribution="{HEUER-0004-BREAKWATER-STRUCTURE-0020}" field="design" source="Blocks only/concave curve">ﾌﾞﾛｯｸのみ･凹曲</text>
+				<text contribution="{HEUER-0004-DAM-STRUCTURE-0001}" field="name" source="Barrier to prevent landslides">砂防ダム</text>
+				<text contribution="{HEUER-0004-DAM-STRUCTURE-0001}" field="design" source="Erosion control dam">砂防堰堤</text>
+				<text contribution="{HEUER-0004-DAM-STRUCTURE-0002}" field="name" source="Barrier to prevent landslides">砂防ダム</text>
+				<text contribution="{HEUER-0004-DAM-STRUCTURE-0002}" field="design" source="Groundsills">床固工群</text>
+				<text contribution="{HEUER-0004-DAM-STRUCTURE-0003}" field="name" source="Barrier to prevent landslides">砂防ダム</text>
+				<text contribution="{HEUER-0004-DAM-STRUCTURE-0003}" field="design" source="Groundsills">床固工群</text>
+				<text contribution="{HEUER-0004-DAM-STRUCTURE-0004}" field="name" source="Barrier to prevent landslides">砂防ダム</text>
+				<text contribution="{HEUER-0004-DAM-STRUCTURE-0004}" field="design" source="Groundsills">床固工群</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0001}" field="name" source="Slope Cribwork">法枠</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0001}" field="design" source="Straight">直線</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0002}" field="name" source="Slope Cribwork">法枠</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0002}" field="design" source="Straight (planted)">直線(植栽)</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0003}" field="name" source="Slope Cribwork">法枠</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0003}" field="design" source="Convex curve">凸曲</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0004}" field="name" source="Slope Cribwork">法枠</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0004}" field="design" source="Convex curve (planted)">凸曲(植栽)</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0005}" field="name" source="Slope Cribwork">法枠</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0005}" field="design" source="Concave curve">凹曲</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0006}" field="name" source="Slope Cribwork">法枠</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0006}" field="design" source="Concave curve (planted)">凹曲(植栽)</text>
+				<text contribution="{HEUER-1505-HVM-STRUCTURE-0003}" field="name" source="Slope Cribwork">法枠</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0051}" field="name" source="Slope Cribwork Gamma">法枠γ</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0051}" field="design" source="Normal">通常</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0052}" field="name" source="Slope Cribwork Gamma">法枠γ</text>
+				<text contribution="{HEUER-0004-FRAME-STRUCTURE-0052}" field="design" source="Planted">植栽</text>
+				<text contribution="{HEUER-0007-CONDO-STRUCTURE-0001}" field="name" source="Condominiums (3×3)">分譲マンション(3x3)</text>
+				<text contribution="{HEUER-0007-CONDO-STRUCTURE-0002}" field="name" source="Condominiums (3×2)">分譲マンション(3x2)</text>
+				<text contribution="{HEUER-0011-DSCHOOL-STRUCTURE-0001}" field="name" source="Driving school">自動車学校</text>
+				<text contribution="{HEUER-0011-DSCHOOL-STRUCTURE-0001}" field="design" source="Course">コース</text>
+				<text contribution="{HEUER-0011-DSCHOOL-STRUCTURE-0002}" field="name" source="Driving school">自動車学校</text>
+				<text contribution="{HEUER-0011-DSCHOOL-STRUCTURE-0002}" field="design" source="School building and garage">校舎兼車庫</text>
+				<text contribution="{HEUER-0011-DSCHOOL-STRUCTURE-0003}" field="name" source="Driving school">自動車学校</text>
+				<text contribution="{HEUER-0011-DSCHOOL-STRUCTURE-0003}" field="design" source="School building and garage">校舎兼車庫</text>
+				<text contribution="{HEUER-0012-CE-STRUCTURE-0001}" field="name" source="Country elevator">カントリーエレベーター</text>
+				<text contribution="{HEUER-0012-CE-STRUCTURE-0001}" field="design" source="Large communal drying facility">大規模共同乾燥施設</text>
+				<text contribution="{HEUER-1601-BS-STRUCTURE-0001}" field="name" source="Cell Tower">基地局</text>
+				<text contribution="{HEUER-1601-BS-STRUCTURE-0001}" field="design" source="Cell phone base station">携帯電話基地局</text>
+				<text contribution="{HEUER-1602-BS-STRUCTURE-0001}" field="name" source="Cell Tower">基地局</text>
+				<text contribution="{HEUER-1602-BS-STRUCTURE-0001}" field="design" source="Cell phone base station">携帯電話基地局</text>
+				<text contribution="{HEUER-1603-BS-STRUCTURE-0001}" field="name" source="Cell Tower">基地局</text>
+				<text contribution="{HEUER-1603-BS-STRUCTURE-0001}" field="design" source="Cell phone base station">携帯電話基地局</text>
+				<text contribution="{HEUER-1604-BS-STRUCTURE-0001}" field="name" source="Cell Tower">基地局</text>
+				<text contribution="{HEUER-1604-BS-STRUCTURE-0001}" field="design" source="Cell phone base station">携帯電話基地局</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0001}" field="name" source="Small">小</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0002}" field="name" source="Small">小</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0003}" field="name" source="Small">小</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0004}" field="name" source="Large">大</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0005}" field="name" source="Large">大</text>
+				<text contribution="{HEUER-1501-HVF-STRUCTURE-0006}" field="name" source="Lawn">芝</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0001}" field="name" source="Straight">直線</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0002}" field="name" source="Straight">直線</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0007}" field="name" source="T-Junction">三叉路</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0008}" field="name" source="T-Junction">三叉路</text>
+				<text contribution="{HEUER-1502-HVM-STRUCTURE-0009}" field="name" source="4-Way Junction">十字路</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0001}" field="name" source="Planted Trees">植木</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0002}" field="name" source="Planted Trees">植木</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0003}" field="name" source="Garden Trees">庭木</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0004}" field="name" source="Garden Trees">庭木</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0005}" field="name" source="Garden Trees">庭木</text>
+				<text contribution="{HEUER-1503-HVT-STRUCTURE-0006}" field="name" source="Garden Trees">庭木</text>
+				<text contribution="{HEUER-1505-HVM-STRUCTURE-0002}" field="name" source="Mountainside / Weeds">山肌/雑草</text>
 			</locale>
 		</localizations>
 	</plug-in>

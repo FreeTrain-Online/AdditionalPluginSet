@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>DC-10型旅客機</title>
+		<title>Passenger plane DC-10</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{7606EA2B-5FD5-497B-9111-9D34B8F183C0}">
@@ -12,8 +12,8 @@
 		<!--RedLine-->
 		<!--BlueLine-->
 		<contribution type="GenericStructure" id="{7606EA2B-5FD5-497B-9111-9D34B8F183C0}-00">
-			<group>Douglas DC10(大)</group>
-			<design>タイプＡ</design>
+			<group>Douglas DC10 (large)</group>
+			<design>Type A</design>
 			<price>8000000</price>
 			<size>5,5</size>
 			<height>1</height>
@@ -80,8 +80,8 @@
 		<!--SkiBlueBody-->
 		<!--WineRedBody-->
 		<contribution type="GenericStructure" id="{312FC9AA-6B14-4E6E-86E0-13BB9B4ABFAF}-00">
-			<group>Douglas DC10(大)</group>
-			<design>タイプＢ</design>
+			<group>Douglas DC10 (large)</group>
+			<design>Type B</design>
 			<price>8000000</price>
 			<size>5,5</size>
 			<height>1</height>
@@ -148,6 +148,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Passenger plane DC-10">DC-10型旅客機</text>
+				<text contribution="{7606EA2B-5FD5-497B-9111-9D34B8F183C0}-00" field="group" source="Douglas DC10 (large)">Douglas DC10(大)</text>
+				<text contribution="{7606EA2B-5FD5-497B-9111-9D34B8F183C0}-00" field="design" source="Type A">タイプＡ</text>
+				<text contribution="{312FC9AA-6B14-4E6E-86E0-13BB9B4ABFAF}-00" field="group" source="Douglas DC10 (large)">Douglas DC10(大)</text>
+				<text contribution="{312FC9AA-6B14-4E6E-86E0-13BB9B4ABFAF}-00" field="design" source="Type B">タイプＢ</text>
 			</locale>
 		</localizations>
 	</plug-in>

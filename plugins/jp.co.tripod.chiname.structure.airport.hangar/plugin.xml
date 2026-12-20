@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>旅客機格納庫</title>
+		<title>Airport Hangars</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{6B576D34-4544-4FB9-C477-6FA7DA640201}-01">
@@ -16,8 +16,8 @@
 			<picture src="airport_hangarM2.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l1">
-			<group>旅客機格納庫</group>
-			<design>大Ａ</design>
+			<group>Passenger plane hangar</group>
+			<design>Large A</design>
 			<price>160000000</price>
 			<size>6,6</size>
 			<height>2</height>
@@ -49,8 +49,8 @@
 			<category byid="270170" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l2">
-			<group>旅客機格納庫</group>
-			<design>大Ｂ</design>
+			<group>Passenger plane hangar</group>
+			<design>Large B</design>
 			<price>160000000</price>
 			<size>6,6</size>
 			<height>2</height>
@@ -82,8 +82,8 @@
 			<category byid="270170" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m1">
-			<group>旅客機格納庫</group>
-			<design>中Ａ</design>
+			<group>Passenger plane hangar</group>
+			<design>Medium A</design>
 			<price>120000000</price>
 			<height>2</height>
 			<structure>
@@ -115,8 +115,8 @@
 			<category byid="270170" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m2">
-			<group>旅客機格納庫</group>
-			<design>中Ｂ</design>
+			<group>Passenger plane hangar</group>
+			<design>Medium B</design>
 			<price>120000000</price>
 			<height>2</height>
 			<structure>
@@ -150,6 +150,15 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Airport Hangars">旅客機格納庫</text>
+				<text contribution="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l1" field="group" source="Passenger plane hangar">旅客機格納庫</text>
+				<text contribution="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l1" field="design" source="Large A">大Ａ</text>
+				<text contribution="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l2" field="group" source="Passenger plane hangar">旅客機格納庫</text>
+				<text contribution="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-l2" field="design" source="Large B">大Ｂ</text>
+				<text contribution="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m1" field="group" source="Passenger plane hangar">旅客機格納庫</text>
+				<text contribution="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m1" field="design" source="Medium A">中Ａ</text>
+				<text contribution="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m2" field="group" source="Passenger plane hangar">旅客機格納庫</text>
+				<text contribution="{1C33D56E-01ED-4ECA-C477-5C80C7E52854}-m2" field="design" source="Medium B">中Ｂ</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -5,15 +5,14 @@
 		<depend on="shikashika.freetrain.traincar.locomotive" />
 		<depend on="shikashika.freetrain.traincar.passenger" />
 		<depend on="shikashika.freetrain.traincar.freight" />
-		<title>列車(JR九州)</title>
+		<title>Trains (JR Kyushu)</title>
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50}">
 			<company>JR Kyushu</company>
 			<type>DD 51</type>
-			<name>普通列車(50系)</name>
+			<name>Local Train (50 Series)</name>
 			<author>Shikashika</author>
-			<description>液体式ディーゼル機関車DD51が牽引する、50系(オハ50、オハフ50)客車普通列車です。
-		</description>
+			<description>A 50 series (OHa 50, OHaFu 50) passenger car local train hauled by a DD51 diesel-hydraulic locomotive.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -42,10 +41,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-12}">
 			<company>JR Kyushu</company>
 			<type>DD 51</type>
-			<name>普通列車(50系+12系)</name>
+			<name>Local Train (50 Series + 12 Series)</name>
 			<author>Shikashika</author>
-			<description>液体式ディーゼル機関車DD51が牽引する、冷房化された50系1000番台(オハ50、オハフ50)と12系(スハフ12)の客車普通列車です。
-		</description>
+			<description>A passenger car local train of air-conditioned 50-1000 series (OHa 50, OHaFu 50) and 12 series (SuHaFu 12) coaches hauled by a DD51 diesel-hydraulic locomotive.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -79,6 +77,11 @@
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-12}" field="company" source="JR Kyushu">JR九州</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-12}" field="author" source="Shikashika">しかしか</text>
+				<text field="title" source="Trains (JR Kyushu)">列車(JR九州)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50}" field="name" source="Local Train (50 Series)">普通列車(50系)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50}" field="description" source="A 50 series (OHa 50, OHaFu 50) passenger car local train hauled by a DD51 diesel-hydraulic locomotive.">液体式ディーゼル機関車DD51が牽引する、50系(オハ50、オハフ50)客車普通列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-12}" field="name" source="Local Train (50 Series + 12 Series)">普通列車(50系+12系)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-12}" field="description" source="A passenger car local train of air-conditioned 50-1000 series (OHa 50, OHaFu 50) and 12 series (SuHaFu 12) coaches hauled by a DD51 diesel-hydraulic locomotive.">液体式ディーゼル機関車DD51が牽引する、冷房化された50系1000番台(オハ50、オハフ50)と12系(スハフ12)の客車普通列車です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

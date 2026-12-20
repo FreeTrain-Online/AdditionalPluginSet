@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>庭木</title>
+		<title>Garden trees</title>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<author>477@2-ryome</author>
 		<depend on="org.kohsuke.freetrain.land.forest" />
@@ -69,8 +69,8 @@
 		</contribution>
 		<!--bare land-->
 		<contribution type="land" id="{C3080F44-5E50-498A-C477-55D35714735F}">
-			<group>庭木</group>
-			<name>カイヅカイブキ</name>
+			<group>Garden trees</group>
+			<name>Chinese juniper</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -78,11 +78,11 @@
 			<price>20000</price>
 			<computerCannotBuild />
 			<picture ref="{56D155E4-3029-48CA-C477-0EC3D53CBF6C}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}">
-			<group>庭木</group>
-			<name>マツ</name>
+			<group>Garden trees</group>
+			<name>Pine</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -90,11 +90,11 @@
 			<price>20000</price>
 			<computerCannotBuild />
 			<picture ref="{77EA076D-7CE2-4A8B-C477-542A5D39A03E}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}">
-			<group>庭木</group>
-			<name>ウメ</name>
+			<group>Garden trees</group>
+			<name>Plum</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -102,11 +102,11 @@
 			<price>20000</price>
 			<computerCannotBuild />
 			<picture ref="{02F71787-7A68-473C-C477-0E26B90D5F71}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}">
-			<group>庭木</group>
-			<name>モチノキ</name>
+			<group>Garden trees</group>
+			<name>Bird-lime holly</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -114,11 +114,11 @@
 			<price>20000</price>
 			<computerCannotBuild />
 			<picture ref="{AB330C06-F5A8-432E-C477-E5CC68D8CAE7}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}">
-			<group>庭木</group>
-			<name>イチョウ</name>
+			<group>Garden trees</group>
+			<name>Ginkgo</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -126,11 +126,11 @@
 			<price>20000</price>
 			<computerCannotBuild />
 			<picture ref="{8766AFF1-E990-4D5A-C477-E7C214A6D346}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{7674C65E-36CF-4363-C477-14A4E8F3F412}">
-			<group>庭木</group>
-			<name>ミズキ</name>
+			<group>Garden trees</group>
+			<name>Dogwood</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -138,11 +138,11 @@
 			<price>20000</price>
 			<computerCannotBuild />
 			<picture ref="{255234D1-9117-45F4-C477-963A67D6C487}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{53D70F12-1416-496F-C477-0B6D5E3EA701}">
-			<group>庭木</group>
-			<name>シダレヤナギ</name>
+			<group>Garden trees</group>
+			<name>Weeping willow</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -150,11 +150,11 @@
 			<price>1000000</price>
 			<computerCannotBuild />
 			<picture ref="{1295D969-0DCF-43AE-C477-055D9A08D3F3}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{88868086-3B45-46B5-C477-8D0E735DBD1C}">
 			<group>Forest</group>
-			<name>桜</name>
+			<name>Cherry tree</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -165,8 +165,8 @@
 			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{49042FF9-C376-4A3A-C477-9F45D8922A23}">
-			<group>庭木</group>
-			<name>ヤシ(低)</name>
+			<group>Garden trees</group>
+			<name>Palm trees (low)</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -174,11 +174,11 @@
 			<price>1000000</price>
 			<computerCannotBuild />
 			<picture ref="{DA55715B-3CAC-41F6-C477-7573A583904F}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{56003BEB-B11C-4DFA-C477-1A913AB9D208}">
-			<group>庭木</group>
-			<name>ヤシ(高)</name>
+			<group>Garden trees</group>
+			<name>Palm trees (high)</name>
 			<size>192,41</size>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
@@ -187,12 +187,12 @@
 			<price>1000000</price>
 			<computerCannotBuild />
 			<picture ref="{BA6452F2-F77B-4DCC-C477-4E6D16941D21}" />
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<!--mountain texture-->
 		<contribution type="land" id="{C3080F44-5E50-498A-C477-55D35714735F}-m">
-			<group>庭木(山肌)</group>
-			<name>カイヅカイブキ</name>
+			<group>Garden trees (mountain)</group>
+			<name>Chinese juniper</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -203,11 +203,11 @@
 			<ground>
 				<picture ref="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}-m">
-			<group>庭木(山肌)</group>
-			<name>マツ</name>
+			<group>Garden trees (mountain)</group>
+			<name>Pine</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -218,11 +218,11 @@
 			<ground>
 				<picture ref="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}-m">
-			<group>庭木(山肌)</group>
-			<name>ウメ</name>
+			<group>Garden trees (mountain)</group>
+			<name>Plum</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -233,11 +233,11 @@
 			<ground>
 				<picture ref="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}-m">
-			<group>庭木(山肌)</group>
-			<name>モチノキ</name>
+			<group>Garden trees (mountain)</group>
+			<name>Bird-lime holly</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -248,11 +248,11 @@
 			<ground>
 				<picture ref="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}-m">
-			<group>庭木(山肌)</group>
-			<name>イチョウ</name>
+			<group>Garden trees (mountain)</group>
+			<name>Ginkgo</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -263,11 +263,11 @@
 			<ground>
 				<picture ref="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{7674C65E-36CF-4363-C477-14A4E8F3F412}-m">
-			<group>庭木(山肌)</group>
-			<name>ミズキ</name>
+			<group>Garden trees (mountain)</group>
+			<name>Dogwood</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -278,11 +278,11 @@
 			<ground>
 				<picture ref="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{53D70F12-1416-496F-C477-0B6D5E3EA701}-m">
-			<group>庭木(山肌)</group>
-			<name>シダレヤナギ</name>
+			<group>Garden trees (mountain)</group>
+			<name>Weeping willow</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -293,11 +293,11 @@
 			<ground>
 				<picture ref="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{88868086-3B45-46B5-C477-8D0E735DBD1C}-m">
 			<group>Forest (mountain)</group>
-			<name>桜</name>
+			<name>Cherry tree</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -308,11 +308,11 @@
 			<ground>
 				<picture ref="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{49042FF9-C376-4A3A-C477-9F45D8922A23}-m">
-			<group>庭木(山肌)</group>
-			<name>ヤシ(低)</name>
+			<group>Garden trees (mountain)</group>
+			<name>Palm trees (low)</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -323,11 +323,11 @@
 			<ground>
 				<picture ref="{01B555C2-2903-4031-C477-3E6DDED4270C}-M" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{56003BEB-B11C-4DFA-C477-1A913AB9D208}-m">
-			<group>庭木(山肌)</group>
-			<name>ヤシ(高)</name>
+			<group>Garden trees (mountain)</group>
+			<name>Palm trees (high)</name>
 			<size>192,41</size>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
@@ -339,12 +339,12 @@
 			<ground>
 				<picture ref="{01B555C2-2903-4031-C477-3E6DDED4270C}-M" origin="0,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<!--grass land-->
 		<contribution type="land" id="{C3080F44-5E50-498A-C477-55D35714735F}-g">
-			<group>庭木(草原)</group>
-			<name>カイヅカイブキ</name>
+			<group>Garden trees (grassland)</group>
+			<name>Chinese juniper</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -355,11 +355,11 @@
 			<ground>
 				<picture ref="{1AA12290-AC57-4388-AC62-323B813D0CAC}" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}-g">
-			<group>庭木(草原)</group>
-			<name>マツ</name>
+			<group>Garden trees (grassland)</group>
+			<name>Pine</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -370,11 +370,11 @@
 			<ground>
 				<picture ref="{1AA12290-AC57-4388-AC62-323B813D0CAC}" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}-g">
-			<group>庭木(草原)</group>
-			<name>ウメ</name>
+			<group>Garden trees (grassland)</group>
+			<name>Plum</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -385,11 +385,11 @@
 			<ground>
 				<picture ref="{1AA12290-AC57-4388-AC62-323B813D0CAC}" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}-g">
-			<group>庭木(草原)</group>
-			<name>モチノキ</name>
+			<group>Garden trees (grassland)</group>
+			<name>Bird-lime holly</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -400,11 +400,11 @@
 			<ground>
 				<picture ref="{1AA12290-AC57-4388-AC62-323B813D0CAC}" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}-g">
-			<group>庭木(草原)</group>
-			<name>イチョウ</name>
+			<group>Garden trees (grassland)</group>
+			<name>Ginkgo</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -415,11 +415,11 @@
 			<ground>
 				<picture ref="{1AA12290-AC57-4388-AC62-323B813D0CAC}" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{7674C65E-36CF-4363-C477-14A4E8F3F412}-g">
-			<group>庭木(草原)</group>
-			<name>ミズキ</name>
+			<group>Garden trees (grassland)</group>
+			<name>Dogwood</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>256,16</size>
 			<count>8</count>
@@ -430,11 +430,11 @@
 			<ground>
 				<picture ref="{1AA12290-AC57-4388-AC62-323B813D0CAC}" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{53D70F12-1416-496F-C477-0B6D5E3EA701}-g">
-			<group>庭木(草原)</group>
-			<name>シダレヤナギ</name>
+			<group>Garden trees (grassland)</group>
+			<name>Weeping willow</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -445,11 +445,11 @@
 			<ground>
 				<picture ref="{1AA12290-AC57-4388-AC62-323B813D0CAC}" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{88868086-3B45-46B5-C477-8D0E735DBD1C}-g">
-			<group>Forest (grass)</group>
-			<name>桜</name>
+			<group>Forest (grassland)</group>
+			<name>Cherry tree</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -460,11 +460,11 @@
 			<ground>
 				<picture ref="{1AA12290-AC57-4388-AC62-323B813D0CAC}" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{49042FF9-C376-4A3A-C477-9F45D8922A23}-g">
-			<group>庭木(草原)</group>
-			<name>ヤシ(低)</name>
+			<group>Garden trees (grassland)</group>
+			<name>Palm trees (low)</name>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
 			<count>6</count>
@@ -475,11 +475,11 @@
 			<ground>
 				<picture ref="{01B555C2-2903-4031-C477-3E6DDED4270C}-G" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<contribution type="land" id="{56003BEB-B11C-4DFA-C477-1A913AB9D208}-g">
-			<group>庭木(草原)</group>
-			<name>ヤシ(高)</name>
+			<group>Garden trees (grassland)</group>
+			<name>Palm trees (high)</name>
 			<size>192,41</size>
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
 			<size>192,25</size>
@@ -491,14 +491,72 @@
 			<ground>
 				<picture ref="{01B555C2-2903-4031-C477-3E6DDED4270C}-G" origin="64,0" />
 			</ground>
-			<category byid="00" />
+			<category byid="851010" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="477@2-ryome">477@２両目</text>
 				<text contribution="{88868086-3B45-46B5-C477-8D0E735DBD1C}" field="group" source="Forest">森林</text>
 				<text contribution="{88868086-3B45-46B5-C477-8D0E735DBD1C}-m" field="group" source="Forest (mountain)">森林(山肌)</text>
-				<text contribution="{88868086-3B45-46B5-C477-8D0E735DBD1C}-g" field="group" source="Forest (grass)">森林(草原)</text>
+				<text contribution="{88868086-3B45-46B5-C477-8D0E735DBD1C}-g" field="group" source="Forest (grassland)">森林(草原)</text>
+				<text field="title" source="Garden trees">庭木</text>
+				<text contribution="{C3080F44-5E50-498A-C477-55D35714735F}" field="name" source="Chinese juniper">カイヅカイブキ</text>
+				<text contribution="{C3080F44-5E50-498A-C477-55D35714735F}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{C3080F44-5E50-498A-C477-55D35714735F}-m" field="name" source="Chinese juniper">カイヅカイブキ</text>
+				<text contribution="{C3080F44-5E50-498A-C477-55D35714735F}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{C3080F44-5E50-498A-C477-55D35714735F}-g" field="name" source="Chinese juniper">カイヅカイブキ</text>
+				<text contribution="{C3080F44-5E50-498A-C477-55D35714735F}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
+				<text contribution="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}" field="name" source="Pine">マツ</text>
+				<text contribution="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}" field="name" source="Plum">ウメ</text>
+				<text contribution="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}" field="name" source="Bird-lime holly">モチノキ</text>
+				<text contribution="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}" field="name" source="Ginkgo">イチョウ</text>
+				<text contribution="{7674C65E-36CF-4363-C477-14A4E8F3F412}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{7674C65E-36CF-4363-C477-14A4E8F3F412}" field="name" source="Dogwood">ミズキ</text>
+				<text contribution="{53D70F12-1416-496F-C477-0B6D5E3EA701}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{53D70F12-1416-496F-C477-0B6D5E3EA701}" field="name" source="Weeping willow">シダレヤナギ</text>
+				<text contribution="{49042FF9-C376-4A3A-C477-9F45D8922A23}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{49042FF9-C376-4A3A-C477-9F45D8922A23}" field="name" source="Palm trees (low)">ヤシ(低)</text>
+				<text contribution="{56003BEB-B11C-4DFA-C477-1A913AB9D208}" field="group" source="Garden trees">庭木</text>
+				<text contribution="{56003BEB-B11C-4DFA-C477-1A913AB9D208}" field="name" source="Palm trees (high)">ヤシ(高)</text>
+				<text contribution="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}-m" field="name" source="Pine">マツ</text>
+				<text contribution="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}-g" field="name" source="Pine">マツ</text>
+				<text contribution="{99C59EC8-AFC0-4B3F-C477-4D726BF571E0}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
+				<text contribution="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}-m" field="name" source="Plum">ウメ</text>
+				<text contribution="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}-g" field="name" source="Plum">ウメ</text>
+				<text contribution="{93F0C934-FA6E-471A-851B-CEA0B0F450CD}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
+				<text contribution="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}-m" field="name" source="Bird-lime holly">モチノキ</text>
+				<text contribution="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}-g" field="name" source="Bird-lime holly">モチノキ</text>
+				<text contribution="{C3B290F6-F0FB-4E74-C477-CE4E7B76AD42}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
+				<text contribution="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}-m" field="name" source="Ginkgo">イチョウ</text>
+				<text contribution="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}-g" field="name" source="Ginkgo">イチョウ</text>
+				<text contribution="{C9DA88FE-5D6C-4D90-C477-E5B4C8AFE28D}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
+				<text contribution="{7674C65E-36CF-4363-C477-14A4E8F3F412}-m" field="name" source="Dogwood">ミズキ</text>
+				<text contribution="{7674C65E-36CF-4363-C477-14A4E8F3F412}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{7674C65E-36CF-4363-C477-14A4E8F3F412}-g" field="name" source="Dogwood">ミズキ</text>
+				<text contribution="{7674C65E-36CF-4363-C477-14A4E8F3F412}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
+				<text contribution="{53D70F12-1416-496F-C477-0B6D5E3EA701}-m" field="name" source="Weeping willow">シダレヤナギ</text>
+				<text contribution="{53D70F12-1416-496F-C477-0B6D5E3EA701}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{53D70F12-1416-496F-C477-0B6D5E3EA701}-g" field="name" source="Weeping willow">シダレヤナギ</text>
+				<text contribution="{53D70F12-1416-496F-C477-0B6D5E3EA701}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
+				<text contribution="{88868086-3B45-46B5-C477-8D0E735DBD1C}" field="name" source="Cherry tree">桜</text>
+				<text contribution="{88868086-3B45-46B5-C477-8D0E735DBD1C}-m" field="name" source="Cherry tree">桜</text>
+				<text contribution="{88868086-3B45-46B5-C477-8D0E735DBD1C}-g" field="name" source="Cherry tree">桜</text>
+				<text contribution="{49042FF9-C376-4A3A-C477-9F45D8922A23}-m" field="name" source="Palm trees (low)">ヤシ(低)</text>
+				<text contribution="{49042FF9-C376-4A3A-C477-9F45D8922A23}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{49042FF9-C376-4A3A-C477-9F45D8922A23}-g" field="name" source="Palm trees (low)">ヤシ(低)</text>
+				<text contribution="{49042FF9-C376-4A3A-C477-9F45D8922A23}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
+				<text contribution="{56003BEB-B11C-4DFA-C477-1A913AB9D208}-m" field="name" source="Palm trees (high)">ヤシ(高)</text>
+				<text contribution="{56003BEB-B11C-4DFA-C477-1A913AB9D208}-m" field="group" source="Garden trees (mountain)">庭木(山肌)</text>
+				<text contribution="{56003BEB-B11C-4DFA-C477-1A913AB9D208}-g" field="name" source="Palm trees (high)">ヤシ(高)</text>
+				<text contribution="{56003BEB-B11C-4DFA-C477-1A913AB9D208}-g" field="group" source="Garden trees (grassland)">庭木(草原)</text>
 			</locale>
 		</localizations>
 	</plug-in>

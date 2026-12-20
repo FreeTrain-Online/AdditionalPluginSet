@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>小規模オフィスビル</title>
+		<title>Small rental offices</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{451246D3-EFF2-4869-C477-E3AF0030BD63}">
@@ -29,7 +29,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{4D807084-365D-4327-C477-857A7306B9DA}-1">
-			<group>小規模雑居ビルC</group>
+			<group>Small rental office C</group>
 			<price>25000000</price>
 			<size>1,1</size>
 			<minHeight>2</minHeight>
@@ -50,7 +50,7 @@
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="179,208,230" />
 			</spriteType>
-			<design>タイプＡ</design>
+			<design>Type A</design>
 			<structure>
 				<category byid="1101" />
 				<category hide="true" byid="4001" />
@@ -81,7 +81,7 @@
 			<category byid="4001" hide="true" />
 		</contribution>
 		<contribution type="GenericStructure" id="{092F0578-BC6B-4784-C477-0843663D1745}-0">
-			<group>小規模雑居ビルC</group>
+			<group>Small rental office C</group>
 			<price>25000000</price>
 			<size>1,1</size>
 			<minHeight>2</minHeight>
@@ -99,7 +99,7 @@
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="113,113,113" />
 			</spriteType>
-			<design>タイプＢ</design>
+			<design>Type B</design>
 			<structure>
 				<category byid="1101" />
 				<category hide="true" byid="1080" />
@@ -130,7 +130,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{83D4A6F5-D277-4A04-C477-2A317435893E}-0">
-			<group>小規模雑居ビルC</group>
+			<group>Small rental office C</group>
 			<price>25000000</price>
 			<size>1,1</size>
 			<minHeight>2</minHeight>
@@ -148,7 +148,7 @@
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="113,113,113" />
 			</spriteType>
-			<design>タイプＣ</design>
+			<design>Type C</design>
 			<structure>
 				<category byid="1101" />
 				<category hide="true" byid="10" />
@@ -181,7 +181,7 @@
 			<category byid="40" hide="true" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6A1789CF-B2B1-4543-C477-95318FB8C3CD}-l0">
-			<group>小規模雑居ビルC</group>
+			<group>Small rental office C</group>
 			<price>25000000</price>
 			<size>1,1</size>
 			<minHeight>2</minHeight>
@@ -202,7 +202,7 @@
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="113,113,113" />
 			</spriteType>
-			<design>タイプＤ</design>
+			<design>Type D</design>
 			<structure>
 				<category byid="1101" />
 				<category hide="true" byid="1002" />
@@ -233,7 +233,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{2B44E129-F03C-46CE-C477-EC02F2856643}-l0">
-			<group>小規模雑居ビルC</group>
+			<group>Small rental office C</group>
 			<price>25000000</price>
 			<size>1,1</size>
 			<minHeight>2</minHeight>
@@ -251,7 +251,7 @@
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="183,70,108" />
 			</spriteType>
-			<design>タイプＥ</design>
+			<design>Type E</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -282,6 +282,17 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Small rental offices">小規模オフィスビル</text>
+				<text contribution="{4D807084-365D-4327-C477-857A7306B9DA}-1" field="group" source="Small rental office C">小規模雑居ビルC</text>
+				<text contribution="{4D807084-365D-4327-C477-857A7306B9DA}-1" field="design" source="Type A">タイプＡ</text>
+				<text contribution="{092F0578-BC6B-4784-C477-0843663D1745}-0" field="group" source="Small rental office C">小規模雑居ビルC</text>
+				<text contribution="{092F0578-BC6B-4784-C477-0843663D1745}-0" field="design" source="Type B">タイプＢ</text>
+				<text contribution="{83D4A6F5-D277-4A04-C477-2A317435893E}-0" field="group" source="Small rental office C">小規模雑居ビルC</text>
+				<text contribution="{83D4A6F5-D277-4A04-C477-2A317435893E}-0" field="design" source="Type C">タイプＣ</text>
+				<text contribution="{6A1789CF-B2B1-4543-C477-95318FB8C3CD}-l0" field="group" source="Small rental office C">小規模雑居ビルC</text>
+				<text contribution="{6A1789CF-B2B1-4543-C477-95318FB8C3CD}-l0" field="design" source="Type D">タイプＤ</text>
+				<text contribution="{2B44E129-F03C-46CE-C477-EC02F2856643}-l0" field="group" source="Small rental office C">小規模雑居ビルC</text>
+				<text contribution="{2B44E129-F03C-46CE-C477-EC02F2856643}-l0" field="design" source="Type E">タイプＥ</text>
 			</locale>
 		</localizations>
 	</plug-in>

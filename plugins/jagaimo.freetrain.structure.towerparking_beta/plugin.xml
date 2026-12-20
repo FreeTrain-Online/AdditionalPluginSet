@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>タワーパーキング</title>
+		<title>Parking Tower</title>
 		<author>Jagaimo</author>
 		<homepage>http://homepage1.nifty.com/jagaimo/west_necom/</homepage>
 		<contribution type="picture" id="{jagaimo-structure-towerparking-a}">
@@ -14,7 +14,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-1">
-			<group>タワーパーキング</group>
+			<group>Parking Tower</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<minHeight>3</minHeight>
@@ -23,7 +23,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>タイプA</design>
+			<design>Type A</design>
 			<structure>
 				<category byid="8101" />
 			</structure>
@@ -63,7 +63,7 @@
 			<category byid="8101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-2">
-			<group>タワーパーキング</group>
+			<group>Parking Tower</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<minHeight>3</minHeight>
@@ -72,7 +72,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>タイプB</design>
+			<design>Type B</design>
 			<structure>
 				<category byid="8101" />
 			</structure>
@@ -112,7 +112,7 @@
 			<category byid="8101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-a}-3">
-			<group>タワーパーキング</group>
+			<group>Parking Tower</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<minHeight>3</minHeight>
@@ -121,7 +121,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>タイプC</design>
+			<design>Type C</design>
 			<structure>
 				<category byid="8101" />
 			</structure>
@@ -161,8 +161,8 @@
 			<category byid="8101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{jagaimo-structure-towerparking-b}-1">
-			<group>タワーパーキング</group>
-			<name>タワーパーキング</name>
+			<group>Parking Tower</group>
+			<name>Parking Tower</name>
 			<price>3500000</price>
 			<size>1,2</size>
 			<height>3</height>
@@ -170,7 +170,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>連結タイプ</design>
+			<design>Connected type</design>
 			<structure>
 				<category byid="8101" />
 			</structure>
@@ -182,6 +182,16 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Jagaimo">ジャガイモ</text>
+				<text field="title" source="Parking Tower">タワーパーキング</text>
+				<text contribution="{jagaimo-structure-towerparking-a}-1" field="group" source="Parking Tower">タワーパーキング</text>
+				<text contribution="{jagaimo-structure-towerparking-a}-1" field="design" source="Type A">タイプA</text>
+				<text contribution="{jagaimo-structure-towerparking-a}-2" field="group" source="Parking Tower">タワーパーキング</text>
+				<text contribution="{jagaimo-structure-towerparking-a}-2" field="design" source="Type B">タイプB</text>
+				<text contribution="{jagaimo-structure-towerparking-a}-3" field="group" source="Parking Tower">タワーパーキング</text>
+				<text contribution="{jagaimo-structure-towerparking-a}-3" field="design" source="Type C">タイプC</text>
+				<text contribution="{jagaimo-structure-towerparking-b}-1" field="group" source="Parking Tower">タワーパーキング</text>
+				<text contribution="{jagaimo-structure-towerparking-b}-1" field="name" source="Parking Tower">タワーパーキング</text>
+				<text contribution="{jagaimo-structure-towerparking-b}-1" field="design" source="Connected type">連結タイプ</text>
 			</locale>
 		</localizations>
 	</plug-in>

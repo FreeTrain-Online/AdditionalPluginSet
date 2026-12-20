@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>鉄道施設プラグイン　架線とバラスト</title>
-		<author>Riorio (modifications) ← Rekka Hanabishi&amp;TAKUROU</author>
+		<title>Railway Facilities Plugin: Overhead Wires and Ballast</title>
+		<author>Riorio (modifications) ← HanabishiRekka&amp;TAKUROU</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-hanabishirekka-stationary-electoricpole-0001}">
 			<picture src="kasen01.png">
@@ -88,7 +88,7 @@
 			<picture src="kasen18.png" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-aa">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -102,7 +102,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-ab">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -116,7 +116,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-ac">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -130,7 +130,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-ad">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -144,7 +144,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-ba">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -158,7 +158,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-bb">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -172,7 +172,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-bc">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -186,7 +186,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-bd">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -200,7 +200,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-ca">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -214,7 +214,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-cb">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -228,7 +228,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-cc">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -242,7 +242,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E66-4E604F3342C8}-cd">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -256,7 +256,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-aa">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -270,7 +270,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-ab">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -284,7 +284,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-ac">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -298,7 +298,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-ad">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -312,7 +312,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-ba">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -326,7 +326,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-bb">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -340,7 +340,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-bc">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -354,7 +354,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-bd">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -368,7 +368,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-ca">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -382,7 +382,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-cb">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -396,7 +396,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-cc">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -410,7 +410,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E67-4E604F3342C9}-cd">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -424,7 +424,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-aa">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -438,7 +438,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-ab">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -452,7 +452,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-ac">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -466,7 +466,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-ad">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -480,7 +480,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-ba">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -494,7 +494,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-bb">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -508,7 +508,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-bc">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -522,7 +522,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-bd">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -536,7 +536,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-ca">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -550,7 +550,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-cb">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -564,7 +564,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-cc">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -578,7 +578,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-5E604F3342CB}-cd">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -592,7 +592,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-aa">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -606,7 +606,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-ab">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -620,7 +620,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-ac">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -634,7 +634,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-ad">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -648,7 +648,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-ba">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -662,7 +662,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-bb">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -676,7 +676,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-bc">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -690,7 +690,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-bd">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -704,7 +704,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-ca">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -718,7 +718,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-cb">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -732,7 +732,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-cc">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -746,7 +746,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E71-6E604F3342CB}-cd">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -760,7 +760,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-aa">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -774,7 +774,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-ab">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -788,7 +788,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-ac">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -802,7 +802,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-ad">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -816,7 +816,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-ba">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -830,7 +830,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-bb">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -844,7 +844,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-bc">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -858,7 +858,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-bd">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -872,7 +872,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-ca">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -886,7 +886,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-cb">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -900,7 +900,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-cc">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -914,7 +914,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E72-7E604F3342CB}-cd">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -928,7 +928,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-aa">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -942,7 +942,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-ab">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -956,7 +956,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-ac">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -970,7 +970,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-ad">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -984,7 +984,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-ba">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -998,7 +998,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-bb">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1012,7 +1012,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-bc">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1026,7 +1026,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-bd">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1040,7 +1040,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-ca">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1054,7 +1054,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-cb">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1068,7 +1068,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-cc">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1082,7 +1082,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E70-4E604F3342CB}-cd">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1096,7 +1096,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E68-4E604F3342CA}-aa">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1110,7 +1110,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E68-4E604F3342CA}-ab">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1124,7 +1124,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E68-4E604F3342CA}-ac">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1138,7 +1138,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E68-4E604F3342CA}-ad">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1152,7 +1152,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E68-4E604F3342CA}-ba">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1166,7 +1166,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E68-4E604F3342CA}-bb">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1180,7 +1180,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E68-4E604F3342CA}-bc">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1194,7 +1194,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E68-4E604F3342CA}-bd">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1208,7 +1208,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E80-8E604F3342CB}-aa">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1222,7 +1222,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E80-8E604F3342CB}-ab">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1236,7 +1236,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E80-8E604F3342CB}-ac">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1250,7 +1250,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E80-8E604F3342CB}-ad">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1264,7 +1264,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E80-8E604F3342CB}-ba">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1278,7 +1278,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E80-8E604F3342CB}-bb">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1292,7 +1292,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E80-8E604F3342CB}-bc">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1306,7 +1306,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E80-8E604F3342CB}-bd">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1320,7 +1320,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E82-7E604F3342CA}-aa">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1334,7 +1334,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E82-7E604F3342CA}-ab">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1348,7 +1348,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E82-7E604F3342CA}-ac">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1362,7 +1362,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E82-7E604F3342CA}-ad">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1376,7 +1376,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E82-7E604F3342CA}-ba">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1390,7 +1390,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E82-7E604F3342CA}-bb">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1404,7 +1404,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E82-7E604F3342CA}-bc">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1418,7 +1418,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E82-7E604F3342CA}-bd">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1432,7 +1432,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E85-5E604F3342CB}-aa">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1446,7 +1446,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E85-5E604F3342CB}-ab">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1460,7 +1460,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E85-5E604F3342CB}-ac">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1474,7 +1474,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E85-5E604F3342CB}-ad">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1488,7 +1488,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E85-5E604F3342CB}-ba">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1502,7 +1502,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E85-5E604F3342CB}-bb">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1516,7 +1516,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E85-5E604F3342CB}-bc">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1530,7 +1530,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-9E85-5E604F3342CB}-bd">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1544,7 +1544,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-ab">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1558,7 +1558,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-ac">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1572,7 +1572,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-ad">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1586,7 +1586,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-ba">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1600,7 +1600,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-bc">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1614,7 +1614,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-bd">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1628,7 +1628,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-ca">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1642,7 +1642,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-cb">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1656,7 +1656,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-cd">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1670,7 +1670,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-da">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1684,7 +1684,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-db">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1698,7 +1698,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AF1D-D85AD6207312}-dc">
-			<group>下線無し5</group>
+			<group>No Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1712,7 +1712,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ab">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1726,7 +1726,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ac">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1740,7 +1740,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ad">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1754,7 +1754,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ba">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1768,7 +1768,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-bc">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1782,7 +1782,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-bd">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1796,7 +1796,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ca">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1810,7 +1810,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-cb">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1824,7 +1824,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-cd">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1838,7 +1838,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-da">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1852,7 +1852,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-db">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1866,7 +1866,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B7A5-169A8F6FE536}-dc">
-			<group>下線無し6</group>
+			<group>No Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1880,7 +1880,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8F63-17359EF8A418}-a">
-			<group>下線7</group>
+			<group>Overhead Line 7</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1894,7 +1894,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8F63-17359EF8A418}-b">
-			<group>下線7</group>
+			<group>Overhead Line 7</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1908,7 +1908,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8F63-17359EF8A418}-c">
-			<group>下線7</group>
+			<group>Overhead Line 7</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1922,7 +1922,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8F63-17359EF8A418}-d">
-			<group>下線7</group>
+			<group>Overhead Line 7</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1936,7 +1936,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AC6E-D8768DAA515E}-a">
-			<group>下線7</group>
+			<group>Overhead Line 7</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1950,7 +1950,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AC6E-D8768DAA515E}-b">
-			<group>下線7</group>
+			<group>Overhead Line 7</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1964,7 +1964,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AC6E-D8768DAA515E}-c">
-			<group>下線7</group>
+			<group>Overhead Line 7</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1978,7 +1978,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-AC6E-D8768DAA515E}-d">
-			<group>下線7</group>
+			<group>Overhead Line 7</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -1992,7 +1992,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1ab">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2006,7 +2006,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1ac">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2020,7 +2020,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1ad">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2034,7 +2034,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1ba">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2048,7 +2048,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1bc">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2062,7 +2062,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1bd">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2076,7 +2076,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1ca">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2090,7 +2090,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1cb">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2104,7 +2104,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1cd">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2118,7 +2118,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1da">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2132,7 +2132,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1db">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2146,7 +2146,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-1dc">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2160,7 +2160,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2ab">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2174,7 +2174,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2ac">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2188,7 +2188,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2ad">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2202,7 +2202,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2ba">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2216,7 +2216,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2bc">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2230,7 +2230,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2bd">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2244,7 +2244,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2ca">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2258,7 +2258,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2cb">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2272,7 +2272,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2cd">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2286,7 +2286,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2da">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2300,7 +2300,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2db">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2314,7 +2314,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-2dc">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2328,7 +2328,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3ab">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2342,7 +2342,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3ac">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2356,7 +2356,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3ad">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2370,7 +2370,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3ba">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2384,7 +2384,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3bc">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2398,7 +2398,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3bd">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2412,7 +2412,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3ca">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2426,7 +2426,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3cb">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2440,7 +2440,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3cd">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2454,7 +2454,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3da">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2468,7 +2468,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3db">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2482,7 +2482,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-403A837F-087EF7436175}-3dc">
-			<group>下線8</group>
+			<group>Overhead Line 8</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2496,7 +2496,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ab">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2510,7 +2510,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ac">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2524,7 +2524,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ad">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2538,7 +2538,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ba">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2552,7 +2552,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1bc">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2566,7 +2566,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1bd">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2580,7 +2580,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ca">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2594,7 +2594,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1cb">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2608,7 +2608,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1cd">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2622,7 +2622,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1da">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2636,7 +2636,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1db">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2650,7 +2650,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1dc">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2664,7 +2664,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ab">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2678,7 +2678,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ac">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2692,7 +2692,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ad">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2706,7 +2706,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ba">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2720,7 +2720,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2bc">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2734,7 +2734,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2bd">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2748,7 +2748,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ca">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2762,7 +2762,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2cb">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2776,7 +2776,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2cd">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2790,7 +2790,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2da">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2804,7 +2804,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2db">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2818,7 +2818,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2dc">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2832,7 +2832,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ab">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2846,7 +2846,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ac">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2860,7 +2860,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ad">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2874,7 +2874,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ba">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2888,7 +2888,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3bc">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2902,7 +2902,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3bd">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2916,7 +2916,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ca">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2930,7 +2930,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3cb">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2944,7 +2944,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3cd">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2958,7 +2958,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3da">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2972,7 +2972,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3db">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -2986,7 +2986,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3dc">
-			<group>下線9</group>
+			<group>Overhead Line 9</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3000,7 +3000,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1ab">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3014,7 +3014,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1ac">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3028,7 +3028,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1ad">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3042,7 +3042,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1ba">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3056,7 +3056,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1bc">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3070,7 +3070,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1bd">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3084,7 +3084,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1ca">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3098,7 +3098,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1cb">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3112,7 +3112,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1cd">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3126,7 +3126,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1da">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3140,7 +3140,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1db">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3154,7 +3154,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-1dc">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3168,7 +3168,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2ab">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3182,7 +3182,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2ac">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3196,7 +3196,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2ad">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3210,7 +3210,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2ba">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3224,7 +3224,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2bc">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3238,7 +3238,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2bd">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3252,7 +3252,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2ca">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3266,7 +3266,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2cb">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3280,7 +3280,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2cd">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3294,7 +3294,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2da">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3308,7 +3308,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2db">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3322,7 +3322,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-B77B-25B3C3939801}-2dc">
-			<group>下線10</group>
+			<group>Overhead Line 10</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3336,7 +3336,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ab">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3350,7 +3350,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ac">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3364,7 +3364,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ad">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3378,7 +3378,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ba">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3392,7 +3392,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1bc">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3406,7 +3406,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1bd">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3420,7 +3420,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ca">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3434,7 +3434,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1cb">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3448,7 +3448,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1cd">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3462,7 +3462,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1da">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3476,7 +3476,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1db">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3490,7 +3490,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1dc">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3504,7 +3504,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ab">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3518,7 +3518,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ac">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3532,7 +3532,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ad">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3546,7 +3546,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ba">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3560,7 +3560,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2bc">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3574,7 +3574,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2bd">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3588,7 +3588,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ca">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3602,7 +3602,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2cb">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3616,7 +3616,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2cd">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3630,7 +3630,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2da">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3644,7 +3644,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2db">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3658,7 +3658,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2dc">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3672,7 +3672,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ab">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3686,7 +3686,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ac">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3700,7 +3700,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ad">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3714,7 +3714,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ba">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3728,7 +3728,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3bc">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3742,7 +3742,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3bd">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3756,7 +3756,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ca">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3770,7 +3770,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3cb">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3784,7 +3784,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3cd">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3798,7 +3798,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3da">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3812,7 +3812,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3db">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3826,7 +3826,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3dc">
-			<group>下線11</group>
+			<group>Overhead Line 11</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -3841,7 +3841,276 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio (modifications) ← Rekka Hanabishi&amp;TAKUROU">りおりお改造←花菱烈火＆TAKUROU</text>
+				<text field="author" source="Riorio (modifications) ← HanabishiRekka&amp;TAKUROU">りおりお改造←花菱烈火＆TAKUROU</text>
+				<text field="title" source="Railway Facilities Plugin: Overhead Wires and Ballast">鉄道施設プラグイン　架線とバラスト</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-aa" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-ab" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-ac" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-ad" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-ba" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-bb" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-bc" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-bd" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-ca" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-cb" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-cc" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E66-4E604F3342C8}-cd" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-aa" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-ab" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-ac" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-ad" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-ba" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-bb" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-bc" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-bd" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-ca" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-cb" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-cc" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E67-4E604F3342C9}-cd" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-aa" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-ab" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-ac" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-ad" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-ba" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-bb" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-bc" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-bd" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-ca" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-cb" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-cc" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E70-5E604F3342CB}-cd" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-aa" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-ab" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-ac" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-ad" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-ba" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-bb" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-bc" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-bd" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-ca" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-cb" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-cc" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E71-6E604F3342CB}-cd" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-aa" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-ab" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-ac" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-ad" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-ba" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-bb" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-bc" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-bd" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-ca" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-cb" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-cc" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E72-7E604F3342CB}-cd" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-aa" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-ab" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-ac" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-ad" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-ba" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-bb" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-bc" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-bd" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-ca" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-cb" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-cc" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E70-4E604F3342CB}-cd" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{riorio-hanabishirekka-9E68-4E604F3342CA}-aa" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{riorio-hanabishirekka-9E68-4E604F3342CA}-ab" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{riorio-hanabishirekka-9E68-4E604F3342CA}-ac" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{riorio-hanabishirekka-9E68-4E604F3342CA}-ad" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{riorio-hanabishirekka-9E68-4E604F3342CA}-ba" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{riorio-hanabishirekka-9E68-4E604F3342CA}-bb" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{riorio-hanabishirekka-9E68-4E604F3342CA}-bc" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{riorio-hanabishirekka-9E68-4E604F3342CA}-bd" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{riorio-hanabishirekka-9E80-8E604F3342CB}-aa" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{riorio-hanabishirekka-9E80-8E604F3342CB}-ab" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{riorio-hanabishirekka-9E80-8E604F3342CB}-ac" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{riorio-hanabishirekka-9E80-8E604F3342CB}-ad" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{riorio-hanabishirekka-9E80-8E604F3342CB}-ba" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{riorio-hanabishirekka-9E80-8E604F3342CB}-bb" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{riorio-hanabishirekka-9E80-8E604F3342CB}-bc" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{riorio-hanabishirekka-9E80-8E604F3342CB}-bd" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{riorio-hanabishirekka-9E82-7E604F3342CA}-aa" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{riorio-hanabishirekka-9E82-7E604F3342CA}-ab" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{riorio-hanabishirekka-9E82-7E604F3342CA}-ac" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{riorio-hanabishirekka-9E82-7E604F3342CA}-ad" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{riorio-hanabishirekka-9E82-7E604F3342CA}-ba" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{riorio-hanabishirekka-9E82-7E604F3342CA}-bb" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{riorio-hanabishirekka-9E82-7E604F3342CA}-bc" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{riorio-hanabishirekka-9E82-7E604F3342CA}-bd" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{riorio-hanabishirekka-9E85-5E604F3342CB}-aa" field="group" source="No Overhead Line 4">下線無し4</text>
+				<text contribution="{riorio-hanabishirekka-9E85-5E604F3342CB}-ab" field="group" source="No Overhead Line 4">下線無し4</text>
+				<text contribution="{riorio-hanabishirekka-9E85-5E604F3342CB}-ac" field="group" source="No Overhead Line 4">下線無し4</text>
+				<text contribution="{riorio-hanabishirekka-9E85-5E604F3342CB}-ad" field="group" source="No Overhead Line 4">下線無し4</text>
+				<text contribution="{riorio-hanabishirekka-9E85-5E604F3342CB}-ba" field="group" source="No Overhead Line 4">下線無し4</text>
+				<text contribution="{riorio-hanabishirekka-9E85-5E604F3342CB}-bb" field="group" source="No Overhead Line 4">下線無し4</text>
+				<text contribution="{riorio-hanabishirekka-9E85-5E604F3342CB}-bc" field="group" source="No Overhead Line 4">下線無し4</text>
+				<text contribution="{riorio-hanabishirekka-9E85-5E604F3342CB}-bd" field="group" source="No Overhead Line 4">下線無し4</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-ab" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-ac" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-ad" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-ba" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-bc" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-bd" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-ca" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-cb" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-cd" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-da" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-db" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-AF1D-D85AD6207312}-dc" field="group" source="No Overhead Line 5">下線無し5</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ab" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ac" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ad" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ba" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-bc" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-bd" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-ca" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-cb" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-cd" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-da" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-db" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-B7A5-169A8F6FE536}-dc" field="group" source="No Overhead Line 6">下線無し6</text>
+				<text contribution="{riorio-hanabishirekka-8F63-17359EF8A418}-a" field="group" source="Overhead Line 7">下線7</text>
+				<text contribution="{riorio-hanabishirekka-8F63-17359EF8A418}-b" field="group" source="Overhead Line 7">下線7</text>
+				<text contribution="{riorio-hanabishirekka-8F63-17359EF8A418}-c" field="group" source="Overhead Line 7">下線7</text>
+				<text contribution="{riorio-hanabishirekka-8F63-17359EF8A418}-d" field="group" source="Overhead Line 7">下線7</text>
+				<text contribution="{riorio-hanabishirekka-AC6E-D8768DAA515E}-a" field="group" source="Overhead Line 7">下線7</text>
+				<text contribution="{riorio-hanabishirekka-AC6E-D8768DAA515E}-b" field="group" source="Overhead Line 7">下線7</text>
+				<text contribution="{riorio-hanabishirekka-AC6E-D8768DAA515E}-c" field="group" source="Overhead Line 7">下線7</text>
+				<text contribution="{riorio-hanabishirekka-AC6E-D8768DAA515E}-d" field="group" source="Overhead Line 7">下線7</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1ab" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1ac" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1ad" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1ba" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1bc" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1bd" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1ca" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1cb" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1cd" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1da" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1db" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-1dc" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2ab" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2ac" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2ad" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2ba" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2bc" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2bd" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2ca" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2cb" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2cd" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2da" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2db" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-2dc" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3ab" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3ac" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3ad" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3ba" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3bc" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3bd" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3ca" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3cb" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3cd" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3da" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3db" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-403A837F-087EF7436175}-3dc" field="group" source="Overhead Line 8">下線8</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ab" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ac" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ad" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ba" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1bc" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1bd" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1ca" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1cb" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1cd" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1da" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1db" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-1dc" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ab" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ac" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ad" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ba" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2bc" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2bd" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2ca" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2cb" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2cd" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2da" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2db" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-2dc" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ab" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ac" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ad" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ba" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3bc" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3bd" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3ca" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3cb" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3cd" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3da" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3db" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-8A1D-3997EDE90C3D}-3dc" field="group" source="Overhead Line 9">下線9</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1ab" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1ac" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1ad" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1ba" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1bc" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1bd" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1ca" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1cb" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1cd" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1da" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1db" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-1dc" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2ab" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2ac" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2ad" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2ba" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2bc" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2bd" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2ca" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2cb" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2cd" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2da" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2db" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-B77B-25B3C3939801}-2dc" field="group" source="Overhead Line 10">下線10</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ab" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ac" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ad" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ba" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1bc" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1bd" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1ca" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1cb" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1cd" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1da" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1db" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-1dc" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ab" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ac" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ad" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ba" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2bc" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2bd" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2ca" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2cb" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2cd" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2da" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2db" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-2dc" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ab" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ac" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ad" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ba" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3bc" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3bd" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3ca" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3cb" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3cd" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3da" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3db" field="group" source="Overhead Line 11">下線11</text>
+				<text contribution="{riorio-hanabishirekka-BBCA-6ADDC976BA58}-3dc" field="group" source="Overhead Line 11">下線11</text>
 			</locale>
 		</localizations>
 	</plug-in>

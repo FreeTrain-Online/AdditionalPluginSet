@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>公民館</title>
+    <title>Community Center</title>
     <author>Genki</author>
     <homepage>http://www19.atwiki.jp/freetrain-exav/pages/1.html</homepage>
     <contribution type="picture" id="{0FD0AE8B-75FE-4831-9828-31747A7F4EBB}">
       <picture src="kouminkan.png" />
     </contribution>
     <contribution type="GenericStructure" id="{B615E561-5E57-4FCE-8F5C-17DA82C3470C}">
-      <group>公民館</group>
+      <group>Community Center</group>
       <structure>
   　<category byid="7030" />
       </structure>
@@ -22,6 +22,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Genki">げんき</text>
+        <text field="title" source="Community Center">公民館</text>
+        <text contribution="{B615E561-5E57-4FCE-8F5C-17DA82C3470C}" field="group" source="Community Center">公民館</text>
       </locale>
     </localizations>
   </plug-in>

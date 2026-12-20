@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Niigata Rolling Stock Set</title>
-		<author>Ichii</author>
+		<author>Itchy</author>
 		<homepage />
 		<!-- 富山ライトレール 0600形レッド-->
 		<!-- 富山ライトレール 0600形A-->
@@ -308,9 +308,9 @@
 		<contribution type="train" id="{CyberExpress1703d-toyama0600r}">
 			<company>Toyama Light Rail</company>
 			<type>0600 type</type>
-			<name>01　レッド</name>
-			<author>Ichii</author>
-			<description>2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</description>
+			<name>01 Red</name>
+			<author>Itchy</author>
+			<description>2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -325,9 +325,9 @@
 		<contribution type="train" id="{CyberExpress1703d-toyama0600o}">
 			<company>Toyama Light Rail</company>
 			<type>0600 type</type>
-			<name>02　オレンジ</name>
-			<author>Ichii</author>
-			<description>2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</description>
+			<name>02 Orange</name>
+			<author>Itchy</author>
+			<description>2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -342,9 +342,9 @@
 		<contribution type="train" id="{CyberExpress1703d-toyama0600y}">
 			<company>Toyama Light Rail</company>
 			<type>0600 type</type>
-			<name>03　イエロー</name>
-			<author>Ichii</author>
-			<description>2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</description>
+			<name>03 Yellow</name>
+			<author>Itchy</author>
+			<description>2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -359,9 +359,9 @@
 		<contribution type="train" id="{CyberExpress1703d-toyama0600yg}">
 			<company>Toyama Light Rail</company>
 			<type>0600 type</type>
-			<name>04　イエローグリーン</name>
-			<author>Ichii</author>
-			<description>2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</description>
+			<name>04 Yellow-Green</name>
+			<author>Itchy</author>
+			<description>2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -376,9 +376,9 @@
 		<contribution type="train" id="{CyberExpress1703d-toyama0600g}">
 			<company>Toyama Light Rail</company>
 			<type>0600 type</type>
-			<name>05　グリーン</name>
-			<author>Ichii</author>
-			<description>2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</description>
+			<name>05 Green</name>
+			<author>Itchy</author>
+			<description>2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -393,9 +393,9 @@
 		<contribution type="train" id="{CyberExpress1703d-toyama0600b}">
 			<company>Toyama Light Rail</company>
 			<type>0600 type</type>
-			<name>06　ブルー</name>
-			<author>Ichii</author>
-			<description>2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</description>
+			<name>06 Blue</name>
+			<author>Itchy</author>
+			<description>2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -410,9 +410,9 @@
 		<contribution type="train" id="{CyberExpress1703d-toyama0600p}">
 			<company>Toyama Light Rail</company>
 			<type>0600 type</type>
-			<name>07　パープル</name>
-			<author>Ichii</author>
-			<description>2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</description>
+			<name>07 Purple</name>
+			<author>Itchy</author>
+			<description>2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.</description>
 			<fare>300</fare>
 			<price>21000000</price>
 			<amenity>110</amenity>
@@ -427,28 +427,42 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Niigata Rolling Stock Set">新潟車両セット</text>
-				<text field="author" source="Ichii">いっちー</text>
+				<text field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-toyama0600r}" field="company" source="Toyama Light Rail">富山ライトレール</text>
 				<text contribution="{CyberExpress1703d-toyama0600r}" field="type" source="0600 type">0600形</text>
-				<text contribution="{CyberExpress1703d-toyama0600r}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-toyama0600r}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-toyama0600o}" field="company" source="Toyama Light Rail">富山ライトレール</text>
 				<text contribution="{CyberExpress1703d-toyama0600o}" field="type" source="0600 type">0600形</text>
-				<text contribution="{CyberExpress1703d-toyama0600o}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-toyama0600o}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-toyama0600y}" field="company" source="Toyama Light Rail">富山ライトレール</text>
 				<text contribution="{CyberExpress1703d-toyama0600y}" field="type" source="0600 type">0600形</text>
-				<text contribution="{CyberExpress1703d-toyama0600y}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-toyama0600y}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-toyama0600yg}" field="company" source="Toyama Light Rail">富山ライトレール</text>
 				<text contribution="{CyberExpress1703d-toyama0600yg}" field="type" source="0600 type">0600形</text>
-				<text contribution="{CyberExpress1703d-toyama0600yg}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-toyama0600yg}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-toyama0600g}" field="company" source="Toyama Light Rail">富山ライトレール</text>
 				<text contribution="{CyberExpress1703d-toyama0600g}" field="type" source="0600 type">0600形</text>
-				<text contribution="{CyberExpress1703d-toyama0600g}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-toyama0600g}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-toyama0600b}" field="company" source="Toyama Light Rail">富山ライトレール</text>
 				<text contribution="{CyberExpress1703d-toyama0600b}" field="type" source="0600 type">0600形</text>
-				<text contribution="{CyberExpress1703d-toyama0600b}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-toyama0600b}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-toyama0600p}" field="company" source="Toyama Light Rail">富山ライトレール</text>
 				<text contribution="{CyberExpress1703d-toyama0600p}" field="type" source="0600 type">0600形</text>
-				<text contribution="{CyberExpress1703d-toyama0600p}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-toyama0600p}" field="author" source="Itchy">いっちー</text>
+				<text contribution="{CyberExpress1703d-toyama0600r}" field="name" source="01 Red">01　レッド</text>
+				<text contribution="{CyberExpress1703d-toyama0600r}" field="description" source="2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.">2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</text>
+				<text contribution="{CyberExpress1703d-toyama0600o}" field="description" source="2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.">2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</text>
+				<text contribution="{CyberExpress1703d-toyama0600o}" field="name" source="02 Orange">02　オレンジ</text>
+				<text contribution="{CyberExpress1703d-toyama0600y}" field="description" source="2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.">2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</text>
+				<text contribution="{CyberExpress1703d-toyama0600y}" field="name" source="03 Yellow">03　イエロー</text>
+				<text contribution="{CyberExpress1703d-toyama0600yg}" field="description" source="2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.">2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</text>
+				<text contribution="{CyberExpress1703d-toyama0600yg}" field="name" source="04 Yellow-Green">04　イエローグリーン</text>
+				<text contribution="{CyberExpress1703d-toyama0600g}" field="description" source="2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.">2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</text>
+				<text contribution="{CyberExpress1703d-toyama0600g}" field="name" source="05 Green">05　グリーン</text>
+				<text contribution="{CyberExpress1703d-toyama0600b}" field="description" source="2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.">2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</text>
+				<text contribution="{CyberExpress1703d-toyama0600b}" field="name" source="06 Blue">06　ブルー</text>
+				<text contribution="{CyberExpress1703d-toyama0600p}" field="description" source="2-car formation only. A low-floor tram operating on the line revitalized as an LRT from the former JR Toyamako Line.">2両編成のみ。JR富山港線をLRTとして蘇らせた路線を走る、低床の路面電車です。</text>
+				<text contribution="{CyberExpress1703d-toyama0600p}" field="name" source="07 Purple">07　パープル</text>
 			</locale>
 		</localizations>
 	</plug-in>

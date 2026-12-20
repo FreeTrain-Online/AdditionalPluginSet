@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>京王電鉄車両プラグイン</title>
+		<title>Keio Trains Plugin</title>
 		<author>Altima</author>
 		<homepage>http://zero-d.web.infoseek.co.jp/</homepage>
 		<contribution type="picture" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO6000PIC01}">
@@ -62,10 +62,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO10A006000}">
 			<company>Keio Corporation</company>
-			<type>6000 series</type>
-			<name>京王線,相模原線など</name>
+			<type>6000 Series</type>
+			<name>Keio Line, Sagamihara Line, etc.</name>
 			<author>Altima</author>
-			<description>京王電鉄初の20ｍ車として1972年に登場。ワンハンドルマスコンの採用や都営新宿線直通を考慮した設計で、1次車は抵抗制御、2次車以降は界磁チョッパを採用している。5扉車や都営線乗り入れ車などもあり、最大304両の大所帯だったが、9000系と入れ替わるように徐々に廃車が進んでいる。</description>
+			<description>Introduced in 1972 as Keio Corporation's first 20 m cars. Designed with a single-handle master controller and through operation onto the Toei Shinjuku Line in mind, the 1st batch used resistor control while the 2nd and later batches adopted field chopper control. Including 5-door cars and Toei through-service units, the fleet once peaked at 304 cars, though retirements are gradually progressing as they are replaced by the 9000 series.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -130,10 +130,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO14A006000}">
 			<company>Keio Corporation</company>
-			<type>6000系(新塗装)</type>
-			<name>京王線など</name>
+			<type>6000 Series (New Colors)</type>
+			<name>Keio Line, etc.</name>
 			<author>Altima</author>
-			<description>2002年度中に全車が従来のエンジ帯から赤青2色帯に変更された。再塗装されたものとシールを貼り付けたものの2種類がある。</description>
+			<description>During fiscal year 2002, all cars had their traditional maroon stripe replaced with a two-tone red-and-blue stripe. Two variations exist: those that were repainted and those with adhesive decals applied.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -186,10 +186,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO10B007000}">
 			<company>Keio Corporation</company>
-			<type>7000 series</type>
-			<name>京王線,相模原線など</name>
+			<type>7000 Series</type>
+			<name>Keio Line, Sagamihara Line, etc.</name>
 			<author>Altima</author>
-			<description>1984年に登場。足回りなど基本的に6000系と同じ界磁チョッパで、ステンレス車体を採用して軽量化した。無塗装の銀色前面だったが、視認性向上のためアイボリーに塗られた。コルゲート車体からビートプレスに変更されスマートになった20番台(7020系)が後に登場。現在は2、4、6、8、10連が揃っている。</description>
+			<description>Introduced in 1984. Sharing essentially the same field chopper control and running gear as the 6000 series, it reduced weight by adopting a stainless-steel body. Originally featuring an unpainted silver front, it was later painted ivory to improve visibility. The sleeker 20 subseries (7020 series), switching from corrugated to beaded-press body panels, appeared later. Formations of 2, 4, 6, 8, and 10 cars are currently in service.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -242,10 +242,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO14B007000}">
 			<company>Keio Corporation</company>
-			<type>7000系(新塗装)</type>
-			<name>京王線など</name>
+			<type>7000 Series (New Colors)</type>
+			<name>Keio Line, etc.</name>
 			<author>Altima</author>
-			<description>2001年から初期の車両を中心に内外装の更新工事を実施、従来のエンジ帯から赤青2色帯に変更された。追って未更新の車両にも同様の塗色変更が行なわれた。</description>
+			<description>Starting in 2001, interior and exterior refurbishment work was carried out mainly on early cars, changing the traditional maroon stripe to a two-tone red-and-blue stripe. Unrefurbished cars subsequently received the same livery change.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -282,10 +282,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO10C008000}">
 			<company>Keio Corporation</company>
-			<type>8000 series</type>
-			<name>京王線,相模原線,高尾線</name>
+			<type>8000 Series</type>
+			<name>Keio Line, Sagamihara Line, Takao Line</name>
 			<author>Altima</author>
-			<description>1992年に登場した京王初のGTO-VVVF車。新たなコーポレートカラーであるチェリーレッド、インディゴブルーの帯を巻き、90年代の京王のイメージリーダーとなった。6連＋4連、8連がある。都営新宿線内乗り入れには使われない。</description>
+			<description>Keio's first GTO-VVVF train, introduced in 1992. Sporting stripes in the new corporate colors of cherry red and indigo blue, it became Keio's flagship image train of the 1990s. Available in 6+4-car and 8-car formations. Not used for through operation onto the Toei Shinjuku Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -299,10 +299,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO20C008000}">
 			<company>Keio Corporation</company>
-			<type>8000系(6連＋4連)</type>
+			<type>8000 Series (6 cars + 4 cars)</type>
 			<name />
 			<author>Altima</author>
-			<description>6連＋4連の10両編成を再現。(10両編成のみ購入可能)</description>
+			<description>Recreates the 10-car formation consisting of 6+4 cars. (Available only as a 10-car formation)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -340,10 +340,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO10D009000}">
 			<company>Keio Corporation</company>
-			<type>9000 series</type>
-			<name>京王線,相模原線,高尾線</name>
+			<type>9000 Series</type>
+			<name>Keio Line, Sagamihara Line, Takao Line</name>
 			<author>Altima</author>
-			<description>2000年に登場した京王の最新鋭車両。IGBT-VVVFや片持ち式シートを採用、8000系に比べて特にバリアフリーを強化している。都営新宿線乗り入れにも対応するが、都合によりまだ運用されていない。8両編成のみのため、10連運用するときは6000系または7000系2連を増結する。</description>
+			<description>Keio's state-of-the-art train introduced in 2000. Adopting IGBT-VVVF control and cantilevered seating, it significantly enhances accessibility compared to the 8000 series. Although compatible with Toei Shinjuku Line through operation, it is not yet used on that service due to operational reasons. Because it is built only in 8-car formations, a 2-car 6000 or 7000 series set is coupled when operating as a 10-car train.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -357,10 +357,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO20D009000}">
 			<company>Keio Corporation</company>
-			<type>9000系＋6000系</type>
+			<type>9000 Series + 6000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>「特急」など優等列車として運用される時は主に6000系2連を増結し10両編成となる。(10両編成のみ購入可能)</description>
+			<description>When operating on express services such as Limited Express trains, it is primarily coupled with a 2-car 6000 series set to form a 10-car formation. (Available only as a 10-car formation)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -377,10 +377,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-KEO30D009000}">
 			<company>Keio Corporation</company>
-			<type>9000系＋7000系</type>
+			<type>9000 Series + 7000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>ごく稀に7000系2連を増結することもある。(10両編成のみ購入可能)</description>
+			<description>On rare occasions, it may also be coupled with a 2-car 7000 series set. (Available only as a 10-car formation)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -398,18 +398,39 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10A006000}" field="company" source="Keio Corporation">京王電鉄</text>
-				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10A006000}" field="type" source="6000 series">6000系</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10A006000}" field="type" source="6000 Series">6000系</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO14A006000}" field="company" source="Keio Corporation">京王電鉄</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10B007000}" field="company" source="Keio Corporation">京王電鉄</text>
-				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10B007000}" field="type" source="7000 series">7000系</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10B007000}" field="type" source="7000 Series">7000系</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO14B007000}" field="company" source="Keio Corporation">京王電鉄</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10C008000}" field="company" source="Keio Corporation">京王電鉄</text>
-				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10C008000}" field="type" source="8000 series">8000系</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10C008000}" field="type" source="8000 Series">8000系</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO20C008000}" field="company" source="Keio Corporation">京王電鉄</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10D009000}" field="company" source="Keio Corporation">京王電鉄</text>
-				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10D009000}" field="type" source="9000 series">9000系</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10D009000}" field="type" source="9000 Series">9000系</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO20D009000}" field="company" source="Keio Corporation">京王電鉄</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO30D009000}" field="company" source="Keio Corporation">京王電鉄</text>
+				<text field="title" source="Keio Trains Plugin">京王電鉄車両プラグイン</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10A006000}" field="name" source="Keio Line, Sagamihara Line, etc.">京王線,相模原線など</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10A006000}" field="description" source="Introduced in 1972 as Keio Corporation's first 20 m cars. Designed with a single-handle master controller and through operation onto the Toei Shinjuku Line in mind, the 1st batch used resistor control while the 2nd and later batches adopted field chopper control. Including 5-door cars and Toei through-service units, the fleet once peaked at 304 cars, though retirements are gradually progressing as they are replaced by the 9000 series.">京王電鉄初の20ｍ車として1972年に登場。ワンハンドルマスコンの採用や都営新宿線直通を考慮した設計で、1次車は抵抗制御、2次車以降は界磁チョッパを採用している。5扉車や都営線乗り入れ車などもあり、最大304両の大所帯だったが、9000系と入れ替わるように徐々に廃車が進んでいる。</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10B007000}" field="name" source="Keio Line, Sagamihara Line, etc.">京王線,相模原線など</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10B007000}" field="description" source="Introduced in 1984. Sharing essentially the same field chopper control and running gear as the 6000 series, it reduced weight by adopting a stainless-steel body. Originally featuring an unpainted silver front, it was later painted ivory to improve visibility. The sleeker 20 subseries (7020 series), switching from corrugated to beaded-press body panels, appeared later. Formations of 2, 4, 6, 8, and 10 cars are currently in service.">1984年に登場。足回りなど基本的に6000系と同じ界磁チョッパで、ステンレス車体を採用して軽量化した。無塗装の銀色前面だったが、視認性向上のためアイボリーに塗られた。コルゲート車体からビートプレスに変更されスマートになった20番台(7020系)が後に登場。現在は2、4、6、8、10連が揃っている。</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO14A006000}" field="name" source="Keio Line, etc.">京王線など</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO14A006000}" field="description" source="During fiscal year 2002, all cars had their traditional maroon stripe replaced with a two-tone red-and-blue stripe. Two variations exist: those that were repainted and those with adhesive decals applied.">2002年度中に全車が従来のエンジ帯から赤青2色帯に変更された。再塗装されたものとシールを貼り付けたものの2種類がある。</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO14A006000}" field="type" source="6000 Series (New Colors)">6000系(新塗装)</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO14B007000}" field="name" source="Keio Line, etc.">京王線など</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO14B007000}" field="description" source="Starting in 2001, interior and exterior refurbishment work was carried out mainly on early cars, changing the traditional maroon stripe to a two-tone red-and-blue stripe. Unrefurbished cars subsequently received the same livery change.">2001年から初期の車両を中心に内外装の更新工事を実施、従来のエンジ帯から赤青2色帯に変更された。追って未更新の車両にも同様の塗色変更が行なわれた。</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO14B007000}" field="type" source="7000 Series (New Colors)">7000系(新塗装)</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10C008000}" field="name" source="Keio Line, Sagamihara Line, Takao Line">京王線,相模原線,高尾線</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10C008000}" field="description" source="Keio's first GTO-VVVF train, introduced in 1992. Sporting stripes in the new corporate colors of cherry red and indigo blue, it became Keio's flagship image train of the 1990s. Available in 6+4-car and 8-car formations. Not used for through operation onto the Toei Shinjuku Line.">1992年に登場した京王初のGTO-VVVF車。新たなコーポレートカラーであるチェリーレッド、インディゴブルーの帯を巻き、90年代の京王のイメージリーダーとなった。6連＋4連、8連がある。都営新宿線内乗り入れには使われない。</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10D009000}" field="name" source="Keio Line, Sagamihara Line, Takao Line">京王線,相模原線,高尾線</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO10D009000}" field="description" source="Keio's state-of-the-art train introduced in 2000. Adopting IGBT-VVVF control and cantilevered seating, it significantly enhances accessibility compared to the 8000 series. Although compatible with Toei Shinjuku Line through operation, it is not yet used on that service due to operational reasons. Because it is built only in 8-car formations, a 2-car 6000 or 7000 series set is coupled when operating as a 10-car train.">2000年に登場した京王の最新鋭車両。IGBT-VVVFや片持ち式シートを採用、8000系に比べて特にバリアフリーを強化している。都営新宿線乗り入れにも対応するが、都合によりまだ運用されていない。8両編成のみのため、10連運用するときは6000系または7000系2連を増結する。</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO20C008000}" field="description" source="Recreates the 10-car formation consisting of 6+4 cars. (Available only as a 10-car formation)">6連＋4連の10両編成を再現。(10両編成のみ購入可能)</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO20C008000}" field="type" source="8000 Series (6 cars + 4 cars)">8000系(6連＋4連)</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO20D009000}" field="description" source="When operating on express services such as Limited Express trains, it is primarily coupled with a 2-car 6000 series set to form a 10-car formation. (Available only as a 10-car formation)">「特急」など優等列車として運用される時は主に6000系2連を増結し10両編成となる。(10両編成のみ購入可能)</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO20D009000}" field="type" source="9000 Series + 6000 Series">9000系＋6000系</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO30D009000}" field="description" source="On rare occasions, it may also be coupled with a 2-car 7000 series set. (Available only as a 10-car formation)">ごく稀に7000系2連を増結することもある。(10両編成のみ購入可能)</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-KEO30D009000}" field="type" source="9000 Series + 7000 Series">9000系＋7000系</text>
 			</locale>
 		</localizations>
 	</plug-in>

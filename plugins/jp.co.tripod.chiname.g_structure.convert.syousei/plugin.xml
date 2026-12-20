@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>民家(小)</title>
+		<title>Private House (Small)</title>
 		<author>syousei</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.syousei" />
@@ -24,6 +24,7 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{D6DE0AED-AECF-4d7f-8455-488016997FFF}-gs" field="name" source="Small house">民家(小)</text>
+				<text field="title" source="Private House (Small)">民家(小)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -9,8 +9,8 @@
 			<picture src="fishing vessel_s.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-TOMY-structure-gyosen-20050511-s01}">
-			<group>漁船</group>
-			<design>小型漁船</design>
+			<group>Fishing Boats</group>
+			<design>Small fishing boat</design>
 			<structure>
 				<category byid="28" />
 			</structure>
@@ -35,8 +35,8 @@
 			<picture src="fishing vessel_m.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-TOMY-structure-gyosen-20050511-m01}">
-			<group>漁船</group>
-			<design>中型漁船</design>
+			<group>Fishing Boats</group>
+			<design>Medium fishing boat</design>
 			<structure>
 				<category byid="28" />
 			</structure>
@@ -61,8 +61,8 @@
 			<picture src="LNG_carriers.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-TOMY-structure-LNGcarriers-20050609-01}">
-			<group>運搬船</group>
-			<design>LNG運搬船</design>
+			<group>Transport Ships</group>
+			<design>LNG carrier</design>
 			<structure>
 				<category byid="28" />
 			</structure>
@@ -87,8 +87,8 @@
 			<picture src="OIL_tankers.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-TOMY-structure-OILcarriers-20050609-01}">
-			<group>運搬船</group>
-			<design>OIL運搬船</design>
+			<group>Transport Ships</group>
+			<design>Oil tanker</design>
 			<structure>
 				<category byid="28" />
 			</structure>
@@ -115,8 +115,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-TOMY-structure-navy-20041123-001}">
 			<group>Military Facilities</group>
-			<name>海軍</name>
-			<design>イージス艦</design>
+			<name>Navy</name>
+			<design>Aegis ship</design>
 			<structure>
 				<category byid="9910" />
 			</structure>
@@ -145,8 +145,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-TOMY-structure-navy-20041123-002}">
 			<group>Military Facilities</group>
-			<name>海軍</name>
-			<design>駆逐艦</design>
+			<name>Navy</name>
+			<design>Destroyer</design>
 			<structure>
 				<category byid="9910" />
 			</structure>
@@ -175,8 +175,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-TOMY-structure-navy-20041123-003}">
 			<group>Military Facilities</group>
-			<name>海軍</name>
-			<design>潜水艦</design>
+			<name>Navy</name>
+			<design>Submarine</design>
 			<structure>
 				<category byid="9910" />
 			</structure>
@@ -205,8 +205,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-TOMY-structure-navy-20041123-004}">
 			<group>Military Facilities</group>
-			<name>海軍</name>
-			<design>補給艦</design>
+			<name>Navy</name>
+			<design>Supply ship</design>
 			<structure>
 				<category byid="9910" />
 			</structure>
@@ -237,7 +237,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{freetrain-tomy-tokyotower-20050606-s001}">
 			<group>Landmarks</group>
-			<design>放送電波タワー</design>
+			<design>Broadcasting tower</design>
 			<structure>
 				<category byid="5980" />
 				<category byid="1190" />
@@ -275,7 +275,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{freetrain-tomy-porttower-20050615-s001}">
 			<group>Landmarks</group>
-			<design>ポートタワー</design>
+			<design>Port tower</design>
 			<structure>
 				<category byid="5980" />
 				<category byid="1190" />
@@ -313,8 +313,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{freetrain-tomy-DietTemple-20050613-s001}">
-			<group>議事堂</group>
-			<design>議事堂</design>
+			<group>Parliament Building</group>
+			<design>Parliament building</design>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -346,7 +346,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{freetrain-tomy-PoliceBox-20050619-s001}">
 			<group>Police Stations</group>
-			<design>交番</design>
+			<design>Police box</design>
 			<structure>
 				<category byid="7066" />
 			</structure>
@@ -378,7 +378,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{freetrain-tomy-Police-20050621-s001}">
 			<group>Police Stations</group>
-			<design>警察署</design>
+			<design>Police station</design>
 			<structure>
 				<category byid="7066" />
 			</structure>
@@ -410,7 +410,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{freetrain-tomy-firehouse-20050622-s001}">
 			<group>Fire station</group>
-			<design>消防局</design>
+			<design>Fire department</design>
 			<structure>
 				<category byid="7068" />
 			</structure>
@@ -436,7 +436,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{freetrain-tomy-AtomicPowerPlant-20050824-s001}">
 			<name>Nuclear Power Plants</name>
-			<design>原子力発電所</design>
+			<design>Nuclear power plant</design>
 			<structure>
 				<category byid="2192" />
 			</structure>
@@ -465,11 +465,35 @@
 				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-003}" field="group" source="Military Facilities">軍事施設</text>
 				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-004}" field="group" source="Military Facilities">軍事施設</text>
 				<text contribution="{freetrain-tomy-tokyotower-20050606-s001}" field="group" source="Landmarks">ランドマーク</text>
+				<text contribution="{freetrain-tomy-tokyotower-20050606-s001}" field="design" source="Broadcasting tower">放送電波タワー</text>
 				<text contribution="{freetrain-tomy-porttower-20050615-s001}" field="group" source="Landmarks">ランドマーク</text>
+				<text contribution="{freetrain-tomy-porttower-20050615-s001}" field="design" source="Port tower">ポートタワー</text>
 				<text contribution="{freetrain-tomy-PoliceBox-20050619-s001}" field="group" source="Police Stations">警察署</text>
+				<text contribution="{freetrain-tomy-PoliceBox-20050619-s001}" field="design" source="Police box">交番</text>
 				<text contribution="{freetrain-tomy-Police-20050621-s001}" field="group" source="Police Stations">警察署</text>
+				<text contribution="{freetrain-tomy-Police-20050621-s001}" field="design" source="Police station">警察署</text>
 				<text contribution="{freetrain-tomy-firehouse-20050622-s001}" field="group" source="Fire station">消防署</text>
+				<text contribution="{freetrain-tomy-firehouse-20050622-s001}" field="design" source="Fire department">消防局</text>
 				<text contribution="{freetrain-tomy-AtomicPowerPlant-20050824-s001}" field="name" source="Nuclear Power Plants">原子力発電所</text>
+				<text contribution="{freetrain-tomy-AtomicPowerPlant-20050824-s001}" field="design" source="Nuclear power plant">原子力発電所</text>
+				<text contribution="{FreeTrain-TOMY-structure-gyosen-20050511-s01}" field="group" source="Fishing Boats">漁船</text>
+				<text contribution="{FreeTrain-TOMY-structure-gyosen-20050511-s01}" field="design" source="Small fishing boat">小型漁船</text>
+				<text contribution="{FreeTrain-TOMY-structure-gyosen-20050511-m01}" field="group" source="Fishing Boats">漁船</text>
+				<text contribution="{FreeTrain-TOMY-structure-gyosen-20050511-m01}" field="design" source="Medium fishing boat">中型漁船</text>
+				<text contribution="{FreeTrain-TOMY-structure-LNGcarriers-20050609-01}" field="group" source="Transport Ships">運搬船</text>
+				<text contribution="{FreeTrain-TOMY-structure-LNGcarriers-20050609-01}" field="design" source="LNG carrier">LNG運搬船</text>
+				<text contribution="{FreeTrain-TOMY-structure-OILcarriers-20050609-01}" field="group" source="Transport Ships">運搬船</text>
+				<text contribution="{FreeTrain-TOMY-structure-OILcarriers-20050609-01}" field="design" source="Oil tanker">OIL運搬船</text>
+				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-001}" field="name" source="Navy">海軍</text>
+				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-001}" field="design" source="Aegis ship">イージス艦</text>
+				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-002}" field="name" source="Navy">海軍</text>
+				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-002}" field="design" source="Destroyer">駆逐艦</text>
+				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-003}" field="name" source="Navy">海軍</text>
+				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-003}" field="design" source="Submarine">潜水艦</text>
+				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-004}" field="name" source="Navy">海軍</text>
+				<text contribution="{FreeTrain-TOMY-structure-navy-20041123-004}" field="design" source="Supply ship">補給艦</text>
+				<text contribution="{freetrain-tomy-DietTemple-20050613-s001}" field="group" source="Parliament Building">議事堂</text>
+				<text contribution="{freetrain-tomy-DietTemple-20050613-s001}" field="design" source="Parliament building">議事堂</text>
 			</locale>
 		</localizations>
 	</plug-in>

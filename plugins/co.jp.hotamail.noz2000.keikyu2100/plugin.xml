@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>京急2100形</title>
+    <title>Keikyu 2100 series</title>
     <author>Noz</author>
     <homepage />
     <!-- 2100先頭車 -->
@@ -40,8 +40,7 @@
       <type>2100 type</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>1998年に快特で使用されていた2000形の後継車という事で登場した車両。4、8、12両編成を用意しております。
-</description>
+      <description>Introduced in 1998 as the successor to the 2000 series used on Rapid Limited Express services. Available in 4-, 8-, and 12-car formations.</description>
       <fare>500</fare>
       <price>35000000</price>
       <triprange>middle</triprange>
@@ -60,11 +59,10 @@
     </contribution>
     <contribution type="train" id="{AD37AE4B-E3EB-4D9D-838E-22EA4E4F82BE}">
       <company>Keikyu Corporation</company>
-      <type>2100形+新1000形</type>
+      <type>2100 series + New 1000 series</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>2100形8両+新1000形4両の12両編成です。
-</description>
+      <description>A 12-car formation combining an 8-car 2100 series with a 4-car New 1000 series.</description>
       <fare>500</fare>
       <price>35000000</price>
       <triprange>middle</triprange>
@@ -85,11 +83,10 @@
     </contribution>
     <contribution type="train" id="{7F280BAD-7AA1-4454-973B-123D9F19DC33}">
       <company>Keikyu Corporation</company>
-      <type>2100形+600形</type>
+      <type>2100 series + 600 series</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>2100形8両+600形4両の12両編成です。
-</description>
+      <description>A 12-car formation combining an 8-car 2100 series with a 4-car 600 series.</description>
       <fare>500</fare>
       <price>35000000</price>
       <triprange>middle</triprange>
@@ -110,11 +107,10 @@
     </contribution>
     <contribution type="train" id="{819C92C0-D19A-448D-9CA6-F66A233617A6}">
       <company>Keikyu Corporation</company>
-      <type>2100形+2000形</type>
+      <type>2100 series + 2000 series</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>2100形8両+2000形4両の12両編成です。　＊：2000形は、しの氏の2000形を利用しております。
-</description>
+      <description>A 12-car formation combining an 8-car 2100 series with a 4-car 2000 series. *Note: Uses Shino's 2000 series.</description>
       <fare>500</fare>
       <price>35000000</price>
       <triprange>middle</triprange>
@@ -135,11 +131,10 @@
     </contribution>
     <contribution type="train" id="{C5360292-02A0-4D4E-8FC8-CF4202E93870}">
       <company>Keikyu Corporation</company>
-      <type>2100形+1500形</type>
+      <type>2100 series + 1500 series</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>2100形8両+1500形4両の12両編成です。＊：1500形は、しの氏の2000形を利用しております。
-</description>
+      <description>A 12-car formation combining an 8-car 2100 series with a 4-car 1500 series. *Note: The 1500 series uses Shino's 2000 series.</description>
       <fare>500</fare>
       <price>35000000</price>
       <triprange>middle</triprange>
@@ -171,6 +166,16 @@
         <text contribution="{819C92C0-D19A-448D-9CA6-F66A233617A6}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{C5360292-02A0-4D4E-8FC8-CF4202E93870}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
         <text contribution="{C5360292-02A0-4D4E-8FC8-CF4202E93870}" field="name" source="Keikyu Line">京急線</text>
+        <text field="title" source="Keikyu 2100 series">京急2100形</text>
+        <text contribution="{57349167-D397-45AA-A2C5-8422A52F7506}" field="description" source="Introduced in 1998 as the successor to the 2000 series used on Rapid Limited Express services. Available in 4-, 8-, and 12-car formations.">1998年に快特で使用されていた2000形の後継車という事で登場した車両。4、8、12両編成を用意しております。</text>
+        <text contribution="{AD37AE4B-E3EB-4D9D-838E-22EA4E4F82BE}" field="description" source="A 12-car formation combining an 8-car 2100 series with a 4-car New 1000 series.">2100形8両+新1000形4両の12両編成です。</text>
+        <text contribution="{AD37AE4B-E3EB-4D9D-838E-22EA4E4F82BE}" field="type" source="2100 series + New 1000 series">2100形+新1000形</text>
+        <text contribution="{7F280BAD-7AA1-4454-973B-123D9F19DC33}" field="description" source="A 12-car formation combining an 8-car 2100 series with a 4-car 600 series.">2100形8両+600形4両の12両編成です。</text>
+        <text contribution="{7F280BAD-7AA1-4454-973B-123D9F19DC33}" field="type" source="2100 series + 600 series">2100形+600形</text>
+        <text contribution="{819C92C0-D19A-448D-9CA6-F66A233617A6}" field="description" source="A 12-car formation combining an 8-car 2100 series with a 4-car 2000 series. *Note: Uses Shino's 2000 series.">2100形8両+2000形4両の12両編成です。　＊：2000形は、しの氏の2000形を利用しております。</text>
+        <text contribution="{819C92C0-D19A-448D-9CA6-F66A233617A6}" field="type" source="2100 series + 2000 series">2100形+2000形</text>
+        <text contribution="{C5360292-02A0-4D4E-8FC8-CF4202E93870}" field="description" source="A 12-car formation combining an 8-car 2100 series with a 4-car 1500 series. *Note: The 1500 series uses Shino's 2000 series.">2100形8両+1500形4両の12両編成です。＊：1500形は、しの氏の2000形を利用しております。</text>
+        <text contribution="{C5360292-02A0-4D4E-8FC8-CF4202E93870}" field="type" source="2100 series + 1500 series">2100形+1500形</text>
       </locale>
     </localizations>
   </plug-in>

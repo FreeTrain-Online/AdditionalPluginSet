@@ -4,56 +4,56 @@
 		<author />
 		<homepage />
 		<contribution type="electricPole" id="{rk-kasen-0001}">
-			<name>パイプ型01単線</name>
+			<name>Pipe-Type 01 (Single-Track)</name>
 			<sprite>
 				<picture src="k001.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{rk-kasen-0002}">
-			<name>パイプ型01中央</name>
+			<name>Pipe-Type 01 (Center)</name>
 			<sprite>
 				<picture src="k002.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{rk-kasen-0003}">
-			<name>パイプ型01</name>
+			<name>Pipe-Type 01</name>
 			<sprite>
 				<picture src="k003.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{rk-kasen-0004}">
-			<name>パイプ型01</name>
+			<name>Pipe-Type 01</name>
 			<sprite>
 				<picture src="k004.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{rk-kasen-0005}">
-			<name>パイプ型単線02単線</name>
+			<name>Pipe-Type 02 (Single-Track)</name>
 			<sprite>
 				<picture src="k005.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{rk-kasen-0006}">
-			<name>パイプ型単線02中央</name>
+			<name>Pipe-Type 02 (Center)</name>
 			<sprite>
 				<picture src="k006.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{rk-kasen-0007}">
-			<name>パイプ型単線02</name>
+			<name>Pipe-Type 02</name>
 			<sprite>
 				<picture src="k007.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{rk-kasen-0008}">
-			<name>パイプ型単線02</name>
+			<name>Pipe-Type 02</name>
 			<sprite>
 				<picture src="k008.png" />
 			</sprite>
@@ -63,7 +63,7 @@
 			<picture src="k009.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-02a-001-FENCE-PICTURE-2001}">
-			<group>架線垂直パイプ</group>
+			<group>Overhead-Line Vertical Pipe</group>
 			<name>001</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -74,13 +74,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen002-02a-FENCE-STRUCTURE-2001}">
 			<picture src="k010.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-02a-002-FENCE-PICTURE-2001}">
-			<group>架線垂直パイプ</group>
+			<group>Overhead-Line Vertical Pipe</group>
 			<name>001</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -91,13 +91,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen011-02a-FENCE-STRUCTURE-2001}">
 			<picture src="k011.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-02a-011-FENCE-PICTURE-2001}">
-			<group>架線垂直パイプ</group>
+			<group>Overhead-Line Vertical Pipe</group>
 			<name>001</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -108,13 +108,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen012-02a-FENCE-STRUCTURE-2001}">
 			<picture src="k012.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-02a-012-FENCE-PICTURE-2001}">
-			<group>架線垂直パイプ</group>
+			<group>Overhead-Line Vertical Pipe</group>
 			<name>001</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -125,13 +125,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen013-02a-FENCE-STRUCTURE-2001}">
 			<picture src="k013.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-02a-013-FENCE-PICTURE-2001}">
-			<group>架線垂直パイプ</group>
+			<group>Overhead-Line Vertical Pipe</group>
 			<name>001</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -142,13 +142,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen014-02a-FENCE-STRUCTURE-2001}">
 			<picture src="k014.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-02a-0014-FENCE-PICTURE-2001}">
-			<group>架線垂直パイプ</group>
+			<group>Overhead-Line Vertical Pipe</group>
 			<name>001</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -159,13 +159,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen015-02a-FENCE-STRUCTURE-2001}">
 			<picture src="k015.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-02a-0015-FENCE-PICTURE-2001}">
-			<group>架線垂直パイプ</group>
+			<group>Overhead-Line Vertical Pipe</group>
 			<name>001</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -176,11 +176,26 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
+				<text contribution="{rk-kasen-0001}" field="name" source="Pipe-Type 01 (Single-Track)">パイプ型01単線</text>
+				<text contribution="{rk-kasen-0002}" field="name" source="Pipe-Type 01 (Center)">パイプ型01中央</text>
+				<text contribution="{rk-kasen-0003}" field="name" source="Pipe-Type 01">パイプ型01</text>
+				<text contribution="{rk-kasen-0004}" field="name" source="Pipe-Type 01">パイプ型01</text>
+				<text contribution="{rk-kasen-0005}" field="name" source="Pipe-Type 02 (Single-Track)">パイプ型単線02単線</text>
+				<text contribution="{rk-kasen-0006}" field="name" source="Pipe-Type 02 (Center)">パイプ型単線02中央</text>
+				<text contribution="{rk-kasen-0007}" field="name" source="Pipe-Type 02">パイプ型単線02</text>
+				<text contribution="{rk-kasen-0008}" field="name" source="Pipe-Type 02">パイプ型単線02</text>
+				<text contribution="{rk-kasen-02a-001-FENCE-PICTURE-2001}" field="group" source="Overhead-Line Vertical Pipe">架線垂直パイプ</text>
+				<text contribution="{rk-kasen-02a-002-FENCE-PICTURE-2001}" field="group" source="Overhead-Line Vertical Pipe">架線垂直パイプ</text>
+				<text contribution="{rk-kasen-02a-011-FENCE-PICTURE-2001}" field="group" source="Overhead-Line Vertical Pipe">架線垂直パイプ</text>
+				<text contribution="{rk-kasen-02a-012-FENCE-PICTURE-2001}" field="group" source="Overhead-Line Vertical Pipe">架線垂直パイプ</text>
+				<text contribution="{rk-kasen-02a-013-FENCE-PICTURE-2001}" field="group" source="Overhead-Line Vertical Pipe">架線垂直パイプ</text>
+				<text contribution="{rk-kasen-02a-0014-FENCE-PICTURE-2001}" field="group" source="Overhead-Line Vertical Pipe">架線垂直パイプ</text>
+				<text contribution="{rk-kasen-02a-0015-FENCE-PICTURE-2001}" field="group" source="Overhead-Line Vertical Pipe">架線垂直パイプ</text>
 			</locale>
 		</localizations>
 	</plug-in>

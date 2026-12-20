@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>浅草線5300形</title>
+		<title>Asakusa Line 5300 series</title>
 		<homepage />
 		<author>Noz</author>
 		<!-- 都営浅草線 -->
@@ -38,10 +38,10 @@
 		</contribution>
 		<contribution type="train" id="{CDFFEE93-834A-425D-AF78-AB902D199D58}">
 			<company>Tokyo Metropolitan Bureau of Transportation</company>
-			<type>5300 type</type>
-			<name>浅草線</name>
+			<type>5300 series</type>
+			<name>Asakusa Line</name>
 			<author>Noz</author>
-			<description>1991年に老朽化した5000形の置き換えのために登場した車両。この車両は高速です。4、8両編を用意しています。</description>
+			<description>Introduced in 1991 to replace the aging 5000 series. This train is high-speed. Available in 4- and 8-car formations.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -58,10 +58,10 @@
 		</contribution>
 		<contribution type="train" id="{663188F5-8DF2-4396-989A-E44B17CD2DE4}">
 			<company>Tokyo Metropolitan Bureau of Transportation</company>
-			<type>5300形（高）</type>
-			<name>浅草線</name>
+			<type>5300 series (High speed)</type>
+			<name>Asakusa Line</name>
 			<author>Noz</author>
-			<description>1991年に老朽化した5000形の置き換えのために登場した車両。この車両は中速です。4、8両編を用意しています。</description>
+			<description>Introduced in 1991 to replace the aging 5000 series. This train is medium-speed. Available in 4- and 8-car formations.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -79,8 +79,14 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{CDFFEE93-834A-425D-AF78-AB902D199D58}" field="company" source="Tokyo Metropolitan Bureau of Transportation">東京都交通局</text>
-				<text contribution="{CDFFEE93-834A-425D-AF78-AB902D199D58}" field="type" source="5300 type">5300形</text>
+				<text contribution="{CDFFEE93-834A-425D-AF78-AB902D199D58}" field="type" source="5300 series">5300形</text>
 				<text contribution="{663188F5-8DF2-4396-989A-E44B17CD2DE4}" field="company" source="Tokyo Metropolitan Bureau of Transportation">東京都交通局</text>
+				<text field="title" source="Asakusa Line 5300 series">浅草線5300形</text>
+				<text contribution="{CDFFEE93-834A-425D-AF78-AB902D199D58}" field="name" source="Asakusa Line">浅草線</text>
+				<text contribution="{CDFFEE93-834A-425D-AF78-AB902D199D58}" field="description" source="Introduced in 1991 to replace the aging 5000 series. This train is high-speed. Available in 4- and 8-car formations.">1991年に老朽化した5000形の置き換えのために登場した車両。この車両は高速です。4、8両編を用意しています。</text>
+				<text contribution="{663188F5-8DF2-4396-989A-E44B17CD2DE4}" field="type" source="5300 series (High speed)">5300形（高）</text>
+				<text contribution="{663188F5-8DF2-4396-989A-E44B17CD2DE4}" field="name" source="Asakusa Line">浅草線</text>
+				<text contribution="{663188F5-8DF2-4396-989A-E44B17CD2DE4}" field="description" source="Introduced in 1991 to replace the aging 5000 series. This train is medium-speed. Available in 4- and 8-car formations.">1991年に老朽化した5000形の置き換えのために登場した車両。この車両は中速です。4、8両編を用意しています。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Convenience stores</title>
+		<title>Convenience Stores</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}">
@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-0">
-			<group>コンビニ（郊外型）</group>
+			<group>Convenience Stores (suburban)</group>
 			<structure>
 				<category byid="101002" />
 			</structure>
@@ -21,7 +21,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>ａｍｑｍ</design>
+			<design>amqm</design>
 			<sprite origin="0,0" offset="24">
 				<picture ref="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}" />
 			</sprite>
@@ -37,7 +37,7 @@
 			<category byid="101002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-1">
-			<group>コンビニ（郊外型）</group>
+			<group>Convenience Stores (suburban)</group>
 			<structure>
 				<category byid="101002" />
 			</structure>
@@ -49,7 +49,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>サークレＫ</design>
+			<design>Circle-J</design>
 			<sprite origin="0,40" offset="24">
 				<picture ref="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}" />
 			</sprite>
@@ -65,7 +65,7 @@
 			<category byid="101002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-2">
-			<group>コンビニ（郊外型）</group>
+			<group>Convenience Stores (suburban)</group>
 			<structure>
 				<category byid="101002" />
 			</structure>
@@ -77,7 +77,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>デイリーストヤ</design>
+			<design>Dailyshop</design>
 			<sprite origin="0,80" offset="24">
 				<picture ref="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}" />
 			</sprite>
@@ -93,7 +93,7 @@
 			<category byid="101002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-3">
-			<group>コンビニ（郊外型）</group>
+			<group>Convenience Stores (suburban)</group>
 			<structure>
 				<category byid="101002" />
 			</structure>
@@ -105,7 +105,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>ファミリーアート</design>
+			<design>Fancymart</design>
 			<sprite origin="0,120" offset="24">
 				<picture ref="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}" />
 			</sprite>
@@ -121,7 +121,7 @@
 			<category byid="101002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-4">
-			<group>コンビニ（郊外型）</group>
+			<group>Convenience Stores (suburban)</group>
 			<structure>
 				<category byid="101002" />
 			</structure>
@@ -133,7 +133,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>ローツン</design>
+			<design>Rawson</design>
 			<sprite origin="0,160" offset="24">
 				<picture ref="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}" />
 			</sprite>
@@ -149,7 +149,7 @@
 			<category byid="101002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-5">
-			<group>コンビニ（郊外型）</group>
+			<group>Convenience Stores (suburban)</group>
 			<structure>
 				<category byid="101002" />
 			</structure>
@@ -161,7 +161,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>三二ストップ</design>
+			<design>Minishop</design>
 			<sprite origin="0,200" offset="24">
 				<picture ref="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}" />
 			</sprite>
@@ -177,7 +177,7 @@
 			<category byid="101002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-6">
-			<group>コンビニ（郊外型）</group>
+			<group>Convenience Stores (suburban)</group>
 			<structure>
 				<category byid="101002" />
 			</structure>
@@ -189,7 +189,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>七ブンイレブン</design>
+			<design>SevenEven</design>
 			<sprite origin="0,240" offset="24">
 				<picture ref="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}" />
 			</sprite>
@@ -205,7 +205,7 @@
 			<category byid="101002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-7">
-			<group>コンビニ（郊外型）</group>
+			<group>Convenience Stores (suburban)</group>
 			<structure>
 				<category byid="101002" />
 			</structure>
@@ -217,7 +217,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>サンタス</design>
+			<design>Santus</design>
 			<sprite origin="0,280" offset="24">
 				<picture ref="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}" />
 			</sprite>
@@ -234,8 +234,24 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Convenience stores">コンビニ</text>
+				<text field="title" source="Convenience Stores">コンビニ</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-0" field="group" source="Convenience Stores (suburban)">コンビニ（郊外型）</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-0" field="design" source="amqm">ａｍｑｍ</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-1" field="group" source="Convenience Stores (suburban)">コンビニ（郊外型）</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-1" field="design" source="Circle-J">サークレＫ</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-2" field="group" source="Convenience Stores (suburban)">コンビニ（郊外型）</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-2" field="design" source="Dailyshop">デイリーストヤ</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-3" field="group" source="Convenience Stores (suburban)">コンビニ（郊外型）</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-3" field="design" source="Fancymart">ファミリーアート</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-4" field="group" source="Convenience Stores (suburban)">コンビニ（郊外型）</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-4" field="design" source="Rawson">ローツン</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-5" field="group" source="Convenience Stores (suburban)">コンビニ（郊外型）</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-5" field="design" source="Minishop">三二ストップ</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-6" field="group" source="Convenience Stores (suburban)">コンビニ（郊外型）</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-6" field="design" source="SevenEven">七ブンイレブン</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-7" field="group" source="Convenience Stores (suburban)">コンビニ（郊外型）</text>
+				<text contribution="{E853F67E-FA07-4365-C477-79EEA8EDA0F5}-7" field="design" source="Santus">サンタス</text>
 			</locale>
 		</localizations>
 	</plug-in>

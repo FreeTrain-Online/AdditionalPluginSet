@@ -11,7 +11,7 @@
 		</contribution>
 		<!--khaki-->
 		<contribution type="station" id="{887ABEEE-7E7A-418D-C477-5369442C431B}-a0">
-			<group>デパート駅舎(土色:A)</group>
+			<group>Station department store (khaki, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -29,7 +29,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{887ABEEE-7E7A-418D-C477-5369442C431B}-a1">
-			<group>デパート駅舎(土色:A)</group>
+			<group>Station department store (khaki, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -47,7 +47,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{887ABEEE-7E7A-418D-C477-5369442C431B}-a2">
-			<group>デパート駅舎(土色:A)</group>
+			<group>Station department store (khaki, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -65,7 +65,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{887ABEEE-7E7A-418D-C477-5369442C431B}-a3">
-			<group>デパート駅舎(土色:A)</group>
+			<group>Station department store (khaki, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -83,7 +83,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{887ABEEE-7E7A-418D-C477-5369442C431B}-b0">
-			<group>デパート駅舎(土色:B)</group>
+			<group>Station department store (khaki, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -101,7 +101,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{887ABEEE-7E7A-418D-C477-5369442C431B}-b1">
-			<group>デパート駅舎(土色:B)</group>
+			<group>Station department store (khaki, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -119,7 +119,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{887ABEEE-7E7A-418D-C477-5369442C431B}-b2">
-			<group>デパート駅舎(土色:B)</group>
+			<group>Station department store (khaki, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -137,7 +137,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{887ABEEE-7E7A-418D-C477-5369442C431B}-b3">
-			<group>デパート駅舎(土色:B)</group>
+			<group>Station department store (khaki, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -156,7 +156,7 @@
 		</contribution>
 		<!--brown-->
 		<contribution type="station" id="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-a0">
-			<group>デパート駅舎(赤茶:A)</group>
+			<group>Station department store (brown, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -174,7 +174,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-a1">
-			<group>デパート駅舎(赤茶:A)</group>
+			<group>Station department store (brown, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -192,7 +192,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-a2">
-			<group>デパート駅舎(赤茶:A)</group>
+			<group>Station department store (brown, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -210,7 +210,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-a3">
-			<group>デパート駅舎(赤茶:A)</group>
+			<group>Station department store (brown, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -228,7 +228,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-b0">
-			<group>デパート駅舎(赤茶:B)</group>
+			<group>Station department store (brown, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -246,7 +246,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-b1">
-			<group>デパート駅舎(赤茶:B)</group>
+			<group>Station department store (brown, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -264,7 +264,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-b2">
-			<group>デパート駅舎(赤茶:B)</group>
+			<group>Station department store (brown, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -282,7 +282,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-b3">
-			<group>デパート駅舎(赤茶:B)</group>
+			<group>Station department store (brown, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -301,7 +301,7 @@
 		</contribution>
 		<!--steelBlue-->
 		<contribution type="station" id="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-a0">
-			<group>デパート駅舎(灰青:A)</group>
+			<group>Station department store (gray-blue, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -319,7 +319,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-a1">
-			<group>デパート駅舎(灰青:A)</group>
+			<group>Station department store (gray-blue, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -337,7 +337,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-a2">
-			<group>デパート駅舎(灰青:A)</group>
+			<group>Station department store (gray-blue, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -355,7 +355,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-a3">
-			<group>デパート駅舎(灰青:A)</group>
+			<group>Station department store (gray-blue, A)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -373,7 +373,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-b0">
-			<group>デパート駅舎(灰青:B)</group>
+			<group>Station department store (gray-blue, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -391,7 +391,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-b1">
-			<group>デパート駅舎(灰青:B)</group>
+			<group>Station department store (gray-blue, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -409,7 +409,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-b2">
-			<group>デパート駅舎(灰青:B)</group>
+			<group>Station department store (gray-blue, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -427,7 +427,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-b3">
-			<group>デパート駅舎(灰青:B)</group>
+			<group>Station department store (gray-blue, B)</group>
 			<price>180000000</price>
 			<height>2</height>
 			<operationCost>5000000</operationCost>
@@ -448,6 +448,30 @@
 			<locale lang="ja">
 				<text field="title" source="Red-brick station building">赤煉瓦の駅舎</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text contribution="{887ABEEE-7E7A-418D-C477-5369442C431B}-a0" field="group" source="Station department store (khaki, A)">デパート駅舎(土色:A)</text>
+				<text contribution="{887ABEEE-7E7A-418D-C477-5369442C431B}-a1" field="group" source="Station department store (khaki, A)">デパート駅舎(土色:A)</text>
+				<text contribution="{887ABEEE-7E7A-418D-C477-5369442C431B}-a2" field="group" source="Station department store (khaki, A)">デパート駅舎(土色:A)</text>
+				<text contribution="{887ABEEE-7E7A-418D-C477-5369442C431B}-a3" field="group" source="Station department store (khaki, A)">デパート駅舎(土色:A)</text>
+				<text contribution="{887ABEEE-7E7A-418D-C477-5369442C431B}-b0" field="group" source="Station department store (khaki, B)">デパート駅舎(土色:B)</text>
+				<text contribution="{887ABEEE-7E7A-418D-C477-5369442C431B}-b1" field="group" source="Station department store (khaki, B)">デパート駅舎(土色:B)</text>
+				<text contribution="{887ABEEE-7E7A-418D-C477-5369442C431B}-b2" field="group" source="Station department store (khaki, B)">デパート駅舎(土色:B)</text>
+				<text contribution="{887ABEEE-7E7A-418D-C477-5369442C431B}-b3" field="group" source="Station department store (khaki, B)">デパート駅舎(土色:B)</text>
+				<text contribution="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-a0" field="group" source="Station department store (brown, A)">デパート駅舎(赤茶:A)</text>
+				<text contribution="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-a1" field="group" source="Station department store (brown, A)">デパート駅舎(赤茶:A)</text>
+				<text contribution="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-a2" field="group" source="Station department store (brown, A)">デパート駅舎(赤茶:A)</text>
+				<text contribution="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-a3" field="group" source="Station department store (brown, A)">デパート駅舎(赤茶:A)</text>
+				<text contribution="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-b0" field="group" source="Station department store (brown, B)">デパート駅舎(赤茶:B)</text>
+				<text contribution="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-b1" field="group" source="Station department store (brown, B)">デパート駅舎(赤茶:B)</text>
+				<text contribution="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-b2" field="group" source="Station department store (brown, B)">デパート駅舎(赤茶:B)</text>
+				<text contribution="{554D8F19-07E9-4A17-C477-21C7BFB76DF6}-b3" field="group" source="Station department store (brown, B)">デパート駅舎(赤茶:B)</text>
+				<text contribution="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-a0" field="group" source="Station department store (gray-blue, A)">デパート駅舎(灰青:A)</text>
+				<text contribution="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-a1" field="group" source="Station department store (gray-blue, A)">デパート駅舎(灰青:A)</text>
+				<text contribution="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-a2" field="group" source="Station department store (gray-blue, A)">デパート駅舎(灰青:A)</text>
+				<text contribution="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-a3" field="group" source="Station department store (gray-blue, A)">デパート駅舎(灰青:A)</text>
+				<text contribution="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-b0" field="group" source="Station department store (gray-blue, B)">デパート駅舎(灰青:B)</text>
+				<text contribution="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-b1" field="group" source="Station department store (gray-blue, B)">デパート駅舎(灰青:B)</text>
+				<text contribution="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-b2" field="group" source="Station department store (gray-blue, B)">デパート駅舎(灰青:B)</text>
+				<text contribution="{032981FC-E1C3-4AFC-C477-4A3D92DC6AFA}-b3" field="group" source="Station department store (gray-blue, B)">デパート駅舎(灰青:B)</text>
 			</locale>
 		</localizations>
 	</plug-in>

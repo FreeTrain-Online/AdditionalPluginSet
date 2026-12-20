@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>高架橋脚（スラブ軌道）</title>
+		<title>Viaduct Piers (Slab Track)</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-ayase-kokakyorepaint01-picture-BFEA15454F81}">
@@ -439,6 +439,7 @@
 				<text contribution="{riorio-ayase-kokakyorepaint05-picture-189F34FA2FBC}-F" field="group" source="Combined concrete pier">コン橋脚(複合)</text>
 				<text contribution="{riorio-ayase-kokakyorepaint05-picture-189F34FA2FBC}-G" field="group" source="Combined concrete pier">コン橋脚(複合)</text>
 				<text contribution="{riorio-ayase-kokakyorepaint05-picture-189F34FA2FBC}-H" field="group" source="Combined concrete pier">コン橋脚(複合)</text>
+				<text field="title" source="Viaduct Piers (Slab Track)">高架橋脚（スラブ軌道）</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -7,7 +7,7 @@
 			<picture src="koukasita2.png" origin="0,0" offset="16" />
 		</contribution>
 		<contribution type="station" id="{BC6D8F1A-D9D5-429F-BD9F-4CF37D2A2A51}">
-			<group>高架下駅舎(赤レンガ)</group>
+			<group>Under-viaduct station (red brick)</group>
 			<price>10000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -18,7 +18,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{17EB538E-30DD-4473-9BFD-16ACACEDBFDD}">
-			<group>高架下駅舎(赤レンガ)</group>
+			<group>Under-viaduct station (red brick)</group>
 			<price>10000000</price>
 			<height>1</height>
 			<operationCost>100000</operationCost>
@@ -32,6 +32,8 @@
 			<locale lang="ja">
 				<text field="title" source="Station Buildings">駅舎プラグイン</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{BC6D8F1A-D9D5-429F-BD9F-4CF37D2A2A51}" field="group" source="Under-viaduct station (red brick)">高架下駅舎(赤レンガ)</text>
+				<text contribution="{17EB538E-30DD-4473-9BFD-16ACACEDBFDD}" field="group" source="Under-viaduct station (red brick)">高架下駅舎(赤レンガ)</text>
 			</locale>
 		</localizations>
 	</plug-in>

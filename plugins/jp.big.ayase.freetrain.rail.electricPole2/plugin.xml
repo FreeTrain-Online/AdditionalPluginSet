@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Overhead line poles</title>
-		<author>Rekka Hanabishi</author>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="electricPole" id="{DD1224B0-K003-1000-hana-4E604F3342C8}">
-			<name>複線用(中下)</name>
+			<name>Double-Track (Lower Center)</name>
 			<sprite>
 				<picture src="kasen3center.png" />
 			</sprite>
@@ -13,7 +13,7 @@
 		<contribution type="road" id="{DD1224B0-B001-1000-hana-4E604F3342C8}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>バラスト（線路無しＡ）</name>
+			<name>Ballast (No Track A)</name>
 			<description>Ballast</description>
 			<picture src="barasuto.png" size="32,32" offset="16" />
 			<category byid="81" />
@@ -21,7 +21,7 @@
 		<contribution type="road" id="{DD1224B0-B002-1000-hana-4E604F3342C8}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>バラスト（線路有りＢ）</name>
+			<name>Ballast (With Track B)</name>
 			<description>Ballast</description>
 			<picture src="barasuto2.png" size="32,32" offset="16" />
 			<category byid="81" />
@@ -29,7 +29,7 @@
 		<contribution type="road" id="{DD1224B0-B002-1100-hana-4E604F3342C8}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="railballast" />
-			<name>強化バラスト（芝生有）</name>
+			<name>Reinforced Ballast (With Grass)</name>
 			<style name="footpath" />
 			<description>Ballast</description>
 			<picture src="bara01.png" size="32,32" offset="16">
@@ -42,7 +42,7 @@
 		<contribution type="road" id="{DD1224B0-B002-1101-hana-4E604F3342C8}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="railballast" />
-			<name>強化バラスト（芝生無）</name>
+			<name>Reinforced Ballast (No Grass)</name>
 			<style name="footpath" />
 			<description>Ballast</description>
 			<picture src="bara04.png" size="32,32" offset="16" />
@@ -52,7 +52,7 @@
 			<picture src="kasen1center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-01a-001-FENCE-PICTURE-1001}">
-			<group>架線垂直</group>
+			<group>Overhead Wires (Vertical)</group>
 			<name>001</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -63,13 +63,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen002-01a-FENCE-STRUCTURE-1001}">
 			<picture src="kasen2center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-02a-001-FENCE-PICTURE-1001}">
-			<group>架線垂直</group>
+			<group>Overhead Wires (Vertical)</group>
 			<name>002</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -80,13 +80,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen004-01a-FENCE-STRUCTURE-1001}">
 			<picture src="kasen4center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-04a-001-FENCE-PICTURE-1001}">
-			<group>架線垂直</group>
+			<group>Overhead Wires (Vertical)</group>
 			<name>003</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -97,13 +97,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen005-01a-FENCE-STRUCTURE-1001}">
 			<picture src="kasen5center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-05a-001-FENCE-PICTURE-1001}">
-			<group>架線垂直</group>
+			<group>Overhead Wires (Vertical)</group>
 			<name>004</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -114,13 +114,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen006-01a-FENCE-STRUCTURE-1001}">
 			<picture src="kasen6center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-06a-001-FENCE-PICTURE-1001}">
-			<group>架線水平</group>
+			<group>Overhead Wires (Horizontal)</group>
 			<name>006</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -131,13 +131,13 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>3</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen007-01a-FENCE-STRUCTURE-1001}">
 			<picture src="kasen7center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-07a-001-FENCE-PICTURE-1001}">
-			<group>架線水平</group>
+			<group>Overhead Wires (Horizontal)</group>
 			<name>004</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -148,13 +148,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>4</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen008-01a-FENCE-STRUCTURE-1001}">
 			<picture src="kasen8center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-08a-001-FENCE-PICTURE-1001}">
-			<group>架線水平</group>
+			<group>Overhead Wires (Horizontal)</group>
 			<name>004</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -165,13 +165,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>4</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen009-01a-FENCE-STRUCTURE-1001}">
 			<picture src="kasen9center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-09a-001-FENCE-PICTURE-1001}">
-			<group>架線垂直</group>
+			<group>Overhead Wires (Vertical)</group>
 			<name>005</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -182,13 +182,13 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>4</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="picture" id="{rk-kasen010-01a-FENCE-STRUCTURE-1001}">
 			<picture src="kasen10center.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kasen-10a-001-FENCE-PICTURE-1001}">
-			<group>架線垂直</group>
+			<group>Overhead Wires (Vertical)</group>
 			<name>006</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -199,16 +199,30 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>4</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
 				<text contribution="{DD1224B0-B001-1000-hana-4E604F3342C8}" field="description" source="Ballast">バラスト</text>
 				<text contribution="{DD1224B0-B002-1000-hana-4E604F3342C8}" field="description" source="Ballast">バラスト</text>
 				<text contribution="{DD1224B0-B002-1100-hana-4E604F3342C8}" field="description" source="Ballast">バラスト</text>
 				<text contribution="{DD1224B0-B002-1101-hana-4E604F3342C8}" field="description" source="Ballast">バラスト</text>
+				<text contribution="{DD1224B0-K003-1000-hana-4E604F3342C8}" field="name" source="Double-Track (Lower Center)">複線用(中下)</text>
+				<text contribution="{DD1224B0-B001-1000-hana-4E604F3342C8}" field="name" source="Ballast (No Track A)">バラスト（線路無しＡ）</text>
+				<text contribution="{DD1224B0-B002-1000-hana-4E604F3342C8}" field="name" source="Ballast (With Track B)">バラスト（線路有りＢ）</text>
+				<text contribution="{DD1224B0-B002-1100-hana-4E604F3342C8}" field="name" source="Reinforced Ballast (With Grass)">強化バラスト（芝生有）</text>
+				<text contribution="{DD1224B0-B002-1101-hana-4E604F3342C8}" field="name" source="Reinforced Ballast (No Grass)">強化バラスト（芝生無）</text>
+				<text contribution="{rk-kasen-01a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Vertical)">架線垂直</text>
+				<text contribution="{rk-kasen-02a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Vertical)">架線垂直</text>
+				<text contribution="{rk-kasen-04a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Vertical)">架線垂直</text>
+				<text contribution="{rk-kasen-05a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Vertical)">架線垂直</text>
+				<text contribution="{rk-kasen-09a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Vertical)">架線垂直</text>
+				<text contribution="{rk-kasen-10a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Vertical)">架線垂直</text>
+				<text contribution="{rk-kasen-06a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Horizontal)">架線水平</text>
+				<text contribution="{rk-kasen-07a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Horizontal)">架線水平</text>
+				<text contribution="{rk-kasen-08a-001-FENCE-PICTURE-1001}" field="group" source="Overhead Wires (Horizontal)">架線水平</text>
 			</locale>
 		</localizations>
 	</plug-in>

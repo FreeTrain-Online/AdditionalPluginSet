@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>分譲マンション</title>
+		<title>Condominium</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{C8357183-5899-4B14-C477-F7CB5E4DCD21}">
@@ -14,8 +14,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{2B65B244-70A7-4A82-C477-15B31E553D17}">
-			<group>分譲マンション(1x2)</group>
-			<design>シンプルモダン</design>
+			<group>Condominium (1×2)</group>
+			<design>Simple modern</design>
 			<price>150000000</price>
 			<size>2,1</size>
 			<structure>
@@ -92,8 +92,8 @@
 			<category byid="010401" />
 		</contribution>
 		<contribution type="GenericStructure" id="{5531DF59-5ABC-422C-C477-2DE1D4C3127D}">
-			<group>分譲マンション(1x2)</group>
-			<design>欧風レンガ</design>
+			<group>Condominium (1×2)</group>
+			<design>European-style brick</design>
 			<price>190000000</price>
 			<size>2,1</size>
 			<structure>
@@ -163,6 +163,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Condominium">分譲マンション</text>
+				<text contribution="{2B65B244-70A7-4A82-C477-15B31E553D17}" field="group" source="Condominium (1×2)">分譲マンション(1x2)</text>
+				<text contribution="{2B65B244-70A7-4A82-C477-15B31E553D17}" field="design" source="Simple modern">シンプルモダン</text>
+				<text contribution="{5531DF59-5ABC-422C-C477-2DE1D4C3127D}" field="group" source="Condominium (1×2)">分譲マンション(1x2)</text>
+				<text contribution="{5531DF59-5ABC-422C-C477-2DE1D4C3127D}" field="design" source="European-style brick">欧風レンガ</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -2,7 +2,7 @@
 <plug-in>
 		<author>RK</author>
 		<homepage />
-		<title>港クレーン</title>
+		<title>Port Crane</title>
 		<contribution type="trainCar" id="{rk-FreeTrain-FreightCar-picture-kuren}">
 			<class name="freetrain.contributions.train.AsymTrainCarImpl" />
 			<sprite origin="0,0">
@@ -12,10 +12,10 @@
 			<seatedcapacity>0</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{rk-FreeTrain-FreightCar-TrainCar-kuren}">
-			<company>その他</company>
-			<type>港クレーン</type>
-			<name>クレーン</name>
-			<author>Rekka Hanabishi</author>
+			<company>Other</company>
+			<type>Port Crane</type>
+			<name>Crane</name>
+			<author>HanabishiRekka</author>
 			<description>
 		</description>
 			<fare>100</fare>
@@ -29,7 +29,11 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="author" source="HanabishiRekka">花菱烈火</text>
+				<text field="title" source="Port Crane">港クレーン</text>
+				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="name" source="Crane">クレーン</text>
+				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="company" source="Other">その他</text>
+				<text contribution="{rk-FreeTrain-FreightCar-TrainCar-kuren}" field="type" source="Port Crane">港クレーン</text>
 			</locale>
 		</localizations>
 	</plug-in>

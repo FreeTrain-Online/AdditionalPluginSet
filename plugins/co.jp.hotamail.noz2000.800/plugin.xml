@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>京急800形</title>
+    <title>Keikyu 800 series</title>
     <author>Noz</author>
     <homepage />
     <!-- 京急800形先頭車 -->
@@ -37,15 +37,13 @@
     </contribution>
     <contribution type="train" id="{1699C9F1-DF64-4678-9B60-8C9AAB6C800M}">
       <company>Keikyu Corporation</company>
-      <type>800形(中)</type>
+      <type>800 series (Medium speed)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>
-1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
-かつてはD急行などでも使われていました。
-1982年に現在の塗装になりました。
-3、6両編成を用意しております。
-</description>
+      <description>Built in 1978 to speed up express services during rush hour.
+Formerly also used on D-Express services and others.
+Adopted its current livery in 1982.
+Available in 3- and 6-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -62,15 +60,13 @@
     </contribution>
     <contribution type="train" id="{1699C9F1-DF64-4678-9B60-8C9AAB6C800S}">
       <company>Keikyu Corporation</company>
-      <type>800形(低)</type>
+      <type>800 series (Low speed)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>
-1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
-かつてはD急行などでも使われていました。
-1982年に現在の塗装になりました。
-3、6両編成を用意しております。
-</description>
+      <description>Built in 1978 to speed up express services during rush hour.
+Formerly also used on D-Express services and others.
+Adopted its current livery in 1982.
+Available in 3- and 6-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -87,15 +83,13 @@
     </contribution>
     <contribution type="train" id="{1699C9F1-DF64-4678-9B60-8C9AAB6C800F}">
       <company>Keikyu Corporation</company>
-      <type>800形(高)</type>
+      <type>800 series (High speed)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>
-1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
-かつてはD急行などでも使われていました。
-1982年に現在の塗装になりました。
-3、6両編成を用意しております。
-</description>
+      <description>Built in 1978 to speed up express services during rush hour.
+Formerly also used on D-Express services and others.
+Adopted its current livery in 1982.
+Available in 3- and 6-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -118,6 +112,22 @@
         <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800S}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800F}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
         <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800F}" field="name" source="Keikyu Line">京急線</text>
+        <text field="title" source="Keikyu 800 series">京急800形</text>
+        <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800M}" field="description" source="Built in 1978 to speed up express services during rush hour.&#10;Formerly also used on D-Express services and others.&#10;Adopted its current livery in 1982.&#10;Available in 3- and 6-car formations.">1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
+かつてはD急行などでも使われていました。
+1982年に現在の塗装になりました。
+3、6両編成を用意しております。</text>
+        <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800M}" field="type" source="800 series (Medium speed)">800形(中)</text>
+        <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800S}" field="description" source="Built in 1978 to speed up express services during rush hour.&#10;Formerly also used on D-Express services and others.&#10;Adopted its current livery in 1982.&#10;Available in 3- and 6-car formations.">1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
+かつてはD急行などでも使われていました。
+1982年に現在の塗装になりました。
+3、6両編成を用意しております。</text>
+        <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800S}" field="type" source="800 series (Low speed)">800形(低)</text>
+        <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800F}" field="description" source="Built in 1978 to speed up express services during rush hour.&#10;Formerly also used on D-Express services and others.&#10;Adopted its current livery in 1982.&#10;Available in 3- and 6-car formations.">1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
+かつてはD急行などでも使われていました。
+1982年に現在の塗装になりました。
+3、6両編成を用意しております。</text>
+        <text contribution="{1699C9F1-DF64-4678-9B60-8C9AAB6C800F}" field="type" source="800 series (High speed)">800形(高)</text>
       </locale>
     </localizations>
   </plug-in>

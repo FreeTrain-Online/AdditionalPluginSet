@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>マンションセット</title>
+		<title>Apartment Building Set</title>
 		<author>Miha</author>
 		<homepage>http://www5.ocn.ne.jp/~mihata/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.miha" />
@@ -41,7 +41,7 @@
 		</population>
 	</contribution-->
 		<contribution type="GenericStructure" id="{C7536844-7CD0-49e0-8982-2819F5792B32}-gs">
-			<group>マンション(1x1)</group>
+			<group>Apartment Building (1×1)</group>
 			<structure>
 				<category byid="010401" />
 			</structure>
@@ -78,7 +78,7 @@
 			<category byid="010401" />
 		</contribution>
 		<contribution type="GenericStructure" id="{74915C78-348C-4696-8C19-75B9098FB79C}-gs">
-			<group>マンション(1x1)</group>
+			<group>Apartment Building (1×1)</group>
 			<structure>
 				<category byid="010401" />
 			</structure>
@@ -115,7 +115,7 @@
 			<category byid="010401" />
 		</contribution>
 		<contribution type="GenericStructure" id="{985CAC71-11BD-44b7-917E-D6D455CE0143}-gs">
-			<group>分譲マンション(2x2)</group>
+			<group>Condominium (2×2)</group>
 			<structure>
 				<category byid="010401" />
 			</structure>
@@ -152,7 +152,7 @@
 			<category byid="010401" />
 		</contribution>
 		<contribution type="GenericStructure" id="{712E0D9A-1A79-4fd5-A1A5-B08B3336F047}-gs">
-			<group>分譲マンション(3x2)</group>
+			<group>Condominium (3×2)</group>
 			<structure>
 				<category byid="010401" />
 			</structure>
@@ -191,6 +191,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Miha">ミハさん</text>
+				<text field="title" source="Apartment Building Set">マンションセット</text>
+				<text contribution="{C7536844-7CD0-49e0-8982-2819F5792B32}-gs" field="group" source="Apartment Building (1×1)">マンション(1x1)</text>
+				<text contribution="{74915C78-348C-4696-8C19-75B9098FB79C}-gs" field="group" source="Apartment Building (1×1)">マンション(1x1)</text>
+				<text contribution="{985CAC71-11BD-44b7-917E-D6D455CE0143}-gs" field="group" source="Condominium (2×2)">分譲マンション(2x2)</text>
+				<text contribution="{712E0D9A-1A79-4fd5-A1A5-B08B3336F047}-gs" field="group" source="Condominium (3×2)">分譲マンション(3x2)</text>
 			</locale>
 		</localizations>
 	</plug-in>

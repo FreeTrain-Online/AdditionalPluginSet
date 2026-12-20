@@ -128,13 +128,12 @@
 		<!-- 編成の定義 -->
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-DCT85-W}">
 			<company>JR Central</company>
-			<type>KiHa 85 series</type>
-			<name>ワイドビュー気動車</name>
+			<type>KiHa 85 Series</type>
+			<name>Wide View Railcar</name>
 			<author>TAKUROU</author>
-			<description>「キハ85系は、老朽化したキハ80系を置き換える為に導入されました。
- 1989年3月に特急｢ひだ｣(名古屋～高山･富山)に、1992年3月に特急｢南紀｣(名古屋～紀伊勝浦)に投入され、計80両が活躍しています。 
-当初は｢ひだ｣用(キハ85,85-100,84,キロハ84)と｢南紀｣用(キハ85-200,84-200,84-300,キロ85)に分かれて運用されていましたが、 2001年3月のダイヤ改正で｢南紀｣のグリーン車連結を廃止された。
-		</description>
+			<description>The KiHa 85 series was introduced to replace the aging KiHa 80 series.
+It entered service on the Limited Express "Hida" (Nagoya–Takayama/Toyama) in March 1989 and on the Limited Express "Nanki" (Nagoya–Kii-Katsuura) in March 1992, with a total of 80 cars in operation.
+Initially operated in separate fleets for "Hida" (KiHa 85, 85-100, 84, KiRoHa 84) and "Nanki" (KiHa 85-200, 84-200, 84-300, KiRo 85), Green Car service on the "Nanki" was discontinued in the March 2001 timetable revision.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<amenity>120</amenity>
@@ -154,13 +153,12 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECT383-S}">
 			<company>JR Central</company>
-			<type>383 series</type>
-			<name>ワイドビュー電車</name>
+			<type>383 Series</type>
+			<name>Wide View Electric Train</name>
 			<author>TAKUROU</author>
-			<description>しなのの老朽取り替え用として製造された。
-ステンレス車体のVVVFインバータ車で、381系に引き続き展望グリーン車はあるものの、制御車は増解結を考慮した貫通路付きが主体である。
-中央西線・篠ノ井線の特急しなの、急行ちくまに用いられ、一部は大阪や白馬まで足をのばす。
-		</description>
+			<description>Built to replace aging rolling stock on the "Shinano" service.
+A stainless-steel VVVF inverter EMU that retains panoramic Green Cars like the 381 series, while most cab cars feature front gangways to facilitate coupling and uncoupling.
+Operated on the Limited Express "Shinano" and Express "Chikuma" along the Chuo West and Shinonoi lines, with some services extending as far as Osaka and Hakuba.</description>
 			<fare>800</fare>
 			<price>60000000</price>
 			<amenity>130</amenity>
@@ -183,9 +181,17 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{AD070310-7653-11D7-A4B7-DCT85-W}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-DCT85-W}" field="type" source="KiHa 85 series">キハ85系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCT85-W}" field="type" source="KiHa 85 Series">キハ85系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECT383-S}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECT383-S}" field="type" source="383 series">383系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECT383-S}" field="type" source="383 Series">383系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCT85-W}" field="name" source="Wide View Railcar">ワイドビュー気動車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCT85-W}" field="description" source='The KiHa 85 series was introduced to replace the aging KiHa 80 series.&#10;It entered service on the Limited Express "Hida" (Nagoya–Takayama/Toyama) in March 1989 and on the Limited Express "Nanki" (Nagoya–Kii-Katsuura) in March 1992, with a total of 80 cars in operation.&#10;Initially operated in separate fleets for "Hida" (KiHa 85, 85-100, 84, KiRoHa 84) and "Nanki" (KiHa 85-200, 84-200, 84-300, KiRo 85), Green Car service on the "Nanki" was discontinued in the March 2001 timetable revision.'>「キハ85系は、老朽化したキハ80系を置き換える為に導入されました。
+ 1989年3月に特急｢ひだ｣(名古屋～高山･富山)に、1992年3月に特急｢南紀｣(名古屋～紀伊勝浦)に投入され、計80両が活躍しています。 
+当初は｢ひだ｣用(キハ85,85-100,84,キロハ84)と｢南紀｣用(キハ85-200,84-200,84-300,キロ85)に分かれて運用されていましたが、 2001年3月のダイヤ改正で｢南紀｣のグリーン車連結を廃止された。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECT383-S}" field="name" source="Wide View Electric Train">ワイドビュー電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECT383-S}" field="description" source='Built to replace aging rolling stock on the "Shinano" service.&#10;A stainless-steel VVVF inverter EMU that retains panoramic Green Cars like the 381 series, while most cab cars feature front gangways to facilitate coupling and uncoupling.&#10;Operated on the Limited Express "Shinano" and Express "Chikuma" along the Chuo West and Shinonoi lines, with some services extending as far as Osaka and Hakuba.'>しなのの老朽取り替え用として製造された。
+ステンレス車体のVVVFインバータ車で、381系に引き続き展望グリーン車はあるものの、制御車は増解結を考慮した貫通路付きが主体である。
+中央西線・篠ノ井線の特急しなの、急行ちくまに用いられ、一部は大阪や白馬まで足をのばす。</text>
 			</locale>
 		</localizations>
 	</plug-in>

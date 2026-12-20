@@ -27,7 +27,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>烈火バラスト</design>
+			<design>Rekka ballast</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{riorio-HERM-railbuilding-picture-t400A-0001}" />
 			</sprite>
@@ -55,7 +55,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>TAKUROUバラスト</design>
+			<design>TAKUROU ballast</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{riorio-HERM-railbuilding-picture-t400A-0002}" />
 			</sprite>
@@ -72,7 +72,7 @@
 			<category byid="8001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HERM-railbuild-truck-01-739EC56EF56D}">
-			<name>レール運搬用トロッコ</name>
+			<name>Rail Transport Trolley</name>
 			<price>120000</price>
 			<size>1,1</size>
 			<structure>
@@ -83,7 +83,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>烈火バラスト</design>
+			<design>Rekka ballast</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{riorio-HERM-railbuilding-picture-rtruck-0001}" />
 			</sprite>
@@ -94,7 +94,7 @@
 			<category byid="8001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{riorio-HERM-railbuild-truck-02-739EC56EF56D}">
-			<name>レール運搬用トロッコ</name>
+			<name>Rail Transport Trolley</name>
 			<price>120000</price>
 			<size>1,1</size>
 			<structure>
@@ -105,7 +105,7 @@
 				<class name="freetrain.contributions.population.OfficePopulation" />
 				<base>1</base>
 			</population>
-			<design>TAKUROUバラスト</design>
+			<design>TAKUROU ballast</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{riorio-HERM-railbuilding-picture-rtruck-0002}" />
 			</sprite>
@@ -119,6 +119,12 @@
 			<locale lang="ja">
 				<text field="title" source="Track maintenance vehicles">保線車両</text>
 				<text field="author" source="Riorio ← artwork by Hermes">りおりお　←作画Hermes</text>
+				<text contribution="{riorio-HERM-railbuild-truck-01-739EC56EF56D}" field="name" source="Rail Transport Trolley">レール運搬用トロッコ</text>
+				<text contribution="{riorio-HERM-railbuild-truck-01-739EC56EF56D}" field="design" source="Rekka ballast">烈火バラスト</text>
+				<text contribution="{riorio-HERM-railbuild-truck-02-739EC56EF56D}" field="name" source="Rail Transport Trolley">レール運搬用トロッコ</text>
+				<text contribution="{riorio-HERM-railbuild-truck-02-739EC56EF56D}" field="design" source="TAKUROU ballast">TAKUROUバラスト</text>
+				<text contribution="{riorio-HERM-railbuilding-t400-01-9DC15A63C612}" field="design" source="Rekka ballast">烈火バラスト</text>
+				<text contribution="{riorio-HERM-railbuilding-t400-02-9DC15A63C612}" field="design" source="TAKUROU ballast">TAKUROUバラスト</text>
 			</locale>
 		</localizations>
 	</plug-in>

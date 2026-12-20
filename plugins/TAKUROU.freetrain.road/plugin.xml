@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Roads</title>
-		<author>TAKUROU様(XMLコード)/477様＆狼月楼夜(画像)</author>
+		<title>Road</title>
+		<author>TAKUROU (XML code) / 477 &amp; RougetsuRouya (graphics)</author>
 		<homepage>http://www14.big.oir.jp/~ayase/</homepage>
 		<!-- これは、TAKUROU様に作っていただいたプラグインコードを、狼月が追加修正したものです。 -->
 		<!-- また、「線路敷石4」につきましては、477様が作成したものを、追加したものです。 -->
@@ -9,8 +9,8 @@
 		<contribution type="road" id="{FreeTrain-TAKUROU-RoadImg-Isi}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>線路敷石/敷石1</name>
-			<description>線路敷石</description>
+			<name>Rail paving stones/Paving stones 1</name>
+			<description>Rail paving stones</description>
 			<picture src="road_isi.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
@@ -18,8 +18,8 @@
 		<contribution type="road" id="{FreeTrain-TAKUROU-RoadImg-Isi}-2">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>線路敷石/敷石2</name>
-			<description>線路敷石</description>
+			<name>Rail paving stones/Paving stones 2</name>
+			<description>Rail paving stones</description>
 			<picture src="road_isi2.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
@@ -27,8 +27,8 @@
 		<contribution type="road" id="{FreeTrain-TAKUROU-RoadImg-Isi}-3">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>線路敷石/敷石3</name>
-			<description>線路敷石</description>
+			<name>Rail paving stones/Paving stones 3</name>
+			<description>Rail paving stones</description>
 			<picture src="road_isi3.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
@@ -36,14 +36,23 @@
 		<contribution type="road" id="{FreeTrain-TAKUROU-RoadImg-Isi}-4">
 			<style name="railballast" />
 			<class name="freetrain.contributions.road.A3RoadContribution" />
-			<name>線路敷石/敷石4</name>
-			<description>線路敷石</description>
+			<name>Rail paving stones/Paving stones 4</name>
+			<description>Rail paving stones</description>
 			<picture src="road_isi4.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Roads">道路</text>
+				<text field="title" source="Road">道路</text>
+				<text field="author" source="TAKUROU (XML code) / 477 &amp; RougetsuRouya (graphics)">TAKUROU様(XMLコード)/477様＆狼月楼夜(画像)</text>
+				<text contribution="{FreeTrain-TAKUROU-RoadImg-Isi}" field="name" source="Rail paving stones/Paving stones 1">線路敷石/敷石1</text>
+				<text contribution="{FreeTrain-TAKUROU-RoadImg-Isi}" field="description" source="Rail paving stones">線路敷石</text>
+				<text contribution="{FreeTrain-TAKUROU-RoadImg-Isi}-2" field="description" source="Rail paving stones">線路敷石</text>
+				<text contribution="{FreeTrain-TAKUROU-RoadImg-Isi}-2" field="name" source="Rail paving stones/Paving stones 2">線路敷石/敷石2</text>
+				<text contribution="{FreeTrain-TAKUROU-RoadImg-Isi}-3" field="description" source="Rail paving stones">線路敷石</text>
+				<text contribution="{FreeTrain-TAKUROU-RoadImg-Isi}-3" field="name" source="Rail paving stones/Paving stones 3">線路敷石/敷石3</text>
+				<text contribution="{FreeTrain-TAKUROU-RoadImg-Isi}-4" field="description" source="Rail paving stones">線路敷石</text>
+				<text contribution="{FreeTrain-TAKUROU-RoadImg-Isi}-4" field="name" source="Rail paving stones/Paving stones 4">線路敷石/敷石4</text>
 			</locale>
 		</localizations>
 	</plug-in>

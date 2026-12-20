@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>東京地下鉄保管計画その3</title>
+    <title>Tokyo Subway Completion Project Part 3</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 15000系先頭車 -->
@@ -56,7 +56,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TM15000}">
       <company>Tokyo Metro</company>
       <type>15000 series</type>
-      <name>東西線</name>
+      <name>Tozai Line</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>5600000</price>
@@ -72,7 +72,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TM16000}">
       <company>Tokyo Metro</company>
       <type>16000 series</type>
-      <name>千代田線</name>
+      <name>Chiyoda Line</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>5600000</price>
@@ -94,6 +94,9 @@
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TM16000}" field="company" source="Tokyo Metro">東京メトロ</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TM16000}" field="type" source="16000 series">16000系</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TM16000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Tokyo Subway Completion Project Part 3">東京地下鉄保管計画その3</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TM15000}" field="name" source="Tozai Line">東西線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TM16000}" field="name" source="Chiyoda Line">千代田線</text>
       </locale>
     </localizations>
   </plug-in>

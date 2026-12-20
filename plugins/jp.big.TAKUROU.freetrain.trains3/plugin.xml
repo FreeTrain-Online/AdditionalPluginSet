@@ -361,13 +361,12 @@
 		<!-- 編成の定義 -->
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-DCH183-H}">
 			<company>JR Hokkaido</company>
-			<type>KiHa 183 series</type>
-			<name>HET183 北斗</name>
+			<type>KiHa 183 Series</type>
+			<name>HET183 Hokuto</name>
 			<author>TAKUROU</author>
-			<description>「スーパー北斗」の登場に併せて、従来からの「北斗」も大幅なリニューアルが施されました。
-車輌そのものは130km/hの高速運転が可能なように機器類の改造が行われ、室内インテリアも「スーパー北斗」に準じたものになっています。
-グリーン車は２+１配列ハイデッカー車両を併結。
-		</description>
+			<description>Alongside the debut of the "Super Hokuto," the conventional "Hokuto" also underwent major refurbishment.
+Its equipment was upgraded for 130 km/h high-speed operation, and the interior was redesigned to match the "Super Hokuto."
+It includes a high-decker Green Car with 2+1 seating.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<amenity>120</amenity>
@@ -385,13 +384,11 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-DCQ185-Q}">
 			<company>JR Kyushu</company>
-			<type>KiHa 185 series</type>
-			<name>特急「あそ｣「ゆふ」</name>
+			<type>KiHa 185 Series</type>
+			<name>Limited Express "Aso" / "Yufu"</name>
 			<author>TAKUROU</author>
-			<description>国鉄末期に四国島内向けの新性能気動車として投入されたが、ＪＲ四国発足以後に後継の特急車が
-誕生した事で余剰となり、一方で自社内での急行格上げによる特急設定の為、気動車を必要としたＪＲ九州が四国から購入してコーポトレートカラーに
-塗り替えて投入した。当初あそ・ゆふともに独自の塗装をしていたが、車両の共通化により共用の塗装に変った。
-		</description>
+			<description>Originally introduced in the final years of JNR as a modern diesel railcar for Shikoku, it became surplus after JR Shikoku introduced newer Limited Express trains. JR Kyushu, needing diesel railcars to upgrade its Express services to Limited Expresses, purchased them from JR Shikoku and repainted them in its corporate livery.
+Initially, the "Aso" and "Yufu" each wore distinct liveries, before switching to a shared livery when the fleets were pooled.</description>
 			<fare>750</fare>
 			<price>52500000</price>
 			<amenity>120</amenity>
@@ -409,13 +406,12 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-DCS1000-S}">
 			<company>JR Shikoku</company>
-			<type>1000 type</type>
-			<name>一般形気動車</name>
+			<type>1000 Series</type>
+			<name>Ordinary Railcar</name>
 			<author>TAKUROU</author>
-			<description>車内は7000形電車と同様の、車両の片側がロングシート、反対側がクロスシートとなっている「千鳥配置」。
-車両の中央部に両開きの扉があるが、ワンマン運転の時には締め切り、前後の片開き扉からの乗り降りとなる。
-軽快タイプの３扉大型車で400PSエンジンを搭載。徳島・高知方面で活躍。
-		</description>
+			<description>Like the 7000 series EMU, the interior features a staggered seating layout with longitudinal seats on one side and transverse seats on the other.
+A double-leaf door is fitted at the center of the car, but during one-person operation it is kept closed and passengers board and alight via the single-leaf end doors.
+A large, lightweight 3-door car powered by a 400 PS engine, operating in the Tokushima and Kochi areas.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -428,14 +424,13 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW221}">
 			<company>JR West</company>
-			<type>221 series</type>
-			<name>汎用形近郊電車</name>
+			<type>221 Series</type>
+			<name>General-Purpose Commuter Train</name>
 			<author>TAKUROU</author>
-			<description>新快速用117系の置換え、及び老朽化した113系の置換え用として製造された。
-制御方式は211系に準じた添加励磁制御で、2両、4両、6両、8両のどの編成でもMT比を1:1とするためユニット方式車と1M車がある。
-車体は鋼製で３扉転換クロスシートである。
-投入当初は東海道・山陽線新快速、関西線に投入されたが、新快速の130km/h化に伴い新快速からは撤退し、東海道・山陽快速、関西線、奈良線、福知山線など近畿圏で広く使われている。
-		</description>
+			<description>Built to replace the 117 series on Special Rapid services and aging 113 series trains.
+Using field-excitation control similar to the 211 series, both two-car motor units and single-motor (1M) cars were produced to maintain a 1:1 motor-to-trailer ratio across 2-, 4-, 6-, and 8-car formations.
+It features steel bodies with 3 doors per side and reversible transverse seating.
+Initially deployed on Tokaido/Sanyo Line Special Rapid services and the Kansai Line, it withdrew from Special Rapid duties when speeds rose to 130 km/h and is now widely used across the Kinki region on Tokaido/Sanyo Rapid services and the Kansai, Nara, and Fukuchiyama lines.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -456,16 +451,15 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECC313}">
 			<company>JR Central</company>
-			<type>313 series</type>
-			<name>汎用形近郊電車</name>
+			<type>313 Series</type>
+			<name>General-Purpose Commuter Train</name>
 			<author>TAKUROU</author>
-			<description>1999年から合計187両が製造されたＪＲ東海の次世代一般型車両です。
-通勤形からローカル形まで外観など共通化を図っています。
-VVVFインバータ制御による185kW大出力モーターで最高運転速度は120km/h（130km/h対応工事準備）、起動加速度2.6km/h/sという高性能を誇ります。
-車椅子対応座席や車椅子対応トイレなどのバリアフリー設計は共通しています。
-また一方で古タイヤリサイクル床材やポリウレタン座席など低コスト化や低騒音化も図っています。
-ドア開閉チャイムや電光表示もあります。2両編成、3両編成、4両編成とバラエティーに富んだ編成になっている。
-		</description>
+			<description>JR Central's next-generation general-purpose rolling stock, with a total of 187 cars built starting in 1999.
+It standardizes exterior styling and components across commuter through local variants.
+Equipped with VVVF inverter control and high-output 185 kW motors, it boasts a top operating speed of 120 km/h (with preparation for 130 km/h) and starting acceleration of 2.6 km/h/s.
+Barrier-free features such as wheelchair spaces and accessible restrooms are standard across the fleet.
+It also incorporates recycled-tire flooring and polyurethane seating to reduce cost and noise.
+Equipped with door chimes and LED displays, it operates in varied 2-, 3-, and 4-car formations.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>115</amenity>
@@ -488,14 +482,13 @@ VVVFインバータ制御による185kW大出力モーターで最高運転速�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW223_2000}">
 			<company>JR West</company>
-			<type>223 series</type>
-			<name>2000番台近郊電車</name>
+			<type>223 Series</type>
+			<name>2000 Subseries Commuter Train</name>
 			<author>TAKUROU</author>
-			<description>阪神大震災後のＪＲの早期復興で他鉄道からの旅客の流入による乗客増に備えて新快速などが増発される事となり、223系1000番台が新製された。
-続いて増備された2000･3000番台では、さらにコストを抑え、必要最小限の機器構成となっている。 
-また，座席の簡素化および日除けカーテンの廃止なども実施されている。
-新快速の高速化により130km/ｈ対応可能の性能になった。
-		</description>
+			<description>Following JR's rapid recovery after the Great Hanshin Earthquake, the 223 series 1000 subseries was newly built to expand Special Rapid and other services for the influx of passengers from competing lines.
+The subsequent 2000 and 3000 subseries further reduced costs with a streamlined equipment layout.
+Seating was simplified and window sunshades were also eliminated.
+Its performance supports 130 km/h operation for faster Special Rapid services.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -514,12 +507,11 @@ VVVFインバータ制御による185kW大出力モーターで最高運転速�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-DCE110_300A}">
 			<company>JR East</company>
-			<type>KiHa 111–112 series</type>
-			<name>300番台秋田ﾘﾚｰ号</name>
+			<type>KiHa 111/112 Series</type>
+			<name>300 Subseries Akita Relay</name>
 			<author>TAKUROU</author>
-			<description>特急秋田リレー号は新鋭キハ110型気動車を使用した列車で、特急たざわ号のピンチヒッターとして北上線経由で秋田駅から東北新幹線の北上駅までを結んでいた。
-役目を終えたリレー号の気動車であるが廃車されるようなことはなく、車体は飯山線に、内装の転換クロスシートは東海道線の２階建てグリーン車などへの転用された。
-		</description>
+			<description>The Limited Express "Akita Relay" used modern KiHa 110 diesel railcars to fill in for the Limited Express "Tazawa," connecting Akita Station to Kitakami Station on the Tohoku Shinkansen via the Kitakami Line.
+After completing its mission, these railcars were not scrapped: the car bodies were reassigned to the Iiyama Line, while the reversible transverse seats were reused in double-decker Green Cars on the Tokaido Line and elsewhere.</description>
 			<fare>700</fare>
 			<price>49000000</price>
 			<amenity>115</amenity>
@@ -536,14 +528,13 @@ VVVFインバータ制御による185kW大出力モーターで最高運転速�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECC373-C}">
 			<company>JR Central</company>
-			<type>373 series</type>
-			<name>ワイドビュー特急電車</name>
+			<type>373 Series</type>
+			<name>Wide View Limited Express</name>
 			<author>TAKUROU</author>
-			<description>急行東海・富士川の特急化に際して新造された直流用特急車輌。
-普通列車に転用できるようにドアは両開き・大型となっていて、デッキと客室を区切る扉はない。
-また車体は軽量ステンレス製とし、動力車を３両中１両としていることも特徴として挙げられる。
-現在は特急「東海」「富士川」「伊那路」の他、東京ー大垣間を結ぶ夜行快速「ムーンライトながら」、さらには間合い運用で「セントラルライナー」にも投入されている。
-		</description>
+			<description>A DC Limited Express EMU newly built when the Express "Tokai" and "Fujikawa" were upgraded to Limited Expresses.
+To allow use on Local services, it features large double-leaf doors and no partition doors between the vestibules and passenger cabin.
+Other distinctive features include a lightweight stainless-steel body and a ratio of one motor car per three cars.
+In addition to the Limited Express "Tokai," "Fujikawa," and "Inaji," it also operates on the overnight Rapid "Moonlight Nagara" between Tokyo and Ogaki, as well as fill-in duties on the "Central Liner."</description>
 			<fare>700</fare>
 			<price>49000000</price>
 			<amenity>110</amenity>
@@ -561,14 +552,13 @@ VVVFインバータ制御による185kW大出力モーターで最高運転速�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-DCE110-E}">
 			<company>JR East</company>
-			<type>KiHa 110 series</type>
-			<name>汎用型気動車</name>
+			<type>KiHa 110 Series</type>
+			<name>General-Purpose Railcar</name>
 			<author>TAKUROU</author>
-			<description>ローカル線のサービス改善を図るため、ＪＲ東日本が開発した気動車。
-車体の長さ、両運転台または片運転台などで多彩な車両があり、路線条件に応じて使われている。
-1両または、2両編成となっていて、これらを組み合わせて、3～6両で運転できる様になっている。
-キハ100、110系は電車並みの加速性能を持っているため、ローカル線のスピードアップに大きく寄与したほか、釜石線で走行している車両はリクライニングシート、飯山線の車両は展望式の座席配置となっているなど、様々なバリエーションがある。
-		</description>
+			<description>A diesel railcar developed by JR East to improve service on local lines.
+Produced in a variety of configurations—varying in body length and single- or double-cab layouts—to suit different line conditions.
+Built as 1- or 2-car units that can be coupled together to operate in 3- to 6-car formations.
+With acceleration rivaling electric trains, the KiHa 100 and 110 series contributed greatly to speeding up local lines, and include diverse variations such as reclining seats on the Kamaishi Line and panoramic seating arrangements on the Iiyama Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -581,14 +571,13 @@ VVVFインバータ制御による185kW大出力モーターで最高運転速�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-DCE110_200E}">
 			<company>JR East</company>
-			<type>KiHa 111–112 series</type>
-			<name>汎用型気動車</name>
+			<type>KiHa 111/112 Series</type>
+			<name>General-Purpose Railcar</name>
 			<author>TAKUROU</author>
-			<description>ローカル線のサービス改善を図るため、ＪＲ東日本が開発した気動車。
-車体の長さ、両運転台または片運転台などで多彩な車両があり、路線条件に応じて使われている。
-1両または、2両編成となっていて、これらを組み合わせて、3～6両で運転できる様になっている。
-キハ100、110系は電車並みの加速性能を持っているため、ローカル線のスピードアップに大きく寄与したほか、釜石線で走行している車両はリクライニングシート、飯山線の車両は展望式の座席配置となっているなど、様々なバリエーションがある。
-		</description>
+			<description>A diesel railcar developed by JR East to improve service on local lines.
+Produced in a variety of configurations—varying in body length and single- or double-cab layouts—to suit different line conditions.
+Built as 1- or 2-car units that can be coupled together to operate in 3- to 6-car formations.
+With acceleration rivaling electric trains, the KiHa 100 and 110 series contributed greatly to speeding up local lines, and include diverse variations such as reclining seats on the Kamaishi Line and panoramic seating arrangements on the Iiyama Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -608,25 +597,72 @@ VVVFインバータ制御による185kW大出力モーターで最高運転速�
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{AD070310-7653-11D7-A4B7-DCH183-H}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-DCH183-H}" field="type" source="KiHa 183 series">キハ183系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCH183-H}" field="type" source="KiHa 183 Series">キハ183系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-DCQ185-Q}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-DCQ185-Q}" field="type" source="KiHa 185 series">キハ185系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCQ185-Q}" field="type" source="KiHa 185 Series">キハ185系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-DCS1000-S}" field="company" source="JR Shikoku">JR四国</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-DCS1000-S}" field="type" source="1000 type">1000形</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCS1000-S}" field="type" source="1000 Series">1000形</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW221}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW221}" field="type" source="221 series">221系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW221}" field="type" source="221 Series">221系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECC313}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECC313}" field="type" source="313 series">313系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC313}" field="type" source="313 Series">313系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW223_2000}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW223_2000}" field="type" source="223 series">223系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW223_2000}" field="type" source="223 Series">223系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_300A}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_300A}" field="type" source="KiHa 111–112 series">キハ111･112系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_300A}" field="type" source="KiHa 111/112 Series">キハ111･112系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECC373-C}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECC373-C}" field="type" source="373 series">373系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC373-C}" field="type" source="373 Series">373系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-DCE110-E}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-DCE110-E}" field="type" source="KiHa 110 series">キハ110系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110-E}" field="type" source="KiHa 110 Series">キハ110系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_200E}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_200E}" field="type" source="KiHa 111–112 series">キハ111･112系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_200E}" field="type" source="KiHa 111/112 Series">キハ111･112系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCH183-H}" field="name" source="HET183 Hokuto">HET183 北斗</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCH183-H}" field="description" source='Alongside the debut of the "Super Hokuto," the conventional "Hokuto" also underwent major refurbishment.&#10;Its equipment was upgraded for 130 km/h high-speed operation, and the interior was redesigned to match the "Super Hokuto."&#10;It includes a high-decker Green Car with 2+1 seating.'>「スーパー北斗」の登場に併せて、従来からの「北斗」も大幅なリニューアルが施されました。
+車輌そのものは130km/hの高速運転が可能なように機器類の改造が行われ、室内インテリアも「スーパー北斗」に準じたものになっています。
+グリーン車は２+１配列ハイデッカー車両を併結。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCQ185-Q}" field="name" source='Limited Express "Aso" / "Yufu"'>特急「あそ｣「ゆふ」</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCQ185-Q}" field="description" source='Originally introduced in the final years of JNR as a modern diesel railcar for Shikoku, it became surplus after JR Shikoku introduced newer Limited Express trains. JR Kyushu, needing diesel railcars to upgrade its Express services to Limited Expresses, purchased them from JR Shikoku and repainted them in its corporate livery.&#10;Initially, the "Aso" and "Yufu" each wore distinct liveries, before switching to a shared livery when the fleets were pooled.'>国鉄末期に四国島内向けの新性能気動車として投入されたが、ＪＲ四国発足以後に後継の特急車が
+誕生した事で余剰となり、一方で自社内での急行格上げによる特急設定の為、気動車を必要としたＪＲ九州が四国から購入してコーポトレートカラーに
+塗り替えて投入した。当初あそ・ゆふともに独自の塗装をしていたが、車両の共通化により共用の塗装に変った。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCS1000-S}" field="name" source="Ordinary Railcar">一般形気動車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCS1000-S}" field="description" source="Like the 7000 series EMU, the interior features a staggered seating layout with longitudinal seats on one side and transverse seats on the other.&#10;A double-leaf door is fitted at the center of the car, but during one-person operation it is kept closed and passengers board and alight via the single-leaf end doors.&#10;A large, lightweight 3-door car powered by a 400 PS engine, operating in the Tokushima and Kochi areas.">車内は7000形電車と同様の、車両の片側がロングシート、反対側がクロスシートとなっている「千鳥配置」。
+車両の中央部に両開きの扉があるが、ワンマン運転の時には締め切り、前後の片開き扉からの乗り降りとなる。
+軽快タイプの３扉大型車で400PSエンジンを搭載。徳島・高知方面で活躍。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW221}" field="name" source="General-Purpose Commuter Train">汎用形近郊電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW221}" field="description" source="Built to replace the 117 series on Special Rapid services and aging 113 series trains.&#10;Using field-excitation control similar to the 211 series, both two-car motor units and single-motor (1M) cars were produced to maintain a 1:1 motor-to-trailer ratio across 2-, 4-, 6-, and 8-car formations.&#10;It features steel bodies with 3 doors per side and reversible transverse seating.&#10;Initially deployed on Tokaido/Sanyo Line Special Rapid services and the Kansai Line, it withdrew from Special Rapid duties when speeds rose to 130 km/h and is now widely used across the Kinki region on Tokaido/Sanyo Rapid services and the Kansai, Nara, and Fukuchiyama lines.">新快速用117系の置換え、及び老朽化した113系の置換え用として製造された。
+制御方式は211系に準じた添加励磁制御で、2両、4両、6両、8両のどの編成でもMT比を1:1とするためユニット方式車と1M車がある。
+車体は鋼製で３扉転換クロスシートである。
+投入当初は東海道・山陽線新快速、関西線に投入されたが、新快速の130km/h化に伴い新快速からは撤退し、東海道・山陽快速、関西線、奈良線、福知山線など近畿圏で広く使われている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC313}" field="name" source="General-Purpose Commuter Train">汎用形近郊電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC313}" field="description" source="JR Central's next-generation general-purpose rolling stock, with a total of 187 cars built starting in 1999.&#10;It standardizes exterior styling and components across commuter through local variants.&#10;Equipped with VVVF inverter control and high-output 185 kW motors, it boasts a top operating speed of 120 km/h (with preparation for 130 km/h) and starting acceleration of 2.6 km/h/s.&#10;Barrier-free features such as wheelchair spaces and accessible restrooms are standard across the fleet.&#10;It also incorporates recycled-tire flooring and polyurethane seating to reduce cost and noise.&#10;Equipped with door chimes and LED displays, it operates in varied 2-, 3-, and 4-car formations.">1999年から合計187両が製造されたＪＲ東海の次世代一般型車両です。
+通勤形からローカル形まで外観など共通化を図っています。
+VVVFインバータ制御による185kW大出力モーターで最高運転速度は120km/h（130km/h対応工事準備）、起動加速度2.6km/h/sという高性能を誇ります。
+車椅子対応座席や車椅子対応トイレなどのバリアフリー設計は共通しています。
+また一方で古タイヤリサイクル床材やポリウレタン座席など低コスト化や低騒音化も図っています。
+ドア開閉チャイムや電光表示もあります。2両編成、3両編成、4両編成とバラエティーに富んだ編成になっている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW223_2000}" field="name" source="2000 Subseries Commuter Train">2000番台近郊電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW223_2000}" field="description" source="Following JR's rapid recovery after the Great Hanshin Earthquake, the 223 series 1000 subseries was newly built to expand Special Rapid and other services for the influx of passengers from competing lines.&#10;The subsequent 2000 and 3000 subseries further reduced costs with a streamlined equipment layout.&#10;Seating was simplified and window sunshades were also eliminated.&#10;Its performance supports 130 km/h operation for faster Special Rapid services.">阪神大震災後のＪＲの早期復興で他鉄道からの旅客の流入による乗客増に備えて新快速などが増発される事となり、223系1000番台が新製された。
+続いて増備された2000･3000番台では、さらにコストを抑え、必要最小限の機器構成となっている。 
+また，座席の簡素化および日除けカーテンの廃止なども実施されている。
+新快速の高速化により130km/ｈ対応可能の性能になった。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_300A}" field="name" source="300 Subseries Akita Relay">300番台秋田ﾘﾚｰ号</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_300A}" field="description" source='The Limited Express "Akita Relay" used modern KiHa 110 diesel railcars to fill in for the Limited Express "Tazawa," connecting Akita Station to Kitakami Station on the Tohoku Shinkansen via the Kitakami Line.&#10;After completing its mission, these railcars were not scrapped: the car bodies were reassigned to the Iiyama Line, while the reversible transverse seats were reused in double-decker Green Cars on the Tokaido Line and elsewhere.'>特急秋田リレー号は新鋭キハ110型気動車を使用した列車で、特急たざわ号のピンチヒッターとして北上線経由で秋田駅から東北新幹線の北上駅までを結んでいた。
+役目を終えたリレー号の気動車であるが廃車されるようなことはなく、車体は飯山線に、内装の転換クロスシートは東海道線の２階建てグリーン車などへの転用された。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC373-C}" field="name" source="Wide View Limited Express">ワイドビュー特急電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC373-C}" field="description" source='A DC Limited Express EMU newly built when the Express "Tokai" and "Fujikawa" were upgraded to Limited Expresses.&#10;To allow use on Local services, it features large double-leaf doors and no partition doors between the vestibules and passenger cabin.&#10;Other distinctive features include a lightweight stainless-steel body and a ratio of one motor car per three cars.&#10;In addition to the Limited Express "Tokai," "Fujikawa," and "Inaji," it also operates on the overnight Rapid "Moonlight Nagara" between Tokyo and Ogaki, as well as fill-in duties on the "Central Liner."'>急行東海・富士川の特急化に際して新造された直流用特急車輌。
+普通列車に転用できるようにドアは両開き・大型となっていて、デッキと客室を区切る扉はない。
+また車体は軽量ステンレス製とし、動力車を３両中１両としていることも特徴として挙げられる。
+現在は特急「東海」「富士川」「伊那路」の他、東京ー大垣間を結ぶ夜行快速「ムーンライトながら」、さらには間合い運用で「セントラルライナー」にも投入されている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110-E}" field="name" source="General-Purpose Railcar">汎用型気動車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110-E}" field="description" source="A diesel railcar developed by JR East to improve service on local lines.&#10;Produced in a variety of configurations—varying in body length and single- or double-cab layouts—to suit different line conditions.&#10;Built as 1- or 2-car units that can be coupled together to operate in 3- to 6-car formations.&#10;With acceleration rivaling electric trains, the KiHa 100 and 110 series contributed greatly to speeding up local lines, and include diverse variations such as reclining seats on the Kamaishi Line and panoramic seating arrangements on the Iiyama Line.">ローカル線のサービス改善を図るため、ＪＲ東日本が開発した気動車。
+車体の長さ、両運転台または片運転台などで多彩な車両があり、路線条件に応じて使われている。
+1両または、2両編成となっていて、これらを組み合わせて、3～6両で運転できる様になっている。
+キハ100、110系は電車並みの加速性能を持っているため、ローカル線のスピードアップに大きく寄与したほか、釜石線で走行している車両はリクライニングシート、飯山線の車両は展望式の座席配置となっているなど、様々なバリエーションがある。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_200E}" field="name" source="General-Purpose Railcar">汎用型気動車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-DCE110_200E}" field="description" source="A diesel railcar developed by JR East to improve service on local lines.&#10;Produced in a variety of configurations—varying in body length and single- or double-cab layouts—to suit different line conditions.&#10;Built as 1- or 2-car units that can be coupled together to operate in 3- to 6-car formations.&#10;With acceleration rivaling electric trains, the KiHa 100 and 110 series contributed greatly to speeding up local lines, and include diverse variations such as reclining seats on the Kamaishi Line and panoramic seating arrangements on the Iiyama Line.">ローカル線のサービス改善を図るため、ＪＲ東日本が開発した気動車。
+車体の長さ、両運転台または片運転台などで多彩な車両があり、路線条件に応じて使われている。
+1両または、2両編成となっていて、これらを組み合わせて、3～6両で運転できる様になっている。
+キハ100、110系は電車並みの加速性能を持っているため、ローカル線のスピードアップに大きく寄与したほか、釜石線で走行している車両はリクライニングシート、飯山線の車両は展望式の座席配置となっているなど、様々なバリエーションがある。</text>
 			</locale>
 		</localizations>
 	</plug-in>

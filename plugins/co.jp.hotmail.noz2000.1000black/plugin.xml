@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>京急旧1000形（黒幕車）</title>
+    <title>Keikyu Old 1000 series (Black Rollsign)</title>
     <author>Noz</author>
     <homepage />
     <!-- 1000形 先頭車 -->
@@ -46,11 +46,10 @@
     </contribution>
     <contribution type="train" id="{8482AE3A-8EC8-44B8-9D8A-7F9846E19F0C}">
       <company>Keikyu Corporation</company>
-      <type>1000形黒幕車(高)</type>
+      <type>1000 series Black Rollsign (High speed)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>1959年に登場した車両。このFグループは1971年から1978年にかけて製造されたものです。この車両は高速です。2、4、6、8、12（8+4）編成を用意しています。
-</description>
+      <description>First introduced in 1959. This F-group batch was built between 1971 and 1978. This is the high-speed version. Available in 2-, 4-, 6-, 8-, and 12-car (8+4) formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>95</amenity>
@@ -70,11 +69,10 @@
     </contribution>
     <contribution type="train" id="{962B65D1-DE97-4DF1-B147-000542B29262}">
       <company>Keikyu Corporation</company>
-      <type>1000形黒幕車(中)</type>
+      <type>1000 series Black Rollsign (Medium speed)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>1959年に登場した車両。このFグループは1971年から1978年にかけて製造されたものです。この車両は中速です。2、4、6、8、12（8+4）編成を用意しています。
-</description>
+      <description>First introduced in 1959. This F-group batch was built between 1971 and 1978. This is the medium-speed version. Available in 2-, 4-, 6-, 8-, and 12-car (8+4) formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>95</amenity>
@@ -94,11 +92,10 @@
     </contribution>
     <contribution type="train" id="{1BFDB80B-FD4C-4DFD-BD51-0D05E2A21B79}">
       <company>Keikyu Corporation</company>
-      <type>1000形黒幕車(低)</type>
+      <type>1000 series Black Rollsign (Low speed)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>1959年に登場した車両。このFグループは1971年から1978年にかけて製造されたものです。この車両は低速です。2、4、6、8、12（8+4）編成を用意しています。
-</description>
+      <description>First introduced in 1959. This F-group batch was built between 1971 and 1978. This is the low-speed version. Available in 2-, 4-, 6-, 8-, and 12-car (8+4) formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>95</amenity>
@@ -124,6 +121,13 @@
         <text contribution="{962B65D1-DE97-4DF1-B147-000542B29262}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{1BFDB80B-FD4C-4DFD-BD51-0D05E2A21B79}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
         <text contribution="{1BFDB80B-FD4C-4DFD-BD51-0D05E2A21B79}" field="name" source="Keikyu Line">京急線</text>
+        <text field="title" source="Keikyu Old 1000 series (Black Rollsign)">京急旧1000形（黒幕車）</text>
+        <text contribution="{8482AE3A-8EC8-44B8-9D8A-7F9846E19F0C}" field="description" source="First introduced in 1959. This F-group batch was built between 1971 and 1978. This is the high-speed version. Available in 2-, 4-, 6-, 8-, and 12-car (8+4) formations.">1959年に登場した車両。このFグループは1971年から1978年にかけて製造されたものです。この車両は高速です。2、4、6、8、12（8+4）編成を用意しています。</text>
+        <text contribution="{8482AE3A-8EC8-44B8-9D8A-7F9846E19F0C}" field="type" source="1000 series Black Rollsign (High speed)">1000形黒幕車(高)</text>
+        <text contribution="{962B65D1-DE97-4DF1-B147-000542B29262}" field="description" source="First introduced in 1959. This F-group batch was built between 1971 and 1978. This is the medium-speed version. Available in 2-, 4-, 6-, 8-, and 12-car (8+4) formations.">1959年に登場した車両。このFグループは1971年から1978年にかけて製造されたものです。この車両は中速です。2、4、6、8、12（8+4）編成を用意しています。</text>
+        <text contribution="{962B65D1-DE97-4DF1-B147-000542B29262}" field="type" source="1000 series Black Rollsign (Medium speed)">1000形黒幕車(中)</text>
+        <text contribution="{1BFDB80B-FD4C-4DFD-BD51-0D05E2A21B79}" field="description" source="First introduced in 1959. This F-group batch was built between 1971 and 1978. This is the low-speed version. Available in 2-, 4-, 6-, 8-, and 12-car (8+4) formations.">1959年に登場した車両。このFグループは1971年から1978年にかけて製造されたものです。この車両は低速です。2、4、6、8、12（8+4）編成を用意しています。</text>
+        <text contribution="{1BFDB80B-FD4C-4DFD-BD51-0D05E2A21B79}" field="type" source="1000 series Black Rollsign (Low speed)">1000形黒幕車(低)</text>
       </locale>
     </localizations>
   </plug-in>

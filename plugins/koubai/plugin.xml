@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>地表</title>
+		<title>Ground Surface</title>
 		<author>rk</author>
 		<homepage />
 		<contribution type="picture" id="{rk-00A1-FENCE-STRUCTURE-1001}">
@@ -433,7 +433,7 @@
 			<picture src="354.png" />
 		</contribution>
 		<contribution type="land" id="{rk-00A1-FENCE-PICTURE-1001}">
-			<group>勾配単線</group>
+			<group>Single-Track Gradient</group>
 			<name>Gradient 01</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -444,10 +444,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A1-FENCE-PICTURE-1002}">
-			<group>勾配単線</group>
+			<group>Single-Track Gradient</group>
 			<name>Gradient 02</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -458,10 +458,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A1-FENCE-PICTURE-1003}">
-			<group>勾配単線</group>
+			<group>Single-Track Gradient</group>
 			<name>Gradient 03</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -472,10 +472,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A1-FENCE-PICTURE-1004}">
-			<group>勾配単線</group>
+			<group>Single-Track Gradient</group>
 			<name>Gradient 04</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -486,10 +486,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A5-FENCE-PICTURE-1004}">
-			<group>勾配単線</group>
+			<group>Single-Track Gradient</group>
 			<name>Gradient 05</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -500,10 +500,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A6-FENCE-PICTURE-1004}">
-			<group>勾配単線</group>
+			<group>Single-Track Gradient</group>
 			<name>Gradient 06</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -514,10 +514,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A7-FENCE-PICTURE-1004}">
-			<group>勾配単線</group>
+			<group>Single-Track Gradient</group>
 			<name>Gradient 07</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -528,10 +528,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A8-FENCE-PICTURE-1004}">
-			<group>勾配単線</group>
+			<group>Single-Track Gradient</group>
 			<name>Gradient 08</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -542,10 +542,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A9-FENCE-PICTURE-1004}">
-			<group>勾配複線１</group>
+			<group>Double-Track Gradient 1</group>
 			<name>Gradient 09</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -556,10 +556,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A10-FENCE-PICTURE-1004}">
-			<group>勾配複線１</group>
+			<group>Double-Track Gradient 1</group>
 			<name>Gradient 10</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -570,10 +570,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A11-FENCE-PICTURE-1004}">
-			<group>勾配複線１</group>
+			<group>Double-Track Gradient 1</group>
 			<name>Gradient 11</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -584,10 +584,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A12-FENCE-PICTURE-1004}">
-			<group>勾配複線１</group>
+			<group>Double-Track Gradient 1</group>
 			<name>Gradient 12</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -598,10 +598,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A17-FENCE-PICTURE-1004}">
-			<group>勾配複線１</group>
+			<group>Double-Track Gradient 1</group>
 			<name>Gradient 09</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -612,10 +612,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A18-FENCE-PICTURE-1004}">
-			<group>勾配複線１</group>
+			<group>Double-Track Gradient 1</group>
 			<name>Gradient 10</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -626,10 +626,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A19-FENCE-PICTURE-1004}">
-			<group>勾配複線１</group>
+			<group>Double-Track Gradient 1</group>
 			<name>Gradient 11</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -640,10 +640,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A20-FENCE-PICTURE-1004}">
-			<group>勾配複線１</group>
+			<group>Double-Track Gradient 1</group>
 			<name>Gradient 12</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -654,10 +654,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A13-FENCE-PICTURE-1004}">
-			<group>勾配複線２</group>
+			<group>Double-Track Gradient 2</group>
 			<name>Gradient 09</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -668,10 +668,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A14-FENCE-PICTURE-1004}">
-			<group>勾配複線２</group>
+			<group>Double-Track Gradient 2</group>
 			<name>Gradient 10</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -682,10 +682,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A15-FENCE-PICTURE-1004}">
-			<group>勾配複線２</group>
+			<group>Double-Track Gradient 2</group>
 			<name>Gradient 11</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -696,10 +696,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A16-FENCE-PICTURE-1004}">
-			<group>勾配複線２</group>
+			<group>Double-Track Gradient 2</group>
 			<name>Gradient 12</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -710,10 +710,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A21-FENCE-PICTURE-1004}">
-			<group>勾配複線２</group>
+			<group>Double-Track Gradient 2</group>
 			<name>Gradient 21</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -724,10 +724,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A22-FENCE-PICTURE-1004}">
-			<group>勾配複線２</group>
+			<group>Double-Track Gradient 2</group>
 			<name>Gradient 22</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -738,10 +738,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A23-FENCE-PICTURE-1004}">
-			<group>勾配複線２</group>
+			<group>Double-Track Gradient 2</group>
 			<name>Gradient 23</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -752,10 +752,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A24-FENCE-PICTURE-1004}">
-			<group>勾配複線２</group>
+			<group>Double-Track Gradient 2</group>
 			<name>Gradient 24</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -766,10 +766,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A101-FENCE-PICTURE-1004}">
-			<group>勾配単線盛土</group>
+			<group>Single-Track Gradient Embankment</group>
 			<name>Gradient 101</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -780,10 +780,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A102-FENCE-PICTURE-1004}">
-			<group>勾配単線盛土</group>
+			<group>Single-Track Gradient Embankment</group>
 			<name>Gradient 102</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -794,10 +794,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A103-FENCE-PICTURE-1004}">
-			<group>勾配単線盛土</group>
+			<group>Single-Track Gradient Embankment</group>
 			<name>Gradient 103</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -808,10 +808,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A104-FENCE-PICTURE-1004}">
-			<group>勾配単線盛土</group>
+			<group>Single-Track Gradient Embankment</group>
 			<name>Gradient 104</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -822,10 +822,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A129-FENCE-PICTURE-1004}">
-			<group>勾配単線盛土</group>
+			<group>Single-Track Gradient Embankment</group>
 			<name>Gradient 129</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -836,10 +836,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A130-FENCE-PICTURE-1004}">
-			<group>勾配単線盛土</group>
+			<group>Single-Track Gradient Embankment</group>
 			<name>Gradient 130</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -850,10 +850,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A131-FENCE-PICTURE-1004}">
-			<group>勾配単線盛土</group>
+			<group>Single-Track Gradient Embankment</group>
 			<name>Gradient 131</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -864,10 +864,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A132-FENCE-PICTURE-1004}">
-			<group>勾配単線盛土</group>
+			<group>Single-Track Gradient Embankment</group>
 			<name>Gradient 132</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -878,10 +878,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A109-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土１</group>
+			<group>Double-Track Embankment Gradient 1</group>
 			<name>Gradient 109</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -892,10 +892,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A110-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土１</group>
+			<group>Double-Track Embankment Gradient 1</group>
 			<name>Gradient 110</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -906,10 +906,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A111-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土１</group>
+			<group>Double-Track Embankment Gradient 1</group>
 			<name>Gradient 111</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -920,10 +920,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A112-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土１</group>
+			<group>Double-Track Embankment Gradient 1</group>
 			<name>Gradient 112</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -934,10 +934,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A125-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土１</group>
+			<group>Double-Track Embankment Gradient 1</group>
 			<name>Gradient 125</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -948,10 +948,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A126-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土１</group>
+			<group>Double-Track Embankment Gradient 1</group>
 			<name>Gradient 126</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -962,10 +962,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A127-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土１</group>
+			<group>Double-Track Embankment Gradient 1</group>
 			<name>Gradient 127</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -976,10 +976,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A128-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土１</group>
+			<group>Double-Track Embankment Gradient 1</group>
 			<name>Gradient 128</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -990,10 +990,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A113-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土２</group>
+			<group>Double-Track Embankment Gradient 2</group>
 			<name>Gradient 113</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1004,10 +1004,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A114-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土２</group>
+			<group>Double-Track Embankment Gradient 2</group>
 			<name>Gradient 114</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1018,10 +1018,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A115-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土２</group>
+			<group>Double-Track Embankment Gradient 2</group>
 			<name>Gradient 115</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1032,10 +1032,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A116-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土２</group>
+			<group>Double-Track Embankment Gradient 2</group>
 			<name>Gradient 116</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1046,10 +1046,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A133-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土２</group>
+			<group>Double-Track Embankment Gradient 2</group>
 			<name>Gradient 133</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1060,10 +1060,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A134-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土２</group>
+			<group>Double-Track Embankment Gradient 2</group>
 			<name>Gradient 134</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1074,10 +1074,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A135-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土２</group>
+			<group>Double-Track Embankment Gradient 2</group>
 			<name>Gradient 135</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1088,10 +1088,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A136-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土２</group>
+			<group>Double-Track Embankment Gradient 2</group>
 			<name>Gradient 136</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1102,10 +1102,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A117-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土中</group>
+			<group>Double-Track Embankment Gradient (Center)</group>
 			<name>Gradient 117</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1116,10 +1116,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A118-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土中</group>
+			<group>Double-Track Embankment Gradient (Center)</group>
 			<name>Gradient 118</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1130,10 +1130,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A119-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土中</group>
+			<group>Double-Track Embankment Gradient (Center)</group>
 			<name>Gradient 119</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1144,10 +1144,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A120-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土中</group>
+			<group>Double-Track Embankment Gradient (Center)</group>
 			<name>Gradient 120</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1158,10 +1158,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A121-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土中</group>
+			<group>Double-Track Embankment Gradient (Center)</group>
 			<name>Gradient 121</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1172,10 +1172,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A122-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土中</group>
+			<group>Double-Track Embankment Gradient (Center)</group>
 			<name>Gradient 122</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1186,10 +1186,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A123-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土中</group>
+			<group>Double-Track Embankment Gradient (Center)</group>
 			<name>Gradient 123</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1200,10 +1200,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A124-FENCE-PICTURE-1004}">
-			<group>勾配複線盛土中</group>
+			<group>Double-Track Embankment Gradient (Center)</group>
 			<name>Gradient 124</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1214,10 +1214,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A201-FENCE-PICTURE-1001}">
-			<group>勾配単線RC</group>
+			<group>Single-Track RC Gradient</group>
 			<name>Gradient 201</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1228,10 +1228,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A202-FENCE-PICTURE-1002}">
-			<group>勾配単線RC</group>
+			<group>Single-Track RC Gradient</group>
 			<name>Gradient 202</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1242,10 +1242,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A203-FENCE-PICTURE-1003}">
-			<group>勾配単線RC</group>
+			<group>Single-Track RC Gradient</group>
 			<name>Gradient 203</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1256,10 +1256,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A204-FENCE-PICTURE-1004}">
-			<group>勾配単線RC</group>
+			<group>Single-Track RC Gradient</group>
 			<name>Gradient 204</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1270,10 +1270,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A205-FENCE-PICTURE-1001}">
-			<group>勾配単線RC</group>
+			<group>Single-Track RC Gradient</group>
 			<name>Gradient 205</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1284,10 +1284,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A206-FENCE-PICTURE-1002}">
-			<group>勾配単線RC</group>
+			<group>Single-Track RC Gradient</group>
 			<name>Gradient 206</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1298,10 +1298,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A207-FENCE-PICTURE-1003}">
-			<group>勾配単線RC</group>
+			<group>Single-Track RC Gradient</group>
 			<name>Gradient 207</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1312,10 +1312,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A208-FENCE-PICTURE-1004}">
-			<group>勾配単線RC</group>
+			<group>Single-Track RC Gradient</group>
 			<name>Gradient 208</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1326,10 +1326,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A209-FENCE-PICTURE-1001}">
-			<group>勾配複線RC１</group>
+			<group>Double-Track RC Gradient 1</group>
 			<name>Gradient 209</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1340,10 +1340,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A210-FENCE-PICTURE-1002}">
-			<group>勾配複線RC１</group>
+			<group>Double-Track RC Gradient 1</group>
 			<name>Gradient 210</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1354,10 +1354,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A211-FENCE-PICTURE-1003}">
-			<group>勾配複線RC１</group>
+			<group>Double-Track RC Gradient 1</group>
 			<name>Gradient 211</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1368,10 +1368,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A212-FENCE-PICTURE-1004}">
-			<group>勾配複線RC１</group>
+			<group>Double-Track RC Gradient 1</group>
 			<name>Gradient 212</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1382,10 +1382,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A213-FENCE-PICTURE-1001}">
-			<group>勾配複線RC１</group>
+			<group>Double-Track RC Gradient 1</group>
 			<name>Gradient 213</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1396,10 +1396,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A214-FENCE-PICTURE-1002}">
-			<group>勾配複線RC１</group>
+			<group>Double-Track RC Gradient 1</group>
 			<name>Gradient 214</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1410,10 +1410,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A215-FENCE-PICTURE-1003}">
-			<group>勾配複線RC１</group>
+			<group>Double-Track RC Gradient 1</group>
 			<name>Gradient 215</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1424,10 +1424,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A216-FENCE-PICTURE-1004}">
-			<group>勾配複線RC１</group>
+			<group>Double-Track RC Gradient 1</group>
 			<name>Gradient 216</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1438,10 +1438,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A217-FENCE-PICTURE-1003}">
-			<group>勾配複線RC２</group>
+			<group>Double-Track RC Gradient 2</group>
 			<name>Gradient 217</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1452,10 +1452,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A218-FENCE-PICTURE-1003}">
-			<group>勾配複線RC２</group>
+			<group>Double-Track RC Gradient 2</group>
 			<name>Gradient 218</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1466,10 +1466,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A219-FENCE-PICTURE-1003}">
-			<group>勾配複線RC２</group>
+			<group>Double-Track RC Gradient 2</group>
 			<name>Gradient 219</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1480,10 +1480,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A220-FENCE-PICTURE-1004}">
-			<group>勾配複線RC２</group>
+			<group>Double-Track RC Gradient 2</group>
 			<name>Gradient 220</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1494,10 +1494,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A221-FENCE-PICTURE-1003}">
-			<group>勾配複線RC２</group>
+			<group>Double-Track RC Gradient 2</group>
 			<name>Gradient 221</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1508,10 +1508,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A222-FENCE-PICTURE-1003}">
-			<group>勾配複線RC２</group>
+			<group>Double-Track RC Gradient 2</group>
 			<name>Gradient 222</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1522,10 +1522,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A223-FENCE-PICTURE-1003}">
-			<group>勾配複線RC２</group>
+			<group>Double-Track RC Gradient 2</group>
 			<name>Gradient 223</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1536,10 +1536,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A224-FENCE-PICTURE-1004}">
-			<group>勾配複線RC２</group>
+			<group>Double-Track RC Gradient 2</group>
 			<name>Gradient 224</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1550,10 +1550,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A225-FENCE-PICTURE-1001}">
-			<group>勾配単線Ｔ</group>
+			<group>Single-Track T Gradient</group>
 			<name>Gradient 225</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1564,10 +1564,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A226-FENCE-PICTURE-1002}">
-			<group>勾配単線Ｔ</group>
+			<group>Single-Track T Gradient</group>
 			<name>Gradient 226</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1578,10 +1578,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A227-FENCE-PICTURE-1003}">
-			<group>勾配単線Ｔ</group>
+			<group>Single-Track T Gradient</group>
 			<name>Gradient 227</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1592,10 +1592,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A228-FENCE-PICTURE-1004}">
-			<group>勾配単線Ｔ</group>
+			<group>Single-Track T Gradient</group>
 			<name>Gradient 228</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1606,10 +1606,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A229-FENCE-PICTURE-1001}">
-			<group>勾配単線Ｔ</group>
+			<group>Single-Track T Gradient</group>
 			<name>Gradient 229</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1620,10 +1620,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A230-FENCE-PICTURE-1002}">
-			<group>勾配単線Ｔ</group>
+			<group>Single-Track T Gradient</group>
 			<name>Gradient 230</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1634,10 +1634,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A231-FENCE-PICTURE-1003}">
-			<group>勾配単線Ｔ</group>
+			<group>Single-Track T Gradient</group>
 			<name>Gradient 231</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1648,10 +1648,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A232-FENCE-PICTURE-1004}">
-			<group>勾配単線Ｔ</group>
+			<group>Single-Track T Gradient</group>
 			<name>Gradient 0232</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1662,10 +1662,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A233-FENCE-PICTURE-1001}">
-			<group>勾配複線Ｔ１</group>
+			<group>Double-Track T Gradient 1</group>
 			<name>Gradient 233</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1676,10 +1676,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A234-FENCE-PICTURE-1002}">
-			<group>勾配複線Ｔ１</group>
+			<group>Double-Track T Gradient 1</group>
 			<name>Gradient 234</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1690,10 +1690,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A235-FENCE-PICTURE-1003}">
-			<group>勾配複線Ｔ１</group>
+			<group>Double-Track T Gradient 1</group>
 			<name>Gradient 235</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1704,10 +1704,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A236-FENCE-PICTURE-1004}">
-			<group>勾配複線Ｔ１</group>
+			<group>Double-Track T Gradient 1</group>
 			<name>Gradient 0236</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1718,10 +1718,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A237-FENCE-PICTURE-1001}">
-			<group>勾配複線Ｔ１</group>
+			<group>Double-Track T Gradient 1</group>
 			<name>Gradient 237</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1732,10 +1732,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A238-FENCE-PICTURE-1002}">
-			<group>勾配複線Ｔ１</group>
+			<group>Double-Track T Gradient 1</group>
 			<name>Gradient 238</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1746,10 +1746,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A239-FENCE-PICTURE-1003}">
-			<group>勾配複線Ｔ１</group>
+			<group>Double-Track T Gradient 1</group>
 			<name>Gradient 239</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1760,10 +1760,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A240-FENCE-PICTURE-1004}">
-			<group>勾配複線Ｔ１</group>
+			<group>Double-Track T Gradient 1</group>
 			<name>Gradient 0240</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1774,10 +1774,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A241-FENCE-PICTURE-1001}">
-			<group>勾配複線Ｔ２</group>
+			<group>Double-Track T Gradient 2</group>
 			<name>Gradient 241</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1788,10 +1788,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A242-FENCE-PICTURE-1002}">
-			<group>勾配複線Ｔ２</group>
+			<group>Double-Track T Gradient 2</group>
 			<name>Gradient 242</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1802,10 +1802,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A243-FENCE-PICTURE-1003}">
-			<group>勾配複線Ｔ２</group>
+			<group>Double-Track T Gradient 2</group>
 			<name>Gradient 243</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1816,10 +1816,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A244-FENCE-PICTURE-1004}">
-			<group>勾配複線Ｔ２</group>
+			<group>Double-Track T Gradient 2</group>
 			<name>Gradient 0244</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1830,10 +1830,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A245-FENCE-PICTURE-1001}">
-			<group>勾配複線Ｔ２</group>
+			<group>Double-Track T Gradient 2</group>
 			<name>Gradient 245</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1844,10 +1844,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A246-FENCE-PICTURE-1002}">
-			<group>勾配複線Ｔ２</group>
+			<group>Double-Track T Gradient 2</group>
 			<name>Gradient 246</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1858,10 +1858,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A247-FENCE-PICTURE-1003}">
-			<group>勾配複線Ｔ２</group>
+			<group>Double-Track T Gradient 2</group>
 			<name>Gradient 247</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1872,10 +1872,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A248-FENCE-PICTURE-1004}">
-			<group>勾配複線Ｔ２</group>
+			<group>Double-Track T Gradient 2</group>
 			<name>Gradient 0248</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1886,10 +1886,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A249-FENCE-PICTURE-1002}">
-			<group>勾配複線Ｔ中１</group>
+			<group>Double-Track T Gradient (Center 1)</group>
 			<name>Gradient 249</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1900,10 +1900,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A250-FENCE-PICTURE-1002}">
-			<group>勾配複線Ｔ中１</group>
+			<group>Double-Track T Gradient (Center 1)</group>
 			<name>Gradient 250</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1914,10 +1914,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A251-FENCE-PICTURE-1003}">
-			<group>勾配複線Ｔ中１</group>
+			<group>Double-Track T Gradient (Center 1)</group>
 			<name>Gradient 251</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1928,10 +1928,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A252-FENCE-PICTURE-1004}">
-			<group>勾配複線Ｔ中１</group>
+			<group>Double-Track T Gradient (Center 1)</group>
 			<name>Gradient 0252</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1942,10 +1942,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A253-FENCE-PICTURE-1002}">
-			<group>勾配複線Ｔ中１</group>
+			<group>Double-Track T Gradient (Center 1)</group>
 			<name>Gradient 253</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1956,10 +1956,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A254-FENCE-PICTURE-1002}">
-			<group>勾配複線Ｔ中１</group>
+			<group>Double-Track T Gradient (Center 1)</group>
 			<name>Gradient 254</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1970,10 +1970,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A255-FENCE-PICTURE-1003}">
-			<group>勾配複線Ｔ中１</group>
+			<group>Double-Track T Gradient (Center 1)</group>
 			<name>Gradient 255</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1984,10 +1984,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A256-FENCE-PICTURE-1004}">
-			<group>勾配複線Ｔ中１</group>
+			<group>Double-Track T Gradient (Center 1)</group>
 			<name>Gradient 0256</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1998,10 +1998,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A257-FENCE-PICTURE-1004}">
-			<group>勾配複線Ｔ中２</group>
+			<group>Double-Track T Gradient (Center 2)</group>
 			<name>Gradient 0257</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2012,10 +2012,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A258-FENCE-PICTURE-1004}">
-			<group>勾配複線Ｔ中３</group>
+			<group>Double-Track T Gradient (Center 3)</group>
 			<name>Gradient 0258</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2026,10 +2026,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A300-FENCE-PICTURE-1001}">
-			<group>勾配単線丸</group>
+			<group>Single-Track Round Gradient</group>
 			<name>Gradient 300</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2040,10 +2040,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A301-FENCE-PICTURE-1002}">
-			<group>勾配単線丸</group>
+			<group>Single-Track Round Gradient</group>
 			<name>Gradient 301</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2054,10 +2054,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A302-FENCE-PICTURE-1003}">
-			<group>勾配単線丸</group>
+			<group>Single-Track Round Gradient</group>
 			<name>Gradient 302</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2068,10 +2068,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A303-FENCE-PICTURE-1004}">
-			<group>勾配単線丸</group>
+			<group>Single-Track Round Gradient</group>
 			<name>Gradient 303</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2082,10 +2082,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A304-FENCE-PICTURE-1001}">
-			<group>勾配単線丸</group>
+			<group>Single-Track Round Gradient</group>
 			<name>Gradient 304</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2096,10 +2096,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A305-FENCE-PICTURE-1002}">
-			<group>勾配単線丸</group>
+			<group>Single-Track Round Gradient</group>
 			<name>Gradient 305</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2110,10 +2110,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A306-FENCE-PICTURE-1003}">
-			<group>勾配単線丸</group>
+			<group>Single-Track Round Gradient</group>
 			<name>Gradient 306</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2124,10 +2124,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A307-FENCE-PICTURE-1004}">
-			<group>勾配単線丸</group>
+			<group>Single-Track Round Gradient</group>
 			<name>Gradient 307</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2138,10 +2138,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A308-FENCE-PICTURE-1001}">
-			<group>勾配複線丸１</group>
+			<group>Double-Track Round Gradient 1</group>
 			<name>Gradient 308</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2152,10 +2152,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A309-FENCE-PICTURE-1002}">
-			<group>勾配複線丸１</group>
+			<group>Double-Track Round Gradient 1</group>
 			<name>Gradient 309</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2166,10 +2166,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A310-FENCE-PICTURE-1003}">
-			<group>勾配複線丸１</group>
+			<group>Double-Track Round Gradient 1</group>
 			<name>Gradient 310</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2180,10 +2180,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A311-FENCE-PICTURE-1004}">
-			<group>勾配複線丸１</group>
+			<group>Double-Track Round Gradient 1</group>
 			<name>Gradient 311</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2194,10 +2194,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A312-FENCE-PICTURE-1001}">
-			<group>勾配複線丸１</group>
+			<group>Double-Track Round Gradient 1</group>
 			<name>Gradient 312</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2208,10 +2208,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A313-FENCE-PICTURE-1002}">
-			<group>勾配複線丸１</group>
+			<group>Double-Track Round Gradient 1</group>
 			<name>Gradient 313</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2222,10 +2222,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A314-FENCE-PICTURE-1003}">
-			<group>勾配複線丸１</group>
+			<group>Double-Track Round Gradient 1</group>
 			<name>Gradient 314</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2236,10 +2236,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A315-FENCE-PICTURE-1004}">
-			<group>勾配複線丸１</group>
+			<group>Double-Track Round Gradient 1</group>
 			<name>Gradient 315</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2250,10 +2250,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A316-FENCE-PICTURE-1001}">
-			<group>勾配複線丸２</group>
+			<group>Double-Track Round Gradient 2</group>
 			<name>Gradient 316</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2264,10 +2264,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A317-FENCE-PICTURE-1002}">
-			<group>勾配複線丸２</group>
+			<group>Double-Track Round Gradient 2</group>
 			<name>Gradient 317</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2278,10 +2278,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A318-FENCE-PICTURE-1003}">
-			<group>勾配複線丸２</group>
+			<group>Double-Track Round Gradient 2</group>
 			<name>Gradient 318</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2292,10 +2292,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A319-FENCE-PICTURE-1004}">
-			<group>勾配複線丸２</group>
+			<group>Double-Track Round Gradient 2</group>
 			<name>Gradient 319</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2306,10 +2306,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A320-FENCE-PICTURE-1001}">
-			<group>勾配複線丸２</group>
+			<group>Double-Track Round Gradient 2</group>
 			<name>Gradient 320</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2320,10 +2320,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A321-FENCE-PICTURE-1002}">
-			<group>勾配複線丸２</group>
+			<group>Double-Track Round Gradient 2</group>
 			<name>Gradient 321</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2334,10 +2334,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A322-FENCE-PICTURE-1003}">
-			<group>勾配複線丸２</group>
+			<group>Double-Track Round Gradient 2</group>
 			<name>Gradient 322</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2348,10 +2348,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A323-FENCE-PICTURE-1004}">
-			<group>勾配複線丸２</group>
+			<group>Double-Track Round Gradient 2</group>
 			<name>Gradient 323</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2362,10 +2362,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A350-FENCE-PICTURE-1004}">
-			<group>勾配その他丸</group>
+			<group>Other Round Gradient</group>
 			<name>Gradient 350</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2376,10 +2376,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A351-FENCE-PICTURE-1003}">
-			<group>勾配その他丸</group>
+			<group>Other Round Gradient</group>
 			<name>Gradient 351</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2390,10 +2390,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A352-FENCE-PICTURE-1003}">
-			<group>勾配その他丸</group>
+			<group>Other Round Gradient</group>
 			<name>Gradient 351</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2404,10 +2404,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A353-FENCE-PICTURE-1003}">
-			<group>勾配その他丸</group>
+			<group>Other Round Gradient</group>
 			<name>Gradient 353</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2418,10 +2418,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{rk-00A354-FENCE-PICTURE-1003}">
-			<group>勾配その他丸</group>
+			<group>Other Round Gradient</group>
 			<name>Gradient 354</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2432,7 +2432,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
@@ -2579,6 +2579,150 @@
 				<text contribution="{rk-00A352-FENCE-PICTURE-1003}" field="name" source="Gradient 351">勾配351</text>
 				<text contribution="{rk-00A353-FENCE-PICTURE-1003}" field="name" source="Gradient 353">勾配353</text>
 				<text contribution="{rk-00A354-FENCE-PICTURE-1003}" field="name" source="Gradient 354">勾配354</text>
+				<text field="title" source="Ground Surface">地表</text>
+				<text contribution="{rk-00A1-FENCE-PICTURE-1001}" field="group" source="Single-Track Gradient">勾配単線</text>
+				<text contribution="{rk-00A1-FENCE-PICTURE-1002}" field="group" source="Single-Track Gradient">勾配単線</text>
+				<text contribution="{rk-00A1-FENCE-PICTURE-1003}" field="group" source="Single-Track Gradient">勾配単線</text>
+				<text contribution="{rk-00A1-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient">勾配単線</text>
+				<text contribution="{rk-00A5-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient">勾配単線</text>
+				<text contribution="{rk-00A6-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient">勾配単線</text>
+				<text contribution="{rk-00A7-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient">勾配単線</text>
+				<text contribution="{rk-00A8-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient">勾配単線</text>
+				<text contribution="{rk-00A9-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 1">勾配複線１</text>
+				<text contribution="{rk-00A10-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 1">勾配複線１</text>
+				<text contribution="{rk-00A11-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 1">勾配複線１</text>
+				<text contribution="{rk-00A12-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 1">勾配複線１</text>
+				<text contribution="{rk-00A17-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 1">勾配複線１</text>
+				<text contribution="{rk-00A18-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 1">勾配複線１</text>
+				<text contribution="{rk-00A19-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 1">勾配複線１</text>
+				<text contribution="{rk-00A20-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 1">勾配複線１</text>
+				<text contribution="{rk-00A13-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 2">勾配複線２</text>
+				<text contribution="{rk-00A14-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 2">勾配複線２</text>
+				<text contribution="{rk-00A15-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 2">勾配複線２</text>
+				<text contribution="{rk-00A16-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 2">勾配複線２</text>
+				<text contribution="{rk-00A21-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 2">勾配複線２</text>
+				<text contribution="{rk-00A22-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 2">勾配複線２</text>
+				<text contribution="{rk-00A23-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 2">勾配複線２</text>
+				<text contribution="{rk-00A24-FENCE-PICTURE-1004}" field="group" source="Double-Track Gradient 2">勾配複線２</text>
+				<text contribution="{rk-00A101-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient Embankment">勾配単線盛土</text>
+				<text contribution="{rk-00A102-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient Embankment">勾配単線盛土</text>
+				<text contribution="{rk-00A103-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient Embankment">勾配単線盛土</text>
+				<text contribution="{rk-00A104-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient Embankment">勾配単線盛土</text>
+				<text contribution="{rk-00A129-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient Embankment">勾配単線盛土</text>
+				<text contribution="{rk-00A130-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient Embankment">勾配単線盛土</text>
+				<text contribution="{rk-00A131-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient Embankment">勾配単線盛土</text>
+				<text contribution="{rk-00A132-FENCE-PICTURE-1004}" field="group" source="Single-Track Gradient Embankment">勾配単線盛土</text>
+				<text contribution="{rk-00A109-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 1">勾配複線盛土１</text>
+				<text contribution="{rk-00A110-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 1">勾配複線盛土１</text>
+				<text contribution="{rk-00A111-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 1">勾配複線盛土１</text>
+				<text contribution="{rk-00A112-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 1">勾配複線盛土１</text>
+				<text contribution="{rk-00A125-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 1">勾配複線盛土１</text>
+				<text contribution="{rk-00A126-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 1">勾配複線盛土１</text>
+				<text contribution="{rk-00A127-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 1">勾配複線盛土１</text>
+				<text contribution="{rk-00A128-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 1">勾配複線盛土１</text>
+				<text contribution="{rk-00A113-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 2">勾配複線盛土２</text>
+				<text contribution="{rk-00A114-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 2">勾配複線盛土２</text>
+				<text contribution="{rk-00A115-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 2">勾配複線盛土２</text>
+				<text contribution="{rk-00A116-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 2">勾配複線盛土２</text>
+				<text contribution="{rk-00A133-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 2">勾配複線盛土２</text>
+				<text contribution="{rk-00A134-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 2">勾配複線盛土２</text>
+				<text contribution="{rk-00A135-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 2">勾配複線盛土２</text>
+				<text contribution="{rk-00A136-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient 2">勾配複線盛土２</text>
+				<text contribution="{rk-00A117-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient (Center)">勾配複線盛土中</text>
+				<text contribution="{rk-00A118-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient (Center)">勾配複線盛土中</text>
+				<text contribution="{rk-00A119-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient (Center)">勾配複線盛土中</text>
+				<text contribution="{rk-00A120-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient (Center)">勾配複線盛土中</text>
+				<text contribution="{rk-00A121-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient (Center)">勾配複線盛土中</text>
+				<text contribution="{rk-00A122-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient (Center)">勾配複線盛土中</text>
+				<text contribution="{rk-00A123-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient (Center)">勾配複線盛土中</text>
+				<text contribution="{rk-00A124-FENCE-PICTURE-1004}" field="group" source="Double-Track Embankment Gradient (Center)">勾配複線盛土中</text>
+				<text contribution="{rk-00A201-FENCE-PICTURE-1001}" field="group" source="Single-Track RC Gradient">勾配単線RC</text>
+				<text contribution="{rk-00A202-FENCE-PICTURE-1002}" field="group" source="Single-Track RC Gradient">勾配単線RC</text>
+				<text contribution="{rk-00A203-FENCE-PICTURE-1003}" field="group" source="Single-Track RC Gradient">勾配単線RC</text>
+				<text contribution="{rk-00A204-FENCE-PICTURE-1004}" field="group" source="Single-Track RC Gradient">勾配単線RC</text>
+				<text contribution="{rk-00A205-FENCE-PICTURE-1001}" field="group" source="Single-Track RC Gradient">勾配単線RC</text>
+				<text contribution="{rk-00A206-FENCE-PICTURE-1002}" field="group" source="Single-Track RC Gradient">勾配単線RC</text>
+				<text contribution="{rk-00A207-FENCE-PICTURE-1003}" field="group" source="Single-Track RC Gradient">勾配単線RC</text>
+				<text contribution="{rk-00A208-FENCE-PICTURE-1004}" field="group" source="Single-Track RC Gradient">勾配単線RC</text>
+				<text contribution="{rk-00A209-FENCE-PICTURE-1001}" field="group" source="Double-Track RC Gradient 1">勾配複線RC１</text>
+				<text contribution="{rk-00A210-FENCE-PICTURE-1002}" field="group" source="Double-Track RC Gradient 1">勾配複線RC１</text>
+				<text contribution="{rk-00A211-FENCE-PICTURE-1003}" field="group" source="Double-Track RC Gradient 1">勾配複線RC１</text>
+				<text contribution="{rk-00A212-FENCE-PICTURE-1004}" field="group" source="Double-Track RC Gradient 1">勾配複線RC１</text>
+				<text contribution="{rk-00A213-FENCE-PICTURE-1001}" field="group" source="Double-Track RC Gradient 1">勾配複線RC１</text>
+				<text contribution="{rk-00A214-FENCE-PICTURE-1002}" field="group" source="Double-Track RC Gradient 1">勾配複線RC１</text>
+				<text contribution="{rk-00A215-FENCE-PICTURE-1003}" field="group" source="Double-Track RC Gradient 1">勾配複線RC１</text>
+				<text contribution="{rk-00A216-FENCE-PICTURE-1004}" field="group" source="Double-Track RC Gradient 1">勾配複線RC１</text>
+				<text contribution="{rk-00A217-FENCE-PICTURE-1003}" field="group" source="Double-Track RC Gradient 2">勾配複線RC２</text>
+				<text contribution="{rk-00A218-FENCE-PICTURE-1003}" field="group" source="Double-Track RC Gradient 2">勾配複線RC２</text>
+				<text contribution="{rk-00A219-FENCE-PICTURE-1003}" field="group" source="Double-Track RC Gradient 2">勾配複線RC２</text>
+				<text contribution="{rk-00A220-FENCE-PICTURE-1004}" field="group" source="Double-Track RC Gradient 2">勾配複線RC２</text>
+				<text contribution="{rk-00A221-FENCE-PICTURE-1003}" field="group" source="Double-Track RC Gradient 2">勾配複線RC２</text>
+				<text contribution="{rk-00A222-FENCE-PICTURE-1003}" field="group" source="Double-Track RC Gradient 2">勾配複線RC２</text>
+				<text contribution="{rk-00A223-FENCE-PICTURE-1003}" field="group" source="Double-Track RC Gradient 2">勾配複線RC２</text>
+				<text contribution="{rk-00A224-FENCE-PICTURE-1004}" field="group" source="Double-Track RC Gradient 2">勾配複線RC２</text>
+				<text contribution="{rk-00A225-FENCE-PICTURE-1001}" field="group" source="Single-Track T Gradient">勾配単線Ｔ</text>
+				<text contribution="{rk-00A226-FENCE-PICTURE-1002}" field="group" source="Single-Track T Gradient">勾配単線Ｔ</text>
+				<text contribution="{rk-00A227-FENCE-PICTURE-1003}" field="group" source="Single-Track T Gradient">勾配単線Ｔ</text>
+				<text contribution="{rk-00A228-FENCE-PICTURE-1004}" field="group" source="Single-Track T Gradient">勾配単線Ｔ</text>
+				<text contribution="{rk-00A229-FENCE-PICTURE-1001}" field="group" source="Single-Track T Gradient">勾配単線Ｔ</text>
+				<text contribution="{rk-00A230-FENCE-PICTURE-1002}" field="group" source="Single-Track T Gradient">勾配単線Ｔ</text>
+				<text contribution="{rk-00A231-FENCE-PICTURE-1003}" field="group" source="Single-Track T Gradient">勾配単線Ｔ</text>
+				<text contribution="{rk-00A232-FENCE-PICTURE-1004}" field="group" source="Single-Track T Gradient">勾配単線Ｔ</text>
+				<text contribution="{rk-00A233-FENCE-PICTURE-1001}" field="group" source="Double-Track T Gradient 1">勾配複線Ｔ１</text>
+				<text contribution="{rk-00A234-FENCE-PICTURE-1002}" field="group" source="Double-Track T Gradient 1">勾配複線Ｔ１</text>
+				<text contribution="{rk-00A235-FENCE-PICTURE-1003}" field="group" source="Double-Track T Gradient 1">勾配複線Ｔ１</text>
+				<text contribution="{rk-00A236-FENCE-PICTURE-1004}" field="group" source="Double-Track T Gradient 1">勾配複線Ｔ１</text>
+				<text contribution="{rk-00A237-FENCE-PICTURE-1001}" field="group" source="Double-Track T Gradient 1">勾配複線Ｔ１</text>
+				<text contribution="{rk-00A238-FENCE-PICTURE-1002}" field="group" source="Double-Track T Gradient 1">勾配複線Ｔ１</text>
+				<text contribution="{rk-00A239-FENCE-PICTURE-1003}" field="group" source="Double-Track T Gradient 1">勾配複線Ｔ１</text>
+				<text contribution="{rk-00A240-FENCE-PICTURE-1004}" field="group" source="Double-Track T Gradient 1">勾配複線Ｔ１</text>
+				<text contribution="{rk-00A241-FENCE-PICTURE-1001}" field="group" source="Double-Track T Gradient 2">勾配複線Ｔ２</text>
+				<text contribution="{rk-00A242-FENCE-PICTURE-1002}" field="group" source="Double-Track T Gradient 2">勾配複線Ｔ２</text>
+				<text contribution="{rk-00A243-FENCE-PICTURE-1003}" field="group" source="Double-Track T Gradient 2">勾配複線Ｔ２</text>
+				<text contribution="{rk-00A244-FENCE-PICTURE-1004}" field="group" source="Double-Track T Gradient 2">勾配複線Ｔ２</text>
+				<text contribution="{rk-00A245-FENCE-PICTURE-1001}" field="group" source="Double-Track T Gradient 2">勾配複線Ｔ２</text>
+				<text contribution="{rk-00A246-FENCE-PICTURE-1002}" field="group" source="Double-Track T Gradient 2">勾配複線Ｔ２</text>
+				<text contribution="{rk-00A247-FENCE-PICTURE-1003}" field="group" source="Double-Track T Gradient 2">勾配複線Ｔ２</text>
+				<text contribution="{rk-00A248-FENCE-PICTURE-1004}" field="group" source="Double-Track T Gradient 2">勾配複線Ｔ２</text>
+				<text contribution="{rk-00A249-FENCE-PICTURE-1002}" field="group" source="Double-Track T Gradient (Center 1)">勾配複線Ｔ中１</text>
+				<text contribution="{rk-00A250-FENCE-PICTURE-1002}" field="group" source="Double-Track T Gradient (Center 1)">勾配複線Ｔ中１</text>
+				<text contribution="{rk-00A251-FENCE-PICTURE-1003}" field="group" source="Double-Track T Gradient (Center 1)">勾配複線Ｔ中１</text>
+				<text contribution="{rk-00A252-FENCE-PICTURE-1004}" field="group" source="Double-Track T Gradient (Center 1)">勾配複線Ｔ中１</text>
+				<text contribution="{rk-00A253-FENCE-PICTURE-1002}" field="group" source="Double-Track T Gradient (Center 1)">勾配複線Ｔ中１</text>
+				<text contribution="{rk-00A254-FENCE-PICTURE-1002}" field="group" source="Double-Track T Gradient (Center 1)">勾配複線Ｔ中１</text>
+				<text contribution="{rk-00A255-FENCE-PICTURE-1003}" field="group" source="Double-Track T Gradient (Center 1)">勾配複線Ｔ中１</text>
+				<text contribution="{rk-00A256-FENCE-PICTURE-1004}" field="group" source="Double-Track T Gradient (Center 1)">勾配複線Ｔ中１</text>
+				<text contribution="{rk-00A257-FENCE-PICTURE-1004}" field="group" source="Double-Track T Gradient (Center 2)">勾配複線Ｔ中２</text>
+				<text contribution="{rk-00A258-FENCE-PICTURE-1004}" field="group" source="Double-Track T Gradient (Center 3)">勾配複線Ｔ中３</text>
+				<text contribution="{rk-00A300-FENCE-PICTURE-1001}" field="group" source="Single-Track Round Gradient">勾配単線丸</text>
+				<text contribution="{rk-00A301-FENCE-PICTURE-1002}" field="group" source="Single-Track Round Gradient">勾配単線丸</text>
+				<text contribution="{rk-00A302-FENCE-PICTURE-1003}" field="group" source="Single-Track Round Gradient">勾配単線丸</text>
+				<text contribution="{rk-00A303-FENCE-PICTURE-1004}" field="group" source="Single-Track Round Gradient">勾配単線丸</text>
+				<text contribution="{rk-00A304-FENCE-PICTURE-1001}" field="group" source="Single-Track Round Gradient">勾配単線丸</text>
+				<text contribution="{rk-00A305-FENCE-PICTURE-1002}" field="group" source="Single-Track Round Gradient">勾配単線丸</text>
+				<text contribution="{rk-00A306-FENCE-PICTURE-1003}" field="group" source="Single-Track Round Gradient">勾配単線丸</text>
+				<text contribution="{rk-00A307-FENCE-PICTURE-1004}" field="group" source="Single-Track Round Gradient">勾配単線丸</text>
+				<text contribution="{rk-00A308-FENCE-PICTURE-1001}" field="group" source="Double-Track Round Gradient 1">勾配複線丸１</text>
+				<text contribution="{rk-00A309-FENCE-PICTURE-1002}" field="group" source="Double-Track Round Gradient 1">勾配複線丸１</text>
+				<text contribution="{rk-00A310-FENCE-PICTURE-1003}" field="group" source="Double-Track Round Gradient 1">勾配複線丸１</text>
+				<text contribution="{rk-00A311-FENCE-PICTURE-1004}" field="group" source="Double-Track Round Gradient 1">勾配複線丸１</text>
+				<text contribution="{rk-00A312-FENCE-PICTURE-1001}" field="group" source="Double-Track Round Gradient 1">勾配複線丸１</text>
+				<text contribution="{rk-00A313-FENCE-PICTURE-1002}" field="group" source="Double-Track Round Gradient 1">勾配複線丸１</text>
+				<text contribution="{rk-00A314-FENCE-PICTURE-1003}" field="group" source="Double-Track Round Gradient 1">勾配複線丸１</text>
+				<text contribution="{rk-00A315-FENCE-PICTURE-1004}" field="group" source="Double-Track Round Gradient 1">勾配複線丸１</text>
+				<text contribution="{rk-00A316-FENCE-PICTURE-1001}" field="group" source="Double-Track Round Gradient 2">勾配複線丸２</text>
+				<text contribution="{rk-00A317-FENCE-PICTURE-1002}" field="group" source="Double-Track Round Gradient 2">勾配複線丸２</text>
+				<text contribution="{rk-00A318-FENCE-PICTURE-1003}" field="group" source="Double-Track Round Gradient 2">勾配複線丸２</text>
+				<text contribution="{rk-00A319-FENCE-PICTURE-1004}" field="group" source="Double-Track Round Gradient 2">勾配複線丸２</text>
+				<text contribution="{rk-00A320-FENCE-PICTURE-1001}" field="group" source="Double-Track Round Gradient 2">勾配複線丸２</text>
+				<text contribution="{rk-00A321-FENCE-PICTURE-1002}" field="group" source="Double-Track Round Gradient 2">勾配複線丸２</text>
+				<text contribution="{rk-00A322-FENCE-PICTURE-1003}" field="group" source="Double-Track Round Gradient 2">勾配複線丸２</text>
+				<text contribution="{rk-00A323-FENCE-PICTURE-1004}" field="group" source="Double-Track Round Gradient 2">勾配複線丸２</text>
+				<text contribution="{rk-00A350-FENCE-PICTURE-1004}" field="group" source="Other Round Gradient">勾配その他丸</text>
+				<text contribution="{rk-00A351-FENCE-PICTURE-1003}" field="group" source="Other Round Gradient">勾配その他丸</text>
+				<text contribution="{rk-00A352-FENCE-PICTURE-1003}" field="group" source="Other Round Gradient">勾配その他丸</text>
+				<text contribution="{rk-00A353-FENCE-PICTURE-1003}" field="group" source="Other Round Gradient">勾配その他丸</text>
+				<text contribution="{rk-00A354-FENCE-PICTURE-1003}" field="group" source="Other Round Gradient">勾配その他丸</text>
 			</locale>
 		</localizations>
 	</plug-in>

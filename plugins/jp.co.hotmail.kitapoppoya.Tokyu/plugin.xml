@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>109パック</title>
+    <title>109 Pack</title>
     <author>Kita no Kisha-ya</author>
     <homepage>http://www.geocities.jp/kitapoppoya/</homepage>
     <!-- 8500先頭車 -->
@@ -154,7 +154,7 @@
       </composition>
     </contribution>
     <contribution type="train" id="{5ACFD81E-6A4E-4981-AE-YTB3000}">
-      <company>横浜市営地下鉄</company>
+      <company>Yokohama Municipal Subway</company>
       <type>3000 series</type>
       <author>Kita no Kisha-ya</author>
       <description />
@@ -184,6 +184,8 @@
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-8590}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
         <text contribution="{5ACFD81E-6A4E-4981-AE-YTB3000}" field="type" source="3000 series">3000系</text>
         <text contribution="{5ACFD81E-6A4E-4981-AE-YTB3000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="109 Pack">109パック</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AE-YTB3000}" field="company" source="Yokohama Municipal Subway">横浜市営地下鉄</text>
       </locale>
     </localizations>
   </plug-in>

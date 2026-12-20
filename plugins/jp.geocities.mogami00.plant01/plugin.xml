@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>化学反応塔</title>
+    <title>Chemical Reactor Tower</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-buildingi-building-kagakuplant01-picture-2E1005005113}">
       <picture src="plant01.png" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-kagakuplant01-E07234000ED8}">
-      <group>化学反応塔</group>
+      <group>Chemical Reactor Tower</group>
       <structure>
         <category byid="2150" />
       </structure>
@@ -36,6 +36,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Chemical Reactor Tower">化学反応塔</text>
+        <text contribution="{mogami-building-kagakuplant01-E07234000ED8}" field="group" source="Chemical Reactor Tower">化学反応塔</text>
       </locale>
     </localizations>
   </plug-in>

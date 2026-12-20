@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Platform canopies</title>
+		<title>Roof on platform</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
@@ -22,28 +22,28 @@
 		</picture>
 		</contribution>
 		<contribution type="electricPole" id="{EB293476-BBDD-4A12-A785-63055A62047B}-1">
-			<name>ガラス壁(前)</name>
+			<name>Glass Wall (Front)</name>
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{8EE00527-1603-4C95-C477-7FC01B35604D}-1" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{EB293476-BBDD-4A12-A785-63055A62047B}-2">
-			<name>ガラス壁(後)</name>
+			<name>Glass Wall (Back)</name>
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{8EE00527-1603-4C95-C477-7FC01B35604D}-2" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{EB293476-BBDD-4A12-A785-63055A62047B}-3">
-			<name>ガラス屋根A</name>
+			<name>Glass Roof A</name>
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{8EE00527-1603-4C95-C477-7FC01B35604D}-3" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{EB293476-BBDD-4A12-A785-63055A62047B}-4">
-			<name>ガラス屋根B</name>
+			<name>Glass Roof B</name>
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{8EE00527-1603-4C95-C477-7FC01B35604D}-4" />
 			</sprite>
@@ -51,8 +51,12 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Platform canopies">ホーム屋根</text>
+				<text field="title" source="Roof on platform">ホーム屋根</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text contribution="{EB293476-BBDD-4A12-A785-63055A62047B}-1" field="name" source="Glass Wall (Front)">ガラス壁(前)</text>
+				<text contribution="{EB293476-BBDD-4A12-A785-63055A62047B}-2" field="name" source="Glass Wall (Back)">ガラス壁(後)</text>
+				<text contribution="{EB293476-BBDD-4A12-A785-63055A62047B}-3" field="name" source="Glass Roof A">ガラス屋根A</text>
+				<text contribution="{EB293476-BBDD-4A12-A785-63055A62047B}-4" field="name" source="Glass Roof B">ガラス屋根B</text>
 			</locale>
 		</localizations>
 	</plug-in>

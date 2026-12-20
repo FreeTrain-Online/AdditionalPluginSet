@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>柵(広告看板)</title>
-		<author>Rekka Hanabishi</author>
+		<title>Fences (Advertising Billboards)</title>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="picture" id="{rk-ken0001-kannban-cg-1001}">
 			<picture src="kan001.png" />
@@ -226,7 +226,7 @@
 			<picture src="kan201.png" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1001}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -240,7 +240,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1002}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -254,7 +254,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1003}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -268,7 +268,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1004}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -282,7 +282,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1101}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -296,7 +296,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1102}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -310,7 +310,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1103}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -324,7 +324,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1104}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -338,7 +338,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1201}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -352,7 +352,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1202}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -366,7 +366,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1203}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -380,7 +380,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1204}">
-			<group>柵(広告・木製)</group>
+			<group>Fences (Advertising, Wooden)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -394,7 +394,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1011}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -408,7 +408,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1012}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -422,7 +422,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1013}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -436,7 +436,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1014}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -450,7 +450,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1111}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -464,7 +464,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1112}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -478,7 +478,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1113}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -492,7 +492,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1114}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -506,7 +506,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1211}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -520,7 +520,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1212}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -534,7 +534,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1213}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -548,7 +548,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1214}">
-			<group>柵(広告・金網)</group>
+			<group>Fences (Advertising, Wire Mesh)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -898,7 +898,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1041}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -912,7 +912,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1042}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -926,7 +926,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1043}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -940,7 +940,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1044}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -954,7 +954,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1001}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -968,7 +968,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1002}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -982,7 +982,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1003}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -996,7 +996,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1004}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1010,7 +1010,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1005}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1024,7 +1024,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1006}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1038,7 +1038,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1007}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1052,7 +1052,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1008}">
-			<group>柵(広告・芝生)</group>
+			<group>Fences (Advertising, Lawn)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1066,7 +1066,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1051}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1080,7 +1080,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1052}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1094,7 +1094,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1053}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1108,7 +1108,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1054}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1122,7 +1122,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1001}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1136,7 +1136,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1002}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1150,7 +1150,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1003}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1164,7 +1164,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1004}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1178,7 +1178,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1005}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1192,7 +1192,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1006}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1206,7 +1206,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1007}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1220,7 +1220,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1008}">
-			<group>柵(広告)</group>
+			<group>Fences (Advertising)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1234,7 +1234,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-ur01-1001}">
-			<group>柵(広告・裏)</group>
+			<group>Fences (Advertising, Back)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1248,7 +1248,7 @@
 			<category byid="00" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-ur01-1002}">
-			<group>柵(広告・裏)</group>
+			<group>Fences (Advertising, Back)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1263,7 +1263,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
 				<text contribution="{rk-ken0001-kannban-1001}" field="name" source="Advertising billboard">広告看板</text>
 				<text contribution="{rk-ken0001-kannban-1002}" field="name" source="Advertising billboard">広告看板</text>
 				<text contribution="{rk-ken0001-kannban-1003}" field="name" source="Advertising billboard">広告看板</text>
@@ -1362,6 +1362,57 @@
 				<text contribution="{rk-ken0001-kannban-kn01-1008}" field="name" source="Advertising billboard">広告看板</text>
 				<text contribution="{rk-ken0001-kannban-ur01-1001}" field="name" source="Advertising billboard">広告看板</text>
 				<text contribution="{rk-ken0001-kannban-ur01-1002}" field="name" source="Advertising billboard">広告看板</text>
+				<text field="title" source="Fences (Advertising Billboards)">柵(広告看板)</text>
+				<text contribution="{rk-ken0001-kannban-1001}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1002}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1003}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1004}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1101}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1102}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1103}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1104}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1201}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1202}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1203}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1204}" field="group" source="Fences (Advertising, Wooden)">柵(広告・木製)</text>
+				<text contribution="{rk-ken0001-kannban-1011}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1012}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1013}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1014}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1111}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1112}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1113}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1114}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1211}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1212}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1213}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1214}" field="group" source="Fences (Advertising, Wire Mesh)">柵(広告・金網)</text>
+				<text contribution="{rk-ken0001-kannban-1041}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-1042}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-1043}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-1044}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-si01-1001}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-si01-1002}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-si01-1003}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-si01-1004}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-si01-1005}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-si01-1006}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-si01-1007}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-si01-1008}" field="group" source="Fences (Advertising, Lawn)">柵(広告・芝生)</text>
+				<text contribution="{rk-ken0001-kannban-1051}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-1052}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-1053}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-1054}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-kn01-1001}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-kn01-1002}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-kn01-1003}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-kn01-1004}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-kn01-1005}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-kn01-1006}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-kn01-1007}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-kn01-1008}" field="group" source="Fences (Advertising)">柵(広告)</text>
+				<text contribution="{rk-ken0001-kannban-ur01-1001}" field="group" source="Fences (Advertising, Back)">柵(広告・裏)</text>
+				<text contribution="{rk-ken0001-kannban-ur01-1002}" field="group" source="Fences (Advertising, Back)">柵(広告・裏)</text>
 			</locale>
 		</localizations>
 	</plug-in>

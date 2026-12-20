@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>FreeTrainExAVer用道路プラグイン</title>
+		<title>Road Plugin for FreeTrainExAVer</title>
 		<author>HEUER</author>
 		<homepage>http://freetrain.finito-web.com/</homepage>
 		<!--農道-->
 		<contribution type="road" id="{ROAD0001-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>農道/未舗装/盛土・花</name>
+			<name>Path between fields/unpaved/bank, flowers</name>
 			<style name="footpath" />
-			<description>農道(未舗装)</description>
+			<description>Path between fields (unpaved)</description>
 			<picture src="un-paving.png" size="32,16" offset="0">
 				<override when="autumn" src="un-paving-a.png" />
 				<override when="winter" src="un-paving-w.png" />
@@ -17,9 +17,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD0002-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>農道/未舗装/盛土・芝</name>
+			<name>Path between fields/unpaved/bank, grass</name>
 			<style name="footpath" />
-			<description>農道(未舗装)</description>
+			<description>Path between fields (unpaved)</description>
 			<picture src="un-paving2.png" size="32,16" offset="0">
 				<override when="autumn" src="un-paving2-a.png" />
 				<override when="winter" src="un-paving2-w.png" />
@@ -29,9 +29,9 @@
 		<!--一車線生活道路-->
 		<contribution type="road" id="{ROAD1001-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>生活道路/無灯</name>
+			<name>Town street/no lights</name>
 			<style name="street" sidewalk="shoulder" lanes="1" />
-			<description>生活道路(無灯)</description>
+			<description>Town street (no lights)</description>
 			<picture src="road1.png" size="32,16" offset="0" />
 			<category byid="81" />
 		</contribution>
@@ -54,9 +54,9 @@
 			</picture>
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1101-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>アスファルト</name>
+			<name>Asphalt</name>
 			<price>50000</price>
 			<height>1</height>
 			<sprite>
@@ -66,12 +66,12 @@
 				<pattern direction="east" side="either" origin="48,0" />
 				<pattern direction="north" side="either" origin="72,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1102-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>アスファルト(側溝付)</name>
+			<name>Asphalt (with Gutter)</name>
 			<price>60000</price>
 			<height>1</height>
 			<sprite>
@@ -81,12 +81,12 @@
 				<pattern direction="east" side="either" origin="48,24" />
 				<pattern direction="north" side="either" origin="72,24" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1103-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>タイル舗装</name>
+			<name>Tile Pavement</name>
 			<price>80000</price>
 			<height>1</height>
 			<sprite>
@@ -97,12 +97,12 @@
 				<pattern direction="east" side="either" origin="48,48" />
 				<pattern direction="north" side="either" origin="72,48" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1103-8058-11D7-BB78-0090FE1AB960}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>タイル舗装/アスファルト</name>
+			<name>Tile Pavement / Asphalt</name>
 			<price>90000</price>
 			<height>1</height>
 			<sprite>
@@ -113,12 +113,12 @@
 				<pattern direction="east" side="either" origin="48,144" />
 				<pattern direction="north" side="either" origin="72,144" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1103-8058-11D7-BB78-0090FE1AB961}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>タイル舗装/一車線道路</name>
+			<name>Tile Pavement / Single-Lane Road</name>
 			<price>90000</price>
 			<height>1</height>
 			<sprite>
@@ -129,12 +129,12 @@
 				<pattern direction="east" side="either" origin="144,144" />
 				<pattern direction="north" side="either" origin="168,144" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1103-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>タイル舗装(植栽)</name>
+			<name>Tile Pavement (with Planting)</name>
 			<price>120000</price>
 			<height>1</height>
 			<sprite>
@@ -145,12 +145,12 @@
 				<pattern direction="east" side="either" origin="48,0" />
 				<pattern direction="north" side="either" origin="72,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1103-8060-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>タイル舗装(植栽)</name>
+			<name>Tile Pavement (with Planting)</name>
 			<price>160000</price>
 			<height>1</height>
 			<sprite>
@@ -161,12 +161,12 @@
 				<pattern direction="east" side="either" origin="48,24" />
 				<pattern direction="north" side="either" origin="72,24" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1103-8061-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>タイル舗装(植栽)</name>
+			<name>Tile Pavement (with Planting)</name>
 			<price>120000</price>
 			<height>1</height>
 			<sprite>
@@ -177,12 +177,12 @@
 				<pattern direction="east" side="either" origin="48,48" />
 				<pattern direction="north" side="either" origin="72,48" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1103-8062-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Roads</subgroup>
-			<name>タイル舗装(植栽)</name>
+			<name>Tile Pavement (with Planting)</name>
 			<price>160000</price>
 			<height>1</height>
 			<sprite>
@@ -193,12 +193,12 @@
 				<pattern direction="east" side="either" origin="48,72" />
 				<pattern direction="north" side="either" origin="72,72" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1104-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>直線</name>
+			<name>Straight</name>
 			<price>30000</price>
 			<height>1</height>
 			<sprite>
@@ -208,12 +208,12 @@
 				<pattern direction="east" side="either" origin="48,0" />
 				<pattern direction="north" side="either" origin="72,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1105-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>直線/短</name>
+			<name>Straight / Short</name>
 			<price>20000</price>
 			<height>1</height>
 			<sprite>
@@ -223,12 +223,12 @@
 				<pattern direction="east" side="either" origin="48,24" />
 				<pattern direction="north" side="either" origin="72,24" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1105-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>直線/短/水路</name>
+			<name>Straight / Short / Waterway</name>
 			<price>30000</price>
 			<height>1</height>
 			<sprite>
@@ -238,12 +238,12 @@
 				<pattern direction="east" side="either" origin="48,48" />
 				<pattern direction="north" side="either" origin="72,48" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1105-8060-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>直線/短/水路</name>
+			<name>Straight / Short / Waterway</name>
 			<price>30000</price>
 			<height>1</height>
 			<sprite>
@@ -253,10 +253,10 @@
 				<pattern direction="east" side="either" origin="48,240" />
 				<pattern direction="north" side="either" origin="72,240" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1106-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
 			<name>Curve</name>
 			<price>30000</price>
@@ -268,10 +268,10 @@
 				<pattern direction="east" side="either" origin="48,72" />
 				<pattern direction="north" side="either" origin="72,72" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1107-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
 			<name>Curve</name>
 			<price>30000</price>
@@ -283,12 +283,12 @@
 				<pattern direction="east" side="either" origin="48,96" />
 				<pattern direction="north" side="either" origin="72,96" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1107-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>カーブ/短</name>
+			<name>Curve / Short</name>
 			<price>20000</price>
 			<height>1</height>
 			<sprite>
@@ -298,12 +298,12 @@
 				<pattern direction="east" side="either" origin="48,120" />
 				<pattern direction="north" side="either" origin="72,120" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1107-8060-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>カーブ/短</name>
+			<name>Curve / Short</name>
 			<price>20000</price>
 			<height>1</height>
 			<sprite>
@@ -313,12 +313,12 @@
 				<pattern direction="east" side="either" origin="48,144" />
 				<pattern direction="north" side="either" origin="72,144" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1108-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>三叉路</name>
+			<name>T-Junction</name>
 			<price>30000</price>
 			<height>1</height>
 			<sprite>
@@ -328,12 +328,12 @@
 				<pattern direction="east" side="either" origin="48,168" />
 				<pattern direction="north" side="either" origin="72,168" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1109-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>三叉路</name>
+			<name>T-Junction</name>
 			<price>30000</price>
 			<height>1</height>
 			<sprite>
@@ -343,12 +343,12 @@
 				<pattern direction="east" side="either" origin="48,192" />
 				<pattern direction="north" side="either" origin="72,192" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1110-8058-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Unpaved roads</subgroup>
-			<name>十字路</name>
+			<name>Crossroads</name>
 			<price>30000</price>
 			<height>1</height>
 			<sprite>
@@ -358,12 +358,12 @@
 				<pattern direction="east" side="either" origin="48,216" />
 				<pattern direction="north" side="either" origin="72,216" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1121-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
-			<name>直線</name>
+			<name>Straight</name>
 			<price>60000</price>
 			<height>1</height>
 			<sprite>
@@ -373,12 +373,12 @@
 				<pattern direction="east" side="either" origin="48,72" />
 				<pattern direction="north" side="either" origin="72,72" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1122-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
-			<name>直線/短</name>
+			<name>Straight / Short</name>
 			<price>55000</price>
 			<height>1</height>
 			<sprite>
@@ -388,10 +388,10 @@
 				<pattern direction="east" side="either" origin="48,96" />
 				<pattern direction="north" side="either" origin="72,96" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1123-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
 			<name>Curve</name>
 			<price>60000</price>
@@ -403,10 +403,10 @@
 				<pattern direction="east" side="either" origin="48,120" />
 				<pattern direction="north" side="either" origin="72,120" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1124-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
 			<name>Curve</name>
 			<price>60000</price>
@@ -418,12 +418,12 @@
 				<pattern direction="east" side="either" origin="144,0" />
 				<pattern direction="north" side="either" origin="168,0" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1125-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
-			<name>カーブ/短</name>
+			<name>Curve / Short</name>
 			<price>55000</price>
 			<height>1</height>
 			<sprite>
@@ -433,12 +433,12 @@
 				<pattern direction="east" side="either" origin="144,24" />
 				<pattern direction="north" side="either" origin="168,24" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1126-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
-			<name>カーブ/短</name>
+			<name>Curve / Short</name>
 			<price>55000</price>
 			<height>1</height>
 			<sprite>
@@ -448,12 +448,12 @@
 				<pattern direction="east" side="either" origin="144,48" />
 				<pattern direction="north" side="either" origin="168,48" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1127-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
-			<name>三叉路</name>
+			<name>T-Junction</name>
 			<price>60000</price>
 			<height>1</height>
 			<sprite>
@@ -463,12 +463,12 @@
 				<pattern direction="east" side="either" origin="144,72" />
 				<pattern direction="north" side="either" origin="168,72" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1128-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
-			<name>三叉路</name>
+			<name>T-Junction</name>
 			<price>60000</price>
 			<height>1</height>
 			<sprite>
@@ -478,12 +478,12 @@
 				<pattern direction="east" side="either" origin="144,96" />
 				<pattern direction="north" side="either" origin="168,96" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="HalfVoxelStructure" id="{ROAD1129-8059-11D7-BB78-0090FE1AB959}">
-			<group>Half-voxel buildings</group>
+			<group>Half-tile buildings</group>
 			<subgroup>Single-lane roads</subgroup>
-			<name>十字路</name>
+			<name>Crossroads</name>
 			<price>60000</price>
 			<height>1</height>
 			<sprite>
@@ -493,14 +493,14 @@
 				<pattern direction="east" side="either" origin="144,120" />
 				<pattern direction="north" side="either" origin="168,120" />
 			</sprite>
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<!--二車線道路-->
 		<contribution type="road" id="{ROAD2001-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/白破線/街灯A</name>
+			<name>Two-lane road/white dashed/lights A</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>白破線二車線道路</description>
+			<description>White dashed 2-lane road</description>
 			<picture src="road2.png" size="32,32" offset="16">
 				<override when="night" src="road2n.png" />
 			</picture>
@@ -508,9 +508,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2001-8058-11D7-BB78-0090FE1AB960}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/白破線/街灯B</name>
+			<name>Two-Lane Road / White Dashed Line / Streetlight B</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>白破線二車線道路</description>
+			<description>Two-lane road with white dashed line</description>
 			<picture src="road2r.png" size="32,32" offset="16">
 				<override when="night" src="road2rn.png" />
 			</picture>
@@ -518,18 +518,18 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2001-8058-11D7-BB78-0090FE1AB959A}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/白破線/無灯</name>
+			<name>Two-lane road/white dashed/no lights</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>白破線二車線道路</description>
+			<description>White dashed 2-lane road</description>
 			<picture src="road2a.png" size="32,16" offset="0">
 		</picture>
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{ROAD2002-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/白実線/街灯A</name>
+			<name>Two-lane road/white solid/lights A</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>白実線二車線道路</description>
+			<description>White lined 2-lane road</description>
 			<picture src="road3.png" size="32,32" offset="16">
 				<override when="night" src="road3n.png" />
 			</picture>
@@ -537,9 +537,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2002-8058-11D7-BB78-0090FE1AB960}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/白実線/街灯B</name>
+			<name>Two-Lane Road / White Solid Line / Streetlight B</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>白実線二車線道路</description>
+			<description>Two-lane road with white solid line</description>
 			<picture src="road3r.png" size="32,32" offset="16">
 				<override when="night" src="road3rn.png" />
 			</picture>
@@ -547,18 +547,18 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2002-8058-11D7-BB78-0090FE1AB959A}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/白実線/無灯</name>
+			<name>Two-lane road/white solid/no lights</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>白実線二車線道路</description>
+			<description>White lined 2-lane road</description>
 			<picture src="road3a.png" size="32,16" offset="0">
 		</picture>
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{ROAD2003-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/橙実線/街灯A</name>
+			<name>Two-lane road/orange solid/lights A</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>橙実線二車線道路</description>
+			<description>Orange lined 2-lane road</description>
 			<picture src="road4.png" size="32,32" offset="16">
 				<override when="night" src="road4n.png" />
 			</picture>
@@ -566,9 +566,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2003-8058-11D7-BB78-0090FE1AB960}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/橙実線/街灯B</name>
+			<name>Two-Lane Road / Orange Solid Line / Streetlight B</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>橙実線二車線道路</description>
+			<description>Two-lane road with orange solid line</description>
 			<picture src="road4r.png" size="32,32" offset="16">
 				<override when="night" src="road4rn.png" />
 			</picture>
@@ -576,9 +576,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2003-8058-11D7-BB78-0090FE1AB959A}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>二車線道路/橙実線/無灯</name>
+			<name>Two-lane road/orange solid/no lights</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>白実線二車線道路</description>
+			<description>White lined 2-lane road</description>
 			<picture src="road4a.png" size="32,16" offset="0">
 		</picture>
 			<category byid="81" />
@@ -586,9 +586,9 @@
 		<!--三車線道路-->
 		<contribution type="road" id="{ROAD2501-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/左破線右実線/街灯A</name>
+			<name>Three-Lane Road / Left Dashed &amp; Right Solid / Streetlight A</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road5l.png" size="32,32" offset="16">
 				<override when="night" src="road5ln.png" />
 			</picture>
@@ -596,9 +596,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2501-8058-11D7-BB78-0090FE1AB960}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/左破線右実線/街灯B</name>
+			<name>Three-Lane Road / Left Dashed &amp; Right Solid / Streetlight B</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road5r.png" size="32,32" offset="16">
 				<override when="night" src="road5rn.png" />
 			</picture>
@@ -606,18 +606,18 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2501-8058-11D7-BB78-0090FE1AB959A}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/左破線右実線/無灯</name>
+			<name>Three-Lane Road / Left Dashed &amp; Right Solid / Unlit</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road5.png" size="32,16" offset="0">
 		</picture>
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{ROAD2502-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/左実線右破線/街灯A</name>
+			<name>Three-Lane Road / Left Solid &amp; Right Dashed / Streetlight A</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road6l.png" size="32,32" offset="16">
 				<override when="night" src="road6ln.png" />
 			</picture>
@@ -625,9 +625,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2502-8058-11D7-BB78-0090FE1AB960}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/左実線右破線/街灯B</name>
+			<name>Three-Lane Road / Left Solid &amp; Right Dashed / Streetlight B</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road6r.png" size="32,32" offset="16">
 				<override when="night" src="road6rn.png" />
 			</picture>
@@ -635,18 +635,18 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2502-8058-11D7-BB78-0090FE1AB959A}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/左実線右破線/無灯</name>
+			<name>Three-Lane Road / Left Solid &amp; Right Dashed / Unlit</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road6.png" size="32,16" offset="0">
 		</picture>
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{ROAD2503-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白実線/街灯A</name>
+			<name>Three-Lane Road / White Solid Line / Streetlight A</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road7l.png" size="32,32" offset="16">
 				<override when="night" src="road7ln.png" />
 			</picture>
@@ -654,9 +654,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2503-8058-11D7-BB78-0090FE1AB960}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白実線/街灯B</name>
+			<name>Three-Lane Road / White Solid Line / Streetlight B</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road7r.png" size="32,32" offset="16">
 				<override when="night" src="road7rn.png" />
 			</picture>
@@ -664,18 +664,18 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2503-8058-11D7-BB78-0090FE1AB959A}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白実線/無灯</name>
+			<name>Three-Lane Road / White Solid Line / Unlit</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road7.png" size="32,16" offset="0">
 		</picture>
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{ROAD2504-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白破線A/街灯A</name>
+			<name>Three-Lane Road / White Dashed Line A / Streetlight A</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road8l.png" size="32,32" offset="16">
 				<override when="night" src="road8ln.png" />
 			</picture>
@@ -683,9 +683,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2504-8058-11D7-BB78-0090FE1AB960}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白破線A/街灯B</name>
+			<name>Three-Lane Road / White Dashed Line A / Streetlight B</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road8r.png" size="32,32" offset="16">
 				<override when="night" src="road8rn.png" />
 			</picture>
@@ -693,18 +693,18 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2504-8058-11D7-BB78-0090FE1AB959A}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白破線A/無灯</name>
+			<name>Three-Lane Road / White Dashed Line A / Unlit</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road8.png" size="32,16" offset="0">
 		</picture>
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{ROAD2505-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白破線B/街灯A</name>
+			<name>Three-Lane Road / White Dashed Line B / Streetlight A</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road9l.png" size="32,32" offset="16">
 				<override when="night" src="road9ln.png" />
 			</picture>
@@ -712,9 +712,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2505-8058-11D7-BB78-0090FE1AB960}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白破線B/街灯B</name>
+			<name>Three-Lane Road / White Dashed Line B / Streetlight B</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road9r.png" size="32,32" offset="16">
 				<override when="night" src="road9rn.png" />
 			</picture>
@@ -722,9 +722,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD2505-8058-11D7-BB78-0090FE1AB959A}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>三車線道路/白破線B/無灯</name>
+			<name>Three-Lane Road / White Dashed Line B / Unlit</name>
 			<style name="street" sidewalk="shoulder" lanes="3" />
-			<description>白線三車線道路</description>
+			<description>Three-lane road with white lines</description>
 			<picture src="road9.png" size="32,16" offset="0">
 		</picture>
 			<category byid="81" />
@@ -732,9 +732,9 @@
 		<!--高速道路-->
 		<contribution type="road" id="{ROAD3001-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>高速道路(白破線)</name>
+			<name>Expressway (white dashed)</name>
 			<style name="highway" lanes="2" />
-			<description>白破線高速道路</description>
+			<description>Expressway (white dashed lines)</description>
 			<picture src="road10.png" size="32,32" offset="16">
 				<override when="night" src="road10n.png" />
 			</picture>
@@ -742,9 +742,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD3002-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>高速道路(単線左)</name>
+			<name>Expressway (1-lane, left)</name>
 			<style name="highway" lanes="1" />
-			<description>単線左高速道路</description>
+			<description>Expressway (1-lane, left side)</description>
 			<picture src="road11.png" size="32,32" offset="16">
 				<override when="night" src="road11n.png" />
 			</picture>
@@ -752,9 +752,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD3003-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>高速道路(単線右)</name>
+			<name>Expressway (1-lane, right)</name>
 			<style name="highway" lanes="1" />
-			<description>単線右高速道路</description>
+			<description>Expressway (1-lane, right side)</description>
 			<picture src="road12.png" size="32,32" offset="16">
 				<override when="night" src="road12n.png" />
 			</picture>
@@ -762,9 +762,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD3004-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>高速道路(複線左)</name>
+			<name>Expressway (2-lane, left)</name>
 			<style name="highway" lanes="2" />
-			<description>複線左高速道路</description>
+			<description>Expressway (2-lane, left side)</description>
 			<picture src="road13.png" size="32,32" offset="16">
 				<override when="night" src="road13n.png" />
 			</picture>
@@ -772,9 +772,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD3005-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>高速道路(複線右)</name>
+			<name>Expressway (2-lane, right)</name>
 			<style name="highway" lanes="2" />
-			<description>複線右高速道路</description>
+			<description>Expressway (2-lane, right side)</description>
 			<picture src="road14.png" size="32,32" offset="16">
 				<override when="night" src="road14n.png" />
 			</picture>
@@ -782,9 +782,9 @@
 		</contribution>
 		<contribution type="road" id="{ROAD3006-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>高速道路(対面通行)</name>
+			<name>Expressway (Two-Way)</name>
 			<style name="highway" lanes="2" />
-			<description>対面通行高速道路</description>
+			<description>Expressway facing oncoming traffic</description>
 			<picture src="road15.png" size="32,32" offset="16">
 				<override when="night" src="road15n.png" />
 			</picture>
@@ -793,23 +793,23 @@
 		<!--交差点-->
 		<contribution type="road" id="{ROAD4001-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>交差点/ゼブラゾーン</name>
+			<name>Intersection / Hatched Zone</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>ゼブラゾーン</description>
+			<description>Hatched zone</description>
 			<picture src="road16.png" size="32,16" offset="0" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{ROAD4002-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>交差点/横断歩道/スクランブル</name>
+			<name>Intersection / Crosswalk / Scramble</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>スクランブル</description>
+			<description>Scramble crossing</description>
 			<picture src="road17.png" size="32,16" offset="0" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{ROAD4003-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>交差点/横断歩道/通常</name>
+			<name>Intersection / Crosswalk / Standard</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
 			<description>Pedestrian crossings</description>
 			<picture src="road18.png" size="32,16" offset="0" />
@@ -817,77 +817,176 @@
 		</contribution>
 		<contribution type="road" id="{ROAD4004-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>交差点/横断歩道/ゼブラ付</name>
+			<name>Intersection / Crosswalk / With Hatched Zone</name>
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<description>横断歩道ゼブラ付</description>
+			<description>Crosswalk with hatched zone</description>
 			<picture src="road19.png" size="32,16" offset="0" />
 			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{ROAD1101-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1101-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1101-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1102-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1102-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1102-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB960}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB960}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB960}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB961}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB961}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB961}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1103-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1103-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1103-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1103-8060-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1103-8060-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1103-8060-11D7-BB78-0090FE1AB959}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1103-8061-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1103-8061-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1103-8061-11D7-BB78-0090FE1AB959}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1103-8062-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1103-8062-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1103-8062-11D7-BB78-0090FE1AB959}" field="subgroup" source="Roads">道路</text>
-				<text contribution="{ROAD1104-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1104-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1104-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1105-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1105-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1105-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1105-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1105-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1105-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1105-8060-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1105-8060-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1105-8060-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1106-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1106-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1106-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
 				<text contribution="{ROAD1106-8058-11D7-BB78-0090FE1AB959}" field="name" source="Curve">カーブ</text>
-				<text contribution="{ROAD1107-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1107-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1107-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
 				<text contribution="{ROAD1107-8058-11D7-BB78-0090FE1AB959}" field="name" source="Curve">カーブ</text>
-				<text contribution="{ROAD1107-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1107-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1107-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1107-8060-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1107-8060-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1107-8060-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1108-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1108-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1108-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1109-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1109-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1109-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1110-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1110-8058-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1110-8058-11D7-BB78-0090FE1AB959}" field="subgroup" source="Unpaved roads">未舗装路</text>
-				<text contribution="{ROAD1121-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1121-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1121-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
-				<text contribution="{ROAD1122-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1122-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1122-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
-				<text contribution="{ROAD1123-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1123-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1123-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
 				<text contribution="{ROAD1123-8059-11D7-BB78-0090FE1AB959}" field="name" source="Curve">カーブ</text>
-				<text contribution="{ROAD1124-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1124-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1124-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
 				<text contribution="{ROAD1124-8059-11D7-BB78-0090FE1AB959}" field="name" source="Curve">カーブ</text>
-				<text contribution="{ROAD1125-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1125-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1125-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
-				<text contribution="{ROAD1126-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1126-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1126-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
-				<text contribution="{ROAD1127-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1127-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1127-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
-				<text contribution="{ROAD1128-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1128-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1128-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
-				<text contribution="{ROAD1129-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-voxel buildings">半ボクセル建築</text>
+				<text contribution="{ROAD1129-8059-11D7-BB78-0090FE1AB959}" field="group" source="Half-tile buildings">半ボクセル建築</text>
 				<text contribution="{ROAD1129-8059-11D7-BB78-0090FE1AB959}" field="subgroup" source="Single-lane roads">一車線道路</text>
 				<text contribution="{ROAD4003-8058-11D7-BB78-0090FE1AB959}" field="description" source="Pedestrian crossings">横断歩道</text>
+				<text field="title" source="Road Plugin for FreeTrainExAVer">FreeTrainExAVer用道路プラグイン</text>
+				<text contribution="{ROAD0001-8058-11D7-BB78-0090FE1AB959}" field="name" source="Path between fields/unpaved/bank, flowers">農道/未舗装/盛土・花</text>
+				<text contribution="{ROAD0001-8058-11D7-BB78-0090FE1AB959}" field="description" source="Path between fields (unpaved)">農道(未舗装)</text>
+				<text contribution="{ROAD0002-8058-11D7-BB78-0090FE1AB959}" field="description" source="Path between fields (unpaved)">農道(未舗装)</text>
+				<text contribution="{ROAD0002-8058-11D7-BB78-0090FE1AB959}" field="name" source="Path between fields/unpaved/bank, grass">農道/未舗装/盛土・芝</text>
+				<text contribution="{ROAD1001-8058-11D7-BB78-0090FE1AB959}" field="name" source="Town street/no lights">生活道路/無灯</text>
+				<text contribution="{ROAD1001-8058-11D7-BB78-0090FE1AB959}" field="description" source="Town street (no lights)">生活道路(無灯)</text>
+				<text contribution="{ROAD1101-8058-11D7-BB78-0090FE1AB959}" field="name" source="Asphalt">アスファルト</text>
+				<text contribution="{ROAD1102-8058-11D7-BB78-0090FE1AB959}" field="name" source="Asphalt (with Gutter)">アスファルト(側溝付)</text>
+				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tile Pavement">タイル舗装</text>
+				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB960}" field="name" source="Tile Pavement / Asphalt">タイル舗装/アスファルト</text>
+				<text contribution="{ROAD1103-8058-11D7-BB78-0090FE1AB961}" field="name" source="Tile Pavement / Single-Lane Road">タイル舗装/一車線道路</text>
+				<text contribution="{ROAD1103-8059-11D7-BB78-0090FE1AB959}" field="name" source="Tile Pavement (with Planting)">タイル舗装(植栽)</text>
+				<text contribution="{ROAD1103-8060-11D7-BB78-0090FE1AB959}" field="name" source="Tile Pavement (with Planting)">タイル舗装(植栽)</text>
+				<text contribution="{ROAD1103-8061-11D7-BB78-0090FE1AB959}" field="name" source="Tile Pavement (with Planting)">タイル舗装(植栽)</text>
+				<text contribution="{ROAD1103-8062-11D7-BB78-0090FE1AB959}" field="name" source="Tile Pavement (with Planting)">タイル舗装(植栽)</text>
+				<text contribution="{ROAD1104-8058-11D7-BB78-0090FE1AB959}" field="name" source="Straight">直線</text>
+				<text contribution="{ROAD1121-8059-11D7-BB78-0090FE1AB959}" field="name" source="Straight">直線</text>
+				<text contribution="{ROAD1105-8058-11D7-BB78-0090FE1AB959}" field="name" source="Straight / Short">直線/短</text>
+				<text contribution="{ROAD1122-8059-11D7-BB78-0090FE1AB959}" field="name" source="Straight / Short">直線/短</text>
+				<text contribution="{ROAD1105-8059-11D7-BB78-0090FE1AB959}" field="name" source="Straight / Short / Waterway">直線/短/水路</text>
+				<text contribution="{ROAD1105-8060-11D7-BB78-0090FE1AB959}" field="name" source="Straight / Short / Waterway">直線/短/水路</text>
+				<text contribution="{ROAD1107-8059-11D7-BB78-0090FE1AB959}" field="name" source="Curve / Short">カーブ/短</text>
+				<text contribution="{ROAD1107-8060-11D7-BB78-0090FE1AB959}" field="name" source="Curve / Short">カーブ/短</text>
+				<text contribution="{ROAD1125-8059-11D7-BB78-0090FE1AB959}" field="name" source="Curve / Short">カーブ/短</text>
+				<text contribution="{ROAD1126-8059-11D7-BB78-0090FE1AB959}" field="name" source="Curve / Short">カーブ/短</text>
+				<text contribution="{ROAD1108-8058-11D7-BB78-0090FE1AB959}" field="name" source="T-Junction">三叉路</text>
+				<text contribution="{ROAD1109-8058-11D7-BB78-0090FE1AB959}" field="name" source="T-Junction">三叉路</text>
+				<text contribution="{ROAD1127-8059-11D7-BB78-0090FE1AB959}" field="name" source="T-Junction">三叉路</text>
+				<text contribution="{ROAD1128-8059-11D7-BB78-0090FE1AB959}" field="name" source="T-Junction">三叉路</text>
+				<text contribution="{ROAD1110-8058-11D7-BB78-0090FE1AB959}" field="name" source="Crossroads">十字路</text>
+				<text contribution="{ROAD1129-8059-11D7-BB78-0090FE1AB959}" field="name" source="Crossroads">十字路</text>
+				<text contribution="{ROAD2001-8058-11D7-BB78-0090FE1AB959}" field="name" source="Two-lane road/white dashed/lights A">二車線道路/白破線/街灯A</text>
+				<text contribution="{ROAD2001-8058-11D7-BB78-0090FE1AB959}" field="description" source="White dashed 2-lane road">白破線二車線道路</text>
+				<text contribution="{ROAD2001-8058-11D7-BB78-0090FE1AB960}" field="description" source="Two-lane road with white dashed line">白破線二車線道路</text>
+				<text contribution="{ROAD2001-8058-11D7-BB78-0090FE1AB960}" field="name" source="Two-Lane Road / White Dashed Line / Streetlight B">二車線道路/白破線/街灯B</text>
+				<text contribution="{ROAD2001-8058-11D7-BB78-0090FE1AB959A}" field="description" source="White dashed 2-lane road">白破線二車線道路</text>
+				<text contribution="{ROAD2001-8058-11D7-BB78-0090FE1AB959A}" field="name" source="Two-lane road/white dashed/no lights">二車線道路/白破線/無灯</text>
+				<text contribution="{ROAD2002-8058-11D7-BB78-0090FE1AB959}" field="name" source="Two-lane road/white solid/lights A">二車線道路/白実線/街灯A</text>
+				<text contribution="{ROAD2002-8058-11D7-BB78-0090FE1AB959}" field="description" source="White lined 2-lane road">白実線二車線道路</text>
+				<text contribution="{ROAD2002-8058-11D7-BB78-0090FE1AB960}" field="description" source="Two-lane road with white solid line">白実線二車線道路</text>
+				<text contribution="{ROAD2002-8058-11D7-BB78-0090FE1AB960}" field="name" source="Two-Lane Road / White Solid Line / Streetlight B">二車線道路/白実線/街灯B</text>
+				<text contribution="{ROAD2002-8058-11D7-BB78-0090FE1AB959A}" field="description" source="White lined 2-lane road">白実線二車線道路</text>
+				<text contribution="{ROAD2002-8058-11D7-BB78-0090FE1AB959A}" field="name" source="Two-lane road/white solid/no lights">二車線道路/白実線/無灯</text>
+				<text contribution="{ROAD2003-8058-11D7-BB78-0090FE1AB959A}" field="description" source="White lined 2-lane road">白実線二車線道路</text>
+				<text contribution="{ROAD2003-8058-11D7-BB78-0090FE1AB959A}" field="name" source="Two-lane road/orange solid/no lights">二車線道路/橙実線/無灯</text>
+				<text contribution="{ROAD2003-8058-11D7-BB78-0090FE1AB959}" field="name" source="Two-lane road/orange solid/lights A">二車線道路/橙実線/街灯A</text>
+				<text contribution="{ROAD2003-8058-11D7-BB78-0090FE1AB959}" field="description" source="Orange lined 2-lane road">橙実線二車線道路</text>
+				<text contribution="{ROAD2003-8058-11D7-BB78-0090FE1AB960}" field="description" source="Two-lane road with orange solid line">橙実線二車線道路</text>
+				<text contribution="{ROAD2003-8058-11D7-BB78-0090FE1AB960}" field="name" source="Two-Lane Road / Orange Solid Line / Streetlight B">二車線道路/橙実線/街灯B</text>
+				<text contribution="{ROAD2501-8058-11D7-BB78-0090FE1AB959}" field="name" source="Three-Lane Road / Left Dashed &amp; Right Solid / Streetlight A">三車線道路/左破線右実線/街灯A</text>
+				<text contribution="{ROAD2501-8058-11D7-BB78-0090FE1AB959}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2501-8058-11D7-BB78-0090FE1AB960}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2501-8058-11D7-BB78-0090FE1AB960}" field="name" source="Three-Lane Road / Left Dashed &amp; Right Solid / Streetlight B">三車線道路/左破線右実線/街灯B</text>
+				<text contribution="{ROAD2501-8058-11D7-BB78-0090FE1AB959A}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2501-8058-11D7-BB78-0090FE1AB959A}" field="name" source="Three-Lane Road / Left Dashed &amp; Right Solid / Unlit">三車線道路/左破線右実線/無灯</text>
+				<text contribution="{ROAD2502-8058-11D7-BB78-0090FE1AB959}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2502-8058-11D7-BB78-0090FE1AB959}" field="name" source="Three-Lane Road / Left Solid &amp; Right Dashed / Streetlight A">三車線道路/左実線右破線/街灯A</text>
+				<text contribution="{ROAD2502-8058-11D7-BB78-0090FE1AB960}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2502-8058-11D7-BB78-0090FE1AB960}" field="name" source="Three-Lane Road / Left Solid &amp; Right Dashed / Streetlight B">三車線道路/左実線右破線/街灯B</text>
+				<text contribution="{ROAD2502-8058-11D7-BB78-0090FE1AB959A}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2502-8058-11D7-BB78-0090FE1AB959A}" field="name" source="Three-Lane Road / Left Solid &amp; Right Dashed / Unlit">三車線道路/左実線右破線/無灯</text>
+				<text contribution="{ROAD2503-8058-11D7-BB78-0090FE1AB959}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2503-8058-11D7-BB78-0090FE1AB959}" field="name" source="Three-Lane Road / White Solid Line / Streetlight A">三車線道路/白実線/街灯A</text>
+				<text contribution="{ROAD2503-8058-11D7-BB78-0090FE1AB960}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2503-8058-11D7-BB78-0090FE1AB960}" field="name" source="Three-Lane Road / White Solid Line / Streetlight B">三車線道路/白実線/街灯B</text>
+				<text contribution="{ROAD2503-8058-11D7-BB78-0090FE1AB959A}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2503-8058-11D7-BB78-0090FE1AB959A}" field="name" source="Three-Lane Road / White Solid Line / Unlit">三車線道路/白実線/無灯</text>
+				<text contribution="{ROAD2504-8058-11D7-BB78-0090FE1AB959}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2504-8058-11D7-BB78-0090FE1AB959}" field="name" source="Three-Lane Road / White Dashed Line A / Streetlight A">三車線道路/白破線A/街灯A</text>
+				<text contribution="{ROAD2504-8058-11D7-BB78-0090FE1AB960}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2504-8058-11D7-BB78-0090FE1AB960}" field="name" source="Three-Lane Road / White Dashed Line A / Streetlight B">三車線道路/白破線A/街灯B</text>
+				<text contribution="{ROAD2504-8058-11D7-BB78-0090FE1AB959A}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2504-8058-11D7-BB78-0090FE1AB959A}" field="name" source="Three-Lane Road / White Dashed Line A / Unlit">三車線道路/白破線A/無灯</text>
+				<text contribution="{ROAD2505-8058-11D7-BB78-0090FE1AB959}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2505-8058-11D7-BB78-0090FE1AB959}" field="name" source="Three-Lane Road / White Dashed Line B / Streetlight A">三車線道路/白破線B/街灯A</text>
+				<text contribution="{ROAD2505-8058-11D7-BB78-0090FE1AB960}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2505-8058-11D7-BB78-0090FE1AB960}" field="name" source="Three-Lane Road / White Dashed Line B / Streetlight B">三車線道路/白破線B/街灯B</text>
+				<text contribution="{ROAD2505-8058-11D7-BB78-0090FE1AB959A}" field="description" source="Three-lane road with white lines">白線三車線道路</text>
+				<text contribution="{ROAD2505-8058-11D7-BB78-0090FE1AB959A}" field="name" source="Three-Lane Road / White Dashed Line B / Unlit">三車線道路/白破線B/無灯</text>
+				<text contribution="{ROAD3001-8058-11D7-BB78-0090FE1AB959}" field="name" source="Expressway (white dashed)">高速道路(白破線)</text>
+				<text contribution="{ROAD3001-8058-11D7-BB78-0090FE1AB959}" field="description" source="Expressway (white dashed lines)">白破線高速道路</text>
+				<text contribution="{ROAD3002-8058-11D7-BB78-0090FE1AB959}" field="name" source="Expressway (1-lane, left)">高速道路(単線左)</text>
+				<text contribution="{ROAD3002-8058-11D7-BB78-0090FE1AB959}" field="description" source="Expressway (1-lane, left side)">単線左高速道路</text>
+				<text contribution="{ROAD3003-8058-11D7-BB78-0090FE1AB959}" field="name" source="Expressway (1-lane, right)">高速道路(単線右)</text>
+				<text contribution="{ROAD3003-8058-11D7-BB78-0090FE1AB959}" field="description" source="Expressway (1-lane, right side)">単線右高速道路</text>
+				<text contribution="{ROAD3004-8058-11D7-BB78-0090FE1AB959}" field="name" source="Expressway (2-lane, left)">高速道路(複線左)</text>
+				<text contribution="{ROAD3004-8058-11D7-BB78-0090FE1AB959}" field="description" source="Expressway (2-lane, left side)">複線左高速道路</text>
+				<text contribution="{ROAD3005-8058-11D7-BB78-0090FE1AB959}" field="name" source="Expressway (2-lane, right)">高速道路(複線右)</text>
+				<text contribution="{ROAD3005-8058-11D7-BB78-0090FE1AB959}" field="description" source="Expressway (2-lane, right side)">複線右高速道路</text>
+				<text contribution="{ROAD3006-8058-11D7-BB78-0090FE1AB959}" field="name" source="Expressway (Two-Way)">高速道路(対面通行)</text>
+				<text contribution="{ROAD3006-8058-11D7-BB78-0090FE1AB959}" field="description" source="Expressway facing oncoming traffic">対面通行高速道路</text>
+				<text contribution="{ROAD4001-8058-11D7-BB78-0090FE1AB959}" field="name" source="Intersection / Hatched Zone">交差点/ゼブラゾーン</text>
+				<text contribution="{ROAD4001-8058-11D7-BB78-0090FE1AB959}" field="description" source="Hatched zone">ゼブラゾーン</text>
+				<text contribution="{ROAD4002-8058-11D7-BB78-0090FE1AB959}" field="name" source="Intersection / Crosswalk / Scramble">交差点/横断歩道/スクランブル</text>
+				<text contribution="{ROAD4002-8058-11D7-BB78-0090FE1AB959}" field="description" source="Scramble crossing">スクランブル</text>
+				<text contribution="{ROAD4003-8058-11D7-BB78-0090FE1AB959}" field="name" source="Intersection / Crosswalk / Standard">交差点/横断歩道/通常</text>
+				<text contribution="{ROAD4004-8058-11D7-BB78-0090FE1AB959}" field="name" source="Intersection / Crosswalk / With Hatched Zone">交差点/横断歩道/ゼブラ付</text>
+				<text contribution="{ROAD4004-8058-11D7-BB78-0090FE1AB959}" field="description" source="Crosswalk with hatched zone">横断歩道ゼブラ付</text>
 			</locale>
 		</localizations>
 	</plug-in>

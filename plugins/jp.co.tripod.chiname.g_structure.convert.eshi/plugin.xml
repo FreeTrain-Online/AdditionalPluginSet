@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Building Set</title>
-		<author>Eshiminarai</author>
+		<author>EshiMinarai</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.eshi" />
 		<contribution type="GenericStructure" id="{DD1224B9-2F1A-4c25-9E65-4E604F3342C7}-gs">
-			<group>牛丼屋</group>
-			<design>吉野家(雑居ビル)</design>
+			<group>Beef Bowl Restaurant</group>
+			<design>Yoshinoya (multi-tenant building)</design>
 			<structure>
 				<category byid="401101" />
 				<category hide="true" byid="1101" />
@@ -25,8 +25,8 @@
 			<category byid="401101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{19F42929-9606-4cfb-A2F0-EFE323487DC6}-gs">
-			<group>牛丼屋</group>
-			<design>吉野家(郊外型)</design>
+			<group>Beef Bowl Restaurant</group>
+			<design>Yoshinoya (suburban)</design>
 			<structure>
 				<category byid="401101" />
 			</structure>
@@ -45,7 +45,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Building Set">建物セット</text>
-				<text field="author" source="Eshiminarai">絵師見習いさん</text>
+				<text field="author" source="EshiMinarai">絵師見習いさん</text>
+				<text contribution="{DD1224B9-2F1A-4c25-9E65-4E604F3342C7}-gs" field="group" source="Beef Bowl Restaurant">牛丼屋</text>
+				<text contribution="{DD1224B9-2F1A-4c25-9E65-4E604F3342C7}-gs" field="design" source="Yoshinoya (multi-tenant building)">吉野家(雑居ビル)</text>
+				<text contribution="{19F42929-9606-4cfb-A2F0-EFE323487DC6}-gs" field="group" source="Beef Bowl Restaurant">牛丼屋</text>
+				<text contribution="{19F42929-9606-4cfb-A2F0-EFE323487DC6}-gs" field="design" source="Yoshinoya (suburban)">吉野家(郊外型)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>貸しビル01号</title>
+    <title>Office Building No. 01</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{A550419E-A2B1-4A9E-99D6-E9F6AF348EEC}">
       <picture src="tawer36.png" />
     </contribution>
     <contribution type="commercial" id="{37DF0EE7-6EA7-4D07-BE5A-FDD33FC9E91A}">
-      <group>貸しビル01号</group>
+      <group>Office building No. 01</group>
       <price>550000000</price>
       <size>3,3</size>
       <structure>
@@ -21,11 +21,13 @@
       <sprite origin="0,0" offset="168">
         <picture ref="{A550419E-A2B1-4A9E-99D6-E9F6AF348EEC}" />
       </sprite>
-      <category byid="00" />
+      <category byid="1101" />
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Office Building No. 01">貸しビル01号</text>
+        <text contribution="{37DF0EE7-6EA7-4D07-BE5A-FDD33FC9E91A}" field="group" source="Office building No. 01">貸しビル01号</text>
       </locale>
     </localizations>
   </plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両画像共有</title>
+		<title>Shared Train Images</title>
 		<author>Hima</author>
 		<homepage>http://suzukams.tripod.co.jp/FreeTrain/index.htm</homepage>
 		<contribution type="picture" id="Train100a">
@@ -130,6 +130,7 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Hima">暇</text>
+				<text field="title" source="Shared Train Images">車両画像共有</text>
 			</locale>
 		</localizations>
 	</plug-in>

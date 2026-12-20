@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両セット　5号車</title>
+		<title>Train Set Number 5</title>
 		<author>Typhoon</author>
 		<homepage>http://typhoon.s19.xrea.com/ft/</homepage>
 		<!-- 413系 先頭車-->
@@ -28,10 +28,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-A413-8FE0-7567171D3CEF}">
 			<company>JR West</company>
-			<type>413 series</type>
+			<type>413 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>1986年から1989年にかけて北陸本線のローカル列車用として、471・473系急行形交直流電車の機器を流用して417系に準じた2扉セミクロスシートの新製車体を組み合わせた車両です。</description>
+			<description>Built between 1986 and 1989 for local services on the Hokuriku Main Line by pairing newly built 2-door semi-cross-seat bodies modeled on the 417 series with electrical equipment reused from 471 and 473 series dual-voltage (AC/DC) express EMUs.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -59,10 +59,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-A205-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>205 series</type>
-			<name>1000番台 南武支線</name>
+			<type>205 Series</type>
+			<name>1000 Subseries Nambu Branch Line</name>
 			<author>Typhoon</author>
-			<description>(8両までの偶数両のみ編成可)</description>
+			<description>(Even numbers up to 8-car formations)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -110,8 +110,8 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-B205-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>205 series</type>
-			<name>3100番台 仙石線</name>
+			<type>205 Series</type>
+			<name>3100 Subseries Senseki Line</name>
 			<author>Typhoon</author>
 			<description />
 			<fare>400</fare>
@@ -193,10 +193,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-C205-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>205 series</type>
-			<name>3100番台2wayシート 仙石線</name>
+			<type>205 Series</type>
+			<name>3100 Subseries 2-Way Seat Senseki Line</name>
 			<author>Typhoon</author>
-			<description>(4両、8両のみ編成可)</description>
+			<description>(only 4 and 8-car formations available)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -251,11 +251,11 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRE-20530K-HENSEI-7567171D3CEF}">
 			<company>JR East</company>
-			<type>205 series</type>
-			<name>3000番台 八高線</name>
+			<type>205 Series</type>
+			<name>3000 Subseries Hachiko Line</name>
 			<author>Typhoon</author>
-			<description>山手線で使用されていた205系をもとに、サハ2両に運転台取り付け改造を行いクハとしてモハを挟んで生まれた4両編成である。
-半自動ドアボタンの増設なども行われている。</description>
+			<description>A 4-car formation created from former Yamanote Line 205 series cars by fitting driver cabs onto two SaHa trailer cars to convert them into KuHa cab cars sandwiching MoHa motor cars.
+Semi-automatic door buttons were also added.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -305,10 +305,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRE-20512K-HENSEI-7567171D3CEF}">
 			<company>JR East</company>
-			<type>205 series</type>
-			<name>1200番台 南武線</name>
+			<type>205 Series</type>
+			<name>1200 Subseries Nambu Line</name>
 			<author>Typhoon</author>
-			<description>南武線の205系のうち、先頭車両を山手線で使用されていたサハに運転台取り付け改造でまかなったものが1200番台です。</description>
+			<description>Among the Nambu Line 205 series trains, the 1200 subseries features end cars converted by adding driver cabs to former Yamanote Line SaHa trailer cars.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -358,11 +358,11 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-A883-8FE0-7567171D3CEF}">
 			<company>JR Kyushu</company>
-			<type>883 series</type>
+			<type>883 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>博多と大分を結ぶ「ソニック」に使用されている特急形列車。制御付き振り子で曲線も高速通過できる。
-この編成はリニューアル前の姿です。</description>
+			<description>A Limited Express train used on "Sonic" services connecting Hakata and Oita. Its controlled tilting mechanism enables high-speed curve negotiation.
+This formation depicts its pre-refurbishment appearance.</description>
 			<fare>800</fare>
 			<price>60000000</price>
 			<amenity>140</amenity>
@@ -376,11 +376,11 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-B883-8FE0-7567171D3CEF}">
 			<company>JR Kyushu</company>
-			<type>883 series</type>
-			<name>前面白</name>
+			<type>883 Series</type>
+			<name>White Front</name>
 			<author>Typhoon</author>
-			<description>博多と大分を結ぶ「ソニック」に使用されている特急形列車。制御付き振り子で曲線も高速通過できる。
-この編成はリニューアル前の姿です。</description>
+			<description>A Limited Express train used on "Sonic" services connecting Hakata and Oita. Its controlled tilting mechanism enables high-speed curve negotiation.
+This formation depicts its pre-refurbishment appearance.</description>
 			<fare>800</fare>
 			<price>60000000</price>
 			<amenity>140</amenity>
@@ -417,10 +417,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRE-651-HENSEI-7567171D3CEF}">
 			<company>JR East</company>
-			<type>651 series</type>
-			<name>スーパーひたち</name>
+			<type>651 Series</type>
+			<name>Super Hitachi</name>
 			<author>Typhoon</author>
-			<description>1989年から営業を開始した、「スーパーひたち」用特急車両。</description>
+			<description>A Limited Express train for "Super Hitachi" services that entered operation in 1989.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<amenity>130</amenity>
@@ -457,10 +457,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRS-113AOMIDO-HENSEI-7567171D3CEF}">
 			<company>JR Shikoku</company>
-			<type>113 series</type>
-			<name>更新車（青・緑）</name>
+			<type>113 Series</type>
+			<name>Refurbished Train (blue/green)</name>
 			<author>Typhoon</author>
-			<description>JR四国では、JR東日本から譲渡された113系を、転換クロスシートに取り替え塗装も一新するなど更新を行って使用している。</description>
+			<description>JR Shikoku operates refurbished 113 series trains transferred from JR East, upgraded with reversible transverse seating and a completely new livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -514,10 +514,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRS-113MOAKA-HENSEI-7567171D3CEF}">
 			<company>JR Shikoku</company>
-			<type>113 series</type>
-			<name>更新車（桃・赤）</name>
+			<type>113 Series</type>
+			<name>Refurbished Train (peach/red)</name>
 			<author>Typhoon</author>
-			<description>JR四国では、JR東日本から譲渡された113系を、転換クロスシートに取り替え塗装も一新するなど更新を行って使用している。</description>
+			<description>JR Shikoku operates refurbished 113 series trains transferred from JR East, upgraded with reversible transverse seating and a completely new livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>105</amenity>
@@ -574,10 +574,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRS-113OREKI-HENSEI-7567171D3CEF}">
 			<company>JR Shikoku</company>
-			<type>113 series</type>
-			<name>更新車（黄・橙）</name>
+			<type>113 Series</type>
+			<name>Refurbished Train (yellow/orange)</name>
 			<author>Typhoon</author>
-			<description>JR四国では、JR東日本から譲渡された113系を、転換クロスシートに取り替え塗装も一新するなど更新を行って使用している。</description>
+			<description>JR Shikoku operates refurbished 113 series trains transferred from JR East, upgraded with reversible transverse seating and a completely new livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>105</amenity>
@@ -599,13 +599,12 @@
 			<seatedcapacity>76</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{TYPHOON-KAYA-KIHA083-HENSEI-7567171D3CEF}">
-			<company>加悦鉄道</company>
-			<type>キハ08 3</type>
+			<company>Kaya Railway</company>
+			<type>KiHa 08 3</type>
 			<name />
 			<author>Typhoon</author>
-			<description>国鉄宮津線丹後山田駅から加悦町の加悦駅を結んでいた私鉄が加悦鉄道です。
-国鉄から譲り受けた客車改造気動車のキハ08が走っていました。
-		</description>
+			<description>Kaya Railway was a private railway connecting Tango-Yamada Station on the JNR Miyazu Line to Kaya Station in Kaya Town.
+It operated the KiHa 08, a diesel railcar converted from a passenger coach acquired from JNR.</description>
 			<fare>500</fare>
 			<triprange>middle</triprange>
 			<price>25000000</price>
@@ -640,10 +639,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-KEISEI-3000-HENSEI-7567171D3CEF}">
 			<company>Keisei Electric Railway</company>
-			<type>3000 series</type>
+			<type>3000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>2003年から営業している京成電鉄の通勤電車です。都営浅草線・京急線へも直通運転しています。</description>
+			<description>A Keisei Electric Railway commuter train in service since 2003. It also operates through service onto the Toei Asakusa Line and Keikyu lines.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -679,10 +678,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-KEISEI-3400-HENSEI-7567171D3CEF}">
 			<company>Keisei Electric Railway</company>
-			<type>3400 series</type>
+			<type>3400 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>1993年に営業を開始した京成電鉄の通勤型電車です。初代AE形スカイライナーの走行機器を流用し、新造した車体をのせました。</description>
+			<description>A Keisei Electric Railway commuter EMU that entered service in 1993. It mounts newly built car bodies onto running gear reused from the original AE series Skyliner.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -718,10 +717,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-KEISEI-3700-HENSEI-7567171D3CEF}">
 			<company>Keisei Electric Railway</company>
-			<type>3700 series</type>
+			<type>3700 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>1991年に営業開始した通勤型電車で、京成電鉄の通勤車では初のVVVF制御を採用した。</description>
+			<description>A commuter EMU that entered service in 1991, the first Keisei Electric Railway commuter train to adopt VVVF inverter control.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -757,10 +756,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JNR-211CK-HENSEI-7567171D3CEF}">
 			<company>JR Central</company>
-			<type>211 series</type>
-			<name>中京色</name>
+			<type>211 Series</type>
+			<name>Chukyo Color</name>
 			<author>Typhoon</author>
-			<description>1986年に名古屋地区向けに2編成投入された211系は、ここ独自のブルーのラインの外観で登場した。</description>
+			<description>Two 211 series trainsets introduced in 1986 for the Nagoya area debuted in a distinctive local livery with blue stripes.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -798,9 +797,9 @@
 		<contribution type="train" id="{TYPHOON-JRE-E257500-HENSEI-7567171D3CEF}">
 			<author>Typhoon</author>
 			<company>JR East</company>
-			<type>E257 series</type>
-			<name>500番台　さざなみ・わかしお</name>
-			<description>東京から千葉・房総方面へ向かう特急列車に使用されている車両です。</description>
+			<type>E257 Series</type>
+			<name>500 Subseries Sazanami/Wakashio</name>
+			<description>Rolling stock used on Limited Express trains running from Tokyo toward Chiba and the Boso Peninsula.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<triprange>long</triprange>
@@ -820,57 +819,93 @@
 			<locale lang="ja">
 				<text field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-A413-8FE0-7567171D3CEF}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{57644AE6-7FFA-A413-8FE0-7567171D3CEF}" field="type" source="413 series">413系</text>
+				<text contribution="{57644AE6-7FFA-A413-8FE0-7567171D3CEF}" field="type" source="413 Series">413系</text>
 				<text contribution="{57644AE6-7FFA-A413-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-A205-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-A205-8FE0-7567171D3CEF}" field="type" source="205 series">205系</text>
+				<text contribution="{57644AE6-7FFA-A205-8FE0-7567171D3CEF}" field="type" source="205 Series">205系</text>
 				<text contribution="{57644AE6-7FFA-A205-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-B205-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-B205-8FE0-7567171D3CEF}" field="type" source="205 series">205系</text>
+				<text contribution="{57644AE6-7FFA-B205-8FE0-7567171D3CEF}" field="type" source="205 Series">205系</text>
 				<text contribution="{57644AE6-7FFA-B205-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-C205-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-C205-8FE0-7567171D3CEF}" field="type" source="205 series">205系</text>
+				<text contribution="{57644AE6-7FFA-C205-8FE0-7567171D3CEF}" field="type" source="205 Series">205系</text>
 				<text contribution="{57644AE6-7FFA-C205-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRE-20530K-HENSEI-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{TYPHOON-JRE-20530K-HENSEI-7567171D3CEF}" field="type" source="205 series">205系</text>
+				<text contribution="{TYPHOON-JRE-20530K-HENSEI-7567171D3CEF}" field="type" source="205 Series">205系</text>
 				<text contribution="{TYPHOON-JRE-20530K-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRE-20512K-HENSEI-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{TYPHOON-JRE-20512K-HENSEI-7567171D3CEF}" field="type" source="205 series">205系</text>
+				<text contribution="{TYPHOON-JRE-20512K-HENSEI-7567171D3CEF}" field="type" source="205 Series">205系</text>
 				<text contribution="{TYPHOON-JRE-20512K-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-A883-8FE0-7567171D3CEF}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{57644AE6-7FFA-A883-8FE0-7567171D3CEF}" field="type" source="883 series">883系</text>
+				<text contribution="{57644AE6-7FFA-A883-8FE0-7567171D3CEF}" field="type" source="883 Series">883系</text>
 				<text contribution="{57644AE6-7FFA-A883-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-B883-8FE0-7567171D3CEF}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{57644AE6-7FFA-B883-8FE0-7567171D3CEF}" field="type" source="883 series">883系</text>
+				<text contribution="{57644AE6-7FFA-B883-8FE0-7567171D3CEF}" field="type" source="883 Series">883系</text>
 				<text contribution="{57644AE6-7FFA-B883-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRE-651-HENSEI-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{TYPHOON-JRE-651-HENSEI-7567171D3CEF}" field="type" source="651 series">651系</text>
+				<text contribution="{TYPHOON-JRE-651-HENSEI-7567171D3CEF}" field="type" source="651 Series">651系</text>
 				<text contribution="{TYPHOON-JRE-651-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRS-113AOMIDO-HENSEI-7567171D3CEF}" field="company" source="JR Shikoku">JR四国</text>
-				<text contribution="{TYPHOON-JRS-113AOMIDO-HENSEI-7567171D3CEF}" field="type" source="113 series">113系</text>
+				<text contribution="{TYPHOON-JRS-113AOMIDO-HENSEI-7567171D3CEF}" field="type" source="113 Series">113系</text>
 				<text contribution="{TYPHOON-JRS-113AOMIDO-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRS-113MOAKA-HENSEI-7567171D3CEF}" field="company" source="JR Shikoku">JR四国</text>
-				<text contribution="{TYPHOON-JRS-113MOAKA-HENSEI-7567171D3CEF}" field="type" source="113 series">113系</text>
+				<text contribution="{TYPHOON-JRS-113MOAKA-HENSEI-7567171D3CEF}" field="type" source="113 Series">113系</text>
 				<text contribution="{TYPHOON-JRS-113MOAKA-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRS-113OREKI-HENSEI-7567171D3CEF}" field="company" source="JR Shikoku">JR四国</text>
-				<text contribution="{TYPHOON-JRS-113OREKI-HENSEI-7567171D3CEF}" field="type" source="113 series">113系</text>
+				<text contribution="{TYPHOON-JRS-113OREKI-HENSEI-7567171D3CEF}" field="type" source="113 Series">113系</text>
 				<text contribution="{TYPHOON-JRS-113OREKI-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-KAYA-KIHA083-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-KEISEI-3000-HENSEI-7567171D3CEF}" field="company" source="Keisei Electric Railway">京成電鉄</text>
-				<text contribution="{TYPHOON-KEISEI-3000-HENSEI-7567171D3CEF}" field="type" source="3000 series">3000系</text>
+				<text contribution="{TYPHOON-KEISEI-3000-HENSEI-7567171D3CEF}" field="type" source="3000 Series">3000系</text>
 				<text contribution="{TYPHOON-KEISEI-3000-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-KEISEI-3400-HENSEI-7567171D3CEF}" field="company" source="Keisei Electric Railway">京成電鉄</text>
-				<text contribution="{TYPHOON-KEISEI-3400-HENSEI-7567171D3CEF}" field="type" source="3400 series">3400系</text>
+				<text contribution="{TYPHOON-KEISEI-3400-HENSEI-7567171D3CEF}" field="type" source="3400 Series">3400系</text>
 				<text contribution="{TYPHOON-KEISEI-3400-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-KEISEI-3700-HENSEI-7567171D3CEF}" field="company" source="Keisei Electric Railway">京成電鉄</text>
-				<text contribution="{TYPHOON-KEISEI-3700-HENSEI-7567171D3CEF}" field="type" source="3700 series">3700系</text>
+				<text contribution="{TYPHOON-KEISEI-3700-HENSEI-7567171D3CEF}" field="type" source="3700 Series">3700系</text>
 				<text contribution="{TYPHOON-KEISEI-3700-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JNR-211CK-HENSEI-7567171D3CEF}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{TYPHOON-JNR-211CK-HENSEI-7567171D3CEF}" field="type" source="211 series">211系</text>
+				<text contribution="{TYPHOON-JNR-211CK-HENSEI-7567171D3CEF}" field="type" source="211 Series">211系</text>
 				<text contribution="{TYPHOON-JNR-211CK-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRE-E257500-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRE-E257500-HENSEI-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{TYPHOON-JRE-E257500-HENSEI-7567171D3CEF}" field="type" source="E257 series">E257系</text>
+				<text contribution="{TYPHOON-JRE-E257500-HENSEI-7567171D3CEF}" field="type" source="E257 Series">E257系</text>
+				<text field="title" source="Train Set Number 5">車両セット　5号車</text>
+				<text contribution="{57644AE6-7FFA-A413-8FE0-7567171D3CEF}" field="description" source="Built between 1986 and 1989 for local services on the Hokuriku Main Line by pairing newly built 2-door semi-cross-seat bodies modeled on the 417 series with electrical equipment reused from 471 and 473 series dual-voltage (AC/DC) express EMUs.">1986年から1989年にかけて北陸本線のローカル列車用として、471・473系急行形交直流電車の機器を流用して417系に準じた2扉セミクロスシートの新製車体を組み合わせた車両です。</text>
+				<text contribution="{57644AE6-7FFA-A205-8FE0-7567171D3CEF}" field="name" source="1000 Subseries Nambu Branch Line">1000番台 南武支線</text>
+				<text contribution="{57644AE6-7FFA-A205-8FE0-7567171D3CEF}" field="description" source="(Even numbers up to 8-car formations)">(8両までの偶数両のみ編成可)</text>
+				<text contribution="{57644AE6-7FFA-B205-8FE0-7567171D3CEF}" field="name" source="3100 Subseries Senseki Line">3100番台 仙石線</text>
+				<text contribution="{57644AE6-7FFA-C205-8FE0-7567171D3CEF}" field="name" source="3100 Subseries 2-Way Seat Senseki Line">3100番台2wayシート 仙石線</text>
+				<text contribution="{57644AE6-7FFA-C205-8FE0-7567171D3CEF}" field="description" source="(only 4 and 8-car formations available)">(4両、8両のみ編成可)</text>
+				<text contribution="{TYPHOON-JRE-20530K-HENSEI-7567171D3CEF}" field="name" source="3000 Subseries Hachiko Line">3000番台 八高線</text>
+				<text contribution="{TYPHOON-JRE-20530K-HENSEI-7567171D3CEF}" field="description" source="A 4-car formation created from former Yamanote Line 205 series cars by fitting driver cabs onto two SaHa trailer cars to convert them into KuHa cab cars sandwiching MoHa motor cars.&#10;Semi-automatic door buttons were also added.">山手線で使用されていた205系をもとに、サハ2両に運転台取り付け改造を行いクハとしてモハを挟んで生まれた4両編成である。
+半自動ドアボタンの増設なども行われている。</text>
+				<text contribution="{TYPHOON-JRE-20512K-HENSEI-7567171D3CEF}" field="name" source="1200 Subseries Nambu Line">1200番台 南武線</text>
+				<text contribution="{TYPHOON-JRE-20512K-HENSEI-7567171D3CEF}" field="description" source="Among the Nambu Line 205 series trains, the 1200 subseries features end cars converted by adding driver cabs to former Yamanote Line SaHa trailer cars.">南武線の205系のうち、先頭車両を山手線で使用されていたサハに運転台取り付け改造でまかなったものが1200番台です。</text>
+				<text contribution="{57644AE6-7FFA-A883-8FE0-7567171D3CEF}" field="description" source='A Limited Express train used on "Sonic" services connecting Hakata and Oita. Its controlled tilting mechanism enables high-speed curve negotiation.&#10;This formation depicts its pre-refurbishment appearance.'>博多と大分を結ぶ「ソニック」に使用されている特急形列車。制御付き振り子で曲線も高速通過できる。
+この編成はリニューアル前の姿です。</text>
+				<text contribution="{57644AE6-7FFA-B883-8FE0-7567171D3CEF}" field="description" source='A Limited Express train used on "Sonic" services connecting Hakata and Oita. Its controlled tilting mechanism enables high-speed curve negotiation.&#10;This formation depicts its pre-refurbishment appearance.'>博多と大分を結ぶ「ソニック」に使用されている特急形列車。制御付き振り子で曲線も高速通過できる。
+この編成はリニューアル前の姿です。</text>
+				<text contribution="{57644AE6-7FFA-B883-8FE0-7567171D3CEF}" field="name" source="White Front">前面白</text>
+				<text contribution="{TYPHOON-JRE-651-HENSEI-7567171D3CEF}" field="name" source="Super Hitachi">スーパーひたち</text>
+				<text contribution="{TYPHOON-JRE-651-HENSEI-7567171D3CEF}" field="description" source='A Limited Express train for "Super Hitachi" services that entered operation in 1989.'>1989年から営業を開始した、「スーパーひたち」用特急車両。</text>
+				<text contribution="{TYPHOON-JRS-113AOMIDO-HENSEI-7567171D3CEF}" field="name" source="Refurbished Train (blue/green)">更新車（青・緑）</text>
+				<text contribution="{TYPHOON-JRS-113AOMIDO-HENSEI-7567171D3CEF}" field="description" source="JR Shikoku operates refurbished 113 series trains transferred from JR East, upgraded with reversible transverse seating and a completely new livery.">JR四国では、JR東日本から譲渡された113系を、転換クロスシートに取り替え塗装も一新するなど更新を行って使用している。</text>
+				<text contribution="{TYPHOON-JRS-113MOAKA-HENSEI-7567171D3CEF}" field="description" source="JR Shikoku operates refurbished 113 series trains transferred from JR East, upgraded with reversible transverse seating and a completely new livery.">JR四国では、JR東日本から譲渡された113系を、転換クロスシートに取り替え塗装も一新するなど更新を行って使用している。</text>
+				<text contribution="{TYPHOON-JRS-113MOAKA-HENSEI-7567171D3CEF}" field="name" source="Refurbished Train (peach/red)">更新車（桃・赤）</text>
+				<text contribution="{TYPHOON-JRS-113OREKI-HENSEI-7567171D3CEF}" field="description" source="JR Shikoku operates refurbished 113 series trains transferred from JR East, upgraded with reversible transverse seating and a completely new livery.">JR四国では、JR東日本から譲渡された113系を、転換クロスシートに取り替え塗装も一新するなど更新を行って使用している。</text>
+				<text contribution="{TYPHOON-JRS-113OREKI-HENSEI-7567171D3CEF}" field="name" source="Refurbished Train (yellow/orange)">更新車（黄・橙）</text>
+				<text contribution="{TYPHOON-KAYA-KIHA083-HENSEI-7567171D3CEF}" field="description" source="Kaya Railway was a private railway connecting Tango-Yamada Station on the JNR Miyazu Line to Kaya Station in Kaya Town.&#10;It operated the KiHa 08, a diesel railcar converted from a passenger coach acquired from JNR.">国鉄宮津線丹後山田駅から加悦町の加悦駅を結んでいた私鉄が加悦鉄道です。
+国鉄から譲り受けた客車改造気動車のキハ08が走っていました。</text>
+				<text contribution="{TYPHOON-KAYA-KIHA083-HENSEI-7567171D3CEF}" field="company" source="Kaya Railway">加悦鉄道</text>
+				<text contribution="{TYPHOON-KAYA-KIHA083-HENSEI-7567171D3CEF}" field="type" source="KiHa 08 3">キハ08 3</text>
+				<text contribution="{TYPHOON-KEISEI-3000-HENSEI-7567171D3CEF}" field="description" source="A Keisei Electric Railway commuter train in service since 2003. It also operates through service onto the Toei Asakusa Line and Keikyu lines.">2003年から営業している京成電鉄の通勤電車です。都営浅草線・京急線へも直通運転しています。</text>
+				<text contribution="{TYPHOON-KEISEI-3400-HENSEI-7567171D3CEF}" field="description" source="A Keisei Electric Railway commuter EMU that entered service in 1993. It mounts newly built car bodies onto running gear reused from the original AE series Skyliner.">1993年に営業を開始した京成電鉄の通勤型電車です。初代AE形スカイライナーの走行機器を流用し、新造した車体をのせました。</text>
+				<text contribution="{TYPHOON-KEISEI-3700-HENSEI-7567171D3CEF}" field="description" source="A commuter EMU that entered service in 1991, the first Keisei Electric Railway commuter train to adopt VVVF inverter control.">1991年に営業開始した通勤型電車で、京成電鉄の通勤車では初のVVVF制御を採用した。</text>
+				<text contribution="{TYPHOON-JNR-211CK-HENSEI-7567171D3CEF}" field="name" source="Chukyo Color">中京色</text>
+				<text contribution="{TYPHOON-JNR-211CK-HENSEI-7567171D3CEF}" field="description" source="Two 211 series trainsets introduced in 1986 for the Nagoya area debuted in a distinctive local livery with blue stripes.">1986年に名古屋地区向けに2編成投入された211系は、ここ独自のブルーのラインの外観で登場した。</text>
+				<text contribution="{TYPHOON-JRE-E257500-HENSEI-7567171D3CEF}" field="name" source="500 Subseries Sazanami/Wakashio">500番台　さざなみ・わかしお</text>
+				<text contribution="{TYPHOON-JRE-E257500-HENSEI-7567171D3CEF}" field="description" source="Rolling stock used on Limited Express trains running from Tokyo toward Chiba and the Boso Peninsula.">東京から千葉・房総方面へ向かう特急列車に使用されている車両です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

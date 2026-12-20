@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>建物(店舗)</title>
+		<title>Buildings (shops)</title>
 		<!-- 支線観光支援会社(旅行代理店) -->
 		<!-- 支線観光支援会社ビル -->
 		<contribution type="picture" id="{FreeTrain-Shika-picture-building-store-travelagent-shika2-01}">
@@ -18,8 +18,8 @@
 		<!-- 支線観光支援会社本店ビル -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-travelagent-shika2-01-headoffice}">
 			<group>Service Providers</group>
-			<name>旅行代理店</name>
-			<design>支線観光支援会社本店</design>
+			<name>Travel agency</name>
+			<design>Shisen Tour Support Corp. main office</design>
 			<structure>
 				<category byid="1080" />
 				<category hide="true" byid="1101" />
@@ -102,8 +102,8 @@
 		<!-- 支線観光支援会社支店ビル -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-travelagent-shika2-02-branchoffice}">
 			<group>Service Providers</group>
-			<name>旅行代理店</name>
-			<design>支線観光支援会社支店</design>
+			<name>Travel agency</name>
+			<design>Shisen Tour Support Corp. branch office</design>
 			<structure>
 				<category byid="1080" />
 				<category hide="true" byid="1101" />
@@ -207,8 +207,8 @@
 		<!-- デオデオ本店(本館) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-electrical-deo2-01-main}">
 			<group>Urban Outlets</group>
-			<name>家電量販店</name>
-			<design>デオx2本店本館</design>
+			<name>Home Electronics Outlet</name>
+			<design>DEOx2 main store</design>
 			<structure>
 				<category byid="1030" />
 			</structure>
@@ -276,8 +276,8 @@
 		<!-- デオデオ本店(パソコン館) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-electrical-deo2-02-pc}">
 			<group>Urban Outlets</group>
-			<name>家電量販店</name>
-			<design>デオx2本店PC館</design>
+			<name>Home Electronics Outlet</name>
+			<design>DEOx2 PC store</design>
 			<structure>
 				<category byid="1030" />
 			</structure>
@@ -345,8 +345,8 @@
 		<!-- デオデオ本店(ウォッチ＆カメラ館) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-electrical-deo2-03-watchcamera}">
 			<group>Urban Outlets</group>
-			<name>家電量販店</name>
-			<design>デオx2本店時計カメラ館</design>
+			<name>Home Electronics Outlet</name>
+			<design>DEOx2 watch and camera store</design>
 			<structure>
 				<category byid="1030" />
 			</structure>
@@ -381,8 +381,8 @@
 		<!-- デオデオ郊外型店舗 -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-electrical-deo2-04-suburbs}">
 			<group>Suburban Outlets</group>
-			<name>家電量販店</name>
-			<design>デオx2支店</design>
+			<name>Home Electronics Outlet</name>
+			<design>DEOx2 branch store</design>
 			<structure>
 				<category byid="1031" />
 			</structure>
@@ -460,8 +460,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-bookstore-01-a}">
 			<group>Private Convenience Stores</group>
-			<name>本屋(1x1)</name>
-			<design>本屋(1階建て)</design>
+			<name>Book store (1×1)</name>
+			<design>Book store (1-story)</design>
 			<structure>
 				<category byid="1001" />
 				<category hide="true" byid="01" />
@@ -515,8 +515,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-bookstore-02-a}">
 			<group>Private Convenience Stores</group>
-			<name>本屋(1x1)</name>
-			<design>本屋(一階建て,瓦屋根)</design>
+			<name>Book store (1×1)</name>
+			<design>Book store (1-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 				<category hide="true" byid="01" />
@@ -570,8 +570,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-bookstore-01-b}">
 			<group>Private Convenience Stores</group>
-			<name>本屋(1x1)</name>
-			<design>本屋(2階建て)</design>
+			<name>Book store (1×1)</name>
+			<design>Book store (2-story)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -627,8 +627,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-bookstore-02-b}">
 			<group>Private Convenience Stores</group>
-			<name>本屋(1x1)</name>
-			<design>本屋(2階建て,瓦屋根)</design>
+			<name>Book store (1×1)</name>
+			<design>Book store (2-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -684,8 +684,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-bookstore-01-c}">
 			<group>Private Convenience Stores</group>
-			<name>本屋(1x1)</name>
-			<design>本屋(3階建て)</design>
+			<name>Book store (1×1)</name>
+			<design>Book store (3-story)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -741,8 +741,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-bookstore-02-c}">
 			<group>Private Convenience Stores</group>
-			<name>本屋(1x1)</name>
-			<design>本屋(3階建て,瓦屋根)</design>
+			<name>Book store (1×1)</name>
+			<design>Book store (3-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -809,8 +809,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-vegetablestore-01-a}">
 			<group>Private Convenience Stores</group>
-			<name>八百屋(1x1)</name>
-			<design>八百屋(1階建て)</design>
+			<name>Vegetable store (1×1)</name>
+			<design>Vegetable store (1-story)</design>
 			<structure>
 				<category byid="1001" />
 				<category hide="true" byid="01" />
@@ -864,8 +864,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-vegetablestore-02-a}">
 			<group>Private Convenience Stores</group>
-			<name>八百屋(1x1)</name>
-			<design>八百屋(1階建て,瓦屋根)</design>
+			<name>Vegetable store (1×1)</name>
+			<design>Vegetable store (1-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 				<category hide="true" byid="01" />
@@ -919,8 +919,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-vegetablestore-01-b}">
 			<group>Private Convenience Stores</group>
-			<name>八百屋(1x1)</name>
-			<design>八百屋(2階建て)</design>
+			<name>Vegetable store (1×1)</name>
+			<design>Vegetable store (2-story)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -976,8 +976,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-vegetablestore-02-b}">
 			<group>Private Convenience Stores</group>
-			<name>八百屋(1x1)</name>
-			<design>八百屋(2階建て,瓦屋根)</design>
+			<name>Vegetable store (1×1)</name>
+			<design>Vegetable store (2-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1033,8 +1033,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-vegetablestore-01-c}">
 			<group>Private Convenience Stores</group>
-			<name>八百屋(1x1)</name>
-			<design>八百屋(3階建て)</design>
+			<name>Vegetable store (1×1)</name>
+			<design>Vegetable store (3-story)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1090,8 +1090,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-vegetablestore-02-c}">
 			<group>Private Convenience Stores</group>
-			<name>八百屋(1x1)</name>
-			<design>八百屋(3階建て,瓦屋根)</design>
+			<name>Vegetable store (1×1)</name>
+			<design>Vegetable store (3-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1158,8 +1158,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-meatshop-01-a}">
 			<group>Private Convenience Stores</group>
-			<name>肉屋(1x1)</name>
-			<design>肉屋(1階建て)</design>
+			<name>Meat shop (1×1)</name>
+			<design>Meat shop (1-story)</design>
 			<structure>
 				<category byid="1001" />
 				<category hide="true" byid="01" />
@@ -1213,8 +1213,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-meatshop-02-a}">
 			<group>Private Convenience Stores</group>
-			<name>肉屋(1x1)</name>
-			<design>肉屋(1階建て,瓦屋根)</design>
+			<name>Meat shop (1×1)</name>
+			<design>Meat shop (1-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 				<category hide="true" byid="01" />
@@ -1268,8 +1268,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-meatshop-01-b}">
 			<group>Private Convenience Stores</group>
-			<name>肉屋(1x1)</name>
-			<design>肉屋(2階建て)</design>
+			<name>Meat shop (1×1)</name>
+			<design>Meat shop (2-story)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1325,8 +1325,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-meatshop-02-b}">
 			<group>Private Convenience Stores</group>
-			<name>肉屋(1x1)</name>
-			<design>肉屋(2階建て,瓦屋根)</design>
+			<name>Meat shop (1×1)</name>
+			<design>Meat shop (2-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1382,8 +1382,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-meatshop-01-c}">
 			<group>Private Convenience Stores</group>
-			<name>肉屋(1x1)</name>
-			<design>肉屋(3階建て)</design>
+			<name>Meat shop (1×1)</name>
+			<design>Meat shop (3-story)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1439,8 +1439,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-meatshop-02-c}">
 			<group>Private Convenience Stores</group>
-			<name>肉屋(1x1)</name>
-			<design>肉屋(3階建て,瓦屋根)</design>
+			<name>Meat shop (1×1)</name>
+			<design>Meat shop (3-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1507,8 +1507,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-fishstore-01-a}">
 			<group>Private Convenience Stores</group>
-			<name>魚屋(1x1)</name>
-			<design>魚屋(1階建て)</design>
+			<name>Fish shop (1×1)</name>
+			<design>Fish shop (1-story)</design>
 			<structure>
 				<category byid="1001" />
 				<category hide="true" byid="01" />
@@ -1562,8 +1562,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-fishstore-02-a}">
 			<group>Private Convenience Stores</group>
-			<name>魚屋(1x1)</name>
-			<design>魚屋(1階建て,瓦屋根)</design>
+			<name>Fish shop (1×1)</name>
+			<design>Fish shop (1-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 				<category hide="true" byid="01" />
@@ -1617,8 +1617,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-fishstore-01-b}">
 			<group>Private Convenience Stores</group>
-			<name>魚屋(1x1)</name>
-			<design>魚屋(2階建て)</design>
+			<name>Fish shop (1×1)</name>
+			<design>Fish shop (2-story)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1674,8 +1674,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-fishstore-02-b}">
 			<group>Private Convenience Stores</group>
-			<name>魚屋(1x1)</name>
-			<design>魚屋(2階建て,瓦屋根)</design>
+			<name>Fish shop (1×1)</name>
+			<design>Fish shop (2-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1731,8 +1731,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-fishstore-01-c}">
 			<group>Private Convenience Stores</group>
-			<name>魚屋(1x1)</name>
-			<design>魚屋(3階建て)</design>
+			<name>Fish shop (1×1)</name>
+			<design>Fish shop (3-story)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1788,8 +1788,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-fishstore-02-c}">
 			<group>Private Convenience Stores</group>
-			<name>魚屋(1x1)</name>
-			<design>魚屋(3階建て,瓦屋根)</design>
+			<name>Fish shop (1×1)</name>
+			<design>Fish shop (3-story, tile roof)</design>
 			<structure>
 				<category byid="1001" />
 			</structure>
@@ -1856,8 +1856,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-souvenirstore-001-a}">
 			<group>Private Convenience Stores</group>
-			<name>土産物屋(1x1)</name>
-			<design>土産物屋A</design>
+			<name>Souvenir shop (1×1)</name>
+			<design>Souvenir shop A</design>
 			<structure>
 				<category byid="106001" />
 				<category hide="true" byid="01" />
@@ -1911,8 +1911,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-souvenirstore-001-b}">
 			<group>Private Convenience Stores</group>
-			<name>土産物屋(1x1)</name>
-			<design>土産物屋B</design>
+			<name>Souvenir shop (1×1)</name>
+			<design>Souvenir shop B</design>
 			<structure>
 				<category byid="106001" />
 				<category hide="true" byid="01" />
@@ -1966,8 +1966,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-souvenirstore-001-c}">
 			<group>Private Convenience Stores</group>
-			<name>土産物屋(1x1)</name>
-			<design>土産物屋C</design>
+			<name>Souvenir shop (1×1)</name>
+			<design>Souvenir shop C</design>
 			<structure>
 				<category byid="106001" />
 				<category hide="true" byid="01" />
@@ -2021,8 +2021,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-souvenirstore-001-d}">
 			<group>Private Convenience Stores</group>
-			<name>土産物屋(1x1)</name>
-			<design>土産物屋D</design>
+			<name>Souvenir shop (1×1)</name>
+			<design>Souvenir shop D</design>
 			<structure>
 				<category byid="106001" />
 				<category hide="true" byid="01" />
@@ -2076,8 +2076,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-souvenirstore-002-a}">
 			<group>Private Convenience Stores</group>
-			<name>土産物屋(1x1)</name>
-			<design>土産物屋A(平屋根)</design>
+			<name>Souvenir shop (1×1)</name>
+			<design>Souvenir shop A (flat roof)</design>
 			<structure>
 				<category byid="106001" />
 				<category hide="true" byid="01" />
@@ -2131,8 +2131,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-souvenirstore-002-b}">
 			<group>Private Convenience Stores</group>
-			<name>土産物屋(1x1)</name>
-			<design>土産物屋B(平屋根)</design>
+			<name>Souvenir shop (1×1)</name>
+			<design>Souvenir shop B (flat roof)</design>
 			<structure>
 				<category byid="106001" />
 				<category hide="true" byid="01" />
@@ -2186,8 +2186,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-souvenirstore-002-c}">
 			<group>Private Convenience Stores</group>
-			<name>土産物屋(1x1)</name>
-			<design>土産物屋C(平屋根)</design>
+			<name>Souvenir shop (1×1)</name>
+			<design>Souvenir shop C (flat roof)</design>
 			<structure>
 				<category byid="106001" />
 				<category hide="true" byid="01" />
@@ -2241,8 +2241,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-store-souvenirstore-002-d}">
 			<group>Private Convenience Stores</group>
-			<name>土産物屋(1x1)</name>
-			<design>土産物屋D(平屋根)</design>
+			<name>Souvenir shop (1×1)</name>
+			<design>Souvenir shop D (flat roof)</design>
 			<structure>
 				<category byid="106001" />
 				<category hide="true" byid="01" />
@@ -2335,6 +2335,83 @@
 				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-b}" field="group" source="Private Convenience Stores">個人日用品店</text>
 				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-c}" field="group" source="Private Convenience Stores">個人日用品店</text>
 				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-d}" field="group" source="Private Convenience Stores">個人日用品店</text>
+				<text field="title" source="Buildings (shops)">建物(店舗)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-travelagent-shika2-01-headoffice}" field="name" source="Travel agency">旅行代理店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-travelagent-shika2-01-headoffice}" field="design" source="Shisen Tour Support Corp. main office">支線観光支援会社本店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-travelagent-shika2-02-branchoffice}" field="name" source="Travel agency">旅行代理店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-travelagent-shika2-02-branchoffice}" field="design" source="Shisen Tour Support Corp. branch office">支線観光支援会社支店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-electrical-deo2-01-main}" field="name" source="Home Electronics Outlet">家電量販店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-electrical-deo2-01-main}" field="design" source="DEOx2 main store">デオx2本店本館</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-electrical-deo2-02-pc}" field="name" source="Home Electronics Outlet">家電量販店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-electrical-deo2-02-pc}" field="design" source="DEOx2 PC store">デオx2本店PC館</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-electrical-deo2-03-watchcamera}" field="name" source="Home Electronics Outlet">家電量販店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-electrical-deo2-03-watchcamera}" field="design" source="DEOx2 watch and camera store">デオx2本店時計カメラ館</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-electrical-deo2-04-suburbs}" field="name" source="Home Electronics Outlet">家電量販店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-electrical-deo2-04-suburbs}" field="design" source="DEOx2 branch store">デオx2支店</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-01-a}" field="name" source="Book store (1×1)">本屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-01-a}" field="design" source="Book store (1-story)">本屋(1階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-02-a}" field="name" source="Book store (1×1)">本屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-02-a}" field="design" source="Book store (1-story, tile roof)">本屋(一階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-01-b}" field="name" source="Book store (1×1)">本屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-01-b}" field="design" source="Book store (2-story)">本屋(2階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-02-b}" field="name" source="Book store (1×1)">本屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-02-b}" field="design" source="Book store (2-story, tile roof)">本屋(2階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-01-c}" field="name" source="Book store (1×1)">本屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-01-c}" field="design" source="Book store (3-story)">本屋(3階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-02-c}" field="name" source="Book store (1×1)">本屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-bookstore-02-c}" field="design" source="Book store (3-story, tile roof)">本屋(3階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-01-a}" field="name" source="Vegetable store (1×1)">八百屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-01-a}" field="design" source="Vegetable store (1-story)">八百屋(1階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-02-a}" field="name" source="Vegetable store (1×1)">八百屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-02-a}" field="design" source="Vegetable store (1-story, tile roof)">八百屋(1階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-01-b}" field="name" source="Vegetable store (1×1)">八百屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-01-b}" field="design" source="Vegetable store (2-story)">八百屋(2階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-02-b}" field="name" source="Vegetable store (1×1)">八百屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-02-b}" field="design" source="Vegetable store (2-story, tile roof)">八百屋(2階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-01-c}" field="name" source="Vegetable store (1×1)">八百屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-01-c}" field="design" source="Vegetable store (3-story)">八百屋(3階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-02-c}" field="name" source="Vegetable store (1×1)">八百屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-vegetablestore-02-c}" field="design" source="Vegetable store (3-story, tile roof)">八百屋(3階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-01-a}" field="name" source="Meat shop (1×1)">肉屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-01-a}" field="design" source="Meat shop (1-story)">肉屋(1階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-02-a}" field="name" source="Meat shop (1×1)">肉屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-02-a}" field="design" source="Meat shop (1-story, tile roof)">肉屋(1階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-01-b}" field="name" source="Meat shop (1×1)">肉屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-01-b}" field="design" source="Meat shop (2-story)">肉屋(2階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-02-b}" field="name" source="Meat shop (1×1)">肉屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-02-b}" field="design" source="Meat shop (2-story, tile roof)">肉屋(2階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-01-c}" field="name" source="Meat shop (1×1)">肉屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-01-c}" field="design" source="Meat shop (3-story)">肉屋(3階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-02-c}" field="name" source="Meat shop (1×1)">肉屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-meatshop-02-c}" field="design" source="Meat shop (3-story, tile roof)">肉屋(3階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-01-a}" field="name" source="Fish shop (1×1)">魚屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-01-a}" field="design" source="Fish shop (1-story)">魚屋(1階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-02-a}" field="name" source="Fish shop (1×1)">魚屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-02-a}" field="design" source="Fish shop (1-story, tile roof)">魚屋(1階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-01-b}" field="name" source="Fish shop (1×1)">魚屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-01-b}" field="design" source="Fish shop (2-story)">魚屋(2階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-02-b}" field="name" source="Fish shop (1×1)">魚屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-02-b}" field="design" source="Fish shop (2-story, tile roof)">魚屋(2階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-01-c}" field="name" source="Fish shop (1×1)">魚屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-01-c}" field="design" source="Fish shop (3-story)">魚屋(3階建て)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-02-c}" field="name" source="Fish shop (1×1)">魚屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-fishstore-02-c}" field="design" source="Fish shop (3-story, tile roof)">魚屋(3階建て,瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-001-a}" field="name" source="Souvenir shop (1×1)">土産物屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-001-a}" field="design" source="Souvenir shop A">土産物屋A</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-001-b}" field="name" source="Souvenir shop (1×1)">土産物屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-001-b}" field="design" source="Souvenir shop B">土産物屋B</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-001-c}" field="name" source="Souvenir shop (1×1)">土産物屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-001-c}" field="design" source="Souvenir shop C">土産物屋C</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-001-d}" field="name" source="Souvenir shop (1×1)">土産物屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-001-d}" field="design" source="Souvenir shop D">土産物屋D</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-a}" field="name" source="Souvenir shop (1×1)">土産物屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-a}" field="design" source="Souvenir shop A (flat roof)">土産物屋A(平屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-b}" field="name" source="Souvenir shop (1×1)">土産物屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-b}" field="design" source="Souvenir shop B (flat roof)">土産物屋B(平屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-c}" field="name" source="Souvenir shop (1×1)">土産物屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-c}" field="design" source="Souvenir shop C (flat roof)">土産物屋C(平屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-d}" field="name" source="Souvenir shop (1×1)">土産物屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-store-souvenirstore-002-d}" field="design" source="Souvenir shop D (flat roof)">土産物屋D(平屋根)</text>
 			</locale>
 		</localizations>
 	</plug-in>

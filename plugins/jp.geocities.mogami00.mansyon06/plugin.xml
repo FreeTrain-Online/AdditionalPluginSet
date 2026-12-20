@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>分譲マンション(1x1)</title>
+    <title>Condominium (1×1)</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-buildingi-building-mansyon06-picture-42EEED9DC411}">
@@ -9,7 +9,7 @@
       </picture>
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-mansyon06-E81DC0B796DA}">
-      <group>分譲マンション(1x1)</group>
+      <group>Condominium (1×1)</group>
       <structure>
         <category byid="010401" />
       </structure>
@@ -49,6 +49,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Condominium (1×1)">分譲マンション(1x1)</text>
+        <text contribution="{mogami-building-mansyon06-E81DC0B796DA}" field="group" source="Condominium (1×1)">分譲マンション(1x1)</text>
       </locale>
     </localizations>
   </plug-in>

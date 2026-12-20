@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両セット　2号車 / 485系九州ベース / 485系東日本ベース / 485系西日本ベース</title>
+		<title>Rolling Stock Set No. 2 / 485 series Kyushu Base / 485 series East Japan Base / 485 series West Japan Base</title>
 		<homepage />
 		<author>Typhoon</author>
 		<contribution type="picture" id="{57644AE6-7FFA-Q485-8FE0-7567171D3CEF}">
@@ -62,10 +62,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-R485-8FE0-7567171D3CEF}">
 			<company>JR Kyushu</company>
-			<type>485 series</type>
-			<name>レッドエクスプレス</name>
+			<type>485 Series</type>
+			<name>Red Express</name>
 			<author>Typhoon</author>
-			<description>JR九州の485系のうち、赤くなってみた485系。</description>
+			<description>The JR Kyushu 485 series variant that went all red.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<amenity>120</amenity>
@@ -113,10 +113,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-K485-8FE0-7567171D3CEF}">
 			<company>JR Kyushu</company>
-			<type>485 series</type>
-			<name>きりしま・ひゅうが</name>
+			<type>485 Series</type>
+			<name>Kirishima / Hyuga</name>
 			<author>Typhoon</author>
-			<description>きりしま用の緑の485系はひゅうがとの共通運転を行うために、旧ハウステンボス色をベースにした塗装に変更された。3,6,9両のみ編成可能。</description>
+			<description>The green 485 series used for Kirishima services was repainted in a livery based on the former Huis Ten Bosch scheme for shared operation with Hyuga services. 3-, 6-, or 9-car formations only.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<triprange>long</triprange>
@@ -173,10 +173,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-H485-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>北越、くびき野 など</name>
+			<type>485 Series</type>
+			<name>Hokuetsu, Kubikino, etc.</name>
 			<author>Typhoon</author>
-			<description>上沼垂色の485系。</description>
+			<description>485 series in Kaminuttari livery.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<amenity>120</amenity>
@@ -229,10 +229,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-I485-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>3000番台　はくたか など</name>
+			<type>485 Series</type>
+			<name>3000 Subseries Hakutaka, etc.</name>
 			<author>Typhoon</author>
-			<description>上沼垂色の485系3000番台。</description>
+			<description>485 series 3000 subseries in Kaminuttari livery.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<amenity>120</amenity>
@@ -289,11 +289,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-J485-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>3000番台　はつかり、白鳥</name>
+			<type>485 Series</type>
+			<name>3000 Subseries Hatsukari, Hakucho</name>
 			<author>Typhoon</author>
-			<description>「はつかり」用に485系を改造した車両。青函トンネル内で140km/hで運転できる。東北新幹線の八戸
-延長に伴い、「白鳥」として運転されるようになった。</description>
+			<description>485 series modified for Hatsukari services, capable of running at 140 km/h through the Seikan Tunnel. Following the Tohoku Shinkansen extension to Hachinohe, it began operating as the Hakucho.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<amenity>120</amenity>
@@ -349,10 +348,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRE-485HITA-HENSEI-7567171D3CEF}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>ひたち色</name>
+			<type>485 Series</type>
+			<name>Hitachi Livery</name>
 			<author>Typhoon</author>
-			<description>ひたち色の485系ボンネット無し。</description>
+			<description>Non-bonnet 485 series in Hitachi livery.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<amenity>120</amenity>
@@ -389,10 +388,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRE-485KAMO-HENSEI-7567171D3CEF}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>かもしか など</name>
+			<type>485 Series</type>
+			<name>Kamoshika, etc.</name>
 			<author>Typhoon</author>
-			<description>3,6,9両のみ編成可能。</description>
+			<description>3-, 6-, or 9-car formations only.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<triprange>long</triprange>
@@ -447,10 +446,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-L485-8FE0-7567171D3CEF}">
 			<company>JR West</company>
-			<type>485 series</type>
-			<name>はくたか など</name>
+			<type>485 Series</type>
+			<name>Hakutaka, etc.</name>
 			<author>Typhoon</author>
-			<description>「はくたか」などで使われているJR西日本の485系。</description>
+			<description>JR West 485 series used on services such as the Hakutaka.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<triprange>long</triprange>
@@ -502,10 +501,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-M485-8FE0-7567171D3CEF}">
 			<company>JR West</company>
-			<type>489 series</type>
-			<name>白山色・ボンネット無し</name>
+			<type>489 Series</type>
+			<name>Hakusan Colors; w/o Bonnet</name>
 			<author>Typhoon</author>
-			<description>「白山」で使われていた専用カラーの489系。「はくたか」や新幹線の前の「あさま」でも使われることがあった。北陸新幹線の開業で「白山」は廃止され、現在は特急色に戻されている。</description>
+			<description>489 series in the dedicated livery used for the Hakusan. It was also occasionally used on the Hakutaka and pre-Shinkansen Asama services. After the Hakusan was discontinued upon the opening of the Hokuriku Shinkansen, these trains were returned to the standard limited express livery.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<triprange>long</triprange>
@@ -579,10 +578,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRW-485SHIRAP-HENSEI-7567171D3CEF}">
 			<company>JR West</company>
-			<type>485 series</type>
-			<name>しらさぎ色(Pあり)</name>
+			<type>485 Series</type>
+			<name>Shirasagi Colors (with P)</name>
 			<author>Typhoon</author>
-			<description>しらさぎなどで使われていたパノラマ車つきの485系。10両まで編成可。</description>
+			<description>485 series with a panorama car, used on services such as the Shirasagi. Formations of up to 10 cars.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<triprange>long</triprange>
@@ -608,10 +607,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRW-485SHIRA-HENSEI-7567171D3CEF}">
 			<company>JR West</company>
-			<type>485 series</type>
-			<name>しらさぎ色(Pなし)</name>
+			<type>485 Series</type>
+			<name>Shirasagi Colors (w/o P)</name>
 			<author>Typhoon</author>
-			<description>しらさぎなどで使われていたパノラマ車なしの485系。10両まで編成可。</description>
+			<description>485 series without a panorama car, used on services such as the Shirasagi. Formations of up to 10 cars.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<amenity>120</amenity>
@@ -669,10 +668,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-JRW-485KIRA-HENSEI-7567171D3CEF}">
 			<company>JR West</company>
-			<type>485 series</type>
-			<name>かがやき・きらめき色</name>
+			<type>485 Series</type>
+			<name>Kagayaki / Kirameki Colors</name>
 			<author>Typhoon</author>
-			<description>かがやき・きらめき色の485系。</description>
+			<description>485 series in Kagayaki / Kirameki livery.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<amenity>120</amenity>
@@ -688,41 +687,67 @@
 			<locale lang="ja">
 				<text field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-R485-8FE0-7567171D3CEF}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{57644AE6-7FFA-R485-8FE0-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{57644AE6-7FFA-R485-8FE0-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{57644AE6-7FFA-R485-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-K485-8FE0-7567171D3CEF}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{57644AE6-7FFA-K485-8FE0-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{57644AE6-7FFA-K485-8FE0-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{57644AE6-7FFA-K485-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-H485-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-H485-8FE0-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{57644AE6-7FFA-H485-8FE0-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{57644AE6-7FFA-H485-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-I485-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-I485-8FE0-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{57644AE6-7FFA-I485-8FE0-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{57644AE6-7FFA-I485-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-J485-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-J485-8FE0-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{57644AE6-7FFA-J485-8FE0-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{57644AE6-7FFA-J485-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRE-485HITA-HENSEI-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{TYPHOON-JRE-485HITA-HENSEI-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{TYPHOON-JRE-485HITA-HENSEI-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{TYPHOON-JRE-485HITA-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRE-485KAMO-HENSEI-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{TYPHOON-JRE-485KAMO-HENSEI-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{TYPHOON-JRE-485KAMO-HENSEI-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{TYPHOON-JRE-485KAMO-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-L485-8FE0-7567171D3CEF}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{57644AE6-7FFA-L485-8FE0-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{57644AE6-7FFA-L485-8FE0-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{57644AE6-7FFA-L485-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-M485-8FE0-7567171D3CEF}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{57644AE6-7FFA-M485-8FE0-7567171D3CEF}" field="type" source="489 series">489系</text>
+				<text contribution="{57644AE6-7FFA-M485-8FE0-7567171D3CEF}" field="type" source="489 Series">489系</text>
 				<text contribution="{57644AE6-7FFA-M485-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRW-485SHIRAP-HENSEI-7567171D3CEF}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{TYPHOON-JRW-485SHIRAP-HENSEI-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{TYPHOON-JRW-485SHIRAP-HENSEI-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{TYPHOON-JRW-485SHIRAP-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRW-485SHIRA-HENSEI-7567171D3CEF}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{TYPHOON-JRW-485SHIRA-HENSEI-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{TYPHOON-JRW-485SHIRA-HENSEI-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{TYPHOON-JRW-485SHIRA-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-JRW-485KIRA-HENSEI-7567171D3CEF}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{TYPHOON-JRW-485KIRA-HENSEI-7567171D3CEF}" field="type" source="485 series">485系</text>
+				<text contribution="{TYPHOON-JRW-485KIRA-HENSEI-7567171D3CEF}" field="type" source="485 Series">485系</text>
 				<text contribution="{TYPHOON-JRW-485KIRA-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
+				<text field="title" source="Rolling Stock Set No. 2 / 485 series Kyushu Base / 485 series East Japan Base / 485 series West Japan Base">車両セット　2号車 / 485系九州ベース / 485系東日本ベース / 485系西日本ベース</text>
+				<text contribution="{57644AE6-7FFA-R485-8FE0-7567171D3CEF}" field="name" source="Red Express">レッドエクスプレス</text>
+				<text contribution="{57644AE6-7FFA-R485-8FE0-7567171D3CEF}" field="description" source="The JR Kyushu 485 series variant that went all red.">JR九州の485系のうち、赤くなってみた485系。</text>
+				<text contribution="{57644AE6-7FFA-K485-8FE0-7567171D3CEF}" field="name" source="Kirishima / Hyuga">きりしま・ひゅうが</text>
+				<text contribution="{57644AE6-7FFA-K485-8FE0-7567171D3CEF}" field="description" source="The green 485 series used for Kirishima services was repainted in a livery based on the former Huis Ten Bosch scheme for shared operation with Hyuga services. 3-, 6-, or 9-car formations only.">きりしま用の緑の485系はひゅうがとの共通運転を行うために、旧ハウステンボス色をベースにした塗装に変更された。3,6,9両のみ編成可能。</text>
+				<text contribution="{57644AE6-7FFA-H485-8FE0-7567171D3CEF}" field="name" source="Hokuetsu, Kubikino, etc.">北越、くびき野 など</text>
+				<text contribution="{57644AE6-7FFA-H485-8FE0-7567171D3CEF}" field="description" source="485 series in Kaminuttari livery.">上沼垂色の485系。</text>
+				<text contribution="{57644AE6-7FFA-I485-8FE0-7567171D3CEF}" field="name" source="3000 Subseries Hakutaka, etc.">3000番台　はくたか など</text>
+				<text contribution="{57644AE6-7FFA-I485-8FE0-7567171D3CEF}" field="description" source="485 series 3000 subseries in Kaminuttari livery.">上沼垂色の485系3000番台。</text>
+				<text contribution="{57644AE6-7FFA-J485-8FE0-7567171D3CEF}" field="name" source="3000 Subseries Hatsukari, Hakucho">3000番台　はつかり、白鳥</text>
+				<text contribution="{57644AE6-7FFA-J485-8FE0-7567171D3CEF}" field="description" source="485 series modified for Hatsukari services, capable of running at 140 km/h through the Seikan Tunnel. Following the Tohoku Shinkansen extension to Hachinohe, it began operating as the Hakucho.">「はつかり」用に485系を改造した車両。青函トンネル内で140km/hで運転できる。東北新幹線の八戸
+延長に伴い、「白鳥」として運転されるようになった。</text>
+				<text contribution="{TYPHOON-JRE-485HITA-HENSEI-7567171D3CEF}" field="name" source="Hitachi Livery">ひたち色</text>
+				<text contribution="{TYPHOON-JRE-485HITA-HENSEI-7567171D3CEF}" field="description" source="Non-bonnet 485 series in Hitachi livery.">ひたち色の485系ボンネット無し。</text>
+				<text contribution="{TYPHOON-JRE-485KAMO-HENSEI-7567171D3CEF}" field="name" source="Kamoshika, etc.">かもしか など</text>
+				<text contribution="{TYPHOON-JRE-485KAMO-HENSEI-7567171D3CEF}" field="description" source="3-, 6-, or 9-car formations only.">3,6,9両のみ編成可能。</text>
+				<text contribution="{57644AE6-7FFA-L485-8FE0-7567171D3CEF}" field="name" source="Hakutaka, etc.">はくたか など</text>
+				<text contribution="{57644AE6-7FFA-L485-8FE0-7567171D3CEF}" field="description" source="JR West 485 series used on services such as the Hakutaka.">「はくたか」などで使われているJR西日本の485系。</text>
+				<text contribution="{57644AE6-7FFA-M485-8FE0-7567171D3CEF}" field="name" source="Hakusan Colors; w/o Bonnet">白山色・ボンネット無し</text>
+				<text contribution="{57644AE6-7FFA-M485-8FE0-7567171D3CEF}" field="description" source="489 series in the dedicated livery used for the Hakusan. It was also occasionally used on the Hakutaka and pre-Shinkansen Asama services. After the Hakusan was discontinued upon the opening of the Hokuriku Shinkansen, these trains were returned to the standard limited express livery.">「白山」で使われていた専用カラーの489系。「はくたか」や新幹線の前の「あさま」でも使われることがあった。北陸新幹線の開業で「白山」は廃止され、現在は特急色に戻されている。</text>
+				<text contribution="{TYPHOON-JRW-485SHIRAP-HENSEI-7567171D3CEF}" field="name" source="Shirasagi Colors (with P)">しらさぎ色(Pあり)</text>
+				<text contribution="{TYPHOON-JRW-485SHIRAP-HENSEI-7567171D3CEF}" field="description" source="485 series with a panorama car, used on services such as the Shirasagi. Formations of up to 10 cars.">しらさぎなどで使われていたパノラマ車つきの485系。10両まで編成可。</text>
+				<text contribution="{TYPHOON-JRW-485SHIRA-HENSEI-7567171D3CEF}" field="name" source="Shirasagi Colors (w/o P)">しらさぎ色(Pなし)</text>
+				<text contribution="{TYPHOON-JRW-485SHIRA-HENSEI-7567171D3CEF}" field="description" source="485 series without a panorama car, used on services such as the Shirasagi. Formations of up to 10 cars.">しらさぎなどで使われていたパノラマ車なしの485系。10両まで編成可。</text>
+				<text contribution="{TYPHOON-JRW-485KIRA-HENSEI-7567171D3CEF}" field="name" source="Kagayaki / Kirameki Colors">かがやき・きらめき色</text>
+				<text contribution="{TYPHOON-JRW-485KIRA-HENSEI-7567171D3CEF}" field="description" source="485 series in Kagayaki / Kirameki livery.">かがやき・きらめき色の485系。</text>
 			</locale>
 		</localizations>
 	</plug-in>

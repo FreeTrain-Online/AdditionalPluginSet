@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　綾瀬ヒロ</title>
+		<title>Generic Structure Conversion: Hiro Ayase</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.ayase" />
@@ -60,7 +60,7 @@
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
-			<design>赤レンガ1</design>
+			<design>Red brick 1</design>
 			<structure>
 				<category byid="2901" />
 			</structure>
@@ -77,7 +77,7 @@
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
-			<design>赤レンガ2</design>
+			<design>Red brick 2</design>
 			<structure>
 				<category byid="2901" />
 			</structure>
@@ -94,7 +94,7 @@
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
-			<design>赤レンガ3</design>
+			<design>Red brick 3</design>
 			<structure>
 				<category byid="2901" />
 			</structure>
@@ -113,8 +113,12 @@
 				<text contribution="{B32B765C-C74C-4BD9-84C6-E75A3E6DFC27}-gs" field="group" source="Port facilities (railway pier)">港湾施設(鉄道桟橋)</text>
 				<text contribution="{E0F69A4B-A3EE-4605-8987-7E63737EA481}-gs" field="group" source="Port facilities (passenger terminal)">港湾施設(客船埠頭)</text>
 				<text contribution="{32D21DEE-99A5-414F-BAF7-6BBD705A7485}-gs" field="group" source="Warehouse">倉庫</text>
+				<text contribution="{32D21DEE-99A5-414F-BAF7-6BBD705A7485}-gs" field="design" source="Red brick 1">赤レンガ1</text>
 				<text contribution="{29D7FEFA-2491-4ED0-8479-596FD805ED03}-gs" field="group" source="Warehouse">倉庫</text>
+				<text contribution="{29D7FEFA-2491-4ED0-8479-596FD805ED03}-gs" field="design" source="Red brick 2">赤レンガ2</text>
 				<text contribution="{D7A9451D-6EAB-4A50-8B4F-F1F30764C105}-gs" field="group" source="Warehouse">倉庫</text>
+				<text contribution="{D7A9451D-6EAB-4A50-8B4F-F1F30764C105}-gs" field="design" source="Red brick 3">赤レンガ3</text>
+				<text field="title" source="Generic Structure Conversion: Hiro Ayase">建物総合コンバート　綾瀬ヒロ</text>
 			</locale>
 		</localizations>
 	</plug-in>

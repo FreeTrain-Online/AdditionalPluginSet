@@ -45,9 +45,9 @@
 			<base carRef="{130F22AC-42AF-4935-B8A7-648D184721FE}-h" />
 		</contribution>
 		<contribution type="train" id="{0D5E7A3E-FC17-4196-85B2-106A1C6CBBAE}">
-			<company>Kintetsu Railway</company>
-			<type>12000 series</type>
-			<name>スナックカー</name>
+			<company>Kintetsu Corporation</company>
+			<type>12000 Series</type>
+			<name>Snack Car</name>
 			<author>Teha</author>
 			<description>
 		</description>
@@ -107,9 +107,9 @@
 			<base carRef="{DD44A2F7-2F7B-44FD-9060-F61842B006DB}-h" />
 		</contribution>
 		<contribution type="train" id="{93CD3ED6-A252-40C0-B9DF-3DA8762FB1D8}">
-			<company>Kintetsu Railway</company>
-			<type>30000 series</type>
-			<name>ビスタカーIII</name>
+			<company>Kintetsu Corporation</company>
+			<type>30000 Series</type>
+			<name>Vista Car III</name>
 			<author>Teha</author>
 			<description>
 		</description>
@@ -165,9 +165,9 @@
 			<base carRef="{70B35EC5-280E-4C60-9613-9E90047C3138}" />
 		</contribution>
 		<contribution type="train" id="{43F6F375-0F31-41F1-86D0-D367068EAA35}">
-			<company>Kintetsu Railway</company>
-			<type>12400 series</type>
-			<name>サニーカー</name>
+			<company>Kintetsu Corporation</company>
+			<type>12400 Series</type>
+			<name>Sunny Car</name>
 			<author>Teha</author>
 			<description>
 		</description>
@@ -206,9 +206,9 @@
 			<base carRef="{69E4346C-453F-40BA-939C-1D3C2406DBE5}-h" />
 		</contribution>
 		<contribution type="train" id="{0845A7E9-7E6D-48C1-BA93-89BB1E5A4F1A}">
-			<company>Kintetsu Railway</company>
-			<type>22000 series</type>
-			<name>Ａ　Ｃ　Ｅ</name>
+			<company>Kintetsu Corporation</company>
+			<type>22000 Series</type>
+			<name>ACE</name>
 			<author>Teha</author>
 			<description>
 		</description>
@@ -227,18 +227,22 @@
 			<locale lang="ja">
 				<text field="title" source="Teha">ては</text>
 				<text field="author" source="Teha">ては</text>
-				<text contribution="{0D5E7A3E-FC17-4196-85B2-106A1C6CBBAE}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{0D5E7A3E-FC17-4196-85B2-106A1C6CBBAE}" field="type" source="12000 series">12000系</text>
+				<text contribution="{0D5E7A3E-FC17-4196-85B2-106A1C6CBBAE}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{0D5E7A3E-FC17-4196-85B2-106A1C6CBBAE}" field="type" source="12000 Series">12000系</text>
 				<text contribution="{0D5E7A3E-FC17-4196-85B2-106A1C6CBBAE}" field="author" source="Teha">ては</text>
-				<text contribution="{93CD3ED6-A252-40C0-B9DF-3DA8762FB1D8}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{93CD3ED6-A252-40C0-B9DF-3DA8762FB1D8}" field="type" source="30000 series">30000系</text>
+				<text contribution="{93CD3ED6-A252-40C0-B9DF-3DA8762FB1D8}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{93CD3ED6-A252-40C0-B9DF-3DA8762FB1D8}" field="type" source="30000 Series">30000系</text>
 				<text contribution="{93CD3ED6-A252-40C0-B9DF-3DA8762FB1D8}" field="author" source="Teha">ては</text>
-				<text contribution="{43F6F375-0F31-41F1-86D0-D367068EAA35}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{43F6F375-0F31-41F1-86D0-D367068EAA35}" field="type" source="12400 series">12400系</text>
+				<text contribution="{43F6F375-0F31-41F1-86D0-D367068EAA35}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{43F6F375-0F31-41F1-86D0-D367068EAA35}" field="type" source="12400 Series">12400系</text>
 				<text contribution="{43F6F375-0F31-41F1-86D0-D367068EAA35}" field="author" source="Teha">ては</text>
-				<text contribution="{0845A7E9-7E6D-48C1-BA93-89BB1E5A4F1A}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{0845A7E9-7E6D-48C1-BA93-89BB1E5A4F1A}" field="type" source="22000 series">22000系</text>
+				<text contribution="{0845A7E9-7E6D-48C1-BA93-89BB1E5A4F1A}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{0845A7E9-7E6D-48C1-BA93-89BB1E5A4F1A}" field="type" source="22000 Series">22000系</text>
 				<text contribution="{0845A7E9-7E6D-48C1-BA93-89BB1E5A4F1A}" field="author" source="Teha">ては</text>
+				<text contribution="{0D5E7A3E-FC17-4196-85B2-106A1C6CBBAE}" field="name" source="Snack Car">スナックカー</text>
+				<text contribution="{93CD3ED6-A252-40C0-B9DF-3DA8762FB1D8}" field="name" source="Vista Car III">ビスタカーIII</text>
+				<text contribution="{43F6F375-0F31-41F1-86D0-D367068EAA35}" field="name" source="Sunny Car">サニーカー</text>
+				<text contribution="{0845A7E9-7E6D-48C1-BA93-89BB1E5A4F1A}" field="name" source="ACE">Ａ　Ｃ　Ｅ</text>
 			</locale>
 		</localizations>
 	</plug-in>

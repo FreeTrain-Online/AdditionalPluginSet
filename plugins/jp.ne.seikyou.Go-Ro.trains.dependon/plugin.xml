@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両（車両所プラグイン依存）</title>
+		<title>Rolling Stock (Requires Depot Plugin)</title>
 		<author>haru(qra_ra)</author>
 		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
 		<depend on="org.kohsuke.freetrain.trains.qra" />
@@ -18,16 +18,16 @@
 			<seatedcapacity>48</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{381-train-S_kuroshio-0001-4C8B212Dharu}">
-			<name>スーパーくろしお</name>
+			<name>Super Kuroshio</name>
 			<fare>750</fare>
 			<price>54000000</price>
 			<amenity>120</amenity>
 			<speed>fast</speed>
 			<author>haru</author>
 			<triprange>long</triprange>
-			<type>381 series</type>
+			<type>381 Series</type>
 			<company>JR West</company>
-			<description>4,5,6,9両編成のみ購入可能</description>
+			<description>Available in 4-, 5-, 6-, and 9-car formations only.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="パ" ref="{381-trainCar-S_kuroshio-000c-4C8B212Dharu}" />
@@ -134,16 +134,16 @@
 			<base carRef="{kiha58-trainCar-gassan-000a-4C8B212Dharu}" />
 		</contribution>
 		<contribution type="train" id="{kiha58-train-gassan-0001-4C8B212Dharu}">
-			<name>月山色</name>
+			<name>Gassan Colors</name>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
 			<speed>slow</speed>
 			<triprange>middle</triprange>
 			<author>haru</author>
-			<type>KiHa 58 series</type>
+			<type>KiHa 58 Series</type>
 			<company>JR East</company>
-			<description>2,3両編成のみ購入可能</description>
+			<description>Available in 2- and 3-car formations only.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="＜" ref="{kiha58-trainCar-gassan-000a-4C8B212Dharu}" />
@@ -154,10 +154,15 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{381-train-S_kuroshio-0001-4C8B212Dharu}" field="type" source="381 series">381系</text>
+				<text contribution="{381-train-S_kuroshio-0001-4C8B212Dharu}" field="type" source="381 Series">381系</text>
 				<text contribution="{381-train-S_kuroshio-0001-4C8B212Dharu}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{kiha58-train-gassan-0001-4C8B212Dharu}" field="type" source="KiHa 58 series">キハ58系</text>
+				<text contribution="{kiha58-train-gassan-0001-4C8B212Dharu}" field="type" source="KiHa 58 Series">キハ58系</text>
 				<text contribution="{kiha58-train-gassan-0001-4C8B212Dharu}" field="company" source="JR East">JR東日本</text>
+				<text field="title" source="Rolling Stock (Requires Depot Plugin)">車両（車両所プラグイン依存）</text>
+				<text contribution="{381-train-S_kuroshio-0001-4C8B212Dharu}" field="name" source="Super Kuroshio">スーパーくろしお</text>
+				<text contribution="{381-train-S_kuroshio-0001-4C8B212Dharu}" field="description" source="Available in 4-, 5-, 6-, and 9-car formations only.">4,5,6,9両編成のみ購入可能</text>
+				<text contribution="{kiha58-train-gassan-0001-4C8B212Dharu}" field="name" source="Gassan Colors">月山色</text>
+				<text contribution="{kiha58-train-gassan-0001-4C8B212Dharu}" field="description" source="Available in 2- and 3-car formations only.">2,3両編成のみ購入可能</text>
 			</locale>
 		</localizations>
 	</plug-in>

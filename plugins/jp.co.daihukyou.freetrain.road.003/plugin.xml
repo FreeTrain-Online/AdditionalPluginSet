@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Roads</title>
-		<author>Daihukyou(original by :PC-9801FA)</author>
+		<title>Road</title>
+		<author>Daifukyo(original by: PC-9801FA)</author>
 		<homepage>http://www3.to/FreeTrain/</homepage>
 		<contribution type="road" id="{daihukyou-road-4BC1-8160-9706FDF6FB6B}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<name>街燈付き橙線二車線道路</name>
-			<description>追い越し禁止、街燈付きの二車線の道路</description>
+			<name>2-lane road (orange line, lights)</name>
+			<description>Orange-lined 2-lane road with street light</description>
 			<picture src="a3road_d.png">
 				<override when="night" src="a3road_n.png" />
 			</picture>
@@ -15,8 +15,10 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Roads">道路</text>
-				<text field="author" source="Daihukyou(original by :PC-9801FA)">大不況(原作：PC-9801FA氏)</text>
+				<text field="title" source="Road">道路</text>
+				<text field="author" source="Daifukyo(original by: PC-9801FA)">大不況(原作：PC-9801FA氏)</text>
+				<text contribution="{daihukyou-road-4BC1-8160-9706FDF6FB6B}" field="name" source="2-lane road (orange line, lights)">街燈付き橙線二車線道路</text>
+				<text contribution="{daihukyou-road-4BC1-8160-9706FDF6FB6B}" field="description" source="Orange-lined 2-lane road with street light">追い越し禁止、街燈付きの二車線の道路</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -48,10 +48,9 @@
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-ED22}">
 			<company>Ichibata Electric Railway</company>
 			<type>ED22</type>
-			<name>荷物列車</name>
+			<name>Baggage Train</name>
 			<author>Shikashika</author>
-			<description>昭和02年ボールドウイン・ウェスチングハウス社製造の電気機関車ED22です。元信濃鉄道1号で、国鉄ED221、西武鉄道ED1、近江鉄道ED1と変遷して昭和30年ED221に改番、昭和35年一畑電鉄に入線しました。一畑電鉄の貨物営業廃止以後、昭和49年に弘南鉄道に譲渡されています。
-		</description>
+			<description>Electric locomotive ED22, built by Baldwin-Westinghouse in 1927. Originally Shinano Railway No. 1, it passed through JNR as ED221, Seibu Railway as ED1, and Ohmi Railway as ED1 before being renumbered ED221 in 1955 and entering service on Ichibata Electric Railway in 1960. After Ichibata discontinued freight operations, it was transferred to Konan Railway in 1974.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -101,11 +100,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-dehani50}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハニ50形</type>
+			<type>DeHaNi 50 Series</type>
 			<name />
 			<author>Shikashika</author>
-			<description>昭和03年日本車輌製造の荷物合造車。荷物輸送の減少と共に、デハニ51は昭和26年にデハ21に、デハニ54は昭和42年にデハ11に改造され、デハニ52は定員36名のお座敷列車デハ52に改造されています。3扉全て手動扉です。ラッシュ時の増強や、無蓋貨車を引いてバラスト散布作業などに使用されたりしています。
-		</description>
+			<description>Combined passenger-baggage car built by Nippon Sharyo in 1928. As baggage traffic declined, DeHaNi 51 was converted to DeHa 21 in 1951, DeHaNi 54 to DeHa 11 in 1967, and DeHaNi 52 to the 36-capacity tatami-mat excursion car DeHa 52. All three doors are manually operated. Used for rush-hour reinforcement and tasks such as hauling open wagons for ballast spreading.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -120,11 +118,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha50}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ  50形</type>
+			<type>DeHa 50 Series</type>
 			<name />
 			<author>Shikashika</author>
-			<description>昭和03年日本車輌製造の荷物合造車デハニ52を、お座敷列車に改造したものです。畳は難燃性のものを使用しています。
-		</description>
+			<description>Converted into a tatami-mat excursion train from the combined passenger-baggage car DeHaNi 52, built by Nippon Sharyo in 1928. Uses flame-retardant tatami mats.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -153,11 +150,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha1}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ   1形</type>
-			<name>大社線</name>
+			<type>DeHa 1 Series</type>
+			<name>Taisha Line</name>
 			<author>Shikashika</author>
-			<description>昭和02年日本車輌製造。昭和53年にアルナ工機でワンマン化の改造がされ、大社線専用車となりました。
-		</description>
+			<description>Built by Nippon Sharyo in 1927. Modified by Alna Koki in 1978 for driver-only operation and dedicated to the Taisha Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -203,11 +199,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha10}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ  10形+クハ110形</type>
+			<type>DeHa 10 Series + KuHa 110 Series</type>
 			<name />
 			<author>Shikashika</author>
-			<description>デハ10形とクハ110形の編成。デハ11は、昭和05年日本車輌製造のデハニ54を昭和42年に改造して製造されました。クハ111は、昭和03年日本車輌製造の制御車クハ101を昭和23年に電動車デハ7に改造し、それを昭和37年に再び制御車として改造して製造されました。
-		</description>
+			<description>A formation of DeHa 10 series and KuHa 110 series cars. DeHa 11 was rebuilt in 1967 from DeHaNi 54 (built by Nippon Sharyo in 1930). KuHa 111 was originally control trailer KuHa 101 (built by Nippon Sharyo in 1928), converted to motorized car DeHa 7 in 1948, and rebuilt back into a control trailer in 1962.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -254,11 +249,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha20}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ  20形+クハ100形</type>
-			<name>松江線</name>
+			<type>DeHa 20 Series + KuHa 100 Series</type>
+			<name>Matsue Line</name>
 			<author>Shikashika</author>
-			<description>デハ20形とクハ100形の編成。デハ20形は、日本車輌製造のデハニ50形やデハ1形を、長距離輸送用に2扉セミクロスシートにナニワ工機で改造して製造されました。クハ100形は、昭和15年木南車両製造の武蔵野鉄道クハ5860形(西部1235～)を昭和33年～34年に移籍し、昭和37年には両運転台だったものを片運転台に改造してスペースを確保し、車椅子にも対応しています。どちらの車両もドアは手動です。
-		</description>
+			<description>A formation of DeHa 20 series and KuHa 100 series cars. The DeHa 20 series was rebuilt by Naniwa Koki from Nippon Sharyo-built DeHaNi 50 and DeHa 1 series cars into 2-door semi-cross-seat coaches for long-distance service. The KuHa 100 series was transferred in 1958-1959 from Musashino Railway KuHa 5860 series (Seibu 1235-, built by Kinami Sharyo in 1940), and converted from double-ended to single-ended cabs in 1962 to create space, also accommodating wheelchairs. Both cars have manual doors.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -289,11 +283,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha60}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ  60系</type>
+			<type>DeHa 60 Series</type>
 			<name />
 			<author>Shikashika</author>
-			<description>昭和36年西武所沢車輌工場製造の元西武鉄道クモハ551系です。クモハ552に551の、554に553の運転台を搭載して両運転台の車両に改造して、昭和61年に入線しました。当初はデハ92と93でしたが、改番されました。
-		</description>
+			<description>Former Seibu Railway KuMoHa 551 series built at Seibu Tokorozawa Rolling Stock Works in 1961. Rebuilt into double-ended cars by fitting the cabs of 551 onto KuMoHa 552 and 553 onto 554, entering service in 1986. Initially numbered DeHa 92 and 93 before being renumbered.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -339,11 +332,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha70}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ  70系+クハ170系</type>
-			<name>松江線</name>
+			<type>DeHa 70 Series + KuHa 170 Series</type>
+			<name>Matsue Line</name>
 			<author>Shikashika</author>
-			<description>デハ70系とクハ170系の編成。デハ70系は、元武蔵野鉄道の制御車のクハ5570系で、昭和22年に電装化され西武モハ300系(クモハ300系)になり、昭和39年に西武所沢車両工場で改造して入線しました。クハ170系は、同じく元武蔵野鉄道クハ5570系で、電装化されていた西武モハ300系(クモハ300系)を電装解除して、再び制御車に改造されました。
-		</description>
+			<description>A formation of DeHa 70 series and KuHa 170 series cars. The DeHa 70 series originated as Musashino Railway KuHa 5570 series control trailers, motorized in 1947 into Seibu MoHa 300 (KuMoHa 300) series, and modified at Seibu Tokorozawa Rolling Stock Works before entering service in 1964. The KuHa 170 series also originated as Musashino Railway KuHa 5570 series; after being motorized as Seibu MoHa 300 (KuMoHa 300) series, their traction equipment was removed to convert them back into control trailers.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -390,11 +382,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha80}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ  80系+クハ180系</type>
+			<type>DeHa 80 Series + KuHa 180 Series</type>
 			<name />
 			<author>Shikashika</author>
-			<description>昭和34年西武所沢車輌工場製造の元西武鉄道451系です。昭和57年に入線しました。
-		</description>
+			<description>Former Seibu Railway 451 series built at Seibu Tokorozawa Rolling Stock Works in 1959. Entered service in 1982.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -444,11 +435,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha90}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ  90系+クハ190系</type>
+			<type>DeHa 90 Series + KuHa 190 Series</type>
 			<name />
 			<author>Shikashika</author>
-			<description>昭和37年西武所沢車輌工場製造の元西武鉄道551系です。昭和60年に入線しました。
-		</description>
+			<description>Former Seibu Railway 551 series built at Seibu Tokorozawa Rolling Stock Works in 1962. Entered service in 1985.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -524,11 +514,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha2101}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ2100+2110系</type>
-			<name>3扉</name>
+			<type>DeHa 2100+2110 Series</type>
+			<name>3-door</name>
 			<author>Shikashika</author>
-			<description>昭和43年日本車輌製造の元京王電鉄5000系です。平成06年に入線しました。
-		</description>
+			<description>Former Keio Electric Railway 5000 series built by Nippon Sharyo in 1968. Entered service in 1994.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -542,11 +531,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha2103}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ2100+2110系</type>
-			<name>2扉</name>
+			<type>DeHa 2100+2110 Series</type>
+			<name>2-door</name>
 			<author>Shikashika</author>
-			<description>昭和43年日本車輌製造の元京王電鉄5000系です。平成07年に入線しました。2扉に改造され座席定員が増えています。
-		</description>
+			<description>Former Keio Electric Railway 5000 series built by Nippon Sharyo in 1968. Entered service in 1995. Modified to a 2-door layout for increased seated capacity.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -593,11 +581,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha3010}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ3000+3010系</type>
+			<type>DeHa 3000+3010 Series</type>
 			<name />
 			<author>Shikashika</author>
-			<description>昭和34年帝国車輌製造の元南海電鉄21000系です。平成08年に入線しました。
-		</description>
+			<description>Former Nankai Electric Railway 21000 series built by Teikoku Sharyo in 1959. Entered service in 1996.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -644,11 +631,10 @@
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Streetcar-Tramcar-Train-deha5000}">
 			<company>Ichibata Electric Railway</company>
-			<type>デハ5000+5100系</type>
-			<name>出雲大社号</name>
+			<type>DeHa 5000+5100 Series</type>
+			<name>Izumo Oyashiro</name>
 			<author>Shikashika</author>
-			<description>昭和42年日本車輌製造の元京王電鉄5000系です。平成10年に入線しました。
-		</description>
+			<description>Former Keio Electric Railway 5000 series built by Nippon Sharyo in 1967. Entered service in 1998.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -692,6 +678,40 @@
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha3010}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha5000}" field="company" source="Ichibata Electric Railway">一畑電気鉄道</text>
 				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha5000}" field="author" source="Shikashika">しかしか</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-ED22}" field="name" source="Baggage Train">荷物列車</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-ED22}" field="description" source="Electric locomotive ED22, built by Baldwin-Westinghouse in 1927. Originally Shinano Railway No. 1, it passed through JNR as ED221, Seibu Railway as ED1, and Ohmi Railway as ED1 before being renumbered ED221 in 1955 and entering service on Ichibata Electric Railway in 1960. After Ichibata discontinued freight operations, it was transferred to Konan Railway in 1974.">昭和02年ボールドウイン・ウェスチングハウス社製造の電気機関車ED22です。元信濃鉄道1号で、国鉄ED221、西武鉄道ED1、近江鉄道ED1と変遷して昭和30年ED221に改番、昭和35年一畑電鉄に入線しました。一畑電鉄の貨物営業廃止以後、昭和49年に弘南鉄道に譲渡されています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-dehani50}" field="description" source="Combined passenger-baggage car built by Nippon Sharyo in 1928. As baggage traffic declined, DeHaNi 51 was converted to DeHa 21 in 1951, DeHaNi 54 to DeHa 11 in 1967, and DeHaNi 52 to the 36-capacity tatami-mat excursion car DeHa 52. All three doors are manually operated. Used for rush-hour reinforcement and tasks such as hauling open wagons for ballast spreading.">昭和03年日本車輌製造の荷物合造車。荷物輸送の減少と共に、デハニ51は昭和26年にデハ21に、デハニ54は昭和42年にデハ11に改造され、デハニ52は定員36名のお座敷列車デハ52に改造されています。3扉全て手動扉です。ラッシュ時の増強や、無蓋貨車を引いてバラスト散布作業などに使用されたりしています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-dehani50}" field="type" source="DeHaNi 50 Series">デハニ50形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha50}" field="description" source="Converted into a tatami-mat excursion train from the combined passenger-baggage car DeHaNi 52, built by Nippon Sharyo in 1928. Uses flame-retardant tatami mats.">昭和03年日本車輌製造の荷物合造車デハニ52を、お座敷列車に改造したものです。畳は難燃性のものを使用しています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha50}" field="type" source="DeHa 50 Series">デハ  50形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha1}" field="name" source="Taisha Line">大社線</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha1}" field="description" source="Built by Nippon Sharyo in 1927. Modified by Alna Koki in 1978 for driver-only operation and dedicated to the Taisha Line.">昭和02年日本車輌製造。昭和53年にアルナ工機でワンマン化の改造がされ、大社線専用車となりました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha1}" field="type" source="DeHa 1 Series">デハ   1形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha10}" field="description" source="A formation of DeHa 10 series and KuHa 110 series cars. DeHa 11 was rebuilt in 1967 from DeHaNi 54 (built by Nippon Sharyo in 1930). KuHa 111 was originally control trailer KuHa 101 (built by Nippon Sharyo in 1928), converted to motorized car DeHa 7 in 1948, and rebuilt back into a control trailer in 1962.">デハ10形とクハ110形の編成。デハ11は、昭和05年日本車輌製造のデハニ54を昭和42年に改造して製造されました。クハ111は、昭和03年日本車輌製造の制御車クハ101を昭和23年に電動車デハ7に改造し、それを昭和37年に再び制御車として改造して製造されました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha10}" field="type" source="DeHa 10 Series + KuHa 110 Series">デハ  10形+クハ110形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha20}" field="name" source="Matsue Line">松江線</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha20}" field="description" source="A formation of DeHa 20 series and KuHa 100 series cars. The DeHa 20 series was rebuilt by Naniwa Koki from Nippon Sharyo-built DeHaNi 50 and DeHa 1 series cars into 2-door semi-cross-seat coaches for long-distance service. The KuHa 100 series was transferred in 1958-1959 from Musashino Railway KuHa 5860 series (Seibu 1235-, built by Kinami Sharyo in 1940), and converted from double-ended to single-ended cabs in 1962 to create space, also accommodating wheelchairs. Both cars have manual doors.">デハ20形とクハ100形の編成。デハ20形は、日本車輌製造のデハニ50形やデハ1形を、長距離輸送用に2扉セミクロスシートにナニワ工機で改造して製造されました。クハ100形は、昭和15年木南車両製造の武蔵野鉄道クハ5860形(西部1235～)を昭和33年～34年に移籍し、昭和37年には両運転台だったものを片運転台に改造してスペースを確保し、車椅子にも対応しています。どちらの車両もドアは手動です。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha20}" field="type" source="DeHa 20 Series + KuHa 100 Series">デハ  20形+クハ100形</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha70}" field="name" source="Matsue Line">松江線</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha70}" field="description" source="A formation of DeHa 70 series and KuHa 170 series cars. The DeHa 70 series originated as Musashino Railway KuHa 5570 series control trailers, motorized in 1947 into Seibu MoHa 300 (KuMoHa 300) series, and modified at Seibu Tokorozawa Rolling Stock Works before entering service in 1964. The KuHa 170 series also originated as Musashino Railway KuHa 5570 series; after being motorized as Seibu MoHa 300 (KuMoHa 300) series, their traction equipment was removed to convert them back into control trailers.">デハ70系とクハ170系の編成。デハ70系は、元武蔵野鉄道の制御車のクハ5570系で、昭和22年に電装化され西武モハ300系(クモハ300系)になり、昭和39年に西武所沢車両工場で改造して入線しました。クハ170系は、同じく元武蔵野鉄道クハ5570系で、電装化されていた西武モハ300系(クモハ300系)を電装解除して、再び制御車に改造されました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha70}" field="type" source="DeHa 70 Series + KuHa 170 Series">デハ  70系+クハ170系</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha60}" field="description" source="Former Seibu Railway KuMoHa 551 series built at Seibu Tokorozawa Rolling Stock Works in 1961. Rebuilt into double-ended cars by fitting the cabs of 551 onto KuMoHa 552 and 553 onto 554, entering service in 1986. Initially numbered DeHa 92 and 93 before being renumbered.">昭和36年西武所沢車輌工場製造の元西武鉄道クモハ551系です。クモハ552に551の、554に553の運転台を搭載して両運転台の車両に改造して、昭和61年に入線しました。当初はデハ92と93でしたが、改番されました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha60}" field="type" source="DeHa 60 Series">デハ  60系</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha80}" field="description" source="Former Seibu Railway 451 series built at Seibu Tokorozawa Rolling Stock Works in 1959. Entered service in 1982.">昭和34年西武所沢車輌工場製造の元西武鉄道451系です。昭和57年に入線しました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha80}" field="type" source="DeHa 80 Series + KuHa 180 Series">デハ  80系+クハ180系</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha90}" field="description" source="Former Seibu Railway 551 series built at Seibu Tokorozawa Rolling Stock Works in 1962. Entered service in 1985.">昭和37年西武所沢車輌工場製造の元西武鉄道551系です。昭和60年に入線しました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha90}" field="type" source="DeHa 90 Series + KuHa 190 Series">デハ  90系+クハ190系</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha2101}" field="name" source="3-door">3扉</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha2101}" field="description" source="Former Keio Electric Railway 5000 series built by Nippon Sharyo in 1968. Entered service in 1994.">昭和43年日本車輌製造の元京王電鉄5000系です。平成06年に入線しました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha2101}" field="type" source="DeHa 2100+2110 Series">デハ2100+2110系</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha2103}" field="type" source="DeHa 2100+2110 Series">デハ2100+2110系</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha2103}" field="name" source="2-door">2扉</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha2103}" field="description" source="Former Keio Electric Railway 5000 series built by Nippon Sharyo in 1968. Entered service in 1995. Modified to a 2-door layout for increased seated capacity.">昭和43年日本車輌製造の元京王電鉄5000系です。平成07年に入線しました。2扉に改造され座席定員が増えています。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha3010}" field="description" source="Former Nankai Electric Railway 21000 series built by Teikoku Sharyo in 1959. Entered service in 1996.">昭和34年帝国車輌製造の元南海電鉄21000系です。平成08年に入線しました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha3010}" field="type" source="DeHa 3000+3010 Series">デハ3000+3010系</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha5000}" field="name" source="Izumo Oyashiro">出雲大社号</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha5000}" field="description" source="Former Keio Electric Railway 5000 series built by Nippon Sharyo in 1967. Entered service in 1998.">昭和42年日本車輌製造の元京王電鉄5000系です。平成10年に入線しました。</text>
+				<text contribution="{FreeTrain-Streetcar-Tramcar-Train-deha5000}" field="type" source="DeHa 5000+5100 Series">デハ5000+5100系</text>
 			</locale>
 		</localizations>
 	</plug-in>

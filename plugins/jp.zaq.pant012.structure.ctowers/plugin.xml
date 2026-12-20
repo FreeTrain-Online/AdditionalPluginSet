@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>セントラルタワーズ</title>
+		<title>Central Towers</title>
 		<author>Teha</author>
 		<homepage>http://www.cwo.zaq.ne.jp/pant012/freetrain/</homepage>
 		<contribution type="commercial" id="{F5776500-E8E5-4D5E-B30A-A0036A6ECDEB}">
-			<group>セントラルタワーズ</group>
+			<group>Central Towers</group>
 			<price>500000000</price>
 			<size>5,2</size>
 			<height>10</height>
@@ -12,11 +12,13 @@
 				<picture src="ctowers.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="5980" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Teha">ては</text>
+				<text field="title" source="Central Towers">セントラルタワーズ</text>
+				<text contribution="{F5776500-E8E5-4D5E-B30A-A0036A6ECDEB}" field="group" source="Central Towers">セントラルタワーズ</text>
 			</locale>
 		</localizations>
 	</plug-in>

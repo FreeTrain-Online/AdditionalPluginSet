@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>旧日本国有鉄道型　旧式車両</title>
+		<title>Japanese National Railways Old-Fashioned Trains</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<!-- イメージ画像定義 -->
@@ -457,10 +457,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K01-01}">
 			<company>JR Freight</company>
 			<type>EF 64</type>
-			<name>パレット貨物列車</name>
+			<name>Pallet Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>パレットを搭載することを目的とした貨物列車。牽引はEF64単機または重連。
-		</description>
+			<description>Freight train for carrying pallets. Pulled by either one or two EF 64 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -493,10 +492,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K01-02}">
 			<company>JR Freight</company>
 			<type>EF 71</type>
-			<name>パレット貨物列車</name>
+			<name>Pallet Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>パレットを搭載することを目的とした貨物列車。牽引はEF71単機または重連。
-		</description>
+			<description>Freight train for carrying pallets. Pulled by either one or two EF 71 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -529,10 +527,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K01-03}">
 			<company>JR Freight</company>
 			<type>DD 51</type>
-			<name>パレット貨物列車</name>
+			<name>Pallet Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>パレットを搭載することを目的とした貨物列車。牽引はDD51単機または重連。
-		</description>
+			<description>Freight train for carrying pallets. Pulled by either one or two DD 51 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -564,11 +561,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K01-04}">
 			<company>JR Freight</company>
-			<type>EF 65 特急色</type>
-			<name>パレット貨物列車</name>
+			<type>EF 65 Limited Express Colors</type>
+			<name>Pallet Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>パレットを搭載することを目的とした貨物列車。牽引はEF65単機または重連。
-		</description>
+			<description>Freight train for carrying pallets. Pulled by either one or two EF 65 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -602,10 +598,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K02-01}">
 			<company>JR Freight</company>
 			<type>DD 51</type>
-			<name>ガソリン輸送貨物列車</name>
+			<name>Tank Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はDD51単機または重連。
-		</description>
+			<description>Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two DD 51 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -636,10 +631,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K02-02}">
 			<company>JR Freight</company>
 			<type>EF 64</type>
-			<name>ガソリン輸送貨物列車</name>
+			<name>Tank Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF64単機または重連。
-		</description>
+			<description>Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two EF 64 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -670,10 +664,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K02-03}">
 			<company>JR Freight</company>
 			<type>EF 71</type>
-			<name>ガソリン輸送貨物列車</name>
+			<name>Tank Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF71単機または重連。
-		</description>
+			<description>Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two EF 71 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -704,10 +697,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K02-04}">
 			<company>JR Freight</company>
 			<type>EF 15</type>
-			<name>ガソリン輸送貨物列車</name>
+			<name>Tank Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF15単機または重連。
-		</description>
+			<description>Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two EF 15 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -737,11 +729,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K02-05}">
 			<company>JR Freight</company>
-			<type>EF 65 特急色</type>
-			<name>ガソリン輸送貨物列車</name>
+			<type>EF 65 Limited Express Colors</type>
+			<name>Tank Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF65単機または重連。
-		</description>
+			<description>Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two EF 65 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -773,10 +764,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K03-01}">
 			<company>JR Freight</company>
 			<type>EF 64</type>
-			<name>Container freight train</name>
+			<name>Container Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>コンテナ輸送を目的とした貨物列車。牽引はEF64単機または重連。
-		</description>
+			<description>Freight train for carrying containers. Pulled by either one or two EF 64 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -810,10 +800,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K03-02}">
 			<company>JR Freight</company>
 			<type>DD 51</type>
-			<name>Container freight train</name>
+			<name>Container Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>コンテナ輸送を目的とした貨物列車。牽引はDD51単機または重連。
-		</description>
+			<description>Freight train for carrying containers. Pulled by either one or two DD 51 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -846,11 +835,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K03-03}">
 			<company>JR Freight</company>
-			<type>EF 65 特急色</type>
-			<name>Container freight train</name>
+			<type>EF 65 Limited Express Colors</type>
+			<name>Container Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>コンテナ輸送を目的とした貨物列車。牽引はEF65単機または重連。
-		</description>
+			<description>Freight train for carrying containers. Pulled by either one or two EF 65 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -884,10 +872,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K03-04}">
 			<company>JR Freight</company>
 			<type>EF 15</type>
-			<name>Container freight train</name>
+			<name>Container Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>コンテナ輸送を目的とした貨物列車。牽引はEF15単機または重連。
-		</description>
+			<description>Freight train for carrying containers. Pulled by either one or two EF 15 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -920,11 +907,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K04-01}">
 			<company>JR Freight</company>
-			<type>貨物電車</type>
-			<name>スーパーレールカーゴ</name>
+			<type>Electric Freight Train</type>
+			<name>Super Rail Cargo</name>
 			<author>Hiro Ayase</author>
-			<description>高速コンテナ輸送を目的とした貨物電車。世界初の動力分散型列車による貨物輸送である。
-		</description>
+			<description>A freight EMU designed for high-speed container transport. The world's first distributed-power multiple-unit freight train.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>60000000</price>
@@ -956,10 +942,9 @@
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-K05-01}">
 			<company>JR Freight</company>
 			<type>C 11</type>
-			<name>混結貨物列車</name>
+			<name>Mixed Freight Train</name>
 			<author>Hiro Ayase</author>
-			<description>パレットを搭載することを目的とした貨物列車。牽引はEF65単機または重連。
-		</description>
+			<description>Freight train for carrying pallets. Pulled by either one or two EF 65 engines.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>35000000</price>
@@ -993,12 +978,11 @@
 		</contribution>
 		<!-- 普通旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R01-01">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 64</type>
-			<name>旧客普通列車（青）</name>
+			<name>Old Local Passenger Train (Blue)</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<description>Local passenger train in an old-fashioned formation. Baggage car attached.</description>
 			<fare>500</fare>
 			<amenity>90</amenity>
 			<triprange>long</triprange>
@@ -1030,12 +1014,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R01-02">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>旧客普通列車（青）</name>
+			<name>Old Local Passenger Train (Blue)</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<description>Local passenger train in an old-fashioned formation. Baggage car attached.</description>
 			<fare>500</fare>
 			<amenity>90</amenity>
 			<triprange>long</triprange>
@@ -1067,12 +1050,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R01-03">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 71</type>
-			<name>旧客普通列車（青）</name>
+			<name>Old Local Passenger Train (Blue)</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<description>Local passenger train in an old-fashioned formation. Baggage car attached.</description>
 			<fare>500</fare>
 			<triprange>long</triprange>
 			<amenity>90</amenity>
@@ -1104,12 +1086,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R01-04">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 11</type>
-			<name>旧客普通列車（青）</name>
+			<name>Old Local Passenger Train (Blue)</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<description>Local passenger train in an old-fashioned formation. Baggage car attached.</description>
 			<triprange>long</triprange>
 			<fare>500</fare>
 			<amenity>90</amenity>
@@ -1142,12 +1123,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R02-01">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 64</type>
-			<name>旧客普通列車（茶）</name>
+			<name>Old Local Passenger Train (Brown)</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<description>Local passenger train in an old-fashioned formation. Baggage car attached.</description>
 			<fare>500</fare>
 			<triprange>long</triprange>
 			<amenity>90</amenity>
@@ -1179,12 +1159,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R02-02">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>旧客普通列車（茶）</name>
+			<name>Old Local Passenger Train (Brown)</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<description>Local passenger train in an old-fashioned formation. Baggage car attached.</description>
 			<fare>500</fare>
 			<triprange>long</triprange>
 			<amenity>90</amenity>
@@ -1216,12 +1195,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R02-03">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 71</type>
-			<name>旧客普通列車（茶）</name>
+			<name>Old Local Passenger Train (Brown)</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<description>Local passenger train in an old-fashioned formation. Baggage car attached.</description>
 			<fare>500</fare>
 			<triprange>long</triprange>
 			<amenity>90</amenity>
@@ -1253,12 +1231,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R02-04">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 11</type>
-			<name>旧客普通列車（茶）</name>
+			<name>Old Local Passenger Train (Brown)</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<description>Local passenger train in an old-fashioned formation. Baggage car attached.</description>
 			<fare>500</fare>
 			<triprange>long</triprange>
 			<amenity>90</amenity>
@@ -1292,12 +1269,11 @@
 		</contribution>
 		<!-- 急行荷物列車の定義 -->
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R03-01">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 64</type>
-			<name>旧客急行荷物列車</name>
+			<name>Old Passenger and Baggage Express Train</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された郵便・荷物列車。
-		</description>
+			<description>Old-fashioned passenger formation with post and baggage cars.</description>
 			<fare>0</fare>
 			<amenity>90</amenity>
 			<price>35000000</price>
@@ -1330,12 +1306,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R03-02">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>旧客急行荷物列車</name>
+			<name>Old Passenger and Baggage Express Train</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された郵便・荷物列車。
-		</description>
+			<description>Old-fashioned passenger formation with post and baggage cars.</description>
 			<fare>0</fare>
 			<amenity>90</amenity>
 			<price>35000000</price>
@@ -1368,12 +1343,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R03-03">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 71</type>
-			<name>旧客急行荷物列車</name>
+			<name>Old Passenger and Baggage Express Train</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された郵便・荷物列車。
-		</description>
+			<description>Old-fashioned passenger formation with post and baggage cars.</description>
 			<fare>0</fare>
 			<amenity>90</amenity>
 			<price>35000000</price>
@@ -1406,12 +1380,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R03-04">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 15</type>
-			<name>旧客急行荷物列車</name>
+			<name>Old Passenger and Baggage Express Train</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された郵便・荷物列車。
-		</description>
+			<description>Old-fashioned passenger formation with post and baggage cars.</description>
 			<fare>0</fare>
 			<amenity>90</amenity>
 			<price>35000000</price>
@@ -1444,12 +1417,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R03-05">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 11</type>
-			<name>旧客急行荷物列車</name>
+			<name>Old Passenger and Baggage Express Train</name>
 			<author>Hiro Ayase</author>
-			<description>旧式客車で編成された郵便・荷物列車。
-		</description>
+			<description>Old-fashioned passenger formation with post and baggage cars.</description>
 			<fare>0</fare>
 			<amenity>90</amenity>
 			<price>35000000</price>
@@ -1483,12 +1455,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R04-01">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 65</type>
-			<name>20系ブルートレイン</name>
+			<name>20 Series Blue Train</name>
 			<author>Hiro Ayase</author>
-			<description>走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。
-		</description>
+			<description>This is the Blue Train night traveling limited express of past years, at the time praised as a hotel on wheels.</description>
 			<fare>1100</fare>
 			<amenity>150</amenity>
 			<price>77000000</price>
@@ -1528,12 +1499,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R04-02">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>20系ブルートレイン</name>
+			<name>20 Series Blue Train</name>
 			<author>Hiro Ayase</author>
-			<description>走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。
-		</description>
+			<description>This is the Blue Train night traveling limited express of past years, at the time praised as a hotel on wheels.</description>
 			<fare>1100</fare>
 			<amenity>150</amenity>
 			<triprange>long</triprange>
@@ -1573,12 +1543,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-R04-03">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 11</type>
-			<name>20系ブルートレイン</name>
+			<name>20 Series Blue Train</name>
 			<author>Hiro Ayase</author>
-			<description>走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。
-		</description>
+			<description>This is the Blue Train night traveling limited express of past years, at the time praised as a hotel on wheels.</description>
 			<fare>1100</fare>
 			<amenity>150</amenity>
 			<triprange>long</triprange>
@@ -1620,12 +1589,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-AYASE-Hiro-TrainHensei-Z01-01">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD16</type>
-			<name>特雪</name>
+			<name>Tokusetsu</name>
 			<author>Hiro Ayase</author>
-			<description>簡易線区用に導入されたラッセル車。本機の前後にラッセルヘッドを持っている。
-		</description>
+			<description>A Russell snowplow train introduced for light branch lines, equipped with snowplow heads at both ends of the locomotive.</description>
 			<fare>0</fare>
 			<amenity>100</amenity>
 			<price>56000000</price>
@@ -1662,55 +1630,120 @@
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-05}" field="company" source="JR Freight">JR貨物</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-05}" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-01}" field="company" source="JR Freight">JR貨物</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-01}" field="name" source="Container freight train">コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-01}" field="name" source="Container Freight Train">コンテナ貨物列車</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-01}" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-02}" field="company" source="JR Freight">JR貨物</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-02}" field="name" source="Container freight train">コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-02}" field="name" source="Container Freight Train">コンテナ貨物列車</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-02}" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-03}" field="company" source="JR Freight">JR貨物</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-03}" field="name" source="Container freight train">コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-03}" field="name" source="Container Freight Train">コンテナ貨物列車</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-03}" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-04}" field="company" source="JR Freight">JR貨物</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-04}" field="name" source="Container freight train">コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-04}" field="name" source="Container Freight Train">コンテナ貨物列車</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-04}" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K04-01}" field="company" source="JR Freight">JR貨物</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K04-01}" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K05-01}" field="company" source="JR Freight">JR貨物</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K05-01}" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-01" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-01" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-01" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-02" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-02" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-02" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-03" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-03" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-03" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-04" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-04" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-04" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-01" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-01" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-01" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-02" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-02" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-02" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-03" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-03" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-03" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-04" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-04" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-04" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-01" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-01" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-01" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-02" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-02" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-02" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-03" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-03" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-03" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-04" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-04" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-04" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-05" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-05" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-05" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-01" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-01" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-01" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-02" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-02" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-02" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-03" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-03" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-03" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-Z01-01" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-Z01-01" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-Z01-01" field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text field="title" source="Japanese National Railways Old-Fashioned Trains">旧日本国有鉄道型　旧式車両</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-01}" field="name" source="Pallet Freight Train">パレット貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-01}" field="description" source="Freight train for carrying pallets. Pulled by either one or two EF 64 engines.">パレットを搭載することを目的とした貨物列車。牽引はEF64単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-02}" field="name" source="Pallet Freight Train">パレット貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-02}" field="description" source="Freight train for carrying pallets. Pulled by either one or two EF 71 engines.">パレットを搭載することを目的とした貨物列車。牽引はEF71単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-03}" field="name" source="Pallet Freight Train">パレット貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-03}" field="description" source="Freight train for carrying pallets. Pulled by either one or two DD 51 engines.">パレットを搭載することを目的とした貨物列車。牽引はDD51単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-04}" field="name" source="Pallet Freight Train">パレット貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-04}" field="description" source="Freight train for carrying pallets. Pulled by either one or two EF 65 engines.">パレットを搭載することを目的とした貨物列車。牽引はEF65単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K01-04}" field="type" source="EF 65 Limited Express Colors">EF 65 特急色</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K05-01}" field="description" source="Freight train for carrying pallets. Pulled by either one or two EF 65 engines.">パレットを搭載することを目的とした貨物列車。牽引はEF65単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K05-01}" field="name" source="Mixed Freight Train">混結貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-05}" field="type" source="EF 65 Limited Express Colors">EF 65 特急色</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-05}" field="name" source="Tank Freight Train">ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-05}" field="description" source="Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two EF 65 engines.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF65単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-03}" field="type" source="EF 65 Limited Express Colors">EF 65 特急色</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-03}" field="description" source="Freight train for carrying containers. Pulled by either one or two EF 65 engines.">コンテナ輸送を目的とした貨物列車。牽引はEF65単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-01}" field="name" source="Tank Freight Train">ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-01}" field="description" source="Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two DD 51 engines.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はDD51単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-02}" field="name" source="Tank Freight Train">ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-02}" field="description" source="Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two EF 64 engines.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF64単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-03}" field="name" source="Tank Freight Train">ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-03}" field="description" source="Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two EF 71 engines.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF71単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-04}" field="name" source="Tank Freight Train">ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K02-04}" field="description" source="Freight train for carrying gasoline and other volatile liquid fuel. Pulled by either one or two EF 15 engines.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF15単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-01}" field="description" source="Freight train for carrying containers. Pulled by either one or two EF 64 engines.">コンテナ輸送を目的とした貨物列車。牽引はEF64単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-02}" field="description" source="Freight train for carrying containers. Pulled by either one or two DD 51 engines.">コンテナ輸送を目的とした貨物列車。牽引はDD51単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K03-04}" field="description" source="Freight train for carrying containers. Pulled by either one or two EF 15 engines.">コンテナ輸送を目的とした貨物列車。牽引はEF15単機または重連。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K04-01}" field="name" source="Super Rail Cargo">スーパーレールカーゴ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K04-01}" field="description" source="A freight EMU designed for high-speed container transport. The world's first distributed-power multiple-unit freight train.">高速コンテナ輸送を目的とした貨物電車。世界初の動力分散型列車による貨物輸送である。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-K04-01}" field="type" source="Electric Freight Train">貨物電車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-01" field="name" source="Old Local Passenger Train (Blue)">旧客普通列車（青）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-01" field="description" source="Local passenger train in an old-fashioned formation. Baggage car attached.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-02" field="name" source="Old Local Passenger Train (Blue)">旧客普通列車（青）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-02" field="description" source="Local passenger train in an old-fashioned formation. Baggage car attached.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-03" field="name" source="Old Local Passenger Train (Blue)">旧客普通列車（青）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-03" field="description" source="Local passenger train in an old-fashioned formation. Baggage car attached.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-04" field="name" source="Old Local Passenger Train (Blue)">旧客普通列車（青）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R01-04" field="description" source="Local passenger train in an old-fashioned formation. Baggage car attached.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-01" field="description" source="Local passenger train in an old-fashioned formation. Baggage car attached.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-01" field="name" source="Old Local Passenger Train (Brown)">旧客普通列車（茶）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-02" field="description" source="Local passenger train in an old-fashioned formation. Baggage car attached.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-02" field="name" source="Old Local Passenger Train (Brown)">旧客普通列車（茶）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-03" field="description" source="Local passenger train in an old-fashioned formation. Baggage car attached.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-03" field="name" source="Old Local Passenger Train (Brown)">旧客普通列車（茶）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-04" field="description" source="Local passenger train in an old-fashioned formation. Baggage car attached.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R02-04" field="name" source="Old Local Passenger Train (Brown)">旧客普通列車（茶）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-01" field="name" source="Old Passenger and Baggage Express Train">旧客急行荷物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-01" field="description" source="Old-fashioned passenger formation with post and baggage cars.">旧式客車で編成された郵便・荷物列車。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-02" field="name" source="Old Passenger and Baggage Express Train">旧客急行荷物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-02" field="description" source="Old-fashioned passenger formation with post and baggage cars.">旧式客車で編成された郵便・荷物列車。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-03" field="name" source="Old Passenger and Baggage Express Train">旧客急行荷物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-03" field="description" source="Old-fashioned passenger formation with post and baggage cars.">旧式客車で編成された郵便・荷物列車。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-04" field="name" source="Old Passenger and Baggage Express Train">旧客急行荷物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-04" field="description" source="Old-fashioned passenger formation with post and baggage cars.">旧式客車で編成された郵便・荷物列車。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-05" field="name" source="Old Passenger and Baggage Express Train">旧客急行荷物列車</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R03-05" field="description" source="Old-fashioned passenger formation with post and baggage cars.">旧式客車で編成された郵便・荷物列車。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-01" field="name" source="20 Series Blue Train">20系ブルートレイン</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-01" field="description" source="This is the Blue Train night traveling limited express of past years, at the time praised as a hotel on wheels.">走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-02" field="name" source="20 Series Blue Train">20系ブルートレイン</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-02" field="description" source="This is the Blue Train night traveling limited express of past years, at the time praised as a hotel on wheels.">走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-03" field="name" source="20 Series Blue Train">20系ブルートレイン</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-R04-03" field="description" source="This is the Blue Train night traveling limited express of past years, at the time praised as a hotel on wheels.">走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-Z01-01" field="name" source="Tokusetsu">特雪</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-TrainHensei-Z01-01" field="description" source="A Russell snowplow train introduced for light branch lines, equipped with snowplow heads at both ends of the locomotive.">簡易線区用に導入されたラッセル車。本機の前後にラッセルヘッドを持っている。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>神風財閥ビル</title>
+    <title>Kamikaze Zaibatsu Building</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-building-kamikaze-picture-27CE13BAF090}">
@@ -9,7 +9,7 @@
       </picture>
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-kamikaze-14763E0C38D5}">
-      <group>神風財閥ビル</group>
+      <group>Kamikaze Zaibatsu Building</group>
       <structure>
         <category byid="1101" />
       </structure>
@@ -29,6 +29,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Kamikaze Zaibatsu Building">神風財閥ビル</text>
+        <text contribution="{mogami-building-kamikaze-14763E0C38D5}" field="group" source="Kamikaze Zaibatsu Building">神風財閥ビル</text>
       </locale>
     </localizations>
   </plug-in>

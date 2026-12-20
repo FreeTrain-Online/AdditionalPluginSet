@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>砲台</title>
+    <title>Gun Battery</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-buildingi-building-yousaihou-picture-64A28EF056DD}">
@@ -8,7 +8,7 @@
   </picture>
     </contribution>
     <contribution type="GenericStructure" id="{mogami-buildingi-building-yousaihou-C5EC9E5936B8}-0">
-      <group>砲台・機関砲</group>
+      <group>Gun Battery - Autocannon</group>
       <structure>
         <category byid="9910" />
       </structure>
@@ -29,7 +29,7 @@
       <category byid="9910" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-buildingi-building-yousaihou-C5EC9E5936B8}-1">
-      <group>砲台・墳進砲</group>
+      <group>Gun Battery - Rocket Launcher</group>
       <structure>
         <category byid="9910" />
       </structure>
@@ -52,6 +52,9 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Gun Battery">砲台</text>
+        <text contribution="{mogami-buildingi-building-yousaihou-C5EC9E5936B8}-0" field="group" source="Gun Battery - Autocannon">砲台・機関砲</text>
+        <text contribution="{mogami-buildingi-building-yousaihou-C5EC9E5936B8}-1" field="group" source="Gun Battery - Rocket Launcher">砲台・墳進砲</text>
       </locale>
     </localizations>
   </plug-in>

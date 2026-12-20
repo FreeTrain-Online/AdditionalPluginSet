@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>700T型</title>
+		<title>700T Series</title>
 		<author>Tyousen121</author>
 		<homepage>http://www.geocities.jp/m3685jp/</homepage>
 		<contribution type="trainCar" id="{tyousen-923w-free-train-projectA}">
@@ -33,13 +33,7 @@
 			<type>923 type</type>
 			<name>Dr.Yellow</name>
 			<company>JR West</company>
-			<description>
-700系をベースにした車両。
-7両のT5編成だが、
-車両はほぼ同一。
-車体中央に監視カメラが、
-設置されている。
-</description>
+			<description>Based on the 700 series Shinkansen. This is the 7-car T5 set, though the cars are virtually identical. Monitoring cameras are mounted in the center of the car body.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="1" ref="{tyousen-923w-free-train-projectA}" />
@@ -58,13 +52,7 @@
 			<type>923 type</type>
 			<name>Dr.Yellow</name>
 			<company>JR Central</company>
-			<description>
-700系をベースにした車両。
-7両のT4編成だが、
-車両はほぼ同一。
-車体中央に監視カメラが、
-設置されている。
-</description>
+			<description>Based on the 700 series Shinkansen. This is the 7-car T4 set, though the cars are virtually identical. Monitoring cameras are mounted in the center of the car body.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="1" ref="{tyousen-923w-free-train-projectA}" />
@@ -79,6 +67,17 @@
 				<text contribution="{tyousen-121-923w-train-projectZ}" field="company" source="JR West">JR西日本</text>
 				<text contribution="{tyousen-121-923w-train-projectX}" field="type" source="923 type">923形</text>
 				<text contribution="{tyousen-121-923w-train-projectX}" field="company" source="JR Central">JR東海</text>
+				<text field="title" source="700T Series">700T型</text>
+				<text contribution="{tyousen-121-923w-train-projectZ}" field="description" source="Based on the 700 series Shinkansen. This is the 7-car T5 set, though the cars are virtually identical. Monitoring cameras are mounted in the center of the car body.">700系をベースにした車両。
+7両のT5編成だが、
+車両はほぼ同一。
+車体中央に監視カメラが、
+設置されている。</text>
+				<text contribution="{tyousen-121-923w-train-projectX}" field="description" source="Based on the 700 series Shinkansen. This is the 7-car T4 set, though the cars are virtually identical. Monitoring cameras are mounted in the center of the car body.">700系をベースにした車両。
+7両のT4編成だが、
+車両はほぼ同一。
+車体中央に監視カメラが、
+設置されている。</text>
 			</locale>
 		</localizations>
 	</plug-in>

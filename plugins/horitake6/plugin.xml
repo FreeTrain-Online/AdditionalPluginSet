@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Horitake</author>
 		<homepage />
-		<title>勾配道路</title>
+		<title>Sloped Road</title>
 		<!-- 勾配道路１ -->
 		<contribution type="picture" id="{98536417-A2C7-4189-9EB9-30AA059A2E84}">
 			<picture src="02.png">
@@ -14,8 +14,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{76B1107C-FE91-4608-9C44-408F1E1D0EC7}">
 			<group>Road Accessories</group>
-			<name>勾配道路</name>
-			<design>二車線道路（屋根付き）</design>
+			<name>Sloped Road</name>
+			<design>Two-lane road (with roof)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -50,8 +50,8 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{CD6744B4-F172-481B-9658-C91A2E06A38F}">
 			<group>Road Accessories</group>
-			<name>勾配道路</name>
-			<design>二車線道路（屋根なし）</design>
+			<name>Sloped Road</name>
+			<design>Two-lane road (without roof)</design>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -85,6 +85,11 @@
 				<text field="author" source="Horitake">ホリタケ</text>
 				<text contribution="{76B1107C-FE91-4608-9C44-408F1E1D0EC7}" field="group" source="Road Accessories">道路関連物</text>
 				<text contribution="{CD6744B4-F172-481B-9658-C91A2E06A38F}" field="group" source="Road Accessories">道路関連物</text>
+				<text field="title" source="Sloped Road">勾配道路</text>
+				<text contribution="{76B1107C-FE91-4608-9C44-408F1E1D0EC7}" field="name" source="Sloped Road">勾配道路</text>
+				<text contribution="{76B1107C-FE91-4608-9C44-408F1E1D0EC7}" field="design" source="Two-lane road (with roof)">二車線道路（屋根付き）</text>
+				<text contribution="{CD6744B4-F172-481B-9658-C91A2E06A38F}" field="name" source="Sloped Road">勾配道路</text>
+				<text contribution="{CD6744B4-F172-481B-9658-C91A2E06A38F}" field="design" source="Two-lane road (without roof)">二車線道路（屋根なし）</text>
 			</locale>
 		</localizations>
 	</plug-in>

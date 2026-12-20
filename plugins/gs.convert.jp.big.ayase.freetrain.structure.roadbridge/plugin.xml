@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　綾瀬ヒロ</title>
+		<title>Generic Structure Conversion: Hiro Ayase</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="jp.big.ayase.freetrain.structure.roadbridge" />
@@ -79,6 +79,7 @@
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02a}-gs" field="group" source="Road bridges">道路橋</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03a}-gs" field="group" source="Road bridges">道路橋</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04a}-gs" field="group" source="Road bridges">道路橋</text>
+				<text field="title" source="Generic Structure Conversion: Hiro Ayase">建物総合コンバート　綾瀬ヒロ</text>
 			</locale>
 		</localizations>
 	</plug-in>

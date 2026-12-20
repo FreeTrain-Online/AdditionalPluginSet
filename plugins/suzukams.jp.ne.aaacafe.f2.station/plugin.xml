@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>HIMA駅舎</title>
+		<title>HIMA Station Buildings</title>
 		<author>Hima</author>
 		<homepage />
 		<contribution type="station" id="{0405292143}l3574341">
-			<name>小駅用駅舎01</name>
+			<name>Small station building 01</name>
 			<price>7000000</price>
 			<operationCost>120000</operationCost>
 			<size>1,1</size>
@@ -15,7 +15,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{0405292143}u373241">
-			<name>小駅用駅舎01</name>
+			<name>Small station building 01</name>
 			<price>7000000</price>
 			<operationCost>120000</operationCost>
 			<size>1,1</size>
@@ -26,7 +26,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{0405292143}r6732421">
-			<name>小駅用駅舎01</name>
+			<name>Small station building 01</name>
 			<price>7000000</price>
 			<operationCost>120000</operationCost>
 			<size>1,1</size>
@@ -37,7 +37,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{0405292143}w57341">
-			<name>小駅用駅舎01</name>
+			<name>Small station building 01</name>
 			<price>7000000</price>
 			<operationCost>120000</operationCost>
 			<size>1,1</size>
@@ -50,6 +50,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Hima">暇</text>
+				<text field="title" source="HIMA Station Buildings">HIMA駅舎</text>
+				<text contribution="{0405292143}l3574341" field="name" source="Small station building 01">小駅用駅舎01</text>
+				<text contribution="{0405292143}u373241" field="name" source="Small station building 01">小駅用駅舎01</text>
+				<text contribution="{0405292143}r6732421" field="name" source="Small station building 01">小駅用駅舎01</text>
+				<text contribution="{0405292143}w57341" field="name" source="Small station building 01">小駅用駅舎01</text>
 			</locale>
 		</localizations>
 	</plug-in>

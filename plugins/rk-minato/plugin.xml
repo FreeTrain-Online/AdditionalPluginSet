@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
     <title>Floodgates</title>
-    <author>Rekka Hanabishi</author>
+    <author>HanabishiRekka</author>
     <homepage />
     <contribution type="picture" id="{rk-miato-cg-n01}">
       <picture src="minato001.png" />
@@ -19,7 +19,7 @@
       <picture src="minato006.png" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n001}">
-      <group>港Ａ</group>
+      <group>Port A</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -37,7 +37,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n002}">
-      <group>港Ａ</group>
+      <group>Port A</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -55,7 +55,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n003}">
-      <group>港Ｂ</group>
+      <group>Port B</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -73,7 +73,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n004}">
-      <group>港Ｂ</group>
+      <group>Port B</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -91,7 +91,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n005}">
-      <group>港パーツ</group>
+      <group>Port Parts</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -109,7 +109,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n006}">
-      <group>港パーツ</group>
+      <group>Port Parts</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -127,7 +127,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n007}">
-      <group>港Ｃ</group>
+      <group>Port C</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -145,7 +145,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n008}">
-      <group>港Ｃ</group>
+      <group>Port C</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -163,7 +163,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n009}">
-      <group>港Ｄ</group>
+      <group>Port D</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -181,7 +181,7 @@
       <category byid="3010" />
     </contribution>
     <contribution type="GenericStructure" id="{rk-miato-n010}">
-      <group>港Ｄ</group>
+      <group>Port D</group>
       <structure>
         <category byid="3010" />
       </structure>
@@ -201,7 +201,17 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="title" source="Floodgates">水門</text>
-        <text field="author" source="Rekka Hanabishi">花菱烈火</text>
+        <text field="author" source="HanabishiRekka">花菱烈火</text>
+        <text contribution="{rk-miato-n001}" field="group" source="Port A">港Ａ</text>
+        <text contribution="{rk-miato-n002}" field="group" source="Port A">港Ａ</text>
+        <text contribution="{rk-miato-n003}" field="group" source="Port B">港Ｂ</text>
+        <text contribution="{rk-miato-n004}" field="group" source="Port B">港Ｂ</text>
+        <text contribution="{rk-miato-n005}" field="group" source="Port Parts">港パーツ</text>
+        <text contribution="{rk-miato-n006}" field="group" source="Port Parts">港パーツ</text>
+        <text contribution="{rk-miato-n007}" field="group" source="Port C">港Ｃ</text>
+        <text contribution="{rk-miato-n008}" field="group" source="Port C">港Ｃ</text>
+        <text contribution="{rk-miato-n009}" field="group" source="Port D">港Ｄ</text>
+        <text contribution="{rk-miato-n010}" field="group" source="Port D">港Ｄ</text>
       </locale>
     </localizations>
   </plug-in>

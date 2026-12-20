@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>高架下</title>
-		<author>Rekka Hanabishi</author>
+		<title>Structures under-viaduct</title>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="picture" id="{474B8BFD-2503-1010-8800-D0EA1049D28D}">
 			<picture src="to_tenanto.png" origin="0,0" offset="16">
@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-2503-1014-8800-D0EA1049D28D}">
-			<group>高架駅（テナント）</group>
+			<group>Elevated Station (Tenants)</group>
 			<price>20000000</price>
 			<height>1</height>
 			<size>1,2</size>
@@ -19,7 +19,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-2503-1015-8800-D0EA1049D28D}">
-			<group>高架駅（テナント）</group>
+			<group>Elevated Station (Tenants)</group>
 			<price>20000000</price>
 			<height>1</height>
 			<size>2,1</size>
@@ -62,7 +62,7 @@
 			<picture src="koukasita09A.png" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3000-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -72,7 +72,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3001-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -82,7 +82,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3002-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -96,7 +96,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3003-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -106,7 +106,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3004-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -116,7 +116,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3005-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -126,7 +126,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3006-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -136,7 +136,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3007-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -146,7 +146,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3008-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -156,7 +156,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3009-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -166,7 +166,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3010-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -176,7 +176,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3011-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -186,7 +186,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3012-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -196,7 +196,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3013-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -206,7 +206,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3014-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -216,7 +216,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3015-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -226,7 +226,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3016-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -236,7 +236,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{474B8BFD-3017-1010-8800-D0EA1049D28D}">
-			<group>高架駅（民家）</group>
+			<group>Elevated Station (Houses)</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -247,7 +247,28 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text field="title" source="Structures under-viaduct">高架下</text>
+				<text contribution="{474B8BFD-2503-1014-8800-D0EA1049D28D}" field="group" source="Elevated Station (Tenants)">高架駅（テナント）</text>
+				<text contribution="{474B8BFD-2503-1015-8800-D0EA1049D28D}" field="group" source="Elevated Station (Tenants)">高架駅（テナント）</text>
+				<text contribution="{474B8BFD-3000-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3001-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3002-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3003-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3004-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3005-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3006-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3007-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3008-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3009-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3010-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3011-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3012-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3013-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3014-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3015-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3016-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
+				<text contribution="{474B8BFD-3017-1010-8800-D0EA1049D28D}" field="group" source="Elevated Station (Houses)">高架駅（民家）</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>JR四国 車両セット</title>
+		<title>JR Shikoku Train Set</title>
 		<homepage>http://www4.ocn.ne.jp/~presto/ft/</homepage>
 		<author>Hinoto</author>
 		<depend on="org.kohsuke.freetrain.trains.qra" />
@@ -81,7 +81,7 @@
 		</contribution>
 		<contribution type="train" id="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-TSE}">
 			<company>JR Shikoku</company>
-			<type>2000 series</type>
+			<type>2000 Series</type>
 			<name>TSE</name>
 			<author>HINOTO</author>
 			<description>
@@ -99,8 +99,8 @@
 		</contribution>
 		<contribution type="train" id="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-0}">
 			<company>JR Shikoku</company>
-			<type>2000 series</type>
-			<name>N2000 登場時</name>
+			<type>2000 Series</type>
+			<name>N2000 Original</name>
 			<author>HINOTO</author>
 			<description>
 		</description>
@@ -117,7 +117,7 @@
 		</contribution>
 		<contribution type="train" id="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000}">
 			<company>JR Shikoku</company>
-			<type>2000 series</type>
+			<type>2000 Series</type>
 			<name>N2000</name>
 			<author>HINOTO</author>
 			<description>
@@ -135,8 +135,8 @@
 		</contribution>
 		<contribution type="train" id="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-2}">
 			<company>JR Shikoku</company>
-			<type>2000 series</type>
-			<name>N2000 量産車</name>
+			<type>2000 Series</type>
+			<name>N2000 Mass-Produced</name>
 			<author>HINOTO</author>
 			<description>
 		</description>
@@ -154,13 +154,16 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-TSE}" field="company" source="JR Shikoku">JR四国</text>
-				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-TSE}" field="type" source="2000 series">2000系</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-TSE}" field="type" source="2000 Series">2000系</text>
 				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-0}" field="company" source="JR Shikoku">JR四国</text>
-				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-0}" field="type" source="2000 series">2000系</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-0}" field="type" source="2000 Series">2000系</text>
 				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000}" field="company" source="JR Shikoku">JR四国</text>
-				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000}" field="type" source="2000 series">2000系</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000}" field="type" source="2000 Series">2000系</text>
 				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-2}" field="company" source="JR Shikoku">JR四国</text>
-				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-2}" field="type" source="2000 series">2000系</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-2}" field="type" source="2000 Series">2000系</text>
+				<text field="title" source="JR Shikoku Train Set">JR四国 車両セット</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-0}" field="name" source="N2000 Original">N2000 登場時</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F9-titech-jrs-N2000-2}" field="name" source="N2000 Mass-Produced">N2000 量産車</text>
 			</locale>
 		</localizations>
 	</plug-in>

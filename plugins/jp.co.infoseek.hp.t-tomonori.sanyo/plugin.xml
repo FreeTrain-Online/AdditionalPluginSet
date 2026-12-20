@@ -36,18 +36,16 @@
     </contribution>
     <contribution type="train" id="{tomonori-sanyo-5030-5030-1570012E5289}">
       <company>Sanyo Electric Railway</company>
-      <type>5030 type</type>
-      <name>直通特急等</name>
+      <type>5030 Series</type>
+      <name>Through Limited Express, etc.</name>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>110</amenity>
       <triprange>middle</triprange>
       <speed>medium</speed>
       <author>Tomonori Takeuchi</author>
-      <description>
-阪神電鉄との直通運転の際、5000マイチェン版として登場。
-最大の特徴は富士電機製のVVVFインバータを搭載したこと、座席が1+2であることです。
-        </description>
+      <description>Introduced as a minor-change version of the 5000 series for through operation with Hanshin Electric Railway.
+Its main features are a Fuji Electric VVVF inverter and a 1+2 seating layout.</description>
       <composition>
         <head carRef="{tomonori-sanyo-5030-5030-1570012E5289}-h" />
         <body carRef="{tomonori-sanyo-5030-5030-1570012E5289}-m" />
@@ -59,8 +57,11 @@
         <text field="title" source="Sanyo Electric Railway">山陽電気鉄道</text>
         <text field="author" source="Tomonori Takeuchi">竹内 智紀</text>
         <text contribution="{tomonori-sanyo-5030-5030-1570012E5289}" field="company" source="Sanyo Electric Railway">山陽電気鉄道</text>
-        <text contribution="{tomonori-sanyo-5030-5030-1570012E5289}" field="type" source="5030 type">5030形</text>
+        <text contribution="{tomonori-sanyo-5030-5030-1570012E5289}" field="type" source="5030 Series">5030形</text>
         <text contribution="{tomonori-sanyo-5030-5030-1570012E5289}" field="author" source="Tomonori Takeuchi">竹内 智紀</text>
+        <text contribution="{tomonori-sanyo-5030-5030-1570012E5289}" field="name" source="Through Limited Express, etc.">直通特急等</text>
+        <text contribution="{tomonori-sanyo-5030-5030-1570012E5289}" field="description" source="Introduced as a minor-change version of the 5000 series for through operation with Hanshin Electric Railway.&#10;Its main features are a Fuji Electric VVVF inverter and a 1+2 seating layout.">阪神電鉄との直通運転の際、5000マイチェン版として登場。
+最大の特徴は富士電機製のVVVFインバータを搭載したこと、座席が1+2であることです。</text>
       </locale>
     </localizations>
   </plug-in>

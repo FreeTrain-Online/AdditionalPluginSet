@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>HIMA道路アクセサリ</title>
+		<title>HIMA road accessories</title>
 		<author>Hima</author>
 		<homepage />
 		<!--道路アクセサリ-->
@@ -29,7 +29,7 @@
 		</picture>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}qw354361">
-			<name>バス停赤屋無A</name>
+			<name>Bus stop red, no roof, A</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSA" />
 				<spriteType name="colorMapped">
@@ -41,7 +41,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}qw354362">
-			<name>バス停赤屋無B</name>
+			<name>Bus stop red, no roof, B</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSB" />
 				<spriteType name="colorMapped">
@@ -53,7 +53,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}qw354363">
-			<name>バス停赤屋無C</name>
+			<name>Bus stop red, no roof, C</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSC" />
 				<spriteType name="colorMapped">
@@ -65,7 +65,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}qw354365">
-			<name>バス停青屋無A</name>
+			<name>Bus stop blue, no roof, A</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSA" />
 				<spriteType name="colorMapped">
@@ -77,7 +77,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}qw3543562">
-			<name>バス停青屋無B</name>
+			<name>Bus stop blue, no roof, B</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSB" />
 				<spriteType name="colorMapped">
@@ -89,7 +89,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}qw3543563">
-			<name>バス停青屋無C</name>
+			<name>Bus stop blue, no roof, C</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSC" />
 				<spriteType name="colorMapped">
@@ -101,7 +101,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}fdgj354365">
-			<name>バス停緑屋無A</name>
+			<name>Bus stop green, no roof, A</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSA" />
 				<spriteType name="colorMapped">
@@ -113,7 +113,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}stj3543562">
-			<name>バス停緑屋無B</name>
+			<name>Bus stop green, no roof, B</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSB" />
 				<spriteType name="colorMapped">
@@ -125,7 +125,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405292252}3yt3543563">
-			<name>バス停緑屋無C</name>
+			<name>Bus stop green, no roof, C</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292258}BBusSC" />
 				<spriteType name="colorMapped">
@@ -138,7 +138,7 @@
 		</contribution>
 		<!--屋根有バス停-->
 		<contribution type="roadAccessory" id="{0405300000}qw3453565">
-			<name>バス停赤屋有A</name>
+			<name>Bus stop red, roofed, A</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSA" />
 				<spriteType name="colorMapped">
@@ -152,7 +152,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300000}qw7848562">
-			<name>バス停赤屋有B</name>
+			<name>Bus stop red, roofed, B</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSB" />
 				<spriteType name="colorMapped">
@@ -166,7 +166,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300000}qw1734563">
-			<name>バス停赤屋有C</name>
+			<name>Bus stop red, roofed, C</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSC" />
 				<spriteType name="colorMapped">
@@ -180,7 +180,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300000}qw3564565">
-			<name>バス停青屋有A</name>
+			<name>Bus stop blue, roofed, A</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSA" />
 				<spriteType name="colorMapped">
@@ -194,7 +194,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300000}qw789662">
-			<name>バス停青屋有B</name>
+			<name>Bus stop blue, roofed, B</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSB" />
 				<spriteType name="colorMapped">
@@ -208,7 +208,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300000}qw153563">
-			<name>バス停青屋有C</name>
+			<name>Bus stop blue, roofed, C</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSC" />
 				<spriteType name="colorMapped">
@@ -222,7 +222,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300000}rtj3564565">
-			<name>バス停緑屋有A</name>
+			<name>Bus stop green, roofed, A</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSA" />
 				<spriteType name="colorMapped">
@@ -236,7 +236,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300000}hgk789662">
-			<name>バス停緑屋有B</name>
+			<name>Bus stop green, roofed, B</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSB" />
 				<spriteType name="colorMapped">
@@ -250,7 +250,7 @@
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300000}te1545163">
-			<name>バス停緑屋有C</name>
+			<name>Bus stop green, roofed, C</name>
 			<sprite origin="0,0">
 				<picture ref="{0405292357}ABusSC" />
 				<spriteType name="colorMapped">
@@ -265,19 +265,19 @@
 		</contribution>
 		<!--屋根-->
 		<contribution type="roadAccessory" id="{0405300059}sshf513">
-			<name>屋根01A</name>
+			<name>Roof 01A</name>
 			<sprite origin="0,0">
 				<picture src="Roof01A.png" />
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300059}sshf51533">
-			<name>屋根01B</name>
+			<name>Roof 01B</name>
 			<sprite origin="0,0">
 				<picture src="Roof01B.png" />
 			</sprite>
 		</contribution>
 		<contribution type="roadAccessory" id="{0405300120}sshf48653">
-			<name>屋根02</name>
+			<name>Roof 02</name>
 			<sprite origin="0,0">
 				<picture src="Roof02.png" />
 			</sprite>
@@ -285,6 +285,28 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Hima">暇</text>
+				<text field="title" source="HIMA road accessories">HIMA道路アクセサリ</text>
+				<text contribution="{0405292252}qw354361" field="name" source="Bus stop red, no roof, A">バス停赤屋無A</text>
+				<text contribution="{0405292252}qw354362" field="name" source="Bus stop red, no roof, B">バス停赤屋無B</text>
+				<text contribution="{0405292252}qw354363" field="name" source="Bus stop red, no roof, C">バス停赤屋無C</text>
+				<text contribution="{0405292252}qw354365" field="name" source="Bus stop blue, no roof, A">バス停青屋無A</text>
+				<text contribution="{0405292252}qw3543562" field="name" source="Bus stop blue, no roof, B">バス停青屋無B</text>
+				<text contribution="{0405292252}qw3543563" field="name" source="Bus stop blue, no roof, C">バス停青屋無C</text>
+				<text contribution="{0405292252}fdgj354365" field="name" source="Bus stop green, no roof, A">バス停緑屋無A</text>
+				<text contribution="{0405292252}stj3543562" field="name" source="Bus stop green, no roof, B">バス停緑屋無B</text>
+				<text contribution="{0405292252}3yt3543563" field="name" source="Bus stop green, no roof, C">バス停緑屋無C</text>
+				<text contribution="{0405300000}qw3453565" field="name" source="Bus stop red, roofed, A">バス停赤屋有A</text>
+				<text contribution="{0405300000}qw7848562" field="name" source="Bus stop red, roofed, B">バス停赤屋有B</text>
+				<text contribution="{0405300000}qw1734563" field="name" source="Bus stop red, roofed, C">バス停赤屋有C</text>
+				<text contribution="{0405300000}qw3564565" field="name" source="Bus stop blue, roofed, A">バス停青屋有A</text>
+				<text contribution="{0405300000}qw789662" field="name" source="Bus stop blue, roofed, B">バス停青屋有B</text>
+				<text contribution="{0405300000}qw153563" field="name" source="Bus stop blue, roofed, C">バス停青屋有C</text>
+				<text contribution="{0405300000}rtj3564565" field="name" source="Bus stop green, roofed, A">バス停緑屋有A</text>
+				<text contribution="{0405300000}hgk789662" field="name" source="Bus stop green, roofed, B">バス停緑屋有B</text>
+				<text contribution="{0405300000}te1545163" field="name" source="Bus stop green, roofed, C">バス停緑屋有C</text>
+				<text contribution="{0405300059}sshf513" field="name" source="Roof 01A">屋根01A</text>
+				<text contribution="{0405300059}sshf51533" field="name" source="Roof 01B">屋根01B</text>
+				<text contribution="{0405300120}sshf48653" field="name" source="Roof 02">屋根02</text>
 			</locale>
 		</localizations>
 	</plug-in>

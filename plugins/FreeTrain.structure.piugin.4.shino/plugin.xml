@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Buildings</title>
+		<title>Office Buildings</title>
 		<author>Shino</author>
 		<homepage />
 		<contribution type="picture" id="{60C939F0-CF0B-4E03-99AF-53AD2AF5AF6F}">
 			<picture src="2x2buil(T).png" />
 		</contribution>
 		<contribution type="varHeightBuilding" id="{6C9498F6-839C-464F-B824-26DFA4154ED7}">
-			<group>Office building for lease (2×2)</group>
+			<group>Office building (2×2)</group>
 			<price>28000000</price>
 			<size>2,2</size>
 			<minHeight>3</minHeight>
@@ -27,13 +27,13 @@
 					<picture ref="{60C939F0-CF0B-4E03-99AF-53AD2AF5AF6F}" />
 				</bottom>
 			</pictures>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Buildings">ビル</text>
+				<text field="title" source="Office Buildings">ビル</text>
 				<text field="author" source="Shino">しの</text>
-				<text contribution="{6C9498F6-839C-464F-B824-26DFA4154ED7}" field="group" source="Office building for lease (2×2)">貸しビル(2x2)</text>
+				<text contribution="{6C9498F6-839C-464F-B824-26DFA4154ED7}" field="group" source="Office building (2×2)">貸しビル(2x2)</text>
 			</locale>
 		</localizations>
 	</plug-in>

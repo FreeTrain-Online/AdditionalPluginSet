@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>東京地下鉄補完計画その1</title>
+    <title>Tokyo Subway Completion Project Part 1</title>
     <author>Kita no Kisha-ya</author>
     <homepage>karlos427@hotmail.com</homepage>
     <!-- 東京メトロ10000系先頭車 -->
@@ -259,10 +259,9 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-91-EIDAN01-W}">
       <company>Teito Rapid Transit Authority</company>
       <type>01 series</type>
-      <name>銀座線　</name>
+      <name>Ginza Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧型車置き換えのために登場した銀座線車両。
-</description>
+      <description>Ginza Line trains introduced to replace older cars.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -277,10 +276,9 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-91-EIDAN02-W}">
       <company>Teito Rapid Transit Authority</company>
       <type>02 series</type>
-      <name>丸の内線　</name>
+      <name>Marunouchi Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧型車置き換えのために登場した丸の内線車両。
-</description>
+      <description>Marunouchi Line trains introduced to replace older cars.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -295,10 +293,9 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-91-EIDAN03-W}">
       <company>Teito Rapid Transit Authority</company>
       <type>03 series</type>
-      <name>日比谷線</name>
+      <name>Hibiya Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧式化した3000系置き換えのために導入された新型車両。生産時期によって動力機器やドア配置に違いがある。
-</description>
+      <description>New trains introduced to replace the outdated 3000 series. Traction equipment and door layouts vary depending on the production period.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -312,11 +309,10 @@
     </contribution>
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-EIDAN03-5D-W}">
       <company>Teito Rapid Transit Authority</company>
-      <type>03系5ドア車</type>
-      <name>日比谷線</name>
+      <type>03 series (5-door)</type>
+      <name>Hibiya Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>03系のバリエーション。両端2車を5ドアにしたタイプ。しかし生産は再び3ドアに戻るなど混乱を見せた。
-</description>
+      <description>A variant of the 03 series with the two cars at each end built as 5-door cars. However, production saw some confusion, eventually reverting to 3-door cars.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -336,11 +332,10 @@
     </contribution>
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-99-EIDAN05-W}">
       <company>Teito Rapid Transit Authority</company>
-      <type>05系(旧)</type>
-      <name>東西線</name>
+      <type>05 series (Old)</type>
+      <name>Tozai Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧式化した5000系置き換えのために導入された新型車両。1～4次車はこのような保守的なデザインだったが、5次車以降は斬新なスタイルへと大幅に変化した。
-</description>
+      <description>New trains introduced to replace the outdated 5000 series. While the 1st–4th batches featured this conservative design, the 5th batch onward underwent a dramatic shift to an innovative style.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -355,10 +350,9 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-91-EIDAN06-W}">
       <company>Teito Rapid Transit Authority</company>
       <type>06 series</type>
-      <name>千代田線</name>
+      <name>Chiyoda Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>輸送力増強のために千代田線に一編成のみ導入された新車。その後増備はされていない。
-</description>
+      <description>A new train introduced on the Chiyoda Line as a single formation to increase transport capacity. No additional formations were built afterward.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -373,11 +367,10 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-91-EIDAN07-W}">
       <company>Teito Rapid Transit Authority</company>
       <type>07 series</type>
-      <name>有楽町線</name>
+      <name>Yurakucho Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>輸送力増強のために有楽町線に導入された新車。06系と違い、数編成が増備され活躍していた。
-副都心線開通に伴い、ホームドア対応の関係で全編成東西線に転属した。
-</description>
+      <description>New trains introduced on the Yurakucho Line to increase transport capacity. Unlike the 06 series, several additional formations were built and put into service.
+Following the opening of the Fukutoshin Line, all formations were transferred to the Tozai Line due to platform screen door compatibility issues.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -392,10 +385,9 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-91-EIDAN07T-W}">
       <company>Teito Rapid Transit Authority</company>
       <type>07 series</type>
-      <name>東西線</name>
+      <name>Tozai Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>副都心線開業に伴う有楽町線のホームドア設置に対応できないため、07系は東西線へ移籍した。
-</description>
+      <description>Because they could not accommodate the platform screen doors installed on the Yurakucho Line for the opening of the Fukutoshin Line, the 07 series trains were transferred to the Tozai Line.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -410,10 +402,9 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-91-EIDAN7000F-W}">
       <company>Teito Rapid Transit Authority</company>
       <type>7000 series</type>
-      <name>副都心線</name>
+      <name>Fukutoshin Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>有楽町線の7000系は、その一部編成が組み換えなどののち副都心線乗り入れに対応した。
-</description>
+      <description>Some formations of the Yurakucho Line 7000 series were reformed and modified for operation on the Fukutoshin Line.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -426,12 +417,11 @@
       </composition>
     </contribution>
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-9-TOYO2000-W}">
-      <company>東葉高速鉄道</company>
+      <company>Toyo Rapid Railway</company>
       <type>2000 series</type>
-      <name>東葉高速線</name>
+      <name>Toyo Rapid Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧式化した1000系(旧営団5000系)を置き換えるために登場。ベースは05系7次車である。
-</description>
+      <description>Introduced to replace the outdated 1000 series (former TRTA 5000 series). Based on the 05 series 7th batch.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -446,10 +436,9 @@
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-9-TM10000}">
       <company>Tokyo Metro</company>
       <type>10000 series</type>
-      <name>有楽町・副都心線</name>
+      <name>Yurakucho / Fukutoshin Lines</name>
       <author>Kita no Kisha-ya</author>
-      <description>東京メトロ副都心線開業に先立ち、2006年に導入が開始された車両。有楽町線でも運用されている。
-</description>
+      <description>Trains introduced starting in 2006 ahead of the opening of the Tokyo Metro Fukutoshin Line. They also operate on the Yurakucho Line.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -494,6 +483,33 @@
         <text contribution="{757F660D-9BC9-48E4-9E1F-9-TM10000}" field="company" source="Tokyo Metro">東京メトロ</text>
         <text contribution="{757F660D-9BC9-48E4-9E1F-9-TM10000}" field="type" source="10000 series">10000系</text>
         <text contribution="{757F660D-9BC9-48E4-9E1F-9-TM10000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Tokyo Subway Completion Project Part 1">東京地下鉄補完計画その1</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN01-W}" field="name" source="Ginza Line">銀座線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN01-W}" field="description" source="Ginza Line trains introduced to replace older cars.">旧型車置き換えのために登場した銀座線車両。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN02-W}" field="name" source="Marunouchi Line">丸の内線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN02-W}" field="description" source="Marunouchi Line trains introduced to replace older cars.">旧型車置き換えのために登場した丸の内線車両。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN03-W}" field="name" source="Hibiya Line">日比谷線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN03-W}" field="description" source="New trains introduced to replace the outdated 3000 series. Traction equipment and door layouts vary depending on the production period.">旧式化した3000系置き換えのために導入された新型車両。生産時期によって動力機器やドア配置に違いがある。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-EIDAN03-5D-W}" field="name" source="Hibiya Line">日比谷線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-EIDAN03-5D-W}" field="description" source="A variant of the 03 series with the two cars at each end built as 5-door cars. However, production saw some confusion, eventually reverting to 3-door cars.">03系のバリエーション。両端2車を5ドアにしたタイプ。しかし生産は再び3ドアに戻るなど混乱を見せた。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-EIDAN03-5D-W}" field="type" source="03 series (5-door)">03系5ドア車</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-99-EIDAN05-W}" field="name" source="Tozai Line">東西線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-99-EIDAN05-W}" field="description" source="New trains introduced to replace the outdated 5000 series. While the 1st–4th batches featured this conservative design, the 5th batch onward underwent a dramatic shift to an innovative style.">旧式化した5000系置き換えのために導入された新型車両。1～4次車はこのような保守的なデザインだったが、5次車以降は斬新なスタイルへと大幅に変化した。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-99-EIDAN05-W}" field="type" source="05 series (Old)">05系(旧)</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN07T-W}" field="name" source="Tozai Line">東西線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN07T-W}" field="description" source="Because they could not accommodate the platform screen doors installed on the Yurakucho Line for the opening of the Fukutoshin Line, the 07 series trains were transferred to the Tozai Line.">副都心線開業に伴う有楽町線のホームドア設置に対応できないため、07系は東西線へ移籍した。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN06-W}" field="name" source="Chiyoda Line">千代田線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN06-W}" field="description" source="A new train introduced on the Chiyoda Line as a single formation to increase transport capacity. No additional formations were built afterward.">輸送力増強のために千代田線に一編成のみ導入された新車。その後増備はされていない。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN07-W}" field="name" source="Yurakucho Line">有楽町線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN07-W}" field="description" source="New trains introduced on the Yurakucho Line to increase transport capacity. Unlike the 06 series, several additional formations were built and put into service.&#10;Following the opening of the Fukutoshin Line, all formations were transferred to the Tozai Line due to platform screen door compatibility issues.">輸送力増強のために有楽町線に導入された新車。06系と違い、数編成が増備され活躍していた。
+副都心線開通に伴い、ホームドア対応の関係で全編成東西線に転属した。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN7000F-W}" field="name" source="Fukutoshin Line">副都心線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-91-EIDAN7000F-W}" field="description" source="Some formations of the Yurakucho Line 7000 series were reformed and modified for operation on the Fukutoshin Line.">有楽町線の7000系は、その一部編成が組み換えなどののち副都心線乗り入れに対応した。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TOYO2000-W}" field="name" source="Toyo Rapid Line">東葉高速線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TOYO2000-W}" field="description" source="Introduced to replace the outdated 1000 series (former TRTA 5000 series). Based on the 05 series 7th batch.">旧式化した1000系(旧営団5000系)を置き換えるために登場。ベースは05系7次車である。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TOYO2000-W}" field="company" source="Toyo Rapid Railway">東葉高速鉄道</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TM10000}" field="name" source="Yurakucho / Fukutoshin Lines">有楽町・副都心線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TM10000}" field="description" source="Trains introduced starting in 2006 ahead of the opening of the Tokyo Metro Fukutoshin Line. They also operate on the Yurakucho Line.">東京メトロ副都心線開業に先立ち、2006年に導入が開始された車両。有楽町線でも運用されている。</text>
       </locale>
     </localizations>
   </plug-in>

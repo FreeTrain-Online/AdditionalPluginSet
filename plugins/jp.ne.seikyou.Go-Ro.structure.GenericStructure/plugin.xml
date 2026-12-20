@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物 (FreeTrain-想作館)の建物総合対応</title>
+		<title>Buildings (FreeTrain-Sousakukan) (Generic Structure)</title>
 		<author>haru</author>
 		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
 		<depend on="jp.ne.seikyou.Go-Ro.structure" />
 		<depend on="jp.ne.seikyou.Go-Ro.structure.dependon" />
 		<!-- テナントビル -->
 		<contribution type="GenericStructure" id="{vhbi_001-GenericStructure-C000-000a-4C8B212Dharu}">
-			<name>テナントビル</name>
-			<design>テナントビル１</design>
+			<name>Rental office building</name>
+			<design>Rental office building 1</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -80,7 +80,7 @@
 		</contribution>
 		<!-- 喫茶店 -->
 		<contribution type="GenericStructure" id="{CfeS_001-GenericStructure-C000-000a-4C8B212Dharu}">
-			<name>喫茶店</name>
+			<name>Cafe</name>
 			<structure>
 				<category byid="4001" />
 			</structure>
@@ -98,8 +98,8 @@
 		</contribution>
 		<!-- 一戸建て住宅(home_001) -->
 		<contribution type="GenericStructure" id="{home_001-GenericStructure-C000-000a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプＡ</design>
+			<name>Single House</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -140,7 +140,7 @@
 		</contribution>
 		<!-- 太陽の塔 -->
 		<contribution type="GenericStructure" id="{taiyo-GenericStructure-C000-000a-4C8B212Dharu}">
-			<name>太陽の塔</name>
+			<name>Tower of the Sun</name>
 			<structure>
 				<category byid="5980" />
 			</structure>
@@ -162,7 +162,7 @@
 		</contribution>
 		<!-- 二車線道路用勾配 -->
 		<contribution type="GenericStructure" id="{slope_a3road_d-GenericStructure-C000-000a-4C8B212Dharu}">
-			<name>勾配道路(一般)二車線道路用</name>
+			<name>Road slope (2-lane)</name>
 			<structure>
 				<category byid="81" />
 			</structure>
@@ -190,8 +190,8 @@
 		</contribution>
 		<!-- アパート -->
 		<contribution type="GenericStructure" id="{Apartment_001-GenericStructure-C000-000a-4C8B212Dharu}">
-			<name>アパート</name>
-			<design>タイプＡ</design>
+			<name>Apartment</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="010201" />
 			</structure>
@@ -263,8 +263,8 @@
 		</contribution>
 		<!-- 汎用倉庫(開) -->
 		<contribution type="GenericStructure" id="{warehouse_001-GenericStructure-C000-000A-4C8B212DD67q}">
-			<name>Warehouses</name>
-			<design>汎用倉庫(開)</design>
+			<name>Warehouse</name>
+			<design>Multipurpose warehouse (open)</design>
 			<structure>
 				<category byid="2901" />
 			</structure>
@@ -285,8 +285,8 @@
 		</contribution>
 		<!-- 汎用倉庫(閉) -->
 		<contribution type="GenericStructure" id="{warehouse_001-GenericStructure-C000-000B-4C8B212DD67q}">
-			<name>Warehouses</name>
-			<design>汎用倉庫(閉)</design>
+			<name>Warehouse</name>
+			<design>Multipurpose warehouse (closed)</design>
 			<structure>
 				<category byid="2901" />
 			</structure>
@@ -307,8 +307,8 @@
 		</contribution>
 		<!-- 牛舎 -->
 		<contribution type="GenericStructure" id="{FarmStr_001-GenericStructure-C000-000A-4C8B212DD67q}">
-			<name>牧場</name>
-			<design>牛舎</design>
+			<name>Farm</name>
+			<design>Cowshed</design>
 			<structure>
 				<category byid="3002" />
 			</structure>
@@ -330,8 +330,8 @@
 		</contribution>
 		<!-- 牧草地 -->
 		<contribution type="GenericStructure" id="{FarmStr_002-GenericStructure-C000-000a-4C8B212DD67q}">
-			<name>牧場</name>
-			<design>牧草地</design>
+			<name>Farm</name>
+			<design>Pasture</design>
 			<structure>
 				<category byid="3002" />
 			</structure>
@@ -353,8 +353,8 @@
 		</contribution>
 		<!-- サイロ -->
 		<contribution type="GenericStructure" id="{FarmStr_003-GenericStructure-C000-000a-4C8B212DD67q}">
-			<name>牧場</name>
-			<design>サイロ</design>
+			<name>Farm</name>
+			<design>Silo</design>
 			<structure>
 				<category byid="3002" />
 			</structure>
@@ -382,8 +382,8 @@
 		</contribution>
 		<!-- インテリジェントビル -->
 		<contribution type="GenericStructure" id="{vhbi_005-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>インテリジェントビル</name>
-			<design>(タイプA)</design>
+			<name>Intelligent building</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -439,8 +439,8 @@
 		</contribution>
 		<!-- レンタルビデオチェーン -->
 		<contribution type="GenericStructure" id="{RentalVideoShop_001-GenericStructure-C000-000A-4C8B212DD67q}">
-			<name>レンタルビデオチェーン</name>
-			<design>タツヤ</design>
+			<name>Rental video chain shop</name>
+			<design>TATUYA</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -467,7 +467,7 @@
 		</contribution>
 		<!-- 信用金庫 -->
 		<contribution type="GenericStructure" id="{CreditA_001-GenericStructure-C000-000A-4C8B212DD67q}">
-			<name>信用金庫</name>
+			<name>Credit association</name>
 			<structure>
 				<category byid="1110" />
 			</structure>
@@ -514,8 +514,8 @@
 		</contribution>
 		<!-- 紳士服チェーン -->
 		<contribution type="GenericStructure" id="{MensWearShop_001-GenericStructure-C000-000A-4C8B212DD67q}">
-			<name>紳士服チェーン</name>
-			<design>タイプA</design>
+			<name>Men's wear chain shop</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -542,7 +542,7 @@
 		</contribution>
 		<!-- 大型スーパー -->
 		<contribution type="GenericStructure" id="{supermarket_001-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>大型スーパー</name>
+			<name>Large Supermarket</name>
 			<structure>
 				<category byid="1020" />
 			</structure>
@@ -585,8 +585,8 @@
 		</contribution>
 		<!-- 一戸建て住宅(home_002) -->
 		<contribution type="GenericStructure" id="{home_002-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>Detached house</name>
-			<design>タイプＢ</design>
+			<name>Single House</name>
+			<design>Type B</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -622,7 +622,7 @@
 		</contribution>
 		<!-- 和食処 -->
 		<contribution type="GenericStructure" id="{restaurant_001-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>和食処</name>
+			<name>Japanese food restaurant</name>
 			<structure>
 				<category byid="4001" />
 			</structure>
@@ -658,8 +658,8 @@
 		</contribution>
 		<!-- ドーナツチェーン -->
 		<contribution type="GenericStructure" id="{DoughnutShop-GenericStructure-C000-000A-4C8B212DD67q}">
-			<name>ドーナツチェーン</name>
-			<design>テスタードーナツ</design>
+			<name>Donut chain shop</name>
+			<design>Tester Donuts shop</design>
 			<structure>
 				<category byid="401101" />
 			</structure>
@@ -686,8 +686,8 @@
 		</contribution>
 		<!-- テナントビル２ -->
 		<contribution type="GenericStructure" id="{vhbi_002-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>テナントビル</name>
-			<design>テナントビル２</design>
+			<name>Rental office building</name>
+			<design>Rental office building 2</design>
 			<structure>
 				<category byid="1101" />
 				<category hide="true" byid="1080" />
@@ -755,8 +755,8 @@
 		</contribution>
 		<!-- テナントビル３ -->
 		<contribution type="GenericStructure" id="{vhbi_004-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>テナントビル</name>
-			<design>テナントビル３</design>
+			<name>Rental office building</name>
+			<design>Rental office building 3</design>
 			<structure>
 				<category byid="1101" />
 				<category hide="true" byid="1120" />
@@ -824,8 +824,8 @@
 		</contribution>
 		<!-- テナントビル４ -->
 		<contribution type="GenericStructure" id="{vhbi_007-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>テナントビル</name>
-			<design>テナントビル４</design>
+			<name>Rental office building</name>
+			<design>Rental office building 4</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -897,7 +897,7 @@
 		</contribution>
 		<!-- 賃貸マンション -->
 		<contribution type="GenericStructure" id="{vhbi_003-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>賃貸マンション</name>
+			<name>Rental Apartment</name>
 			<structure>
 				<category byid="0102" />
 			</structure>
@@ -969,8 +969,8 @@
 		</contribution>
 		<!-- 文化住宅 -->
 		<contribution type="GenericStructure" id="{Apartment_002-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>文化住宅</name>
-			<design>文化住宅</design>
+			<name>Small rental apartment</name>
+			<design>Small rental apartment</design>
 			<structure>
 				<category byid="010201" />
 			</structure>
@@ -1003,7 +1003,7 @@
 		</contribution>
 		<!-- ランドマークビル -->
 		<contribution type="GenericStructure" id="{bldgVH02-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>ランドマークビル</name>
+			<name>Landmark building</name>
 			<structure>
 				<category byid="1101" />
 				<category hide="true" byid="1002" />
@@ -1067,8 +1067,8 @@
 		</contribution>
 		<!-- 貸しビル(ヘリポート付) -->
 		<contribution type="GenericStructure" id="{bldgVH02-GenericStructure-C001-000b-4C8B212Dharu}">
-			<name>貸しビル(ヘリポート付)</name>
-			<design>タイプＢ</design>
+			<name>Office building (with Helipad)</name>
+			<design>Type B</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -1109,7 +1109,7 @@
 		</contribution>
 		<!-- ビジネスホテル -->
 		<contribution type="GenericStructure" id="{vhbi_009-GenericStructure-C001-000A-4C8B212DD67q}">
-			<name>Business Hotels</name>
+			<name>Business Hotel</name>
 			<structure>
 				<category byid="410140" />
 				<category hide="true" byid="4001" />
@@ -1183,8 +1183,8 @@
 		</contribution>
 		<!-- 鶏舎 -->
 		<contribution type="GenericStructure" id="{FarmStr_004-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>鶏舎</name>
-			<design>開放鶏舎</design>
+			<name>Henhouse</name>
+			<design>Open henhouse</design>
 			<structure>
 				<category byid="3002" />
 			</structure>
@@ -1205,8 +1205,8 @@
 			<category byid="3002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FarmStr_004-GenericStructure-C001-000b-4C8B212Dharu}">
-			<name>鶏舎</name>
-			<design>開放鶏舎（エサ用タンク付）</design>
+			<name>Henhouse</name>
+			<design>Open henhouse (with feed tank)</design>
 			<structure>
 				<category byid="3002" />
 			</structure>
@@ -1234,8 +1234,8 @@
 		</contribution>
 		<!-- 管制塔 -->
 		<contribution type="GenericStructure" id="{airport_ControlTower-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>管制塔</name>
-			<design>タイプＡ</design>
+			<name>Control tower</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="270130" />
 			</structure>
@@ -1254,8 +1254,8 @@
 		</contribution>
 		<!-- デパート -->
 		<contribution type="GenericStructure" id="{DepartmentStore_001-GenericStructure-C001-000a-4C8B212Dharu}">
-			<group>Department Stores</group>
-			<name>Department Stores</name>
+			<group>Department Store</group>
+			<name>Department Store</name>
 			<structure>
 				<category byid="1022" />
 				<category hide="true" byid="502020" />
@@ -1299,8 +1299,8 @@
 		</contribution>
 		<!-- 一戸建て住宅(home_005)　-->
 		<contribution type="GenericStructure" id="{home_005-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプC-1</design>
+			<name>Single House</name>
+			<design>Type C-1</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1344,8 +1344,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{home_005-GenericStructure-C001-001a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプC-2</design>
+			<name>Single House</name>
+			<design>Type C-2</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1390,8 +1390,8 @@
 		</contribution>
 		<!-- 一戸建て住宅(home_003)　-->
 		<contribution type="GenericStructure" id="{home_003-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプD-1</design>
+			<name>Single House</name>
+			<design>Type D-1</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1435,8 +1435,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{home_003-GenericStructure-C001-001a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプD-2</design>
+			<name>Single House</name>
+			<design>Type D-2</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1481,8 +1481,8 @@
 		</contribution>
 		<!-- 一戸建て住宅(home_004)　-->
 		<contribution type="GenericStructure" id="{home_004-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプE-1</design>
+			<name>Single House</name>
+			<design>Type E-1</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1526,8 +1526,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{home_004-GenericStructure-C001-001a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプE-2</design>
+			<name>Single House</name>
+			<design>Type E-2</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1572,8 +1572,8 @@
 		</contribution>
 		<!-- 一戸建て住宅(home_006)　-->
 		<contribution type="GenericStructure" id="{home_006-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプF-1</design>
+			<name>Single House</name>
+			<design>Type F-1</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1617,8 +1617,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{home_006-GenericStructure-C001-001a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプF-2</design>
+			<name>Single House</name>
+			<design>Type F-2</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1663,8 +1663,8 @@
 		</contribution>
 		<!-- 一戸建て住宅(home_007)　-->
 		<contribution type="GenericStructure" id="{home_007-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプG-1</design>
+			<name>Single House</name>
+			<design>Type G-1</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1708,8 +1708,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{home_007-GenericStructure-C001-001a-4C8B212Dharu}">
-			<name>Detached house</name>
-			<design>タイプG-2</design>
+			<name>Single House</name>
+			<design>Type G-2</design>
 			<structure>
 				<category byid="0101" />
 			</structure>
@@ -1754,8 +1754,8 @@
 		</contribution>
 		<!-- ファミレス　-->
 		<contribution type="GenericStructure" id="{restaurant_002-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>Family Restaurants</name>
-			<design>すかいらっく</design>
+			<name>Family Restaurant</name>
+			<design>Skyluck restaurant</design>
 			<structure>
 				<category byid="401102" />
 			</structure>
@@ -1794,8 +1794,8 @@
 		</contribution>
 		<!-- 角地ビル(1x1)1 -->
 		<contribution type="GenericStructure" id="{vhbi_010-GenericStructure-C001-0000-4C8B212Dharu}">
-			<name>角地ビル(1x1)</name>
-			<design>タイプA</design>
+			<name>Corner building (1×1)</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -1873,8 +1873,8 @@
 		</contribution>
 		<!-- 角地ビル(1x1)2 -->
 		<contribution type="GenericStructure" id="{vhbi_011-GenericStructure-C000-0000-4C8B212Dharu}">
-			<name>角地ビル(1x1)</name>
-			<design>タイプB</design>
+			<name>Corner building (1×1)</name>
+			<design>Type B</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -1952,8 +1952,8 @@
 		</contribution>
 		<!-- 貸しビル3x4 -->
 		<contribution type="GenericStructure" id="{vhbi_012-GenericStructure-C001-0000-4C8B212Dharu}">
-			<name>貸しビル(3x4)</name>
-			<design>タイプA</design>
+			<name>Office building (3×4)</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="1101" />
 				<category hide="true" byid="4001" />
@@ -2039,8 +2039,8 @@
 		</contribution>
 		<!-- 札幌時計台　-->
 		<contribution type="GenericStructure" id="{tokeidai-GenericStructure-C000-0000-4C8B212Dharu}">
-			<name>時計台</name>
-			<design>札幌</design>
+			<name>Clock tower</name>
+			<design>Sapporo</design>
 			<structure>
 				<category byid="5901" />
 			</structure>
@@ -2068,8 +2068,8 @@
 		</contribution>
 		<!-- 貸しビル3x3[A] -->
 		<contribution type="GenericStructure" id="{vhbi_013-GenericStructure-C001-0000-4C8B212Dharu}">
-			<name>Office building for lease (3×3)</name>
-			<design>タイプA</design>
+			<name>Office building (3×3)</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -2141,8 +2141,8 @@
 		</contribution>
 		<!-- カジュアル衣料品店　-->
 		<contribution type="GenericStructure" id="{ClothingStore_001-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>カジュアル衣料品店</name>
-			<design>ユニロク（タイプA)</design>
+			<name>Casual wear shop</name>
+			<design>Uniloqu (Type A)</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -2168,8 +2168,8 @@
 			<category byid="1012" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ClothingStore_002-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>カジュアル衣料品店</name>
-			<design>ユニロク（タイプB)</design>
+			<name>Casual wear shop</name>
+			<design>Uniloqu (Type B)</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -2195,8 +2195,8 @@
 			<category byid="1012" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ClothingStore_003-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>カジュアル衣料品店</name>
-			<design>ユニロク（ポール看板)</design>
+			<name>Casual wear shop</name>
+			<design>Uniloqu (pole sign)</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -2224,7 +2224,7 @@
 		</contribution>
 		<!-- 靴店　-->
 		<contribution type="GenericStructure" id="{ShoesShop_001-GenericStructure-C000-0000-4C8B212Dharu}">
-			<name>靴店</name>
+			<name>Shoe shop</name>
 			<design>FOOTMARK</design>
 			<structure>
 				<category byid="1012" />
@@ -2251,8 +2251,8 @@
 			<category byid="1012" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ShoesShop_002-GenericStructure-C000-0000-4C8B212Dharu}">
-			<name>靴店</name>
-			<design>東京靴販売センター</design>
+			<name>Shoe shop</name>
+			<design>Tokyo Shoe Sales Center</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -2279,8 +2279,8 @@
 		</contribution>
 		<!-- バルーンタワー　-->
 		<contribution type="GenericStructure" id="{ampark_BalloonTower_001-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>バルーンタワー</name>
-			<design>(タイプA)</design>
+			<name>Balloon tower</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -2338,8 +2338,8 @@
 		</contribution>
 		<!-- スペースショット　-->
 		<contribution type="GenericStructure" id="{ampark_SpaceShot_001-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>スペースショット</name>
-			<design>(タイプA)</design>
+			<name>Space shot</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -2392,8 +2392,8 @@
 		</contribution>
 		<!-- 遊園地エントランス　-->
 		<contribution type="GenericStructure" id="{ampark_entrance_001-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>エントランス</name>
-			<design>(タイプA)</design>
+			<name>Entrance</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -2441,8 +2441,8 @@
 		</contribution>
 		<!-- 遊園地アストロファイター -->
 		<contribution type="GenericStructure" id="{ampark_AstroFighter_001-GenericStructure-C001-000b-4C8B212Dharu}">
-			<name>アストロファイター</name>
-			<design>停止状態</design>
+			<name>Astro fighter</name>
+			<design>Stopped</design>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -2484,8 +2484,8 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_AstroFighter_001-GenericStructure-C001-000a-4C8B212Dharu}">
-			<name>アストロファイター</name>
-			<design>運転状態</design>
+			<name>Astro fighter</name>
+			<design>Running</design>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -2528,8 +2528,8 @@
 		</contribution>
 		<!-- 遊園地ゲームセンター -->
 		<contribution type="GenericStructure" id="{ampark_GameCenter_001-GenericStructure-C001-0000-4C8B212Dharu}">
-			<name>ゲーム館</name>
-			<design>タイプA</design>
+			<name>Arcade game hall</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -2592,7 +2592,7 @@
 		</contribution>
 		<!-- 遊園地パラソル -->
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-001a-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>1-A</design>
 			<structure>
 				<category byid="5031" />
@@ -2658,7 +2658,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-001b-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>1-b</design>
 			<structure>
 				<category byid="5031" />
@@ -2733,7 +2733,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-001c-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>1-c</design>
 			<structure>
 				<category byid="5031" />
@@ -2808,7 +2808,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-002a-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>2-a</design>
 			<structure>
 				<category byid="5031" />
@@ -2877,7 +2877,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-002b-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>2-b</design>
 			<structure>
 				<category byid="5031" />
@@ -2946,7 +2946,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-002c-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>2-c</design>
 			<structure>
 				<category byid="5031" />
@@ -3021,7 +3021,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-002d-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>2-d</design>
 			<structure>
 				<category byid="5031" />
@@ -3096,7 +3096,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-003a-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>3-a</design>
 			<structure>
 				<category byid="5031" />
@@ -3171,7 +3171,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-003b-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>3-b</design>
 			<structure>
 				<category byid="5031" />
@@ -3246,7 +3246,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-003c-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>3-c</design>
 			<structure>
 				<category byid="5031" />
@@ -3321,7 +3321,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-004a-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>4-a</design>
 			<structure>
 				<category byid="5031" />
@@ -3387,7 +3387,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-004b-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>4-b</design>
 			<structure>
 				<category byid="5031" />
@@ -3453,7 +3453,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-004c-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>4-c</design>
 			<structure>
 				<category byid="5031" />
@@ -3528,7 +3528,7 @@
 			<category byid="5031" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ampark_Parasol_001-GenericStructure-C001-005a-4C8B212Dharu}">
-			<name>Parasol</name>
+			<name>Parasols</name>
 			<design>5-a</design>
 			<structure>
 				<category byid="5031" />
@@ -3595,8 +3595,8 @@
 		</contribution>
 		<!-- 噴水広場　-->
 		<contribution type="GenericStructure" id="{square_001-GenericStructure-C000-0000-4C8B212Dharu}">
-			<name>噴水広場</name>
-			<design>タイプA</design>
+			<name>Fountain square</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="50" />
 			</structure>
@@ -3615,8 +3615,8 @@
 		</contribution>
 		<!-- 遊園地噴水広場　-->
 		<contribution type="GenericStructure" id="{ampark_square_001-GenericStructure-C000-0000-4C8B212Dharu}">
-			<name>噴水広場(遊園地舗装)</name>
-			<design>タイプA</design>
+			<name>Fountain square (park pavement)</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="5031" />
 			</structure>
@@ -3636,40 +3636,132 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{home_001-GenericStructure-C000-000a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
+				<text contribution="{home_001-GenericStructure-C000-000a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_001-GenericStructure-C000-000a-4C8B212Dharu}" field="design" source="Type A">タイプＡ</text>
 				<text contribution="{factory_001-GenericStructure-C000-000A-4C8B212DD67q}" field="name" source="Small-Scale Factories">町工場</text>
-				<text contribution="{warehouse_001-GenericStructure-C000-000A-4C8B212DD67q}" field="name" source="Warehouses">倉庫</text>
-				<text contribution="{warehouse_001-GenericStructure-C000-000B-4C8B212DD67q}" field="name" source="Warehouses">倉庫</text>
-				<text contribution="{home_002-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{vhbi_009-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Business Hotels">ビジネスホテル</text>
-				<text contribution="{DepartmentStore_001-GenericStructure-C001-000a-4C8B212Dharu}" field="group" source="Department Stores">デパート</text>
-				<text contribution="{DepartmentStore_001-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Department Stores">デパート</text>
-				<text contribution="{home_005-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_005-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_003-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_003-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_004-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_004-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_006-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_006-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_007-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{home_007-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Detached house">一戸建て住宅</text>
-				<text contribution="{restaurant_002-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Family Restaurants">ファミレス</text>
-				<text contribution="{vhbi_013-GenericStructure-C001-0000-4C8B212Dharu}" field="name" source="Office building for lease (3×3)">貸しビル(3x3)</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-001b-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-001c-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-002a-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-002b-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-002c-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-002d-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-003a-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-003b-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-003c-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-004a-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-004b-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-004c-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
-				<text contribution="{ampark_Parasol_001-GenericStructure-C001-005a-4C8B212Dharu}" field="name" source="Parasol">パラソル</text>
+				<text contribution="{warehouse_001-GenericStructure-C000-000A-4C8B212DD67q}" field="name" source="Warehouse">倉庫</text>
+				<text contribution="{warehouse_001-GenericStructure-C000-000A-4C8B212DD67q}" field="design" source="Multipurpose warehouse (open)">汎用倉庫(開)</text>
+				<text contribution="{warehouse_001-GenericStructure-C000-000B-4C8B212DD67q}" field="name" source="Warehouse">倉庫</text>
+				<text contribution="{warehouse_001-GenericStructure-C000-000B-4C8B212DD67q}" field="design" source="Multipurpose warehouse (closed)">汎用倉庫(閉)</text>
+				<text contribution="{home_002-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_002-GenericStructure-C001-000A-4C8B212DD67q}" field="design" source="Type B">タイプＢ</text>
+				<text contribution="{vhbi_009-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Business Hotel">ビジネスホテル</text>
+				<text contribution="{DepartmentStore_001-GenericStructure-C001-000a-4C8B212Dharu}" field="group" source="Department Store">デパート</text>
+				<text contribution="{DepartmentStore_001-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Department Store">デパート</text>
+				<text contribution="{home_005-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_005-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type C-1">タイプC-1</text>
+				<text contribution="{home_005-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_005-GenericStructure-C001-001a-4C8B212Dharu}" field="design" source="Type C-2">タイプC-2</text>
+				<text contribution="{home_003-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_003-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type D-1">タイプD-1</text>
+				<text contribution="{home_003-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_003-GenericStructure-C001-001a-4C8B212Dharu}" field="design" source="Type D-2">タイプD-2</text>
+				<text contribution="{home_004-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_004-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type E-1">タイプE-1</text>
+				<text contribution="{home_004-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_004-GenericStructure-C001-001a-4C8B212Dharu}" field="design" source="Type E-2">タイプE-2</text>
+				<text contribution="{home_006-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_006-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type F-1">タイプF-1</text>
+				<text contribution="{home_006-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_006-GenericStructure-C001-001a-4C8B212Dharu}" field="design" source="Type F-2">タイプF-2</text>
+				<text contribution="{home_007-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_007-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type G-1">タイプG-1</text>
+				<text contribution="{home_007-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Single House">一戸建て住宅</text>
+				<text contribution="{home_007-GenericStructure-C001-001a-4C8B212Dharu}" field="design" source="Type G-2">タイプG-2</text>
+				<text contribution="{restaurant_002-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Family Restaurant">ファミレス</text>
+				<text contribution="{restaurant_002-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Skyluck restaurant">すかいらっく</text>
+				<text contribution="{vhbi_013-GenericStructure-C001-0000-4C8B212Dharu}" field="name" source="Office building (3×3)">貸しビル(3x3)</text>
+				<text contribution="{vhbi_013-GenericStructure-C001-0000-4C8B212Dharu}" field="design" source="Type A">タイプA</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-001a-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-001b-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-001c-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-002a-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-002b-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-002c-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-002d-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-003a-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-003b-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-003c-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-004a-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-004b-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-004c-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text contribution="{ampark_Parasol_001-GenericStructure-C001-005a-4C8B212Dharu}" field="name" source="Parasols">パラソル</text>
+				<text field="title" source="Buildings (FreeTrain-Sousakukan) (Generic Structure)">建物 (FreeTrain-想作館)の建物総合対応</text>
+				<text contribution="{vhbi_001-GenericStructure-C000-000a-4C8B212Dharu}" field="name" source="Rental office building">テナントビル</text>
+				<text contribution="{vhbi_001-GenericStructure-C000-000a-4C8B212Dharu}" field="design" source="Rental office building 1">テナントビル１</text>
+				<text contribution="{vhbi_002-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Rental office building">テナントビル</text>
+				<text contribution="{vhbi_002-GenericStructure-C001-000A-4C8B212DD67q}" field="design" source="Rental office building 2">テナントビル２</text>
+				<text contribution="{vhbi_004-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Rental office building">テナントビル</text>
+				<text contribution="{vhbi_004-GenericStructure-C001-000A-4C8B212DD67q}" field="design" source="Rental office building 3">テナントビル３</text>
+				<text contribution="{vhbi_007-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Rental office building">テナントビル</text>
+				<text contribution="{vhbi_007-GenericStructure-C001-000A-4C8B212DD67q}" field="design" source="Rental office building 4">テナントビル４</text>
+				<text contribution="{CfeS_001-GenericStructure-C000-000a-4C8B212Dharu}" field="name" source="Cafe">喫茶店</text>
+				<text contribution="{taiyo-GenericStructure-C000-000a-4C8B212Dharu}" field="name" source="Tower of the Sun">太陽の塔</text>
+				<text contribution="{slope_a3road_d-GenericStructure-C000-000a-4C8B212Dharu}" field="name" source="Road slope (2-lane)">勾配道路(一般)二車線道路用</text>
+				<text contribution="{Apartment_001-GenericStructure-C000-000a-4C8B212Dharu}" field="name" source="Apartment">アパート</text>
+				<text contribution="{Apartment_001-GenericStructure-C000-000a-4C8B212Dharu}" field="design" source="Type A">タイプＡ</text>
+				<text contribution="{FarmStr_001-GenericStructure-C000-000A-4C8B212DD67q}" field="name" source="Farm">牧場</text>
+				<text contribution="{FarmStr_001-GenericStructure-C000-000A-4C8B212DD67q}" field="design" source="Cowshed">牛舎</text>
+				<text contribution="{FarmStr_002-GenericStructure-C000-000a-4C8B212DD67q}" field="name" source="Farm">牧場</text>
+				<text contribution="{FarmStr_002-GenericStructure-C000-000a-4C8B212DD67q}" field="design" source="Pasture">牧草地</text>
+				<text contribution="{FarmStr_003-GenericStructure-C000-000a-4C8B212DD67q}" field="name" source="Farm">牧場</text>
+				<text contribution="{FarmStr_003-GenericStructure-C000-000a-4C8B212DD67q}" field="design" source="Silo">サイロ</text>
+				<text contribution="{vhbi_005-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Intelligent building">インテリジェントビル</text>
+				<text contribution="{vhbi_005-GenericStructure-C001-000A-4C8B212DD67q}" field="design" source="Type A">(タイプA)</text>
+				<text contribution="{RentalVideoShop_001-GenericStructure-C000-000A-4C8B212DD67q}" field="name" source="Rental video chain shop">レンタルビデオチェーン</text>
+				<text contribution="{RentalVideoShop_001-GenericStructure-C000-000A-4C8B212DD67q}" field="design" source="TATUYA">タツヤ</text>
+				<text contribution="{CreditA_001-GenericStructure-C000-000A-4C8B212DD67q}" field="name" source="Credit association">信用金庫</text>
+				<text contribution="{MensWearShop_001-GenericStructure-C000-000A-4C8B212DD67q}" field="name" source="Men's wear chain shop">紳士服チェーン</text>
+				<text contribution="{MensWearShop_001-GenericStructure-C000-000A-4C8B212DD67q}" field="design" source="Type A">タイプA</text>
+				<text contribution="{supermarket_001-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Large Supermarket">大型スーパー</text>
+				<text contribution="{restaurant_001-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Japanese food restaurant">和食処</text>
+				<text contribution="{DoughnutShop-GenericStructure-C000-000A-4C8B212DD67q}" field="name" source="Donut chain shop">ドーナツチェーン</text>
+				<text contribution="{DoughnutShop-GenericStructure-C000-000A-4C8B212DD67q}" field="design" source="Tester Donuts shop">テスタードーナツ</text>
+				<text contribution="{vhbi_003-GenericStructure-C001-000A-4C8B212DD67q}" field="name" source="Rental Apartment">賃貸マンション</text>
+				<text contribution="{Apartment_002-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Small rental apartment">文化住宅</text>
+				<text contribution="{Apartment_002-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Small rental apartment">文化住宅</text>
+				<text contribution="{bldgVH02-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Landmark building">ランドマークビル</text>
+				<text contribution="{bldgVH02-GenericStructure-C001-000b-4C8B212Dharu}" field="name" source="Office building (with Helipad)">貸しビル(ヘリポート付)</text>
+				<text contribution="{bldgVH02-GenericStructure-C001-000b-4C8B212Dharu}" field="design" source="Type B">タイプＢ</text>
+				<text contribution="{FarmStr_004-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Henhouse">鶏舎</text>
+				<text contribution="{FarmStr_004-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Open henhouse">開放鶏舎</text>
+				<text contribution="{FarmStr_004-GenericStructure-C001-000b-4C8B212Dharu}" field="name" source="Henhouse">鶏舎</text>
+				<text contribution="{FarmStr_004-GenericStructure-C001-000b-4C8B212Dharu}" field="design" source="Open henhouse (with feed tank)">開放鶏舎（エサ用タンク付）</text>
+				<text contribution="{airport_ControlTower-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Control tower">管制塔</text>
+				<text contribution="{airport_ControlTower-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type A">タイプＡ</text>
+				<text contribution="{vhbi_010-GenericStructure-C001-0000-4C8B212Dharu}" field="name" source="Corner building (1×1)">角地ビル(1x1)</text>
+				<text contribution="{vhbi_010-GenericStructure-C001-0000-4C8B212Dharu}" field="design" source="Type A">タイプA</text>
+				<text contribution="{vhbi_011-GenericStructure-C000-0000-4C8B212Dharu}" field="name" source="Corner building (1×1)">角地ビル(1x1)</text>
+				<text contribution="{vhbi_011-GenericStructure-C000-0000-4C8B212Dharu}" field="design" source="Type B">タイプB</text>
+				<text contribution="{vhbi_012-GenericStructure-C001-0000-4C8B212Dharu}" field="name" source="Office building (3×4)">貸しビル(3x4)</text>
+				<text contribution="{vhbi_012-GenericStructure-C001-0000-4C8B212Dharu}" field="design" source="Type A">タイプA</text>
+				<text contribution="{tokeidai-GenericStructure-C000-0000-4C8B212Dharu}" field="name" source="Clock tower">時計台</text>
+				<text contribution="{tokeidai-GenericStructure-C000-0000-4C8B212Dharu}" field="design" source="Sapporo">札幌</text>
+				<text contribution="{ClothingStore_001-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Casual wear shop">カジュアル衣料品店</text>
+				<text contribution="{ClothingStore_001-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Uniloqu (Type A)">ユニロク（タイプA)</text>
+				<text contribution="{ClothingStore_002-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Casual wear shop">カジュアル衣料品店</text>
+				<text contribution="{ClothingStore_002-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Uniloqu (Type B)">ユニロク（タイプB)</text>
+				<text contribution="{ClothingStore_003-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Casual wear shop">カジュアル衣料品店</text>
+				<text contribution="{ClothingStore_003-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Uniloqu (pole sign)">ユニロク（ポール看板)</text>
+				<text contribution="{ShoesShop_001-GenericStructure-C000-0000-4C8B212Dharu}" field="name" source="Shoe shop">靴店</text>
+				<text contribution="{ShoesShop_002-GenericStructure-C000-0000-4C8B212Dharu}" field="name" source="Shoe shop">靴店</text>
+				<text contribution="{ShoesShop_002-GenericStructure-C000-0000-4C8B212Dharu}" field="design" source="Tokyo Shoe Sales Center">東京靴販売センター</text>
+				<text contribution="{ampark_BalloonTower_001-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Balloon tower">バルーンタワー</text>
+				<text contribution="{ampark_BalloonTower_001-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type A">(タイプA)</text>
+				<text contribution="{ampark_SpaceShot_001-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Space shot">スペースショット</text>
+				<text contribution="{ampark_SpaceShot_001-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type A">(タイプA)</text>
+				<text contribution="{ampark_entrance_001-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Entrance">エントランス</text>
+				<text contribution="{ampark_entrance_001-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Type A">(タイプA)</text>
+				<text contribution="{ampark_AstroFighter_001-GenericStructure-C001-000b-4C8B212Dharu}" field="name" source="Astro fighter">アストロファイター</text>
+				<text contribution="{ampark_AstroFighter_001-GenericStructure-C001-000b-4C8B212Dharu}" field="design" source="Stopped">停止状態</text>
+				<text contribution="{ampark_AstroFighter_001-GenericStructure-C001-000a-4C8B212Dharu}" field="name" source="Astro fighter">アストロファイター</text>
+				<text contribution="{ampark_AstroFighter_001-GenericStructure-C001-000a-4C8B212Dharu}" field="design" source="Running">運転状態</text>
+				<text contribution="{ampark_GameCenter_001-GenericStructure-C001-0000-4C8B212Dharu}" field="name" source="Arcade game hall">ゲーム館</text>
+				<text contribution="{ampark_GameCenter_001-GenericStructure-C001-0000-4C8B212Dharu}" field="design" source="Type A">タイプA</text>
+				<text contribution="{square_001-GenericStructure-C000-0000-4C8B212Dharu}" field="name" source="Fountain square">噴水広場</text>
+				<text contribution="{square_001-GenericStructure-C000-0000-4C8B212Dharu}" field="design" source="Type A">タイプA</text>
+				<text contribution="{ampark_square_001-GenericStructure-C000-0000-4C8B212Dharu}" field="name" source="Fountain square (park pavement)">噴水広場(遊園地舗装)</text>
+				<text contribution="{ampark_square_001-GenericStructure-C000-0000-4C8B212Dharu}" field="design" source="Type A">タイプA</text>
 			</locale>
 		</localizations>
 	</plug-in>

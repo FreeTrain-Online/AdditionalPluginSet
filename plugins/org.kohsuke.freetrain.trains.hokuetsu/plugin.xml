@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>テスト</title>
+		<title>Test</title>
 		<author>Teha</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- HK100 -->
@@ -13,13 +13,11 @@
 			<seatedcapacity>56</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{601F4004-9318-417B-B027-9138F8D37C35}">
-			<company>北越急行</company>
+			<company>Hokuetsu Express</company>
 			<type>HK100</type>
 			<name />
 			<author>Teha</author>
-			<description>
-高規格路線として設計されたほくほく線用に設計された車両。加速･ブレーキ性能に優れた車体である。
-		</description>
+			<description>Designed for the high-standard Hokuhoku Line, this train features outstanding acceleration and braking performance.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -33,6 +31,9 @@
 			<locale lang="ja">
 				<text field="author" source="Teha">ては</text>
 				<text contribution="{601F4004-9318-417B-B027-9138F8D37C35}" field="author" source="Teha">ては</text>
+				<text field="title" source="Test">テスト</text>
+				<text contribution="{601F4004-9318-417B-B027-9138F8D37C35}" field="description" source="Designed for the high-standard Hokuhoku Line, this train features outstanding acceleration and braking performance.">高規格路線として設計されたほくほく線用に設計された車両。加速･ブレーキ性能に優れた車体である。</text>
+				<text contribution="{601F4004-9318-417B-B027-9138F8D37C35}" field="company" source="Hokuetsu Express">北越急行</text>
 			</locale>
 		</localizations>
 	</plug-in>

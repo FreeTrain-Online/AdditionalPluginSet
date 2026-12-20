@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>JR東日本 車両セット</title>
+		<title>JR East Train Set</title>
 		<homepage>http://www4.ocn.ne.jp/~presto/ft/</homepage>
 		<author>Hinoto</author>
 		<depend on="jp.co.infoseek.hp.efa-typoon.train2" />
@@ -57,10 +57,10 @@
 		</contribution>
 		<contribution type="train" id="{005BDC20-4885-11D8-968B-0800460222F0-titech-485K60}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>勝田区K60編成</name>
+			<type>485 Series</type>
+			<name>Katsuta Depot K60 Formation</name>
 			<author>Hinoto</author>
-			<description>勝田電車区の臨時・団臨用485系</description>
+			<description>485 series of Katsuta Depot used for extra and charter trains</description>
 			<fare>750</fare>
 			<price>50000000</price>
 			<amenity>120</amenity>
@@ -98,14 +98,12 @@
 		</contribution>
 		<contribution type="train" id="{9AD58640-3D5C-11D8-968B-0800460222F0-titech-e926}">
 			<company>JR East</company>
-			<type>E926 type</type>
+			<type>E926 Series</type>
 			<name>East i</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったこまち色E3を提供された477氏に感謝 -->
-			<description>
-JR東日本のフル規格・ミニ新幹線全線区における
-架線・線路の検査を行う新幹線電気軌道総合試験車
-		</description>
+			<description>A Shinkansen electrical and track inspection train that inspects overhead lines and tracks
+across all of JR East's full-size and Mini-Shinkansen lines.</description>
 			<price>70000000</price>
 			<amenity>100</amenity>
 			<fare>0</fare>
@@ -144,14 +142,12 @@ JR東日本のフル規格・ミニ新幹線全線区における
 		</contribution>
 		<contribution type="train" id="{9AD58641-3D5C-11D8-968B-0800460222F0-titech-e2-hayate}">
 			<company>JR East</company>
-			<type>E2 series</type>
-			<name>はやて(ピンク帯)</name>
+			<type>E2 Series</type>
+			<name>Hayate (Pink Stripe)</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったE2を提供された綾瀬氏に感謝 -->
-			<description>
-東北新幹線八戸開業時に登場した
-ピンク帯のE2系です。
-		</description>
+			<description>An E2 series with a pink stripe introduced
+for the Tohoku Shinkansen extension to Hachinohe.</description>
 			<!-- かなーり間違っていると思うので誰か修正よろ -->
 			<fare>1000</fare>
 			<price>70000000</price>
@@ -192,14 +188,12 @@ JR東日本のフル規格・ミニ新幹線全線区における
 		</contribution>
 		<contribution type="train" id="{8773C1E0-3EDB-11D8-968B-0800460222F0-titech-e3-tsubasa}">
 			<company>JR East</company>
-			<type>E3 series</type>
-			<name>つばさ</name>
+			<type>E3 Series</type>
+			<name>Tsubasa</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったこまち色E3を提供された477氏に感謝 -->
-			<description>
-山形新幹線新庄延伸にともなう増備車は400系ではなく"こまち"と同型のE3系となった。
-銀色の車体に緑色の帯という塗色は後に400系でも採用されている。
-		</description>
+			<description>The additional trains built for the Yamagata Shinkansen extension to Shinjo were E3 series units of the same type as the "Komachi", rather than 400 series.
+The livery of a silver body with a green stripe was later adopted on the 400 series as well.</description>
 			<!-- かなーり間違っていると思うので誰か修正よろ -->
 			<fare>1000</fare>
 			<price>70000000</price>
@@ -240,13 +234,11 @@ JR東日本のフル規格・ミニ新幹線全線区における
 		</contribution>
 		<contribution type="train" id="{8773C1E9-3EDB-11D8-968B-0800460222F0-titech-e1-renewal}">
 			<company>JR East</company>
-			<type>E1 series</type>
-			<name>Max リニューアル</name>
+			<type>E1 Series</type>
+			<name>Max (Refurbished)</name>
 			<author>HINOTO</author>
-			<description>
-平成15年末に登場したE1系Maxのリニューアル車。
-塗色がE4系と同様の塗り分けとなったが、帯の色は朱鷺色になっている。
-		</description>
+			<description>A refurbished E1 series Max introduced at the end of 2003.
+Its paint scheme matches the E4 series layout, but with a crested-ibis pink stripe.</description>
 			<!-- かなーり間違っていると思うので誰か修正よろ -->
 			<fare>1000</fare>
 			<price>70000000</price>
@@ -270,14 +262,12 @@ JR東日本のフル規格・ミニ新幹線全線区における
 		<depend on="org.kohsuke.freetrain.trains" />
 		<contribution type="train" id="{9AD58642-3D5C-11D8-968B-0800460222F0-hyate-plus-komachi}">
 			<company>JR East</company>
-			<type>E2系+E3系</type>
-			<name>はやて+こまち</name>
+			<type>E2 Series + E3 Series</type>
+			<name>Hayate + Komachi</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったE2を提供された綾瀬氏に感謝 -->
 			<!-- 利用させてもらっているE3を提供された477氏に感謝 -->
-			<description>
-E2系"はやて"とE3系"こまち"を併結した16両編成です。
-		</description>
+			<description>A 16-car coupled formation combining an E2 series "Hayate" and an E3 series "Komachi".</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>130</amenity>
@@ -300,14 +290,12 @@ E2系"はやて"とE3系"こまち"を併結した16両編成です。
 		<depend on="org.kohsuke.freetrain.trains.jre" />
 		<contribution type="train" id="{8773C1E0-3EDB-11D8-968B-0800460222F0-e3pluse4}">
 			<company>JR East</company>
-			<type>E3系+E4系</type>
-			<name>つばさ+Maxやまびこ</name>
+			<type>E3 Series + E4 Series</type>
+			<name>Tsubasa + Max Yamabiko</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったこまち色E3を提供された477氏に感謝 -->
 			<!-- 利用させてもらっているE4を提供されたきがみ氏に感謝 -->
-			<description>
-東京～福島間で見られる"つばさ"と"Maxやまびこ"の併結編成
-		</description>
+			<description>A coupled formation of "Tsubasa" and "Max Yamabiko" seen between Tokyo and Fukushima.</description>
 			<!-- かなーり間違っていると思うので誰か修正よろ -->
 			<fare>1000</fare>
 			<price>70000000</price>
@@ -328,17 +316,37 @@ E2系"はやて"とE3系"こまち"を併結した16両編成です。
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{005BDC20-4885-11D8-968B-0800460222F0-titech-485K60}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{005BDC20-4885-11D8-968B-0800460222F0-titech-485K60}" field="type" source="485 series">485系</text>
+				<text contribution="{005BDC20-4885-11D8-968B-0800460222F0-titech-485K60}" field="type" source="485 Series">485系</text>
 				<text contribution="{9AD58640-3D5C-11D8-968B-0800460222F0-titech-e926}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{9AD58640-3D5C-11D8-968B-0800460222F0-titech-e926}" field="type" source="E926 type">E926形</text>
+				<text contribution="{9AD58640-3D5C-11D8-968B-0800460222F0-titech-e926}" field="type" source="E926 Series">E926形</text>
 				<text contribution="{9AD58641-3D5C-11D8-968B-0800460222F0-titech-e2-hayate}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{9AD58641-3D5C-11D8-968B-0800460222F0-titech-e2-hayate}" field="type" source="E2 series">E2系</text>
+				<text contribution="{9AD58641-3D5C-11D8-968B-0800460222F0-titech-e2-hayate}" field="type" source="E2 Series">E2系</text>
 				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-titech-e3-tsubasa}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-titech-e3-tsubasa}" field="type" source="E3 series">E3系</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-titech-e3-tsubasa}" field="type" source="E3 Series">E3系</text>
 				<text contribution="{8773C1E9-3EDB-11D8-968B-0800460222F0-titech-e1-renewal}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{8773C1E9-3EDB-11D8-968B-0800460222F0-titech-e1-renewal}" field="type" source="E1 series">E1系</text>
+				<text contribution="{8773C1E9-3EDB-11D8-968B-0800460222F0-titech-e1-renewal}" field="type" source="E1 Series">E1系</text>
 				<text contribution="{9AD58642-3D5C-11D8-968B-0800460222F0-hyate-plus-komachi}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-e3pluse4}" field="company" source="JR East">JR東日本</text>
+				<text field="title" source="JR East Train Set">JR東日本 車両セット</text>
+				<text contribution="{005BDC20-4885-11D8-968B-0800460222F0-titech-485K60}" field="name" source="Katsuta Depot K60 Formation">勝田区K60編成</text>
+				<text contribution="{005BDC20-4885-11D8-968B-0800460222F0-titech-485K60}" field="description" source="485 series of Katsuta Depot used for extra and charter trains">勝田電車区の臨時・団臨用485系</text>
+				<text contribution="{9AD58640-3D5C-11D8-968B-0800460222F0-titech-e926}" field="description" source="A Shinkansen electrical and track inspection train that inspects overhead lines and tracks&#10;across all of JR East's full-size and Mini-Shinkansen lines.">JR東日本のフル規格・ミニ新幹線全線区における
+架線・線路の検査を行う新幹線電気軌道総合試験車</text>
+				<text contribution="{9AD58641-3D5C-11D8-968B-0800460222F0-titech-e2-hayate}" field="name" source="Hayate (Pink Stripe)">はやて(ピンク帯)</text>
+				<text contribution="{9AD58641-3D5C-11D8-968B-0800460222F0-titech-e2-hayate}" field="description" source="An E2 series with a pink stripe introduced&#10;for the Tohoku Shinkansen extension to Hachinohe.">東北新幹線八戸開業時に登場した
+ピンク帯のE2系です。</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-titech-e3-tsubasa}" field="name" source="Tsubasa">つばさ</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-titech-e3-tsubasa}" field="description" source='The additional trains built for the Yamagata Shinkansen extension to Shinjo were E3 series units of the same type as the "Komachi", rather than 400 series.&#10;The livery of a silver body with a green stripe was later adopted on the 400 series as well.'>山形新幹線新庄延伸にともなう増備車は400系ではなく"こまち"と同型のE3系となった。
+銀色の車体に緑色の帯という塗色は後に400系でも採用されている。</text>
+				<text contribution="{8773C1E9-3EDB-11D8-968B-0800460222F0-titech-e1-renewal}" field="name" source="Max (Refurbished)">Max リニューアル</text>
+				<text contribution="{8773C1E9-3EDB-11D8-968B-0800460222F0-titech-e1-renewal}" field="description" source="A refurbished E1 series Max introduced at the end of 2003.&#10;Its paint scheme matches the E4 series layout, but with a crested-ibis pink stripe.">平成15年末に登場したE1系Maxのリニューアル車。
+塗色がE4系と同様の塗り分けとなったが、帯の色は朱鷺色になっている。</text>
+				<text contribution="{9AD58642-3D5C-11D8-968B-0800460222F0-hyate-plus-komachi}" field="name" source="Hayate + Komachi">はやて+こまち</text>
+				<text contribution="{9AD58642-3D5C-11D8-968B-0800460222F0-hyate-plus-komachi}" field="description" source='A 16-car coupled formation combining an E2 series "Hayate" and an E3 series "Komachi".'>E2系"はやて"とE3系"こまち"を併結した16両編成です。</text>
+				<text contribution="{9AD58642-3D5C-11D8-968B-0800460222F0-hyate-plus-komachi}" field="type" source="E2 Series + E3 Series">E2系+E3系</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-e3pluse4}" field="name" source="Tsubasa + Max Yamabiko">つばさ+Maxやまびこ</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-e3pluse4}" field="description" source='A coupled formation of "Tsubasa" and "Max Yamabiko" seen between Tokyo and Fukushima.'>東京～福島間で見られる"つばさ"と"Maxやまびこ"の併結編成</text>
+				<text contribution="{8773C1E0-3EDB-11D8-968B-0800460222F0-e3pluse4}" field="type" source="E3 Series + E4 Series">E3系+E4系</text>
 			</locale>
 		</localizations>
 	</plug-in>

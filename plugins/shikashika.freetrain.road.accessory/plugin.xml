@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>道路アクセサリ</title>
+    <title>Road Accessories</title>
     <author>Shikashika</author>
     <homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
     <!-- 歩道橋 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge1}">
-      <name>歩道橋</name>
+      <name>Footbridge</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="188,234,232" />
@@ -14,7 +14,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge1l}">
-      <name>歩道橋(左)</name>
+      <name>Footbridge (left)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="188,234,232" />
@@ -23,7 +23,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge1r}">
-      <name>歩道橋(右)</name>
+      <name>Footbridge (right)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="188,234,232" />
@@ -32,7 +32,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge1m}">
-      <name>歩道橋(中央)</name>
+      <name>Footbridge (middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="188,234,232" />
@@ -42,7 +42,7 @@
     </contribution>
     <!-- 歩道橋(螺旋階段) -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge2}">
-      <name>歩道橋(螺旋)</name>
+      <name>Footbridge (spiral)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="188,234,232" />
@@ -51,7 +51,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge2l}">
-      <name>歩道橋(螺旋左)</name>
+      <name>Footbridge (spiral, left)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="188,234,232" />
@@ -60,7 +60,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge2r}">
-      <name>歩道橋(螺旋右)</name>
+      <name>Footbridge (spiral, right)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="188,234,232" />
@@ -70,7 +70,7 @@
     </contribution>
     <!-- 歩道橋(白) -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge1w}">
-      <name>歩道橋(白)</name>
+      <name>Footbridge (white)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -79,7 +79,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge1wl}">
-      <name>歩道橋(白,左)</name>
+      <name>Footbridge (white, left)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -88,7 +88,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge1wr}">
-      <name>歩道橋(白,右)</name>
+      <name>Footbridge (white, right)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -97,7 +97,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge1wm}">
-      <name>歩道橋(白,中央)</name>
+      <name>Footbridge (white, middle)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -107,7 +107,7 @@
     </contribution>
     <!-- 歩道橋(白,螺旋階段) -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge2w}">
-      <name>歩道橋(白,螺旋)</name>
+      <name>Footbridge (white, spiral)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -116,7 +116,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge2wl}">
-      <name>歩道橋(白,螺旋左)</name>
+      <name>Footbridge (white, spiral, left)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -125,7 +125,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-footbridge2wr}">
-      <name>歩道橋(白,螺旋右)</name>
+      <name>Footbridge (white, spiral, right)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -135,7 +135,7 @@
     </contribution>
     <!-- 地下道入口 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-underpass1}">
-      <name>地下道入口</name>
+      <name>Underpass entrance</name>
       <sprite>
         <picture src="r_a_underpass1.png">
           <override when="night" src="r_a_underpass1n.png" />
@@ -143,7 +143,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-underpass1l}">
-      <name>地下道入口(左)</name>
+      <name>Underpass entrance (left)</name>
       <sprite>
         <picture src="r_a_underpass1l.png">
           <override when="night" src="r_a_underpass1ln.png" />
@@ -151,7 +151,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-underpass1r}">
-      <name>地下道入口(右)</name>
+      <name>Underpass entrance (right)</name>
       <sprite>
         <picture src="r_a_underpass1r.png">
           <override when="night" src="r_a_underpass1rn.png" />
@@ -159,7 +159,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-subway1}">
-      <name>地下鉄入口</name>
+      <name>Subway entrance</name>
       <sprite>
         <picture src="r_a_subway1.png">
           <override when="night" src="r_a_subway1n.png" />
@@ -168,7 +168,7 @@
     </contribution>
     <!-- 地下鉄入口 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-subway1l}">
-      <name>地下鉄入口(左)</name>
+      <name>Subway entrance (left)</name>
       <sprite>
         <picture src="r_a_subway1l.png">
           <override when="night" src="r_a_subway1ln.png" />
@@ -176,7 +176,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-subway1r}">
-      <name>地下鉄入口(右)</name>
+      <name>Subway entrance (right)</name>
       <sprite>
         <picture src="r_a_subway1r.png">
           <override when="night" src="r_a_subway1rn.png" />
@@ -185,7 +185,7 @@
     </contribution>
     <!-- 橋脚 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-pier1r-w}">
-      <name>橋脚(右)</name>
+      <name>Bridge pier (right)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -194,7 +194,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-pier1l-w}">
-      <name>橋脚(左)</name>
+      <name>Bridge pier (left)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -203,7 +203,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-pier2r-w}">
-      <name>橋脚(細,右)</name>
+      <name>Bridge pier (thin, right)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -212,7 +212,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-pier2l-w}">
-      <name>橋脚(細,左)</name>
+      <name>Bridge pier (thin, left)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="237,235,236" />
@@ -222,7 +222,7 @@
     </contribution>
     <!-- 鳥居 -->
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-torii01-c}">
-      <name>鳥居(灰)</name>
+      <name>Torii (gray)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="196,188,172" />
@@ -231,7 +231,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-torii01-v}">
-      <name>鳥居(朱)</name>
+      <name>Torii (red)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="233,76,41" />
@@ -240,7 +240,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-torii02-c}">
-      <name>鳥居(大,灰)</name>
+      <name>Torii (large, gray)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="196,188,172" />
@@ -249,7 +249,7 @@
       </sprite>
     </contribution>
     <contribution type="roadAccessory" id="{FreeTrain-Shika-Road-Accessory-torii02-v}">
-      <name>鳥居(大,朱)</name>
+      <name>Torii (large, red)</name>
       <sprite>
         <spriteType name="hueTransform">
           <map from="*,0,0" to="233,76,41" />
@@ -260,6 +260,35 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Shikashika">しかしか</text>
+        <text field="title" source="Road Accessories">道路アクセサリ</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge1}" field="name" source="Footbridge">歩道橋</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge1l}" field="name" source="Footbridge (left)">歩道橋(左)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge1r}" field="name" source="Footbridge (right)">歩道橋(右)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge1m}" field="name" source="Footbridge (middle)">歩道橋(中央)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge2}" field="name" source="Footbridge (spiral)">歩道橋(螺旋)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge2l}" field="name" source="Footbridge (spiral, left)">歩道橋(螺旋左)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge2r}" field="name" source="Footbridge (spiral, right)">歩道橋(螺旋右)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge1w}" field="name" source="Footbridge (white)">歩道橋(白)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge1wl}" field="name" source="Footbridge (white, left)">歩道橋(白,左)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge1wr}" field="name" source="Footbridge (white, right)">歩道橋(白,右)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge1wm}" field="name" source="Footbridge (white, middle)">歩道橋(白,中央)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge2w}" field="name" source="Footbridge (white, spiral)">歩道橋(白,螺旋)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge2wl}" field="name" source="Footbridge (white, spiral, left)">歩道橋(白,螺旋左)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-footbridge2wr}" field="name" source="Footbridge (white, spiral, right)">歩道橋(白,螺旋右)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-underpass1}" field="name" source="Underpass entrance">地下道入口</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-underpass1l}" field="name" source="Underpass entrance (left)">地下道入口(左)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-underpass1r}" field="name" source="Underpass entrance (right)">地下道入口(右)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-subway1}" field="name" source="Subway entrance">地下鉄入口</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-subway1l}" field="name" source="Subway entrance (left)">地下鉄入口(左)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-subway1r}" field="name" source="Subway entrance (right)">地下鉄入口(右)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-pier1r-w}" field="name" source="Bridge pier (right)">橋脚(右)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-pier1l-w}" field="name" source="Bridge pier (left)">橋脚(左)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-pier2r-w}" field="name" source="Bridge pier (thin, right)">橋脚(細,右)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-pier2l-w}" field="name" source="Bridge pier (thin, left)">橋脚(細,左)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-torii01-c}" field="name" source="Torii (gray)">鳥居(灰)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-torii01-v}" field="name" source="Torii (red)">鳥居(朱)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-torii02-c}" field="name" source="Torii (large, gray)">鳥居(大,灰)</text>
+        <text contribution="{FreeTrain-Shika-Road-Accessory-torii02-v}" field="name" source="Torii (large, red)">鳥居(大,朱)</text>
       </locale>
     </localizations>
   </plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>西日本鉄道 車両キット</title>
+		<title>Nishi-Nippon Railroad Train Kit</title>
 		<author>Min</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- 西鉄 5000形/6000系/6050系 -->
@@ -12,10 +12,10 @@
 		</contribution>
 		<contribution type="train" id="{A99766D7-C2A4-415d-BF85-0A80B35CA154}">
 			<company>Nishi-Nippon Railroad</company>
-			<type>5000形/6000系/6050系</type>
-			<name>標準色</name>
+			<type>5000 Series/6000 Series/6050 Series</type>
+			<name>Standard Colors</name>
 			<author>Min</author>
-			<description>天神大牟田線を走る電車。ラッシュ時の特急から普通まで幅広く使用される。</description>
+			<description>Train operating on the Tenjin Omuta Line. Widely used on everything from rush-hour Limited Express to Local services.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -33,10 +33,10 @@
 		</contribution>
 		<contribution type="train" id="{C8C28E0C-09E4-415a-BA48-1D7039B3D7EC}">
 			<company>Nishi-Nippon Railroad</company>
-			<type>600 type</type>
-			<name>標準色</name>
+			<type>600 Series</type>
+			<name>Standard Colors</name>
 			<author>Min</author>
-			<description>天神大牟田線・甘木線を走る電車。ワンマン運転が可能。徐々に本数を減らしている。</description>
+			<description>Train operating on the Tenjin Omuta and Amagi Lines. Capable of one-person operation. Gradually being reduced in number.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -54,10 +54,10 @@
 		</contribution>
 		<contribution type="train" id="{D5429C22-40B3-4d36-BCBB-B61968CA3F65}">
 			<company>Nishi-Nippon Railroad</company>
-			<type>2000 type</type>
-			<name>標準色</name>
+			<type>2000 Series</type>
+			<name>Standard Colors</name>
 			<author>Min</author>
-			<description>天神大牟田線を走る電車。主に急行などに使用される。中央に運転台がある。</description>
+			<description>Train operating on the Tenjin Omuta Line. Primarily used for Express and similar services. Features a centrally positioned driver's cab.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -72,11 +72,19 @@
 				<text contribution="{A99766D7-C2A4-415d-BF85-0A80B35CA154}" field="company" source="Nishi-Nippon Railroad">西日本鉄道</text>
 				<text contribution="{A99766D7-C2A4-415d-BF85-0A80B35CA154}" field="author" source="Min">Minさん</text>
 				<text contribution="{C8C28E0C-09E4-415a-BA48-1D7039B3D7EC}" field="company" source="Nishi-Nippon Railroad">西日本鉄道</text>
-				<text contribution="{C8C28E0C-09E4-415a-BA48-1D7039B3D7EC}" field="type" source="600 type">600形</text>
+				<text contribution="{C8C28E0C-09E4-415a-BA48-1D7039B3D7EC}" field="type" source="600 Series">600形</text>
 				<text contribution="{C8C28E0C-09E4-415a-BA48-1D7039B3D7EC}" field="author" source="Min">Minさん</text>
 				<text contribution="{D5429C22-40B3-4d36-BCBB-B61968CA3F65}" field="company" source="Nishi-Nippon Railroad">西日本鉄道</text>
-				<text contribution="{D5429C22-40B3-4d36-BCBB-B61968CA3F65}" field="type" source="2000 type">2000形</text>
+				<text contribution="{D5429C22-40B3-4d36-BCBB-B61968CA3F65}" field="type" source="2000 Series">2000形</text>
 				<text contribution="{D5429C22-40B3-4d36-BCBB-B61968CA3F65}" field="author" source="Min">Minさん</text>
+				<text field="title" source="Nishi-Nippon Railroad Train Kit">西日本鉄道 車両キット</text>
+				<text contribution="{A99766D7-C2A4-415d-BF85-0A80B35CA154}" field="name" source="Standard Colors">標準色</text>
+				<text contribution="{A99766D7-C2A4-415d-BF85-0A80B35CA154}" field="description" source="Train operating on the Tenjin Omuta Line. Widely used on everything from rush-hour Limited Express to Local services.">天神大牟田線を走る電車。ラッシュ時の特急から普通まで幅広く使用される。</text>
+				<text contribution="{A99766D7-C2A4-415d-BF85-0A80B35CA154}" field="type" source="5000 Series/6000 Series/6050 Series">5000形/6000系/6050系</text>
+				<text contribution="{C8C28E0C-09E4-415a-BA48-1D7039B3D7EC}" field="name" source="Standard Colors">標準色</text>
+				<text contribution="{C8C28E0C-09E4-415a-BA48-1D7039B3D7EC}" field="description" source="Train operating on the Tenjin Omuta and Amagi Lines. Capable of one-person operation. Gradually being reduced in number.">天神大牟田線・甘木線を走る電車。ワンマン運転が可能。徐々に本数を減らしている。</text>
+				<text contribution="{D5429C22-40B3-4d36-BCBB-B61968CA3F65}" field="name" source="Standard Colors">標準色</text>
+				<text contribution="{D5429C22-40B3-4d36-BCBB-B61968CA3F65}" field="description" source="Train operating on the Tenjin Omuta Line. Primarily used for Express and similar services. Features a centrally positioned driver's cab.">天神大牟田線を走る電車。主に急行などに使用される。中央に運転台がある。</text>
 			</locale>
 		</localizations>
 	</plug-in>

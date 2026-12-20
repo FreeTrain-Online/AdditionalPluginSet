@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Railway facilities</title>
-		<author>暇、綾瀬さんの架線柱</author>
+		<title>Railroad facilities</title>
+		<author>Hima (overhead-line poles by Ayase)</author>
 		<homepage>http://suzukams.tripod.co.jp/FreeTrain/</homepage>
 		<contribution type="picture" id="{75639857-5DB5-4fdd-9868-A30BE982BB99}">
 			<picture src="tsumesho1.png" />
 		</contribution>
 		<contribution type="railStationary" id="{75639857-5DB5-4fdd-9868-A30BE982BB99}-A">
-			<group>詰所</group>
+			<group>Crew Office</group>
 			<price>8000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -17,7 +17,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{75639857-5DB5-4fdd-9868-A30BE982BB99}-B">
-			<group>詰所</group>
+			<group>Crew Office</group>
 			<price>8000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -27,7 +27,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{75639857-5DB5-4fdd-9868-A30BE982BB99}-C">
-			<group>詰所</group>
+			<group>Crew Office</group>
 			<price>8000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -37,7 +37,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{75639857-5DB5-4fdd-9868-A30BE982BB99}-D">
-			<group>詰所</group>
+			<group>Crew Office</group>
 			<price>8000000</price>
 			<size>2,1</size>
 			<height>1</height>
@@ -611,42 +611,42 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0001}">
-			<name>高架橋壁(左)</name>
+			<name>Viaduct Wall (Left)</name>
 			<sprite>
 				<picture src="WallAL.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0002}">
-			<name>高架橋壁(右)</name>
+			<name>Viaduct Wall (Right)</name>
 			<sprite>
 				<picture src="WallAR.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0003}">
-			<name>高架橋壁(両側)</name>
+			<name>Viaduct Wall (Both Sides)</name>
 			<sprite>
 				<picture src="WallA.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0004}">
-			<name>壁付鉄骨架線柱(左)</name>
+			<name>Steel-Frame Overhead-Line Pole with Wall (Left)</name>
 			<sprite>
 				<picture src="WallAPL.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0005}">
-			<name>壁付鉄骨架線柱(右)</name>
+			<name>Steel-Frame Overhead-Line Pole with Wall (Right)</name>
 			<sprite>
 				<picture src="WallAPR.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0006}">
-			<name>壁付鉄骨架線柱(単)</name>
+			<name>Steel-Frame Overhead-Line Pole with Wall (Single-Track)</name>
 			<sprite>
 				<picture src="WallAP.png" />
 			</sprite>
@@ -654,91 +654,91 @@
 		</contribution>
 		<!--新高架-->
 		<contribution type="electricPole" id="{200306011146-0001}">
-			<name>新高架橋壁(左)</name>
+			<name>New Viaduct Wall (Left)</name>
 			<sprite>
 				<picture src="WallBL.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{20030601146-0002}">
-			<name>新高架橋壁(右)</name>
+			<name>New Viaduct Wall (Right)</name>
 			<sprite>
 				<picture src="WallBR.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011146-0003}">
-			<name>新高架橋壁(両)</name>
+			<name>New Viaduct Wall (Both Sides)</name>
 			<sprite>
 				<picture src="WallB.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011146-0004}">
-			<name>壁付新架線柱(左)</name>
+			<name>New Overhead-Line Pole with Wall (Left)</name>
 			<sprite>
 				<picture src="WallBPL.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011146-0005}">
-			<name>壁付新架線柱(右)</name>
+			<name>New Overhead-Line Pole with Wall (Right)</name>
 			<sprite>
 				<picture src="WallBPR.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011146-0006}">
-			<name>壁付新架線柱(単)</name>
+			<name>New Overhead-Line Pole with Wall (Single-Track)</name>
 			<sprite>
 				<picture src="WallBP.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011146-0007}">
-			<name>壁付新架線柱(中)</name>
+			<name>New Overhead-Line Pole with Wall (Center)</name>
 			<sprite>
 				<picture src="WallBPC.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0008}">
-			<name>壁付架線柱(左)</name>
+			<name>Overhead-Line Pole with Wall (Left)</name>
 			<sprite>
 				<picture src="WallAP2L.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0009}">
-			<name>壁付架線柱(右)</name>
+			<name>Overhead-Line Pole with Wall (Right)</name>
 			<sprite>
 				<picture src="WallAP2R.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0010}">
-			<name>壁付架線柱(単)</name>
+			<name>Overhead-Line Pole with Wall (Single-Track)</name>
 			<sprite>
 				<picture src="WallAP2.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0011}">
-			<name>壁付架線柱(複左)</name>
+			<name>Overhead-Line Pole with Wall (Double-Track Left)</name>
 			<sprite>
 				<picture src="WallAP2WL.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0012}">
-			<name>壁付架線柱(複右)</name>
+			<name>Overhead-Line Pole with Wall (Double-Track Right)</name>
 			<sprite>
 				<picture src="WallAP2WR.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200306011051-0013}">
-			<name>壁付架線柱(中央)</name>
+			<name>Overhead-Line Pole with Wall (Center)</name>
 			<sprite>
 				<picture src="WallAP2WC.png" />
 			</sprite>
@@ -746,7 +746,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Railway facilities">鉄道施設</text>
+				<text field="title" source="Railroad facilities">鉄道施設</text>
 				<text contribution="{E02D2B53-B41A-4071-9A4B-D63D20E84534}-A" field="group" source="Concrete viaduct">コンクリート高架橋</text>
 				<text contribution="{200306011157001}-A" field="group" source="Concrete viaduct">コンクリート高架橋</text>
 				<text contribution="{200306011157001}-B" field="group" source="Concrete viaduct">コンクリート高架橋</text>
@@ -801,6 +801,30 @@
 				<text contribution="{30DCD867-290F-4bfa-B9BB-047B67126E46}-F" field="group" source="Concrete viaduct">コンクリート高架橋</text>
 				<text contribution="{30DCD867-290F-4bfa-B9BB-047B67126E46}-G" field="group" source="Concrete viaduct">コンクリート高架橋</text>
 				<text contribution="{30DCD867-290F-4bfa-B9BB-047B67126E46}-H" field="group" source="Concrete viaduct">コンクリート高架橋</text>
+				<text field="author" source="Hima (overhead-line poles by Ayase)">暇、綾瀬さんの架線柱</text>
+				<text contribution="{75639857-5DB5-4fdd-9868-A30BE982BB99}-A" field="group" source="Crew Office">詰所</text>
+				<text contribution="{75639857-5DB5-4fdd-9868-A30BE982BB99}-B" field="group" source="Crew Office">詰所</text>
+				<text contribution="{75639857-5DB5-4fdd-9868-A30BE982BB99}-C" field="group" source="Crew Office">詰所</text>
+				<text contribution="{75639857-5DB5-4fdd-9868-A30BE982BB99}-D" field="group" source="Crew Office">詰所</text>
+				<text contribution="{200306011051-0001}" field="name" source="Viaduct Wall (Left)">高架橋壁(左)</text>
+				<text contribution="{200306011051-0002}" field="name" source="Viaduct Wall (Right)">高架橋壁(右)</text>
+				<text contribution="{200306011051-0003}" field="name" source="Viaduct Wall (Both Sides)">高架橋壁(両側)</text>
+				<text contribution="{200306011051-0004}" field="name" source="Steel-Frame Overhead-Line Pole with Wall (Left)">壁付鉄骨架線柱(左)</text>
+				<text contribution="{200306011051-0005}" field="name" source="Steel-Frame Overhead-Line Pole with Wall (Right)">壁付鉄骨架線柱(右)</text>
+				<text contribution="{200306011051-0006}" field="name" source="Steel-Frame Overhead-Line Pole with Wall (Single-Track)">壁付鉄骨架線柱(単)</text>
+				<text contribution="{200306011146-0001}" field="name" source="New Viaduct Wall (Left)">新高架橋壁(左)</text>
+				<text contribution="{20030601146-0002}" field="name" source="New Viaduct Wall (Right)">新高架橋壁(右)</text>
+				<text contribution="{200306011146-0003}" field="name" source="New Viaduct Wall (Both Sides)">新高架橋壁(両)</text>
+				<text contribution="{200306011146-0004}" field="name" source="New Overhead-Line Pole with Wall (Left)">壁付新架線柱(左)</text>
+				<text contribution="{200306011146-0005}" field="name" source="New Overhead-Line Pole with Wall (Right)">壁付新架線柱(右)</text>
+				<text contribution="{200306011146-0006}" field="name" source="New Overhead-Line Pole with Wall (Single-Track)">壁付新架線柱(単)</text>
+				<text contribution="{200306011146-0007}" field="name" source="New Overhead-Line Pole with Wall (Center)">壁付新架線柱(中)</text>
+				<text contribution="{200306011051-0008}" field="name" source="Overhead-Line Pole with Wall (Left)">壁付架線柱(左)</text>
+				<text contribution="{200306011051-0009}" field="name" source="Overhead-Line Pole with Wall (Right)">壁付架線柱(右)</text>
+				<text contribution="{200306011051-0010}" field="name" source="Overhead-Line Pole with Wall (Single-Track)">壁付架線柱(単)</text>
+				<text contribution="{200306011051-0011}" field="name" source="Overhead-Line Pole with Wall (Double-Track Left)">壁付架線柱(複左)</text>
+				<text contribution="{200306011051-0012}" field="name" source="Overhead-Line Pole with Wall (Double-Track Right)">壁付架線柱(複右)</text>
+				<text contribution="{200306011051-0013}" field="name" source="Overhead-Line Pole with Wall (Center)">壁付架線柱(中央)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>ダート</title>
-		<author>Chōsen Shita Hito</author>
+		<title>Dirt</title>
+		<author>ChousenShitaHito</author>
 		<homepage>http://www.geocities.jp/m3685jp/</homepage>
 		<contribution type="road" id="{7254CD19-38B1-42DB-84E1-88F9A5C88E42}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>ダート</name>
-			<description>普通のダートのやつ</description>
+			<name>Dirt</name>
+			<description>Standard dirt road</description>
 			<style name="footpath" lanes="2" />
 			<picture src="da-to.png" size="32,16" offset="0" />
 			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Chōsen Shita Hito">挑戦した人</text>
+				<text field="author" source="ChousenShitaHito">挑戦した人</text>
+				<text field="title" source="Dirt">ダート</text>
+				<text contribution="{7254CD19-38B1-42DB-84E1-88F9A5C88E42}" field="name" source="Dirt">ダート</text>
+				<text contribution="{7254CD19-38B1-42DB-84E1-88F9A5C88E42}" field="description" source="Standard dirt road">普通のダートのやつ</text>
 			</locale>
 		</localizations>
 	</plug-in>

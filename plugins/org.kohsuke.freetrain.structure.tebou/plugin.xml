@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Floodgates</title>
-		<author>Rekka Hanabishi</author>
+		<title>Water gate</title>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="commercial" id="{S5776500-11118-hana-C300-A0036A6ECDEB}">
-			<group>Floodgates</group>
+			<group>Water gate</group>
 			<price>50000000</price>
 			<size>3,3</size>
 			<height>2</height>
@@ -16,7 +16,7 @@
 				</picture>
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C301-A0036A6ECDEB}">
 			<group>Floodgates</group>
@@ -31,10 +31,10 @@
 				</picture>
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C302-A0036A6ECDEB}">
-			<group>Floodgates</group>
+			<group>Water gate</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -46,7 +46,7 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C303-A0036A6ECDEB}">
 			<group>Floodgates</group>
@@ -61,10 +61,10 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C304-A0036A6ECDEB}">
-			<group>Floodgates</group>
+			<group>Water gate</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -76,7 +76,7 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C305-A0036A6ECDEB}">
 			<group>Floodgates</group>
@@ -91,10 +91,10 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C306-A0036A6ECDEB}">
-			<group>Floodgates</group>
+			<group>Water gate</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -106,7 +106,7 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C307-A0036A6ECDEB}">
 			<group>Floodgates</group>
@@ -121,10 +121,10 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C308-A0036A6ECDEB}">
-			<group>Floodgates</group>
+			<group>Water gate</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -136,7 +136,7 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C309-A0036A6ECDEB}">
 			<group>Floodgates</group>
@@ -151,10 +151,10 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C310-A0036A6ECDEB}">
-			<group>Floodgates</group>
+			<group>Water gate</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -166,7 +166,7 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C311-A0036A6ECDEB}">
 			<group>Floodgates</group>
@@ -181,10 +181,10 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C312-A0036A6ECDEB}">
-			<group>Floodgates</group>
+			<group>Water gate</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -196,7 +196,7 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{S5776500-11118-hana-C313-A0036A6ECDEB}">
 			<group>Floodgates</group>
@@ -211,25 +211,25 @@
 				<base>35</base>
 			</population>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Floodgates">水門</text>
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
-				<text contribution="{S5776500-11118-hana-C300-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
+				<text field="title" source="Water gate">水門</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text contribution="{S5776500-11118-hana-C300-A0036A6ECDEB}" field="group" source="Water gate">水門</text>
 				<text contribution="{S5776500-11118-hana-C301-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
-				<text contribution="{S5776500-11118-hana-C302-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
+				<text contribution="{S5776500-11118-hana-C302-A0036A6ECDEB}" field="group" source="Water gate">水門</text>
 				<text contribution="{S5776500-11118-hana-C303-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
-				<text contribution="{S5776500-11118-hana-C304-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
+				<text contribution="{S5776500-11118-hana-C304-A0036A6ECDEB}" field="group" source="Water gate">水門</text>
 				<text contribution="{S5776500-11118-hana-C305-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
-				<text contribution="{S5776500-11118-hana-C306-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
+				<text contribution="{S5776500-11118-hana-C306-A0036A6ECDEB}" field="group" source="Water gate">水門</text>
 				<text contribution="{S5776500-11118-hana-C307-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
-				<text contribution="{S5776500-11118-hana-C308-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
+				<text contribution="{S5776500-11118-hana-C308-A0036A6ECDEB}" field="group" source="Water gate">水門</text>
 				<text contribution="{S5776500-11118-hana-C309-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
-				<text contribution="{S5776500-11118-hana-C310-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
+				<text contribution="{S5776500-11118-hana-C310-A0036A6ECDEB}" field="group" source="Water gate">水門</text>
 				<text contribution="{S5776500-11118-hana-C311-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
-				<text contribution="{S5776500-11118-hana-C312-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
+				<text contribution="{S5776500-11118-hana-C312-A0036A6ECDEB}" field="group" source="Water gate">水門</text>
 				<text contribution="{S5776500-11118-hana-C313-A0036A6ECDEB}" field="group" source="Floodgates">水門</text>
 			</locale>
 		</localizations>

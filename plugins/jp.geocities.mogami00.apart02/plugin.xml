@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>NY風アパート</title>
+    <title>NY-Style Apartment Building</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-building-nyfuu-apart-02-picture-9D51EF1C1E2D}">
       <picture src="apart02.png" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-nyfuu-apart-02-CDE9E6520A01}-1">
-      <group>NY風アパート</group>
+      <group>NY-Style Apartment Building</group>
       <price>300000000</price>
       <size>2,2</size>
       <structure>
@@ -28,7 +28,7 @@
       <category byid="010401" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-nyfuu-apart-02-CDE9E6520A01}-2">
-      <group>NY風アパート</group>
+      <group>NY-Style Apartment Building</group>
       <price>300000000</price>
       <size>2,2</size>
       <structure>
@@ -51,6 +51,9 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="NY-Style Apartment Building">NY風アパート</text>
+        <text contribution="{mogami-building-nyfuu-apart-02-CDE9E6520A01}-1" field="group" source="NY-Style Apartment Building">NY風アパート</text>
+        <text contribution="{mogami-building-nyfuu-apart-02-CDE9E6520A01}-2" field="group" source="NY-Style Apartment Building">NY風アパート</text>
       </locale>
     </localizations>
   </plug-in>

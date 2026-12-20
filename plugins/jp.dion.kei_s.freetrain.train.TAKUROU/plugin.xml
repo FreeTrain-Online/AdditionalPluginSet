@@ -324,12 +324,10 @@
 　　　　　  <!-- 編成の定義 -->
 		<contribution type="train" id="{AD070315-7653-11D7-A4B7-444553540000}">
 			<company>JR East</company>
-			<type>701 series</type>
-			<name>0番台（秋田）</name>
+			<type>701 Series</type>
+			<name>0 Subseries (Akita)</name>
 			<author>TAKUROU</author>
-			<description>1993年、東北地区に残っていた客車列車の置換えとワンマン運転実施により
-効率化を図るために登場した交流専用の3扉ロングシート車。羽越線酒田以北、奥羽線青森近郊や津軽線も乗り入れる。
-		</description>
+			<description>Built in 1993, this three-door long seat model operating only on alternating current, was introduced to replace the remaining passenger cars in the Tohoku region and to improve the efficiency of conductorless services. Used on the Uetsu line north of Sakata, as well as on the Ou line in the Aomori area and on the Tsugaru line.</description>
 			<triprange>middle</triprange>
 			<fare>400</fare>
 			<price>28000000</price>
@@ -347,13 +345,10 @@
 		</contribution>
 		<contribution type="train" id="{C1C4ED5F-7662-11D7-A4B7-8B95A9BCF237}">
 			<company>JR East</company>
-			<type>701 series</type>
-			<name>100番台/3両編成（秋田）</name>
+			<type>701 Series</type>
+			<name>100 Subseries / 3-Car Formation (Akita)</name>
 			<author>TAKUROU</author>
-			<description>1993年、東北地区に残っていた客車列車の置換えとワンマン運転実施により
-効率化を図るために登場した交流専用の3扉ロングシート車。補助電源装置をMGからSIVに変更した94年に登場。
-山形新幹線新庄延長時に仙台電車区に転属された。
-		</description>
+			<description>Introduced in 1993 to improve efficiency by replacing the remaining passenger-car trains in the Tohoku region and enabling one-person operation, this AC-only 3-door train features longitudinal seating. The 100 subseries debuted in 1994 with the auxiliary power supply changed from an MG to an SIV, and was transferred to Sendai Depot when the Yamagata Shinkansen was extended to Shinjo.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<triprange>middle</triprange>
@@ -375,13 +370,10 @@
 		<!-- 編成の定義 -->
 		<contribution type="train" id="{C1C4ED5A-7662-11D7-A4B7-8B95A9BCF237}">
 			<company>JR East</company>
-			<type>701 series</type>
-			<name>1000番台(仙台 /2両編成)</name>
+			<type>701 Series</type>
+			<name>1000 Subseries (Sendai / 2-Car Formation)</name>
 			<author>TAKUROU</author>
-			<description>仙台地区では、715系や455系を置き換えとして701系電車が投入された。
-（クハ700＋クモハ701）と4両編成（クハ700＋モハ701＋サハ700＋クモハ701）があり、
-2両編成はワンマン運転設備を持つのに対し、4両編成は，ワンマン運転の設備を持たずドアチャイムもない。
-		</description>
+			<description>In the Sendai area, 701 Series trains were introduced to replace the 715 Series and 455 Series. 2 car (KuHa 700 + KuMoHa 701) and 4 car (KuHa 700 + MoHa 701 + SaHa 700 + KuMoHa 701) formations exist. While the 2-Car formation is a one-man driving setup, the 4-Car has no door chime.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<triprange>middle</triprange>
@@ -400,13 +392,10 @@
 
 　　　　　　<contribution type="train" id="{C1C4ED5B-7662-11D7-A4B7-8B95A9BCF237}">
 			<company>JR East</company>
-			<type>701 series</type>
-			<name>1000番台（仙台/4両編成）</name>
+			<type>701 Series</type>
+			<name>1000 Subseries (Sendai / 4-Car formation)</name>
 			<author>TAKUROU</author>
-			<description>仙台地区では、715系や455系を置き換えとして701系電車が投入された。
-（クハ700＋クモハ701）と4両編成（クハ700＋モハ701＋サハ700＋クモハ701）があり、
-4両編成は，ワンマン運転の設備を持たずドアチャイムもない。一ノ関－白石間に運用が限定される。
-		</description>
+			<description>In the Sendai area, 701 Series trains were introduced to replace the 715 Series and 455 Series. 2 car (KuHa 700 + KuMoHa 701) and 4 car (KuHa 700 + MoHa 701 + SaHa 700 + KuMoHa 701) formations exist. The 4-Car lacks a one-man driving setup and therefore has no door chime. This model is only used between Ichinoseki and Shiraishi.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<triprange>middle</triprange>
@@ -427,12 +416,10 @@
 		</contribution>
 		<contribution type="train" id="{C1C4ED75-7662-11D7-A4B7-8B95A9BCF237}">
 			<company>JR East</company>
-			<type>701 series</type>
-			<name>5000番台（田沢湖線）</name>
+			<type>701 Series</type>
+			<name>5000 Subseries (Tazawako Line)</name>
 			<author>TAKUROU</author>
-			<description>秋田新幹線開業に伴い，改軌された田沢湖線に投入されたのが標準軌車。
-田沢湖線でのみ営業運転される。（大曲－秋田間は回送だが，大曲花火大会の臨時列車で営業運転されることもある）
-		</description>
+			<description>Standard-gauge cars introduced for the regauged Tazawako Line upon the opening of the Akita Shinkansen. They operate in revenue service only on the Tazawako Line (the Omagari–Akita leg is normally a forwarding run, though they occasionally operate in revenue service as extra trains for the Omagari Fireworks Festival).</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<triprange>middle</triprange>
@@ -450,12 +437,10 @@
 		</contribution>
 		<contribution type="train" id="{B92219D6-7650-11D7-A4B7-D7D370C4F037}">
 			<company>JR East</company>
-			<type>701 series</type>
-			<name>5500番台（山形）</name>
+			<type>701 Series</type>
+			<name>5500 Subseries (Yamagata)</name>
 			<author>TAKUROU</author>
-			<description>１９９３年に、奥羽・羽越本線の客車列車淘汰を目的につくられた電車。
-以降、東北各地区に投入される。5500番台は、山形新幹線新庄延長時に標準軌用普通電車として登場。
-		</description>
+			<description>An electric train built in 1993 to phase out passenger-car trains on the Ou and Uetsu Main Lines, and subsequently deployed across the Tohoku region. The 5500 subseries debuted as a standard-gauge Local train when the Yamagata Shinkansen was extended to Shinjo.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -472,13 +457,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{C1C4ED4A-7662-11D7-A4B7-8B95A9BCF237}">
-			<company>青い森鉄道</company>
-			<type>701 series</type>
-			<name>第三セクター鉄道</name>
+			<company>Aoimori Railway</company>
+			<type>701 Series</type>
+			<name>Third sector railroad</name>
 			<author>TAKUROU</author>
-			<description>東北新幹線盛岡～八戸間延伸に伴うJR在来線区間第三セクター化により誕生。
-車両の基本構造はJR701系と同じだが、車内はセミクロスシートを採用した。いわて銀河鉄道と共用運転。
-		</description>
+			<description>Created when the conventional JR line was transferred to third-sector operation following the Tohoku Shinkansen extension from Morioka to Hachinohe. Its basic structure is identical to the JR 701 series, but the interior adopts semi-transverse seating. Operated jointly with the Iwate Galaxy Railway.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<triprange>middle</triprange>
@@ -495,13 +478,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{C1C4ED4B-7662-11D7-A4B7-8B95A9BCF237}">
-			<company>いわて銀河鉄道</company>
-			<type>IGR7000 series</type>
-			<name>第三セクター鉄道</name>
+			<company>Iwate Galaxy Railway</company>
+			<type>IGR7000 Series</type>
+			<name>Third sector railroad</name>
 			<author>TAKUROU</author>
-			<description>東北新幹線盛岡～八戸間延伸に伴うJR在来線区間第三セクター化により誕生。
-車両の基本構造はJR701系と同じだが、車内はセミクロスシートでトイレが設置されている。青い森鉄道と共用運転。
-		</description>
+			<description>Created when the conventional JR line was transferred to third-sector operation following the Tohoku Shinkansen extension from Morioka to Hachinohe. Its basic structure is identical to the JR 701 series, but the interior features semi-transverse seating and a restroom. Operated jointly with the Aoimori Railway.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<triprange>middle</triprange>
@@ -519,14 +500,10 @@
 		</contribution>
 		<contribution type="train" id="{C1C4ED65-7662-11D7-A4B7-8B95A9BCF237}">
 			<company>JR East</company>
-			<type>E127 series</type>
+			<type>E127 Series</type>
 			<name />
 			<author>TAKUROU</author>
-			<description>新潟近郊のローカル輸送の一部は165系を使っていたが、老朽化が進み、
-また２扉デッキ付きでラッシュ時の乗り降りが不便であるため、置換え用に製造された。
-701系の直流版というべき車両で、ステンレス製の3扉ロングシート、VVVFインパータ制御車である。
-主に新潟近郊を運転。
-		</description>
+			<description>Built to replace aging 165 series trains on local services around Niigata, whose two-door vestibule layout was inconvenient for rush-hour boarding and alighting. Essentially a DC version of the 701 series, it is a stainless-steel 3-door car with longitudinal seating and VVVF inverter control, operating primarily in the Niigata area.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<triprange>middle</triprange>
@@ -544,13 +521,10 @@
 		</contribution>
 		<contribution type="train" id="{CBAF5396-76A7-11D7-A4B7-E675BA55FD37}">
 			<company>JR East</company>
-			<type>E127 series</type>
-			<name>大糸線色</name>
+			<type>E127 Series</type>
+			<name>Oito Line Color</name>
 			<author>TAKUROU</author>
-			<description>車体には軽量ステンレスを使用し、VVVFインバータ制御などの新技術を導入、省エネ化と
-保守の省力化を図っている。車体は３ドア構造で、室内は片側が（ボックス型）、もう片方が（ロングシート形）となっています。
-編成は２両編成が基本で98年12月から導入された。
-		</description>
+			<description>Uses a lightweight stainless-steel body and new technologies such as VVVF inverter control to save energy and reduce maintenance labor. It has a 3-door body with box seating on one side and longitudinal seating on the other. Normally operated in 2-car formations, it was introduced from December 1998.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<triprange>middle</triprange>
@@ -569,12 +543,10 @@
 
 　　　　　　<contribution type="train" id="{D772F862-76A0-11D7-A4B7-E675BA55FD37}">
 			<company>JR West</company>
-			<type>125 series</type>
-			<name>近郊形電車</name>
+			<type>125 Series</type>
+			<name>Suburban Train</name>
 			<author>TAKUROU</author>
-			<description>2003年3月、JR西日本小浜線(東舞鶴～敦賀)の電化開業により登場。
-１形式クモハ１２５のみで、単行＆ワンマン運転が可能。最高速度は120km/h（小浜線内での最高速度は85km/h）。
-		</description>
+			<description>Debuted in March 2003 with the electrification of JR West's Obama Line (Higashi-Maizuru to Tsuruga). Comprising only a single car type, KuMoHa 125, it supports single-car and one-person operation. Its maximum speed is 120 km/h (85 km/h on the Obama Line).</description>
 			<triprange>middle</triprange>
 			<fare>500</fare>
 			<price>35000000</price>
@@ -842,12 +814,10 @@
 		<!-- 編成の定義 -->
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE165-M}">
 			<company>JR East</company>
-			<type>165 series</type>
-			<name>急行ムーンライトえちご</name>
+			<type>165 Series</type>
+			<name>Moonlight Echigo Express</name>
 			<author>TAKUROU</author>
-			<description>上沼垂区１６５系Ｍ編成は新宿～新潟・村上菅野夜行快速「ムーンライトえちご号」として運転されている。
-また、間合い運用として「フェアウェイ号(新宿～黒磯)」としても運転されている。
-		</description>
+			<description>Kaminuttari Depot's 165 series M formations operate as the overnight Rapid "Moonlight Echigo" between Shinjuku and Niigata/Murakami. Between overnight runs, they also serve as the "Fairway" (Shinjuku–Kuroiso).</description>
 			<fare>650</fare>
 			<price>45500000</price>
 			<amenity>120</amenity>
@@ -867,14 +837,10 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE455-S}">
 			<company>JR East</company>
-			<type>455 series</type>
-			<name>快速仙台シティラビット</name>
+			<type>455 Series</type>
+			<name>Rapid Sendai City Rabbit</name>
 			<author>TAKUROU</author>
-			<description>かつて急行「まつしま」「ざおう」などで活躍していた455系もいまは車内を近郊形改造され3両編成でローカル運用に就いている。
-昭和63年から平成3年までの間、若番車を中心に一部の車両は車体更新工事が行われた。東北本線の黒磯－仙台－利府・一ノ関間、常磐線の仙台－水戸間、
-磐越西線で運用される。常磐線では堂々の9両編成が見られる。
-下り快速「仙台シティラビット」として福島→仙台間で運転されるが、これは現在唯一の快速運用である。
-		</description>
+			<description>The 455 series, which once served on Express trains such as "Matsushima" and "Zao", has since been converted to suburban interiors and operates on local services in 3-car formations. Between 1988 and 1991, some cars—mainly early-numbered units—underwent body refurbishment. They operate on the Tohoku Main Line (Kuroiso–Sendai–Rifu/Ichinoseki), the Joban Line (Sendai–Mito), and the Ban'etsu West Line, with impressive 9-car formations seen on the Joban Line. Its sole remaining Rapid duty is the northbound Rapid "Sendai City Rabbit" from Fukushima to Sendai.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -894,12 +860,10 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE455-Ｙ}">
 			<company>JR East</company>
-			<type>455 series</type>
+			<type>455 Series</type>
 			<name>SENZAN LINE 455</name>
 			<author>TAKUROU</author>
-			<description>'97年10月14日から仙山線で営業運転を開始。
-イメージアップのために塗色を青をベースに蔵王の雪景色をイメージした白に6編成が変更された。
-		</description>
+			<description>This train started driving on the Senzan Line from the 14th of October, 1997. The carriages were repainted in Blue and White to match the Mt. Zao winter landscape.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -919,13 +883,10 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE455-Ｂ}">
 			<company>JR East</company>
-			<type>455 series</type>
+			<type>455 Series</type>
 			<name>BANETSU LINE 455</name>
 			<author>TAKUROU</author>
-			<description>平成8年から磐越西線の活性化を図るために塗色変更車が登場した。
-全7編成が磐越西線の郡山－喜多方間で運用に就いている。塗色変更車はすべて車体更新車。
-'99年12月改正で廃止となり、現在では仙台周辺で不定期に運用されている。
-		</description>
+			<description>Introduced from 1996 in a new livery to revitalize the Ban'etsu West Line. All seven formations—every one of them body-refurbished—operated between Koriyama and Kitakata on the Ban'etsu West Line. This dedicated service ended with the December 1999 timetable revision, and the trains now operate irregularly around Sendai.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -945,13 +906,10 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE169-H}">
 			<company>JR East</company>
-			<type>169 series</type>
+			<type>169 Series</type>
 			<name>INTER CITY TRAIN 169</name>
 			<author>TAKUROU</author>
-			<description>長野地区にＥ１２７系が投入され、三鷹区の１６９系を置き換えるために転属。
-同車は新幹線リレー号、ホリデー快速、大垣救済臨などの運用に入り、中央快速線を９両（ホリデー快速ピクニック）で走る姿は
-塗装こそ違うが、往年の１６９系を彷彿させる。
-		</description>
+			<description>Transferred to replace Mitaka Depot's 169 series after the E127 series was introduced in the Nagano area. Assigned to services such as the Shinkansen Relay, Holiday Rapid, and Ogaki relief extra trains, its 9-car runs on the Chuo Rapid Line (as the Holiday Rapid Picnic) evoke the classic 169 series of yesteryear despite the different livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -971,13 +929,10 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE169-S}">
 			<company>JR East</company>
-			<type>169 series</type>
-			<name>長野色</name>
+			<type>169 Series</type>
+			<name>Nagano Color</name>
 			<author>TAKUROU</author>
-			<description>長野冬季五輪に合わせ、長野支社管内車両のイメージアップを図るため、
-'93年(平成５年)頃から長野・松本両区に所属する115・165・169系に採用された塗装。
-これは車内アコモデーションに関わりなく塗色変更が行われた。
-		</description>
+			<description>This is the color scheme adopted in 1993 for the Nagano Winter Olympics (115, 165 and 169 Series.) Only the outside was painted.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -998,13 +953,10 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE169-M}">
 			<company>JR East</company>
-			<type>169 series</type>
-			<name>みすず色</name>
+			<type>169 Series</type>
+			<name>Misuzu Color</name>
 			<author>TAKUROU</author>
-			<description>車両は信越本線で使用された長野運転所の169系３両編成の中間にサハ165系を挟んだ４両編成。
-外観はＮストライプと呼ばれるアイボリーの車体にグリーンのＮをあしらったデザイン。
-車内も廃車となった新幹線のリクライニングシートを使用して、室内サービスの向上を図った。
-		</description>
+			<description>The 4 Car formation consisted of a SaHa 165 Series in the center of 169 Series 3 Car Formation. It is used in Nagano on the Shinetsu main line. The paint job is a green N-shaped stripe on the ivory body (called the N stripe). It uses the reclining seats of disused Shinkansen cars assuring an improvement of onboard service.</description>
 			<fare>650</fare>
 			<price>45000000</price>
 			<amenity>110</amenity>
@@ -1346,12 +1298,10 @@
 		<!-- 編成の定義 -->
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DCC75}">
 			<company>JR Central</company>
-			<type>KiHa 75 series</type>
-			<name>汎用型気動車</name>
+			<type>KiHa 75 Series</type>
+			<name>General Purpose Railcar</name>
 			<author>TAKUROU</author>
-			<description>老朽化したキハ58系などの置換え用として製造された。エンジンなどの下回りはキハ85系と同等で、出力350ps、最高速度120km/hである。ステンレス車体の３扉車で、転換クロスシートである。
-　快速みえ、急行かすが、武豊線で使われている。
-		</description>
+			<description>Built to replace aging trains such as the KiHa 58 series. Its engine and underfloor equipment are equivalent to the KiHa 85 series, delivering 350 PS and a top speed of 120 km/h. It features a 3-door stainless-steel body with flip-over transverse seating, and is used on the Rapid Mie, Express Kasuga, and Taketoyo Line.</description>
 			<fare>500</fare>
 			<price>36000000</price>
 			<amenity>110</amenity>
@@ -1371,12 +1321,10 @@
 
 　　　　　　<contribution type="train" id="{6CAFE163-74FE-11D7-A4B7-444553540000}">
 			<company>JR Central</company>
-			<type>KiHa 11 series</type>
-			<name>近郊形気動車</name>
+			<type>KiHa 11 Series</type>
+			<name>Suburban Railcar</name>
 			<author>TAKUROU</author>
-			<description>
-近距離近郊型車輛として投入した新型ディーゼル車輛。一部が東海交通事業所(城北線)から借り入れている。
-		</description>
+			<description>A new diesel railcar introduced as a short-distance suburban vehicle. Some units are leased from Tokai Transport Service (Johoku Line).</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -1388,12 +1336,10 @@
 		</contribution>
 		<contribution type="train" id="{6CAFE167-74FE-11D7-A4B7-444553540000}">
 			<company>JR West</company>
-			<type>KiHa 187 series</type>
-			<name>特急型気動車</name>
+			<type>KiHa 187 Series</type>
+			<name>Limited Express Railcar</name>
 			<author>TAKUROU</author>
-			<description>
-山陰本線西部の高速化に向けに造られた、新型特急気動車。今後も鳥取方面に投入予定。
-		</description>
+			<description>A new type of limited express diesel train, manufactured for rapid service on western Sanin Main Line. Scheduled for service in the Tottori area.</description>
 			<fare>750</fare>
 			<price>54000000</price>
 			<triprange>long</triprange>
@@ -1412,14 +1358,10 @@
 		</contribution>
 		<contribution type="train" id="{6CAFE16A-74FE-11D7-A4B7-444553540000}">
 			<company>JR Kyushu</company>
-			<type>KiHa 125 series</type>
-			<name>近郊形気動車（YDC125）</name>
+			<type>KiHa 125 Series</type>
+			<name>Suburban Railcar (YDC125)</name>
 			<author>TAKUROU</author>
-			<description>
-大型のキハ200では輸送力が過剰な路線があり、それに合わせて小型のキハ125が作られた。
-車体は新潟鉄工製作のレールバス（ＮＤＣ）規格。
-内装と外部の塗装はドーンデザイン研究所の水戸岡鋭冶氏によるもの。
-		</description>
+			<description>The KiHa 125 was created to run on low-traffic lines where the KiHa 200 was too big. The body is a rail bus (NDC) built by Niigata Ironworks. The interior and exterior paint was designed by Mitooka Eiji of Don Design Associates.</description>
 			<fare>500</fare>
 			<triprange>middle</triprange>
 			<price>35000000</price>
@@ -1434,11 +1376,9 @@
 		<contribution type="train" id="{6CAFE16E-74FE-11D7-A4B7-444553540000}">
 			<company>JR Kyushu</company>
 			<type>KiHa 31 series</type>
-			<name>近郊形気動車</name>
+			<name>Suburban Railcar</name>
 			<author>TAKUROU</author>
-			<description>
-国鉄最後の新形式、ステンレス車体で転換クロスシート装備。豊肥・久大・肥薩線に運用。
-		</description>
+			<description>The final new class built by JNR, featuring a stainless-steel body and flip-over transverse seating. Operates on the Hohi, Kyudai, and Hisatsu Lines.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -1451,12 +1391,10 @@
 		</contribution>
 		<contribution type="train" id="{6CAFE173-74FE-11D7-A4B7-444553540000}">
 			<company>JR West</company>
-			<type>KiHa 120 series</type>
-			<name>関西線色</name>
+			<type>KiHa 120 Series</type>
+			<name>Kansai Line Color</name>
 			<author>TAKUROU</author>
-			<description>
-JR西日本発足後の初の新製軽快気動車。エンジンが３３０PSに変更された０番台。ロングシートの編成。
-		</description>
+			<description>The first light railcar after the inauguration of JR West. This is the 0 Subseries where the engine is modified to 330 PS. It uses long-seat formation.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<triprange>middle</triprange>
@@ -1469,14 +1407,10 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE185-M}">
 			<company>JR East</company>
-			<type>185 series</type>
-			<name>新特急電車</name>
+			<type>185 Series</type>
+			<name>New Limited Express</name>
 			<author>TAKUROU</author>
-			<description>新幹線上野開業後に在来線特急への転用を考慮し、185系0番代を耐寒・耐雪構造として
-1982(昭和57)年に185系200番代が新製された。
-200番台は165系との併結が考慮され、碓氷峠の通過に備えて横軽対策車となっている。
-リニューアル工事が行われ、普通車のリクライニングシート化が完了した。
-		</description>
+			<description>Built in 1982 as a cold- and snow-resistant version of the 185 series 0 subseries, anticipating reassignment to conventional-line Limited Express services once the Shinkansen opened to Ueno. The 200 subseries was designed to couple with the 165 series and was equipped for Yokogawa–Karuizawa operation over Usui Pass. Refurbishment work has been completed, equipping ordinary cars with reclining seats.</description>
 			<fare>750</fare>
 			<price>50000000</price>
 			<triprange>long</triprange>
@@ -1493,14 +1427,11 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ185-J}">
-			<company>Former Japanese National Railways</company>
-			<type>185 series</type>
-			<name>伊豆特急「踊り子」</name>
+			<company>Japanese National Railways</company>
+			<type>185 Series</type>
+			<name>Izu Limited Express "Odoriko"</name>
 			<author>TAKUROU</author>
-			<description>東京と伊豆を結ぶ優等列車として急行伊豆の特急化を前提に、
-153系と同様に普通列車への間合運用を考慮した特急形電車として、1981(昭和56)年に新製されたのが185系0番代である。
-185系は関西地区で新快速用として使用されていた117系近郊形直流電車を基本とし、順次置換予定の153系とも併結可能な構造としている。
-		</description>
+			<description>Built in 1981 to upgrade the Express Izu linking Tokyo and Izu to a Limited Express while, like the 153 series, also handling Local train runs between express duties. Based on the 117 series DC suburban EMU used on Special Rapid services in the Kansai region, the 185 series 0 subseries was designed to couple with the 153 series it was slated to replace.</description>
 			<fare>700</fare>
 			<price>49000000</price>
 			<amenity>110</amenity>
@@ -1521,14 +1452,10 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECE185-T}">
 			<company>JR East</company>
-			<type>185 series</type>
-			<name>伊豆特急「踊り子」</name>
+			<type>185 Series</type>
+			<name>Izu Limited Express "Odoriko"</name>
 			<author>TAKUROU</author>
-			<description>東京と伊豆を結ぶ優等列車として急行伊豆の特急化を前提に、
-153系と同様に普通列車への間合運用を考慮した特急形電車として、1981(昭和56)年に新製されたのが185系0番代である。
-185系は関西地区で新快速用として使用されていた117系近郊形直流電車を基本とし、順次置換予定の153系とも併結可能な構造としている。
-現在はリニューアル工事が行われ、白地に湘南色を配した外部色への変更、普通車のリクライニングシート化が完了した。
-		</description>
+			<description>Built in 1981 to upgrade the Express Izu linking Tokyo and Izu to a Limited Express while, like the 153 series, also handling Local train runs between express duties. Based on the 117 series DC suburban EMU used on Special Rapid services in the Kansai region, the 185 series 0 subseries was designed to couple with the 153 series it was slated to replace. It has since been refurbished with a white livery accented in Shonan colors and reclining seats in ordinary cars.</description>
 			<fare>750</fare>
 			<price>50000000</price>
 			<amenity>120</amenity>
@@ -1548,13 +1475,11 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ185-I}">
-			<company>Former Japanese National Railways</company>
-			<type>185系＆153系</type>
-			<name>急行「伊豆」混編成</name>
+			<company>Japanese National Railways</company>
+			<type>185 &amp; 153 series</type>
+			<name>Express "Izu" Mixed Formation</name>
 			<author>TAKUROU</author>
-			<description>１８５系登場当時に見られた、１５３系との併結編成。基本１０両と付属５両がそれぞれ１８５系だったり１５３系だったりと、組み合わせいろいろ。
-特急「踊り子」運転開始前の急行「伊豆」や普通列車の運用に充当されていました。
-		</description>
+			<description>A coupled formation of 185 and 153 series trains seen when the 185 series first debuted. The 10-car main set and 5-car auxiliary set could each be either 185 or 153 series in various combinations. Used on the Express "Izu" and Local services prior to the launch of the Limited Express "Odoriko".</description>
 			<fare>700</fare>
 			<price>49000000</price>
 			<amenity>110</amenity>
@@ -1574,16 +1499,11 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ157-A}">
-			<company>Former Japanese National Railways</company>
-			<type>157 series</type>
-			<name>特急「あまぎ」「白根」編成</name>
+			<company>Japanese National Railways</company>
+			<type>157 Series</type>
+			<name>Limited Express "Amagi" / "Shirane" Formation</name>
 			<author>TAKUROU</author>
-			<description>157系は今でいうところのリゾートＥｘｐｒｅｓｓとして首都圏を中心に運転されるとともに、
-ご静養などで那須や伊豆の御用邸へ往復される際のお召列車としても活躍。
-特急並みの設備を有するDX準急 … という登場時の車両コンセプトゆえに、通勤電車から特急電車に至る国鉄電車の
-体系からやや外れたポジションにあったことも157系の魅力であった。昭和51年に特急あまぎ運用から降り、最後まで残った
-お召し列車編成も183系に譲って、昭和57年に廃車となった。
-		</description>
+			<description>Operated mainly around the Tokyo metropolitan area as an early equivalent of a Resort Express, the 157 series also served as the Imperial Train for trips to and from the Imperial Villas in Nasu and Izu. Conceived as a deluxe Semi-Express with Limited Express-grade amenities, its unique position outside JNR's standard hierarchy from commuter to Limited Express trains added to its charm. Withdrawn from Limited Express "Amagi" service in 1976, its remaining Imperial Train set was succeeded by the 183 series and scrapped in 1982.</description>
 			<fare>700</fare>
 			<price>49000000</price>
 			<amenity>110</amenity>
@@ -2047,9 +1967,9 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 		</contribution>
 		<!-- 編成の定義 -->
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ153-S}">
-			<company>Former Japanese National Railways</company>
-			<type>153 series</type>
-			<name>湘南急行電車</name>
+			<company>Japanese National Railways</company>
+			<type>153 Series</type>
+			<name>Shonan Express Train</name>
 			<author>TAKUROU</author>
 			<description>
 		</description>
@@ -2075,9 +1995,9 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ165-S}">
-			<company>Former Japanese National Railways</company>
-			<type>165 series</type>
-			<name>湘南急行電車(HMあり)</name>
+			<company>Japanese National Railways</company>
+			<type>165 Series</type>
+			<name>Shonan Express Train (HM)</name>
 			<author>TAKUROU</author>
 			<description>
 		</description>
@@ -2105,9 +2025,9 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ164-S}">
-			<company>Former Japanese National Railways</company>
-			<type>165 series</type>
-			<name>湘南急行電車(HMなし)</name>
+			<company>Japanese National Railways</company>
+			<type>165 Series</type>
+			<name>Shonan Express Train (No HM)</name>
 			<author>TAKUROU</author>
 			<description>
 		</description>
@@ -2135,9 +2055,9 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ455-K}">
-			<company>Former Japanese National Railways</company>
-			<type>455 series</type>
-			<name>東北急行電車</name>
+			<company>Japanese National Railways</company>
+			<type>455 Series</type>
+			<name>Tohoku Express Train</name>
 			<author>TAKUROU</author>
 			<description>
 		</description>
@@ -2161,14 +2081,11 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ475-K}">
-			<company>Former Japanese National Railways</company>
-			<type>475 series</type>
-			<name>北陸急行電車</name>
+			<company>Japanese National Railways</company>
+			<type>475 Series</type>
+			<name>Hokuriku Express Train</name>
 			<author>TAKUROU</author>
-			<description>６０Hzの北陸本線に登場した４７１系統で、抑速ブレーキ付となり勾配区間がある線区で活躍するようになった。
-数々の急行列車で活躍し、次第に特急化されるにつれ、普通列車にも使われるようになった。
-
-		</description>
+			<description>Part of the 471 series family introduced for the 60 Hz Hokuriku Main Line, equipped with dynamic holding brakes for service on routes with steep gradients. After serving on numerous Express trains, it was gradually reassigned to Local trains as Express services were upgraded to Limited Expresses.</description>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>110</amenity>
@@ -2188,14 +2105,11 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ153-B}">
-			<company>Former Japanese National Railways</company>
-			<type>153 series</type>
-			<name>ブルーライナー</name>
+			<company>Japanese National Railways</company>
+			<type>153 Series</type>
+			<name>Blue Liner</name>
 			<author>TAKUROU</author>
-			<description>昭和47年に新幹線が岡山まで延長されると、急行用153系の捻出が可能となり、冷房化、スピードアップを含め、
-空気バネつき台車の乗り心地良さ、また列車ダイヤのネット化・増発などにより新快速電車として登場した。しかし、私鉄との競合という地域の特殊性から、
-列車の陳腐化なども重なり、ついに後継の座を117系に譲った。
-		</description>
+			<description>When the Shinkansen was extended to Okayama in 1972, express-use 153 series trains were freed up and introduced as Special Rapid trains featuring air conditioning, higher speeds, smooth air-spring bogies, and more frequent, regular-interval timetables. However, intense regional competition with private railways and the aging design eventually led to their replacement by the 117 series.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -2215,14 +2129,11 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ117-S}">
-			<company>Former Japanese National Railways</company>
-			<type>117 series</type>
-			<name>シティーライナー</name>
+			<company>Japanese National Railways</company>
+			<type>117 Series</type>
+			<name>City Liner</name>
 			<author>TAKUROU</author>
-			<description>昭和55年から私鉄と競合する京阪神間でのスピードアップやリクライニングシートを導入して快適さ、
-流線型の先頭車など独特なスタイルで、陳腐化した153系ブルーライナーに変って新快速の役割を担った。
-また、二年後には関西圏だけでなく名鉄と競合する中京地区でも東海ライナーとして投入された。
-		</description>
+			<description>This train was introduced in 1980 on the lines between Kyoto, Osaka, and Kobe to compete with the private railway corporations. It replaced the obsolete 153 Series Blue Liners, had a unique style with a streamlined lead coach and was intended to serve as Special Rapid Service. Two years later, it was also introduced in the Chukyo region as a Tokai Liner in order to compete with Nagoya Railroad.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -2242,13 +2153,10 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECC117-C}">
 			<company>JR Central</company>
-			<type>117 series</type>
-			<name>東海ライナー</name>
+			<type>117 Series</type>
+			<name>Tokai Liner</name>
 			<author>TAKUROU</author>
-			<description>関西圏に続き名古屋圏でも昭和57年から東海ライナーという愛称で暫定投入され、153系・165系の快速から置き換えられた。
-昭和61年から、中央西線にも投入される事になり６連から４連に組み返られ、以降211系などと活躍したが、平成元年から311系が新製されて快速の運用から外れた。
-この時から会社のコーポレートカラーに塗り替えられた。1992年度で一部の車両が車端部ロングシート化改造を受けている。
-		</description>
+			<description>Following Kansai, it was provisionally introduced in the Nagoya area from 1982 as the "Tokai Liner", replacing 153 and 165 series Rapid trains. In 1986, formations were reconfigured from 6 cars to 4 cars for deployment on the Chuo West Line alongside trains such as the 211 series, before being withdrawn from Rapid service as the new 311 series arrived from 1989. Around this time they were repainted in the company's corporate livery, and in FY 1992 some cars were modified with longitudinal seating at the car ends.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -2267,13 +2175,10 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW117-F}">
 			<company>JR West</company>
-			<type>117 series</type>
-			<name>300番台福知山色</name>
+			<type>117 Series</type>
+			<name>300 Subseries (Fukuchiyama Color)</name>
 			<author>TAKUROU</author>
-			<description>福知山線向けに改造された１１７系の中でも３００番台に分類される編成。
-色は白地にグリーンのカラーリングで、塗り分けは東海色のようだが、ライト周りまで及んでいない。
-また、３００番台は、ドアから中より２シート分をロングシートに改造してあり、乗降口の混雑緩和を図っている。
-		</description>
+			<description>Classified as the 300 subseries among 117 series formations modified for the Fukuchiyama Line. It wears a green-on-white livery patterned similarly to the Tokai livery, except the stripe does not wrap around the headlights. On the 300 subseries, two rows of seats inward from the doors were converted to longitudinal seating to ease doorway congestion.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -2293,15 +2198,10 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW117-O}">
 			<company>JR West</company>
-			<type>117 series</type>
-			<name>サンライナー</name>
+			<type>117 Series</type>
+			<name>Sun Liner</name>
 			<author>TAKUROU</author>
-			<description>平成4年3月改正に117系の中間車を115系3500番台(岡山電車区・広島運転所)に改造され、
-残りの４連が同改正から30分ヘッドとなった岡山～福山間快速「サンライナー」に投入された。
-岡山地区の普通運用や平成６年には臨時快速「三都ライナー」として京都まで乗り入れた。
-三都ライナー廃止後の翌年から福山～広島間のホリデー快速「スーパーラビット」の運用に就く（Ｈ14年廃止）。
-現在ではワンマン運転に改造されている。
-                           </description>
+			<description>In the March 1992 timetable revision, intermediate cars of the 117 series were converted into the 115 series 3500 subseries (Okayama and Hiroshima Depots), and the remaining 4-car formations were assigned to the Rapid "Sun Liner" between Okayama and Fukuyama, which moved to 30-minute headways in the same revision. They also handled Okayama-area Local services and ran through to Kyoto as the extra Rapid "Santo Liner" in 1994. The year after the Santo Liner ended, they were assigned to the Holiday Rapid "Super Rabbit" between Fukuyama and Hiroshima (discontinued in 2002). They have since been modified for one-person operation.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -2320,12 +2220,10 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW117-W}">
 			<company>JR West</company>
-			<type>117 series</type>
-			<name>オーシャン色</name>
+			<type>117 Series</type>
+			<name>Ocean Color</name>
 			<author>TAKUROU</author>
-			<description>平成13年末から和歌山地区（きのくに線、和歌山線）向けに０・300番台がワンマン改造されて投入された。
-塗装は同地区を通過する南紀特急オーシャンアロー車（285系）のカラーを採用。
-		</description>
+			<description>Made for the Wakayama area (Kinokuni Line, Wakayama Line), the 0 and 300 Subseries had been remodelled for one-man driving in 2001. Uses the same color scheme as the Nanki Limited Express Ocean Arrow (285 Series) that also operates in the area.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -2344,11 +2242,10 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW117-S}">
 			<company>JR West</company>
-			<type>117 series</type>
-			<name>混色新快速</name>
+			<type>117 Series</type>
+			<name>Mixed Color Special Rapid</name>
 			<author>TAKUROU</author>
-			<description>221系新快速の補完として、朝夕のみ新快速として投入された。
-		</description>
+			<description>Introduced to complement the Special Rapid 221 Series on mornings and evenings.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -2374,84 +2271,221 @@ JR西日本発足後の初の新製軽快気動車。エンジンが３３０PS�
 			<locale lang="ja">
 				<text field="title" source="Train Set">列車セット</text>
 				<text contribution="{AD070315-7653-11D7-A4B7-444553540000}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070315-7653-11D7-A4B7-444553540000}" field="type" source="701 series">701系</text>
+				<text contribution="{AD070315-7653-11D7-A4B7-444553540000}" field="type" source="701 Series">701系</text>
 				<text contribution="{C1C4ED5F-7662-11D7-A4B7-8B95A9BCF237}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{C1C4ED5F-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 series">701系</text>
+				<text contribution="{C1C4ED5F-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 Series">701系</text>
 				<text contribution="{C1C4ED5A-7662-11D7-A4B7-8B95A9BCF237}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{C1C4ED5A-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 series">701系</text>
+				<text contribution="{C1C4ED5A-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 Series">701系</text>
 				<text contribution="{C1C4ED5B-7662-11D7-A4B7-8B95A9BCF237}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{C1C4ED5B-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 series">701系</text>
+				<text contribution="{C1C4ED5B-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 Series">701系</text>
 				<text contribution="{C1C4ED75-7662-11D7-A4B7-8B95A9BCF237}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{C1C4ED75-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 series">701系</text>
+				<text contribution="{C1C4ED75-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 Series">701系</text>
 				<text contribution="{B92219D6-7650-11D7-A4B7-D7D370C4F037}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{B92219D6-7650-11D7-A4B7-D7D370C4F037}" field="type" source="701 series">701系</text>
-				<text contribution="{C1C4ED4A-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 series">701系</text>
-				<text contribution="{C1C4ED4B-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="IGR7000 series">IGR7000系</text>
+				<text contribution="{B92219D6-7650-11D7-A4B7-D7D370C4F037}" field="type" source="701 Series">701系</text>
+				<text contribution="{C1C4ED4A-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="701 Series">701系</text>
+				<text contribution="{C1C4ED4B-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="IGR7000 Series">IGR7000系</text>
 				<text contribution="{C1C4ED65-7662-11D7-A4B7-8B95A9BCF237}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{C1C4ED65-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="E127 series">E127系</text>
+				<text contribution="{C1C4ED65-7662-11D7-A4B7-8B95A9BCF237}" field="type" source="E127 Series">E127系</text>
 				<text contribution="{CBAF5396-76A7-11D7-A4B7-E675BA55FD37}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{CBAF5396-76A7-11D7-A4B7-E675BA55FD37}" field="type" source="E127 series">E127系</text>
+				<text contribution="{CBAF5396-76A7-11D7-A4B7-E675BA55FD37}" field="type" source="E127 Series">E127系</text>
 				<text contribution="{D772F862-76A0-11D7-A4B7-E675BA55FD37}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{D772F862-76A0-11D7-A4B7-E675BA55FD37}" field="type" source="125 series">125系</text>
+				<text contribution="{D772F862-76A0-11D7-A4B7-E675BA55FD37}" field="type" source="125 Series">125系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE165-M}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE165-M}" field="type" source="165 series">165系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE165-M}" field="type" source="165 Series">165系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-S}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-S}" field="type" source="455 series">455系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-S}" field="type" source="455 Series">455系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-Ｙ}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-Ｙ}" field="type" source="455 series">455系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-Ｙ}" field="type" source="455 Series">455系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-Ｂ}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-Ｂ}" field="type" source="455 series">455系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-Ｂ}" field="type" source="455 Series">455系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-H}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-H}" field="type" source="169 series">169系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-H}" field="type" source="169 Series">169系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-S}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-S}" field="type" source="169 series">169系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-S}" field="type" source="169 Series">169系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-M}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-M}" field="type" source="169 series">169系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-M}" field="type" source="169 Series">169系</text>
 				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DCC75}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DCC75}" field="type" source="KiHa 75 series">キハ75系</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DCC75}" field="type" source="KiHa 75 Series">キハ75系</text>
 				<text contribution="{6CAFE163-74FE-11D7-A4B7-444553540000}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{6CAFE163-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 11 series">キハ11系</text>
+				<text contribution="{6CAFE163-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 11 Series">キハ11系</text>
 				<text contribution="{6CAFE167-74FE-11D7-A4B7-444553540000}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{6CAFE167-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 187 series">キハ187系</text>
+				<text contribution="{6CAFE167-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 187 Series">キハ187系</text>
 				<text contribution="{6CAFE16A-74FE-11D7-A4B7-444553540000}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{6CAFE16A-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 125 series">キハ125系</text>
+				<text contribution="{6CAFE16A-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 125 Series">キハ125系</text>
 				<text contribution="{6CAFE16E-74FE-11D7-A4B7-444553540000}" field="company" source="JR Kyushu">JR九州</text>
 				<text contribution="{6CAFE16E-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 31 series">キハ31系</text>
 				<text contribution="{6CAFE173-74FE-11D7-A4B7-444553540000}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{6CAFE173-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 120 series">キハ120系</text>
+				<text contribution="{6CAFE173-74FE-11D7-A4B7-444553540000}" field="type" source="KiHa 120 Series">キハ120系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-M}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-M}" field="type" source="185 series">185系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-J}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-J}" field="type" source="185 series">185系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-M}" field="type" source="185 Series">185系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-J}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-J}" field="type" source="185 Series">185系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-T}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-T}" field="type" source="185 series">185系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-I}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ157-A}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ157-A}" field="type" source="157 series">157系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-S}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-S}" field="type" source="153 series">153系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ165-S}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ165-S}" field="type" source="165 series">165系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ164-S}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ164-S}" field="type" source="165 series">165系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ455-K}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ455-K}" field="type" source="455 series">455系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ475-K}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ475-K}" field="type" source="475 series">475系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-B}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-B}" field="type" source="153 series">153系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ117-S}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ117-S}" field="type" source="117 series">117系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-T}" field="type" source="185 Series">185系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-I}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ157-A}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ157-A}" field="type" source="157 Series">157系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-S}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-S}" field="type" source="153 Series">153系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ165-S}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ165-S}" field="type" source="165 Series">165系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ164-S}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ164-S}" field="type" source="165 Series">165系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ455-K}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ455-K}" field="type" source="455 Series">455系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ475-K}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ475-K}" field="type" source="475 Series">475系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-B}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-B}" field="type" source="153 Series">153系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ117-S}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ117-S}" field="type" source="117 Series">117系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECC117-C}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECC117-C}" field="type" source="117 series">117系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC117-C}" field="type" source="117 Series">117系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-F}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-F}" field="type" source="117 series">117系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-F}" field="type" source="117 Series">117系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-O}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-O}" field="type" source="117 series">117系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-O}" field="type" source="117 Series">117系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-W}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-W}" field="type" source="117 series">117系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-W}" field="type" source="117 Series">117系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-S}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-S}" field="type" source="117 series">117系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-S}" field="type" source="117 Series">117系</text>
+				<text contribution="{AD070315-7653-11D7-A4B7-444553540000}" field="name" source="0 Subseries (Akita)">0番台（秋田）</text>
+				<text contribution="{AD070315-7653-11D7-A4B7-444553540000}" field="description" source="Built in 1993, this three-door long seat model operating only on alternating current, was introduced to replace the remaining passenger cars in the Tohoku region and to improve the efficiency of conductorless services. Used on the Uetsu line north of Sakata, as well as on the Ou line in the Aomori area and on the Tsugaru line.">1993年、東北地区に残っていた客車列車の置換えとワンマン運転実施により
+効率化を図るために登場した交流専用の3扉ロングシート車。羽越線酒田以北、奥羽線青森近郊や津軽線も乗り入れる。</text>
+				<text contribution="{C1C4ED5F-7662-11D7-A4B7-8B95A9BCF237}" field="name" source="100 Subseries / 3-Car Formation (Akita)">100番台/3両編成（秋田）</text>
+				<text contribution="{C1C4ED5F-7662-11D7-A4B7-8B95A9BCF237}" field="description" source="Introduced in 1993 to improve efficiency by replacing the remaining passenger-car trains in the Tohoku region and enabling one-person operation, this AC-only 3-door train features longitudinal seating. The 100 subseries debuted in 1994 with the auxiliary power supply changed from an MG to an SIV, and was transferred to Sendai Depot when the Yamagata Shinkansen was extended to Shinjo.">1993年、東北地区に残っていた客車列車の置換えとワンマン運転実施により
+効率化を図るために登場した交流専用の3扉ロングシート車。補助電源装置をMGからSIVに変更した94年に登場。
+山形新幹線新庄延長時に仙台電車区に転属された。</text>
+				<text contribution="{C1C4ED5A-7662-11D7-A4B7-8B95A9BCF237}" field="name" source="1000 Subseries (Sendai / 2-Car Formation)">1000番台(仙台 /2両編成)</text>
+				<text contribution="{C1C4ED5A-7662-11D7-A4B7-8B95A9BCF237}" field="description" source="In the Sendai area, 701 Series trains were introduced to replace the 715 Series and 455 Series. 2 car (KuHa 700 + KuMoHa 701) and 4 car (KuHa 700 + MoHa 701 + SaHa 700 + KuMoHa 701) formations exist. While the 2-Car formation is a one-man driving setup, the 4-Car has no door chime.">仙台地区では、715系や455系を置き換えとして701系電車が投入された。
+（クハ700＋クモハ701）と4両編成（クハ700＋モハ701＋サハ700＋クモハ701）があり、
+2両編成はワンマン運転設備を持つのに対し、4両編成は，ワンマン運転の設備を持たずドアチャイムもない。</text>
+				<text contribution="{C1C4ED5B-7662-11D7-A4B7-8B95A9BCF237}" field="name" source="1000 Subseries (Sendai / 4-Car formation)">1000番台（仙台/4両編成）</text>
+				<text contribution="{C1C4ED5B-7662-11D7-A4B7-8B95A9BCF237}" field="description" source="In the Sendai area, 701 Series trains were introduced to replace the 715 Series and 455 Series. 2 car (KuHa 700 + KuMoHa 701) and 4 car (KuHa 700 + MoHa 701 + SaHa 700 + KuMoHa 701) formations exist. The 4-Car lacks a one-man driving setup and therefore has no door chime. This model is only used between Ichinoseki and Shiraishi.">仙台地区では、715系や455系を置き換えとして701系電車が投入された。
+（クハ700＋クモハ701）と4両編成（クハ700＋モハ701＋サハ700＋クモハ701）があり、
+4両編成は，ワンマン運転の設備を持たずドアチャイムもない。一ノ関－白石間に運用が限定される。</text>
+				<text contribution="{C1C4ED75-7662-11D7-A4B7-8B95A9BCF237}" field="name" source="5000 Subseries (Tazawako Line)">5000番台（田沢湖線）</text>
+				<text contribution="{C1C4ED75-7662-11D7-A4B7-8B95A9BCF237}" field="description" source="Standard-gauge cars introduced for the regauged Tazawako Line upon the opening of the Akita Shinkansen. They operate in revenue service only on the Tazawako Line (the Omagari–Akita leg is normally a forwarding run, though they occasionally operate in revenue service as extra trains for the Omagari Fireworks Festival).">秋田新幹線開業に伴い，改軌された田沢湖線に投入されたのが標準軌車。
+田沢湖線でのみ営業運転される。（大曲－秋田間は回送だが，大曲花火大会の臨時列車で営業運転されることもある）</text>
+				<text contribution="{B92219D6-7650-11D7-A4B7-D7D370C4F037}" field="name" source="5500 Subseries (Yamagata)">5500番台（山形）</text>
+				<text contribution="{B92219D6-7650-11D7-A4B7-D7D370C4F037}" field="description" source="An electric train built in 1993 to phase out passenger-car trains on the Ou and Uetsu Main Lines, and subsequently deployed across the Tohoku region. The 5500 subseries debuted as a standard-gauge Local train when the Yamagata Shinkansen was extended to Shinjo.">１９９３年に、奥羽・羽越本線の客車列車淘汰を目的につくられた電車。
+以降、東北各地区に投入される。5500番台は、山形新幹線新庄延長時に標準軌用普通電車として登場。</text>
+				<text contribution="{C1C4ED4A-7662-11D7-A4B7-8B95A9BCF237}" field="name" source="Third sector railroad">第三セクター鉄道</text>
+				<text contribution="{C1C4ED4A-7662-11D7-A4B7-8B95A9BCF237}" field="description" source="Created when the conventional JR line was transferred to third-sector operation following the Tohoku Shinkansen extension from Morioka to Hachinohe. Its basic structure is identical to the JR 701 series, but the interior adopts semi-transverse seating. Operated jointly with the Iwate Galaxy Railway.">東北新幹線盛岡～八戸間延伸に伴うJR在来線区間第三セクター化により誕生。
+車両の基本構造はJR701系と同じだが、車内はセミクロスシートを採用した。いわて銀河鉄道と共用運転。</text>
+				<text contribution="{C1C4ED4A-7662-11D7-A4B7-8B95A9BCF237}" field="company" source="Aoimori Railway">青い森鉄道</text>
+				<text contribution="{C1C4ED4B-7662-11D7-A4B7-8B95A9BCF237}" field="name" source="Third sector railroad">第三セクター鉄道</text>
+				<text contribution="{C1C4ED4B-7662-11D7-A4B7-8B95A9BCF237}" field="description" source="Created when the conventional JR line was transferred to third-sector operation following the Tohoku Shinkansen extension from Morioka to Hachinohe. Its basic structure is identical to the JR 701 series, but the interior features semi-transverse seating and a restroom. Operated jointly with the Aoimori Railway.">東北新幹線盛岡～八戸間延伸に伴うJR在来線区間第三セクター化により誕生。
+車両の基本構造はJR701系と同じだが、車内はセミクロスシートでトイレが設置されている。青い森鉄道と共用運転。</text>
+				<text contribution="{C1C4ED4B-7662-11D7-A4B7-8B95A9BCF237}" field="company" source="Iwate Galaxy Railway">いわて銀河鉄道</text>
+				<text contribution="{C1C4ED65-7662-11D7-A4B7-8B95A9BCF237}" field="description" source="Built to replace aging 165 series trains on local services around Niigata, whose two-door vestibule layout was inconvenient for rush-hour boarding and alighting. Essentially a DC version of the 701 series, it is a stainless-steel 3-door car with longitudinal seating and VVVF inverter control, operating primarily in the Niigata area.">新潟近郊のローカル輸送の一部は165系を使っていたが、老朽化が進み、
+また２扉デッキ付きでラッシュ時の乗り降りが不便であるため、置換え用に製造された。
+701系の直流版というべき車両で、ステンレス製の3扉ロングシート、VVVFインパータ制御車である。
+主に新潟近郊を運転。</text>
+				<text contribution="{CBAF5396-76A7-11D7-A4B7-E675BA55FD37}" field="name" source="Oito Line Color">大糸線色</text>
+				<text contribution="{CBAF5396-76A7-11D7-A4B7-E675BA55FD37}" field="description" source="Uses a lightweight stainless-steel body and new technologies such as VVVF inverter control to save energy and reduce maintenance labor. It has a 3-door body with box seating on one side and longitudinal seating on the other. Normally operated in 2-car formations, it was introduced from December 1998.">車体には軽量ステンレスを使用し、VVVFインバータ制御などの新技術を導入、省エネ化と
+保守の省力化を図っている。車体は３ドア構造で、室内は片側が（ボックス型）、もう片方が（ロングシート形）となっています。
+編成は２両編成が基本で98年12月から導入された。</text>
+				<text contribution="{D772F862-76A0-11D7-A4B7-E675BA55FD37}" field="name" source="Suburban Train">近郊形電車</text>
+				<text contribution="{D772F862-76A0-11D7-A4B7-E675BA55FD37}" field="description" source="Debuted in March 2003 with the electrification of JR West's Obama Line (Higashi-Maizuru to Tsuruga). Comprising only a single car type, KuMoHa 125, it supports single-car and one-person operation. Its maximum speed is 120 km/h (85 km/h on the Obama Line).">2003年3月、JR西日本小浜線(東舞鶴～敦賀)の電化開業により登場。
+１形式クモハ１２５のみで、単行＆ワンマン運転が可能。最高速度は120km/h（小浜線内での最高速度は85km/h）。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE165-M}" field="name" source="Moonlight Echigo Express">急行ムーンライトえちご</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE165-M}" field="description" source="Kaminuttari Depot's 165 series M formations operate as the overnight Rapid &quot;Moonlight Echigo&quot; between Shinjuku and Niigata/Murakami. Between overnight runs, they also serve as the &quot;Fairway&quot; (Shinjuku–Kuroiso).">上沼垂区１６５系Ｍ編成は新宿～新潟・村上菅野夜行快速「ムーンライトえちご号」として運転されている。
+また、間合い運用として「フェアウェイ号(新宿～黒磯)」としても運転されている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-S}" field="name" source="Rapid Sendai City Rabbit">快速仙台シティラビット</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-S}" field="description" source="The 455 series, which once served on Express trains such as &quot;Matsushima&quot; and &quot;Zao&quot;, has since been converted to suburban interiors and operates on local services in 3-car formations. Between 1988 and 1991, some cars—mainly early-numbered units—underwent body refurbishment. They operate on the Tohoku Main Line (Kuroiso–Sendai–Rifu/Ichinoseki), the Joban Line (Sendai–Mito), and the Ban'etsu West Line, with impressive 9-car formations seen on the Joban Line. Its sole remaining Rapid duty is the northbound Rapid &quot;Sendai City Rabbit&quot; from Fukushima to Sendai.">かつて急行「まつしま」「ざおう」などで活躍していた455系もいまは車内を近郊形改造され3両編成でローカル運用に就いている。
+昭和63年から平成3年までの間、若番車を中心に一部の車両は車体更新工事が行われた。東北本線の黒磯－仙台－利府・一ノ関間、常磐線の仙台－水戸間、
+磐越西線で運用される。常磐線では堂々の9両編成が見られる。
+下り快速「仙台シティラビット」として福島→仙台間で運転されるが、これは現在唯一の快速運用である。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-Ｙ}" field="description" source="This train started driving on the Senzan Line from the 14th of October, 1997. The carriages were repainted in Blue and White to match the Mt. Zao winter landscape.">'97年10月14日から仙山線で営業運転を開始。
+イメージアップのために塗色を青をベースに蔵王の雪景色をイメージした白に6編成が変更された。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE455-Ｂ}" field="description" source="Introduced from 1996 in a new livery to revitalize the Ban'etsu West Line. All seven formations—every one of them body-refurbished—operated between Koriyama and Kitakata on the Ban'etsu West Line. This dedicated service ended with the December 1999 timetable revision, and the trains now operate irregularly around Sendai.">平成8年から磐越西線の活性化を図るために塗色変更車が登場した。
+全7編成が磐越西線の郡山－喜多方間で運用に就いている。塗色変更車はすべて車体更新車。
+'99年12月改正で廃止となり、現在では仙台周辺で不定期に運用されている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-H}" field="description" source="Transferred to replace Mitaka Depot's 169 series after the E127 series was introduced in the Nagano area. Assigned to services such as the Shinkansen Relay, Holiday Rapid, and Ogaki relief extra trains, its 9-car runs on the Chuo Rapid Line (as the Holiday Rapid Picnic) evoke the classic 169 series of yesteryear despite the different livery.">長野地区にＥ１２７系が投入され、三鷹区の１６９系を置き換えるために転属。
+同車は新幹線リレー号、ホリデー快速、大垣救済臨などの運用に入り、中央快速線を９両（ホリデー快速ピクニック）で走る姿は
+塗装こそ違うが、往年の１６９系を彷彿させる。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-S}" field="name" source="Nagano Color">長野色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-S}" field="description" source="This is the color scheme adopted in 1993 for the Nagano Winter Olympics (115, 165 and 169 Series.) Only the outside was painted.">長野冬季五輪に合わせ、長野支社管内車両のイメージアップを図るため、
+'93年(平成５年)頃から長野・松本両区に所属する115・165・169系に採用された塗装。
+これは車内アコモデーションに関わりなく塗色変更が行われた。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-M}" field="name" source="Misuzu Color">みすず色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE169-M}" field="description" source="The 4 Car formation consisted of a SaHa 165 Series in the center of 169 Series 3 Car Formation. It is used in Nagano on the Shinetsu main line. The paint job is a green N-shaped stripe on the ivory body (called the N stripe). It uses the reclining seats of disused Shinkansen cars assuring an improvement of onboard service.">車両は信越本線で使用された長野運転所の169系３両編成の中間にサハ165系を挟んだ４両編成。
+外観はＮストライプと呼ばれるアイボリーの車体にグリーンのＮをあしらったデザイン。
+車内も廃車となった新幹線のリクライニングシートを使用して、室内サービスの向上を図った。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DCC75}" field="name" source="General Purpose Railcar">汎用型気動車</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DCC75}" field="description" source="Built to replace aging trains such as the KiHa 58 series. Its engine and underfloor equipment are equivalent to the KiHa 85 series, delivering 350 PS and a top speed of 120 km/h. It features a 3-door stainless-steel body with flip-over transverse seating, and is used on the Rapid Mie, Express Kasuga, and Taketoyo Line.">老朽化したキハ58系などの置換え用として製造された。エンジンなどの下回りはキハ85系と同等で、出力350ps、最高速度120km/hである。ステンレス車体の３扉車で、転換クロスシートである。
+　快速みえ、急行かすが、武豊線で使われている。</text>
+				<text contribution="{6CAFE163-74FE-11D7-A4B7-444553540000}" field="name" source="Suburban Railcar">近郊形気動車</text>
+				<text contribution="{6CAFE163-74FE-11D7-A4B7-444553540000}" field="description" source="A new diesel railcar introduced as a short-distance suburban vehicle. Some units are leased from Tokai Transport Service (Johoku Line).">近距離近郊型車輛として投入した新型ディーゼル車輛。一部が東海交通事業所(城北線)から借り入れている。</text>
+				<text contribution="{6CAFE16E-74FE-11D7-A4B7-444553540000}" field="name" source="Suburban Railcar">近郊形気動車</text>
+				<text contribution="{6CAFE16E-74FE-11D7-A4B7-444553540000}" field="description" source="The final new class built by JNR, featuring a stainless-steel body and flip-over transverse seating. Operates on the Hohi, Kyudai, and Hisatsu Lines.">国鉄最後の新形式、ステンレス車体で転換クロスシート装備。豊肥・久大・肥薩線に運用。</text>
+				<text contribution="{6CAFE167-74FE-11D7-A4B7-444553540000}" field="name" source="Limited Express Railcar">特急型気動車</text>
+				<text contribution="{6CAFE167-74FE-11D7-A4B7-444553540000}" field="description" source="A new type of limited express diesel train, manufactured for rapid service on western Sanin Main Line. Scheduled for service in the Tottori area.">山陰本線西部の高速化に向けに造られた、新型特急気動車。今後も鳥取方面に投入予定。</text>
+				<text contribution="{6CAFE16A-74FE-11D7-A4B7-444553540000}" field="name" source="Suburban Railcar (YDC125)">近郊形気動車（YDC125）</text>
+				<text contribution="{6CAFE16A-74FE-11D7-A4B7-444553540000}" field="description" source="The KiHa 125 was created to run on low-traffic lines where the KiHa 200 was too big. The body is a rail bus (NDC) built by Niigata Ironworks. The interior and exterior paint was designed by Mitooka Eiji of Don Design Associates.">大型のキハ200では輸送力が過剰な路線があり、それに合わせて小型のキハ125が作られた。
+車体は新潟鉄工製作のレールバス（ＮＤＣ）規格。
+内装と外部の塗装はドーンデザイン研究所の水戸岡鋭冶氏によるもの。</text>
+				<text contribution="{6CAFE173-74FE-11D7-A4B7-444553540000}" field="name" source="Kansai Line Color">関西線色</text>
+				<text contribution="{6CAFE173-74FE-11D7-A4B7-444553540000}" field="description" source="The first light railcar after the inauguration of JR West. This is the 0 Subseries where the engine is modified to 330 PS. It uses long-seat formation.">JR西日本発足後の初の新製軽快気動車。エンジンが３３０PSに変更された０番台。ロングシートの編成。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-M}" field="name" source="New Limited Express">新特急電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-M}" field="description" source="Built in 1982 as a cold- and snow-resistant version of the 185 series 0 subseries, anticipating reassignment to conventional-line Limited Express services once the Shinkansen opened to Ueno. The 200 subseries was designed to couple with the 165 series and was equipped for Yokogawa–Karuizawa operation over Usui Pass. Refurbishment work has been completed, equipping ordinary cars with reclining seats.">新幹線上野開業後に在来線特急への転用を考慮し、185系0番代を耐寒・耐雪構造として
+1982(昭和57)年に185系200番代が新製された。
+200番台は165系との併結が考慮され、碓氷峠の通過に備えて横軽対策車となっている。
+リニューアル工事が行われ、普通車のリクライニングシート化が完了した。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-J}" field="name" source='Izu Limited Express "Odoriko"'>伊豆特急「踊り子」</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-J}" field="description" source="Built in 1981 to upgrade the Express Izu linking Tokyo and Izu to a Limited Express while, like the 153 series, also handling Local train runs between express duties. Based on the 117 series DC suburban EMU used on Special Rapid services in the Kansai region, the 185 series 0 subseries was designed to couple with the 153 series it was slated to replace.">東京と伊豆を結ぶ優等列車として急行伊豆の特急化を前提に、
+153系と同様に普通列車への間合運用を考慮した特急形電車として、1981(昭和56)年に新製されたのが185系0番代である。
+185系は関西地区で新快速用として使用されていた117系近郊形直流電車を基本とし、順次置換予定の153系とも併結可能な構造としている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-T}" field="name" source='Izu Limited Express "Odoriko"'>伊豆特急「踊り子」</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECE185-T}" field="description" source="Built in 1981 to upgrade the Express Izu linking Tokyo and Izu to a Limited Express while, like the 153 series, also handling Local train runs between express duties. Based on the 117 series DC suburban EMU used on Special Rapid services in the Kansai region, the 185 series 0 subseries was designed to couple with the 153 series it was slated to replace. It has since been refurbished with a white livery accented in Shonan colors and reclining seats in ordinary cars.">東京と伊豆を結ぶ優等列車として急行伊豆の特急化を前提に、
+153系と同様に普通列車への間合運用を考慮した特急形電車として、1981(昭和56)年に新製されたのが185系0番代である。
+185系は関西地区で新快速用として使用されていた117系近郊形直流電車を基本とし、順次置換予定の153系とも併結可能な構造としている。
+現在はリニューアル工事が行われ、白地に湘南色を配した外部色への変更、普通車のリクライニングシート化が完了した。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-I}" field="name" source='Express "Izu" Mixed Formation'>急行「伊豆」混編成</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-I}" field="description" source='A coupled formation of 185 and 153 series trains seen when the 185 series first debuted. The 10-car main set and 5-car auxiliary set could each be either 185 or 153 series in various combinations. Used on the Express "Izu" and Local services prior to the launch of the Limited Express "Odoriko".'>１８５系登場当時に見られた、１５３系との併結編成。基本１０両と付属５両がそれぞれ１８５系だったり１５３系だったりと、組み合わせいろいろ。
+特急「踊り子」運転開始前の急行「伊豆」や普通列車の運用に充当されていました。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ185-I}" field="type" source="185 &amp; 153 series">185系＆153系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ157-A}" field="name" source='Limited Express "Amagi" / "Shirane" Formation'>特急「あまぎ」「白根」編成</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ157-A}" field="description" source="Operated mainly around the Tokyo metropolitan area as an early equivalent of a Resort Express, the 157 series also served as the Imperial Train for trips to and from the Imperial Villas in Nasu and Izu. Conceived as a deluxe Semi-Express with Limited Express-grade amenities, its unique position outside JNR's standard hierarchy from commuter to Limited Express trains added to its charm. Withdrawn from Limited Express &quot;Amagi&quot; service in 1976, its remaining Imperial Train set was succeeded by the 183 series and scrapped in 1982.">157系は今でいうところのリゾートＥｘｐｒｅｓｓとして首都圏を中心に運転されるとともに、
+ご静養などで那須や伊豆の御用邸へ往復される際のお召列車としても活躍。
+特急並みの設備を有するDX準急 … という登場時の車両コンセプトゆえに、通勤電車から特急電車に至る国鉄電車の
+体系からやや外れたポジションにあったことも157系の魅力であった。昭和51年に特急あまぎ運用から降り、最後まで残った
+お召し列車編成も183系に譲って、昭和57年に廃車となった。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-S}" field="name" source="Shonan Express Train">湘南急行電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ165-S}" field="name" source="Shonan Express Train (HM)">湘南急行電車(HMあり)</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ164-S}" field="name" source="Shonan Express Train (No HM)">湘南急行電車(HMなし)</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ455-K}" field="name" source="Tohoku Express Train">東北急行電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ475-K}" field="name" source="Hokuriku Express Train">北陸急行電車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ475-K}" field="description" source="Part of the 471 series family introduced for the 60 Hz Hokuriku Main Line, equipped with dynamic holding brakes for service on routes with steep gradients. After serving on numerous Express trains, it was gradually reassigned to Local trains as Express services were upgraded to Limited Expresses.">６０Hzの北陸本線に登場した４７１系統で、抑速ブレーキ付となり勾配区間がある線区で活躍するようになった。
+数々の急行列車で活躍し、次第に特急化されるにつれ、普通列車にも使われるようになった。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-B}" field="name" source="Blue Liner">ブルーライナー</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ153-B}" field="description" source="When the Shinkansen was extended to Okayama in 1972, express-use 153 series trains were freed up and introduced as Special Rapid trains featuring air conditioning, higher speeds, smooth air-spring bogies, and more frequent, regular-interval timetables. However, intense regional competition with private railways and the aging design eventually led to their replacement by the 117 series.">昭和47年に新幹線が岡山まで延長されると、急行用153系の捻出が可能となり、冷房化、スピードアップを含め、
+空気バネつき台車の乗り心地良さ、また列車ダイヤのネット化・増発などにより新快速電車として登場した。しかし、私鉄との競合という地域の特殊性から、
+列車の陳腐化なども重なり、ついに後継の座を117系に譲った。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ117-S}" field="name" source="City Liner">シティーライナー</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ117-S}" field="description" source="This train was introduced in 1980 on the lines between Kyoto, Osaka, and Kobe to compete with the private railway corporations. It replaced the obsolete 153 Series Blue Liners, had a unique style with a streamlined lead coach and was intended to serve as Special Rapid Service. Two years later, it was also introduced in the Chukyo region as a Tokai Liner in order to compete with Nagoya Railroad.">昭和55年から私鉄と競合する京阪神間でのスピードアップやリクライニングシートを導入して快適さ、
+流線型の先頭車など独特なスタイルで、陳腐化した153系ブルーライナーに変って新快速の役割を担った。
+また、二年後には関西圏だけでなく名鉄と競合する中京地区でも東海ライナーとして投入された。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC117-C}" field="name" source="Tokai Liner">東海ライナー</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECC117-C}" field="description" source="Following Kansai, it was provisionally introduced in the Nagoya area from 1982 as the &quot;Tokai Liner&quot;, replacing 153 and 165 series Rapid trains. In 1986, formations were reconfigured from 6 cars to 4 cars for deployment on the Chuo West Line alongside trains such as the 211 series, before being withdrawn from Rapid service as the new 311 series arrived from 1989. Around this time they were repainted in the company's corporate livery, and in FY 1992 some cars were modified with longitudinal seating at the car ends.">関西圏に続き名古屋圏でも昭和57年から東海ライナーという愛称で暫定投入され、153系・165系の快速から置き換えられた。
+昭和61年から、中央西線にも投入される事になり６連から４連に組み返られ、以降211系などと活躍したが、平成元年から311系が新製されて快速の運用から外れた。
+この時から会社のコーポレートカラーに塗り替えられた。1992年度で一部の車両が車端部ロングシート化改造を受けている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-F}" field="name" source="300 Subseries (Fukuchiyama Color)">300番台福知山色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-F}" field="description" source="Classified as the 300 subseries among 117 series formations modified for the Fukuchiyama Line. It wears a green-on-white livery patterned similarly to the Tokai livery, except the stripe does not wrap around the headlights. On the 300 subseries, two rows of seats inward from the doors were converted to longitudinal seating to ease doorway congestion.">福知山線向けに改造された１１７系の中でも３００番台に分類される編成。
+色は白地にグリーンのカラーリングで、塗り分けは東海色のようだが、ライト周りまで及んでいない。
+また、３００番台は、ドアから中より２シート分をロングシートに改造してあり、乗降口の混雑緩和を図っている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-O}" field="name" source="Sun Liner">サンライナー</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-O}" field="description" source='In the March 1992 timetable revision, intermediate cars of the 117 series were converted into the 115 series 3500 subseries (Okayama and Hiroshima Depots), and the remaining 4-car formations were assigned to the Rapid "Sun Liner" between Okayama and Fukuyama, which moved to 30-minute headways in the same revision. They also handled Okayama-area Local services and ran through to Kyoto as the extra Rapid "Santo Liner" in 1994. The year after the Santo Liner ended, they were assigned to the Holiday Rapid "Super Rabbit" between Fukuyama and Hiroshima (discontinued in 2002). They have since been modified for one-person operation.'>平成4年3月改正に117系の中間車を115系3500番台(岡山電車区・広島運転所)に改造され、
+残りの４連が同改正から30分ヘッドとなった岡山～福山間快速「サンライナー」に投入された。
+岡山地区の普通運用や平成６年には臨時快速「三都ライナー」として京都まで乗り入れた。
+三都ライナー廃止後の翌年から福山～広島間のホリデー快速「スーパーラビット」の運用に就く（Ｈ14年廃止）。
+現在ではワンマン運転に改造されている。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-W}" field="name" source="Ocean Color">オーシャン色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-W}" field="description" source="Made for the Wakayama area (Kinokuni Line, Wakayama Line), the 0 and 300 Subseries had been remodelled for one-man driving in 2001. Uses the same color scheme as the Nanki Limited Express Ocean Arrow (285 Series) that also operates in the area.">平成13年末から和歌山地区（きのくに線、和歌山線）向けに０・300番台がワンマン改造されて投入された。
+塗装は同地区を通過する南紀特急オーシャンアロー車（285系）のカラーを採用。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-S}" field="name" source="Mixed Color Special Rapid">混色新快速</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW117-S}" field="description" source="Introduced to complement the Special Rapid 221 Series on mornings and evenings.">221系新快速の補完として、朝夕のみ新快速として投入された。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugin>
-    <title>Keiyō Line 233 Series and 209-500 Series</title>
-    <author>Ichii</author>
+    <title>Keiyo Line 233 Series and 209-500 Series</title>
+    <author>Itchy</author>
     <homepage />
     <!-- E233系5000番代 -->
     <!-- E233系京葉線先頭車 -->
@@ -31,9 +31,9 @@
     <contribution type="train" id="{CyberExpress1703d-E233-Keiyo}">
       <company>JR East</company>
       <type>E233 series</type>
-      <name>京葉線</name>
-      <author>Ichii</author>
-      <description>東京～蘇我間の京葉線と、内房線の上総湊・外房線の上総一ノ宮までを走るE233系です。</description>
+      <name>Keiyo Line</name>
+      <author>Itchy</author>
+      <description>E233 series operating on the Keiyo Line between Tokyo and Soga, as well as through to Kazusa-Minato on the Uchibo Line and Kazusa-Ichinomiya on the Sotobo Line.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -49,9 +49,9 @@
     <contribution type="train" id="{CyberExpress1703d-E233-Keiyo}-2">
       <company>JR East</company>
       <type>E233 series</type>
-      <name>京葉線(分割編成)</name>
-      <author>Ichii</author>
-      <description>※8・10・12両編成のみ。東金線運用に就くため、201系と同様4+6両の分割編成があります。</description>
+      <name>Keiyo Line (Split Formation)</name>
+      <author>Itchy</author>
+      <description>Note: 8-, 10-, and 12-car formations only. Just like the 201 series, it has 4+6-car split formations for Togane Line operations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -95,9 +95,9 @@
     <contribution type="train" id="{CyberExpress1703d-209-500-Keiyo}">
       <company>JR East</company>
       <type>209-500 series</type>
-      <name>京葉線</name>
-      <author>Ichii</author>
-      <description>東京～蘇我間の京葉線を走る幅広車体の209系です。</description>
+      <name>Keiyo Line</name>
+      <author>Itchy</author>
+      <description>Wide-body 209 series operating on the Keiyo Line between Tokyo and Soga.</description>
       <fare>400</fare>
       <price>25000000</price>
       <amenity>100</amenity>
@@ -142,9 +142,9 @@
     <contribution type="train" id="{CyberExpress1703d-209-500-Sobu}">
       <company>JR East</company>
       <type>209-500 series</type>
-      <name>中央・総武線</name>
-      <author>Ichii</author>
-      <description>立川～千葉間の中央線・総武線を走る幅広車体の209系です。</description>
+      <name>Chuo-Sobu Line</name>
+      <author>Itchy</author>
+      <description>Wide-body 209 series operating on the Chuo and Sobu Lines between Tachikawa and Chiba.</description>
       <fare>400</fare>
       <price>25000000</price>
       <amenity>100</amenity>
@@ -189,9 +189,9 @@
     <contribution type="train" id="{CyberExpress1703d-209-500-KT}">
       <company>JR East</company>
       <type>209-500 series</type>
-      <name>京浜東北線</name>
-      <author>Ichii</author>
-      <description>大宮～大船間の京浜東北線を走る幅広車体の209系です。</description>
+      <name>Keihin-Tohoku Line</name>
+      <author>Itchy</author>
+      <description>Wide-body 209 series operating on the Keihin-Tohoku Line between Omiya and Ofuna.</description>
       <fare>400</fare>
       <price>25000000</price>
       <amenity>100</amenity>
@@ -205,23 +205,33 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="title" source="Keiyō Line 233 Series and 209-500 Series">京葉線233系＋209系500番代</text>
-        <text field="author" source="Ichii">いっちー</text>
+        <text field="title" source="Keiyo Line 233 Series and 209-500 Series">京葉線233系＋209系500番代</text>
+        <text field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-E233-Keiyo}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-E233-Keiyo}" field="type" source="E233 series">E233系</text>
-        <text contribution="{CyberExpress1703d-E233-Keiyo}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="type" source="E233 series">E233系</text>
-        <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="type" source="209-500 series">209系500番台</text>
-        <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-209-500-Sobu}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-209-500-Sobu}" field="type" source="209-500 series">209系500番台</text>
-        <text contribution="{CyberExpress1703d-209-500-Sobu}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-209-500-Sobu}" field="author" source="Itchy">いっちー</text>
         <text contribution="{CyberExpress1703d-209-500-KT}" field="company" source="JR East">JR東日本</text>
         <text contribution="{CyberExpress1703d-209-500-KT}" field="type" source="209-500 series">209系500番台</text>
-        <text contribution="{CyberExpress1703d-209-500-KT}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{CyberExpress1703d-209-500-KT}" field="author" source="Itchy">いっちー</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}" field="name" source="Keiyo Line">京葉線</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}" field="description" source="E233 series operating on the Keiyo Line between Tokyo and Soga, as well as through to Kazusa-Minato on the Uchibo Line and Kazusa-Ichinomiya on the Sotobo Line.">東京～蘇我間の京葉線と、内房線の上総湊・外房線の上総一ノ宮までを走るE233系です。</text>
+        <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="name" source="Keiyo Line">京葉線</text>
+        <text contribution="{CyberExpress1703d-209-500-Keiyo}" field="description" source="Wide-body 209 series operating on the Keiyo Line between Tokyo and Soga.">東京～蘇我間の京葉線を走る幅広車体の209系です。</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="name" source="Keiyo Line (Split Formation)">京葉線(分割編成)</text>
+        <text contribution="{CyberExpress1703d-E233-Keiyo}-2" field="description" source="Note: 8-, 10-, and 12-car formations only. Just like the 201 series, it has 4+6-car split formations for Togane Line operations.">※8・10・12両編成のみ。東金線運用に就くため、201系と同様4+6両の分割編成があります。</text>
+        <text contribution="{CyberExpress1703d-209-500-Sobu}" field="name" source="Chuo-Sobu Line">中央・総武線</text>
+        <text contribution="{CyberExpress1703d-209-500-Sobu}" field="description" source="Wide-body 209 series operating on the Chuo and Sobu Lines between Tachikawa and Chiba.">立川～千葉間の中央線・総武線を走る幅広車体の209系です。</text>
+        <text contribution="{CyberExpress1703d-209-500-KT}" field="name" source="Keihin-Tohoku Line">京浜東北線</text>
+        <text contribution="{CyberExpress1703d-209-500-KT}" field="description" source="Wide-body 209 series operating on the Keihin-Tohoku Line between Omiya and Ofuna.">大宮～大船間の京浜東北線を走る幅広車体の209系です。</text>
       </locale>
     </localizations>
   </plugin>

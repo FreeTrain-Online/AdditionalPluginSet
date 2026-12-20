@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>NY風高層ビル</title>
+    <title>NY-Style High-Rise Building</title>
     <author>Mogami</author>
     <homepage>hhttp://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{06D01A7D-1D38-4E31-AD3C-A4D4C9BE934A}">
@@ -8,7 +8,7 @@
   </picture>
     </contribution>
     <contribution type="GenericStructure" id="{D5810FA5-8DF4-4235-8D5A-C5BEA7828962}-0">
-      <group>NY風高層ビル</group>
+      <group>NY-Style High-Rise Building</group>
       <structure>
         <category byid="010401" />
       </structure>
@@ -26,7 +26,7 @@
       <category byid="010401" />
     </contribution>
     <contribution type="GenericStructure" id="{D5810FA5-8DF4-4235-8D5A-C5BEA7828962}-1">
-      <group>NY風高層ビル</group>
+      <group>NY-Style High-Rise Building</group>
       <structure>
         <category byid="010401" />
       </structure>
@@ -46,6 +46,9 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="NY-Style High-Rise Building">NY風高層ビル</text>
+        <text contribution="{D5810FA5-8DF4-4235-8D5A-C5BEA7828962}-0" field="group" source="NY-Style High-Rise Building">NY風高層ビル</text>
+        <text contribution="{D5810FA5-8DF4-4235-8D5A-C5BEA7828962}-1" field="group" source="NY-Style High-Rise Building">NY風高層ビル</text>
       </locale>
     </localizations>
   </plug-in>

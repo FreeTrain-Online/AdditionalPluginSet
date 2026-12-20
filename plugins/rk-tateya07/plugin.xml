@@ -13,7 +13,7 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-tutaya007-001}">
-			<name>市民サッカーグランド</name>
+			<name>Municipal Soccer Field</name>
 			<price>28000000</price>
 			<size>4,3</size>
 			<height>1</height>
@@ -21,7 +21,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>62</base>
 			</population>
-			<design>市民サッカーグランド</design>
+			<design>Municipal soccer field</design>
 			<structure>
 				<category byid="5011" />
 			</structure>
@@ -37,6 +37,8 @@
 			<locale lang="ja">
 				<text field="title" source="Building Set">建物セット</text>
 				<text field="author" source="Rekka">烈火</text>
+				<text contribution="{rk-tateya-tutaya007-001}" field="name" source="Municipal Soccer Field">市民サッカーグランド</text>
+				<text contribution="{rk-tateya-tutaya007-001}" field="design" source="Municipal soccer field">市民サッカーグランド</text>
 			</locale>
 		</localizations>
 	</plug-in>

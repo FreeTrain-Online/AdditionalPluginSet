@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>札幌市交地下鉄セット</title>
+    <title>Sapporo Municipal Subway Set</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 5000系先頭車 -->
@@ -106,7 +106,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-ST5000}">
       <company>Sapporo Municipal Transportation Bureau</company>
       <type>5000 series</type>
-      <name>南北線</name>
+      <name>Namboku Line</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>5600000</price>
@@ -122,7 +122,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-ST8000}">
       <company>Sapporo Municipal Transportation Bureau</company>
       <type>8000 series</type>
-      <name>東西線</name>
+      <name>Tozai Line</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>5600000</price>
@@ -137,8 +137,8 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-ST7000K}">
       <company>Sapporo Municipal Transportation Bureau</company>
-      <type>7000系(旧塗装)</type>
-      <name>東豊線</name>
+      <type>7000 series (old livery)</type>
+      <name>Toho Line</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>5600000</price>
@@ -153,8 +153,8 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-ST7000N}">
       <company>Sapporo Municipal Transportation Bureau</company>
-      <type>7000系(新塗装)</type>
-      <name>東豊線</name>
+      <type>7000 series (new livery)</type>
+      <name>Toho Line</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>5600000</price>
@@ -180,6 +180,13 @@
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST7000K}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST7000N}" field="company" source="Sapporo Municipal Transportation Bureau">札幌市交通局</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST7000N}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Sapporo Municipal Subway Set">札幌市交地下鉄セット</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST5000}" field="name" source="Namboku Line">南北線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST8000}" field="name" source="Tozai Line">東西線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST7000K}" field="name" source="Toho Line">東豊線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST7000K}" field="type" source="7000 series (old livery)">7000系(旧塗装)</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST7000N}" field="name" source="Toho Line">東豊線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-ST7000N}" field="type" source="7000 series (new livery)">7000系(新塗装)</text>
       </locale>
     </localizations>
   </plug-in>

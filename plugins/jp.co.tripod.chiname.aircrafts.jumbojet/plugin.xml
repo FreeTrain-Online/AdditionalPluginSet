@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>ジャンボ機</title>
+		<title>Jumbo jet</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{596DBDBE-FC80-413A-C477-94D33698BC6D}">
@@ -12,8 +12,8 @@
 		<!--RedLine-->
 		<!--BlueLine-->
 		<contribution type="GenericStructure" id="{596DBDBE-FC80-413A-C477-94D33698BC6D}-00">
-			<group>Boeing747(大)</group>
-			<design>タイプＡ</design>
+			<group>Boeing 747 (large)</group>
+			<design>Type A</design>
 			<price>10000000</price>
 			<size>5,5</size>
 			<height>1</height>
@@ -76,8 +76,8 @@
 		<!--SkiBlueBody-->
 		<!--WineRedBody-->
 		<contribution type="GenericStructure" id="{A05298A3-54F7-4C4C-C477-20B59B987CF3}-00">
-			<group>Boeing747(大)</group>
-			<design>タイプＢ</design>
+			<group>Boeing 747 (large)</group>
+			<design>Type B</design>
 			<price>10000000</price>
 			<size>5,5</size>
 			<height>1</height>
@@ -140,6 +140,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Jumbo jet">ジャンボ機</text>
+				<text contribution="{596DBDBE-FC80-413A-C477-94D33698BC6D}-00" field="group" source="Boeing 747 (large)">Boeing747(大)</text>
+				<text contribution="{596DBDBE-FC80-413A-C477-94D33698BC6D}-00" field="design" source="Type A">タイプＡ</text>
+				<text contribution="{A05298A3-54F7-4C4C-C477-20B59B987CF3}-00" field="group" source="Boeing 747 (large)">Boeing747(大)</text>
+				<text contribution="{A05298A3-54F7-4C4C-C477-20B59B987CF3}-00" field="design" source="Type B">タイプＢ</text>
 			</locale>
 		</localizations>
 	</plug-in>

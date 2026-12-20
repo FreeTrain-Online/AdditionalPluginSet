@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>JR九州セット</title>
+		<title>JR Kyushu Set</title>
 		<homepage>http://www4.ocn.ne.jp/~presto/ft/</homepage>
 		<author>Hinoto</author>
 		<!-- キハ200 なのはな -->
@@ -41,7 +41,7 @@
 			<speed>medium</speed>
 			<triprange>middle</triprange>
 			<author>Hinoto</author>
-			<type>キハ200形 なのはな</type>
+			<type>KiHa 200 Series Nanohana</type>
 			<company>JR Kyushu</company>
 			<description />
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
@@ -78,7 +78,7 @@
 			<triprange>middle</triprange>
 			<speed>medium</speed>
 			<author>Hinoto</author>
-			<type>キハ200形 なのはなDX</type>
+			<type>KiHa 200 Series Nanohana DX</type>
 			<company>JR Kyushu</company>
 			<description />
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
@@ -128,7 +128,7 @@
 			<triprange>middle</triprange>
 			<speed>medium</speed>
 			<author>Hinoto</author>
-			<type>キハ200形 シーサイドライナー</type>
+			<type>KiHa 200 Series Seaside Liner</type>
 			<company>JR Kyushu</company>
 			<description />
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
@@ -162,6 +162,10 @@
 				<text contribution="{7C9C5240-48F0-11D8-968B-0800460222F0-titech-jrq-nanohana}" field="company" source="JR Kyushu">JR九州</text>
 				<text contribution="{7C9C5240-48F0-11D8-968B-0800460222F1-titech-jrq-nanohanaDX}" field="company" source="JR Kyushu">JR九州</text>
 				<text contribution="{7C9C5240-48F0-11D8-968B-0800460222F0-titech-jrq-seeside}" field="company" source="JR Kyushu">JR九州</text>
+				<text field="title" source="JR Kyushu Set">JR九州セット</text>
+				<text contribution="{7C9C5240-48F0-11D8-968B-0800460222F0-titech-jrq-nanohana}" field="type" source="KiHa 200 Series Nanohana">キハ200形 なのはな</text>
+				<text contribution="{7C9C5240-48F0-11D8-968B-0800460222F1-titech-jrq-nanohanaDX}" field="type" source="KiHa 200 Series Nanohana DX">キハ200形 なのはなDX</text>
+				<text contribution="{7C9C5240-48F0-11D8-968B-0800460222F0-titech-jrq-seeside}" field="type" source="KiHa 200 Series Seaside Liner">キハ200形 シーサイドライナー</text>
 			</locale>
 		</localizations>
 	</plug-in>

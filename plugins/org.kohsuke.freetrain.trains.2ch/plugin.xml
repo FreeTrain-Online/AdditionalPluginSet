@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>ぞぬ</title>
+		<title>Zonu</title>
 		<author>Teha</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- ゾヌー先頭 -->
@@ -28,11 +28,10 @@
 		</contribution>
 		<contribution type="train" id="{3DCBE7F9-2977-42A3-BBD6-3FB0EB582213}">
 			<company>2ch</company>
-			<type>超特急</type>
-			<name>ゾヌー</name>
+			<type>Super Limited Express</type>
+			<name>Zonuu</name>
 			<author>Teha</author>
-			<description>形に騙されては(・∀・)ｲｹﾅｲ、300km/hを余裕で超える高性能だ！びゅんびゅん速いぞ！
-		</description>
+			<description>Don't let its shape fool you! It's a high-performance train that easily exceeds 300 km/h—blazingly fast!</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>100</amenity>
@@ -48,6 +47,10 @@
 			<locale lang="ja">
 				<text field="author" source="Teha">ては</text>
 				<text contribution="{3DCBE7F9-2977-42A3-BBD6-3FB0EB582213}" field="author" source="Teha">ては</text>
+				<text field="title" source="Zonu">ぞぬ</text>
+				<text contribution="{3DCBE7F9-2977-42A3-BBD6-3FB0EB582213}" field="name" source="Zonuu">ゾヌー</text>
+				<text contribution="{3DCBE7F9-2977-42A3-BBD6-3FB0EB582213}" field="description" source="Don't let its shape fool you! It's a high-performance train that easily exceeds 300 km/h—blazingly fast!">形に騙されては(・∀・)ｲｹﾅｲ、300km/hを余裕で超える高性能だ！びゅんびゅん速いぞ！</text>
+				<text contribution="{3DCBE7F9-2977-42A3-BBD6-3FB0EB582213}" field="type" source="Super Limited Express">超特急</text>
 			</locale>
 		</localizations>
 	</plug-in>

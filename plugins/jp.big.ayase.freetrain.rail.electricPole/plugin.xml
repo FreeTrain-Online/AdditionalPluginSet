@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Overhead line poles</title>
+		<title>Electric pole</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Kasen-1-Left}">
-			<name>複線用(左)</name>
+			<name>Double track (left)</name>
 			<sprite>
 				<picture src="kasen1left.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Kasen-1-Center}">
-			<name>複線用(中)</name>
+			<name>Double track (middle)</name>
 			<sprite>
 				<picture src="kasen1center.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-Kasen-1-Right}">
-			<name>複線用(右)</name>
+			<name>Double track (right)</name>
 			<sprite>
 				<picture src="kasen1right.png" />
 			</sprite>
@@ -27,8 +27,11 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Overhead line poles">架線柱</text>
+				<text field="title" source="Electric pole">架線柱</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Kasen-1-Left}" field="name" source="Double track (left)">複線用(左)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Kasen-1-Center}" field="name" source="Double track (middle)">複線用(中)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-Kasen-1-Right}" field="name" source="Double track (right)">複線用(右)</text>
 			</locale>
 		</localizations>
 	</plug-in>

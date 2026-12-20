@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　たいふ～ん</title>
+		<title>Generic Structure Conversion: Typhoon</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="jp.co.infoseek.hp.efa-typoon.built" />
 		<contribution type="GenericStructure" id="{TYPHOON-SUPERL-YOKADO-7567171D3CEF}-gs">
-			<group>超大型スーパー</group>
+			<group>Mega Supermarket</group>
 			<price>30000000</price>
 			<height>3</height>
 			<size>8,8</size>
@@ -40,6 +40,8 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
+				<text field="title" source="Generic Structure Conversion: Typhoon">建物総合コンバート　たいふ～ん</text>
+				<text contribution="{TYPHOON-SUPERL-YOKADO-7567171D3CEF}-gs" field="group" source="Mega Supermarket">超大型スーパー</text>
 			</locale>
 		</localizations>
 	</plug-in>

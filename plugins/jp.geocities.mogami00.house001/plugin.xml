@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>民家001</title>
+    <title>House 001</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{A1E2E312-7B44-42C9-B399-57673AEB809C}">
@@ -144,6 +144,7 @@
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-6" field="group" source="Detached house">一戸建て</text>
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-7" field="group" source="Detached house">一戸建て</text>
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-8" field="group" source="Detached house">一戸建て</text>
+        <text field="title" source="House 001">民家001</text>
       </locale>
     </localizations>
   </plug-in>

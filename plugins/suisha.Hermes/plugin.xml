@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>水車小屋</title>
+		<title>Watermill</title>
 		<author>Hermes</author>
 		<homepage>nothing</homepage>
 		<contribution type="picture" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E997}">
@@ -8,7 +8,7 @@
 			<override when="winter" src="suishaAWIN.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E998}">
-			<group>水車小屋</group>
+			<group>Watermill</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<structure>
@@ -27,4 +27,10 @@
 			</sprite>
 			<category byid="0101" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Watermill">水車小屋</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E998}" field="group" source="Watermill">水車小屋</text>
+			</locale>
+		</localizations>
 	</plug-in>

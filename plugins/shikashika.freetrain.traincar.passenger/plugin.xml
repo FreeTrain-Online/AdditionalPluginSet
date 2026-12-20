@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>車輌(客車:旧国鉄及びJR各社) / 車輌(荷物車:旧国鉄及びJR各社)</title>
+		<title>Rolling Stock (Passenger Cars: Former JNR &amp; JR Companies) / Rolling Stock (Baggage Cars: Former JNR &amp; JR Companies)</title>
 		<!-- 特急形客車(スハ44系) -->
 		<!-- イメージ画像定義 -->
 		<!-- スハ44系特急形客車 スハニ35(3等荷物合造車) -->
@@ -882,6 +882,7 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shikashika">しかしか</text>
+				<text field="title" source="Rolling Stock (Passenger Cars: Former JNR &amp; JR Companies) / Rolling Stock (Baggage Cars: Former JNR &amp; JR Companies)">車輌(客車:旧国鉄及びJR各社) / 車輌(荷物車:旧国鉄及びJR各社)</text>
 			</locale>
 		</localizations>
 	</plug-in>

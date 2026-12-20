@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>誘導路</title>
+		<title>Airport taxiway</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{F8DDAE3B-DF10-4CB9-C477-CE4D0AC5029E}-01">
@@ -43,8 +43,8 @@
 		</contribution>
 		<!--誘導路（１ボクセル長）-->
 		<contribution type="GenericStructure" id="{C307E366-78BE-437E-D477-CA46233A4D78}-0">
-			<group>誘導路</group>
-			<design>直進</design>
+			<group>Airport taxiway</group>
+			<design>Straight</design>
 			<price>200000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -61,8 +61,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{C307E366-78BE-437E-D477-CA46233A4D78}-1">
-			<group>誘導路</group>
-			<design>分岐口</design>
+			<group>Airport taxiway</group>
+			<design>Branch</design>
 			<price>200000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -85,8 +85,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{C307E366-78BE-437E-D477-CA46233A4D78}-2">
-			<group>誘導路</group>
-			<design>分岐口</design>
+			<group>Airport taxiway</group>
+			<design>Branch</design>
 			<price>200000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -109,8 +109,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{C307E366-78BE-437E-D477-CA46233A4D78}-3">
-			<group>誘導路</group>
-			<design>分岐口</design>
+			<group>Airport taxiway</group>
+			<design>Branch</design>
 			<price>200000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -134,8 +134,8 @@
 		</contribution>
 		<!--誘導路（4x4）-->
 		<contribution type="GenericStructure" id="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-0">
-			<group>誘導路(4x4)</group>
-			<design>Ｔ字路</design>
+			<group>Airport taxiway (4×4)</group>
+			<design>T-junction</design>
 			<price>800000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -158,8 +158,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-1">
-			<group>誘導路(4x4)</group>
-			<design>カーブ</design>
+			<group>Airport taxiway (4×4)</group>
+			<design>Curve</design>
 			<price>800000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -182,8 +182,8 @@
 			<category byid="270180" />
 		</contribution>
 		<contribution type="GenericStructure" id="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-2">
-			<group>誘導路(4x4)</group>
-			<design>十字路</design>
+			<group>Airport taxiway (4×4)</group>
+			<design>Crossing</design>
 			<price>800000</price>
 			<size>4,4</size>
 			<height>1</height>
@@ -199,6 +199,21 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Airport taxiway">誘導路</text>
+				<text contribution="{C307E366-78BE-437E-D477-CA46233A4D78}-0" field="group" source="Airport taxiway">誘導路</text>
+				<text contribution="{C307E366-78BE-437E-D477-CA46233A4D78}-0" field="design" source="Straight">直進</text>
+				<text contribution="{C307E366-78BE-437E-D477-CA46233A4D78}-1" field="group" source="Airport taxiway">誘導路</text>
+				<text contribution="{C307E366-78BE-437E-D477-CA46233A4D78}-1" field="design" source="Branch">分岐口</text>
+				<text contribution="{C307E366-78BE-437E-D477-CA46233A4D78}-2" field="group" source="Airport taxiway">誘導路</text>
+				<text contribution="{C307E366-78BE-437E-D477-CA46233A4D78}-2" field="design" source="Branch">分岐口</text>
+				<text contribution="{C307E366-78BE-437E-D477-CA46233A4D78}-3" field="group" source="Airport taxiway">誘導路</text>
+				<text contribution="{C307E366-78BE-437E-D477-CA46233A4D78}-3" field="design" source="Branch">分岐口</text>
+				<text contribution="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-0" field="group" source="Airport taxiway (4×4)">誘導路(4x4)</text>
+				<text contribution="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-0" field="design" source="T-junction">Ｔ字路</text>
+				<text contribution="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-1" field="group" source="Airport taxiway (4×4)">誘導路(4x4)</text>
+				<text contribution="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-1" field="design" source="Curve">カーブ</text>
+				<text contribution="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-2" field="group" source="Airport taxiway (4×4)">誘導路(4x4)</text>
+				<text contribution="{B7DEA32C-106F-461B-C477-36DDCEF0E37C}-2" field="design" source="Crossing">十字路</text>
 			</locale>
 		</localizations>
 	</plug-in>

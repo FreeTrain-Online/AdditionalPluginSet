@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>高架橋脚（壁つき△・バラストつき△）</title>
+		<title>Viaduct Piers (With Walls [Beta], With Ballast [Beta])</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-ayase-kokakyo-ballast01-picture-EAA21969A1B1}">
@@ -1497,6 +1497,7 @@
 				<text contribution="{riorio-ayase-kokakyo-wall09-picture-0143CF2973D4}-F" field="group" source="Concrete pier with side path">コン橋脚(側道付)</text>
 				<text contribution="{riorio-ayase-kokakyo-wall09-picture-0143CF2973D4}-G" field="group" source="Concrete pier with side path">コン橋脚(側道付)</text>
 				<text contribution="{riorio-ayase-kokakyo-wall09-picture-0143CF2973D4}-H" field="group" source="Concrete pier with side path">コン橋脚(側道付)</text>
+				<text field="title" source="Viaduct Piers (With Walls [Beta], With Ballast [Beta])">高架橋脚（壁つき△・バラストつき△）</text>
 			</locale>
 		</localizations>
 	</plug-in>

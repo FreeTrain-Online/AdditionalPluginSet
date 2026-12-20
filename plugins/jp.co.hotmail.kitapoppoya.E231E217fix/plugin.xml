@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>E231系・E217系FIXEDver</title>
+    <title>E231 &amp; E217 Series (Fixed Ver.)</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 209系500番台総武先頭車 -->
@@ -208,9 +208,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-209500SOUBU}">
       <company>JR East</company>
       <type>209-500 series</type>
-      <name>中央・総武線（緩行）</name>
+      <name>Chuo-Sobu Line (Local)</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧式化した初期型103系置き換えのため登場。同線のE231とは前面が少し違う。</description>
+      <description>Introduced to replace aging early-model 103 series trains. Its front end differs slightly from the E231 series on the same line.</description>
       <fare>400</fare>
       <price>25000000</price>
       <amenity>100</amenity>
@@ -224,9 +224,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-209500KEHIN}">
       <company>JR East</company>
       <type>209-500 series</type>
-      <name>京浜東北線</name>
+      <name>Keihin-Tohoku Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>中央・総武緩行線に導入された209系500番台のうち、新型ATCのﾃｽﾄのため、ニ編成が京浜東北線に移籍した。先任の209系と同じ青い帯を巻いて活躍中。</description>
+      <description>Two formations of the 209 series 500 subseries introduced on the Chuo-Sobu Local Line were transferred to the Keihin-Tohoku Line to test a new ATC system. They operate in the same blue stripe as the existing 209 series.</description>
       <fare>400</fare>
       <price>25000000</price>
       <amenity>100</amenity>
@@ -240,9 +240,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-7567-E231SOUBU}">
       <company>JR East</company>
       <type>E231 series (fixed by kitapoppoya)</type>
-      <name>中央・総武線（緩行）</name>
+      <name>Chuo-Sobu Line (Local)</name>
       <author>Kita no Kisha-ya</author>
-      <description>209系500番台導入後、残された高運転台103系と205系の置き換えのため登場。209系500番代とは車体は共通。</description>
+      <description>Introduced after the 209 series 500 subseries to replace the remaining high-cab 103 series and 205 series trains. It shares the same body design as the 209 series 500 subseries.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -256,9 +256,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-7567-E231JOBAN}">
       <company>JR East</company>
       <type>E231 series (fixed by kitapoppoya)</type>
-      <name>常磐快速線</name>
+      <name>Joban Rapid Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>取手以南の103系置き換えのため導入が開始された。無論、直流区間でしか走行できない。</description>
+      <description>Introduced to replace 103 series trains south of Toride. Naturally, it can only operate on DC sections.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -272,9 +272,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-7567-E231500}">
       <company>JR East</company>
       <type>E231-500 series (fixed by kitapoppoya)</type>
-      <name>山手線</name>
+      <name>Yamanote Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>山手線のサービス向上と経年化した205系の他線区への捻出を目的として製造された車両。</description>
+      <description>Built to improve service on the Yamanote Line and free up aging 205 series trains for transfer to other lines.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -288,9 +288,9 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-E231TOKAIDO}">
       <company>JR East</company>
       <type>E231 series (fixed by kitapoppoya)</type>
-      <name>宇都宮・高崎線</name>
+      <name>Utsunomiya &amp; Takasaki Lines</name>
       <author>Kita no Kisha-ya</author>
-      <description>113･115系置き換えのために登場した、E231系初の近郊型。こちらはWデッカーグリーン車を挟まない。</description>
+      <description>The first suburban variant of the E231 series, introduced to replace the 113 and 115 series. This version does not include double-decker Green Cars.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -305,10 +305,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-E231TOKAIDO}">
       <company>JR East</company>
       <type>E231 series (fixed by kitapoppoya)</type>
-      <name>東海道線</name>
+      <name>Tokaido Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>113･115系置き換えのために登場した、E231系初の近郊型。東海道口の車両にはWデッカーのグリーン車が二両組み込まれている。
-</description>
+      <description>The first suburban variant of the E231 series, introduced to replace the 113 and 115 series. Trains for the Tokaido Line include two double-decker Green Cars.</description>
       <fare>550</fare>
       <price>38500000</price>
       <amenity>110</amenity>
@@ -328,10 +327,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-E217TOKAIDO}">
       <company>JR East</company>
       <type>E217 series</type>
-      <name>東海道線</name>
+      <name>Tokaido Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>東海道線に移籍したE217系。最初はおふざけで作ったつもりだったんだけど、まさか現実になろうとは・・・。
-</description>
+      <description>E217 series transferred to the Tokaido Line. I originally made this as a joke, never imagining it would actually happen in real life...</description>
       <fare>550</fare>
       <price>38500000</price>
       <triprange>middle</triprange>
@@ -378,6 +376,23 @@
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-E217TOKAIDO}" field="company" source="JR East">JR東日本</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-E217TOKAIDO}" field="type" source="E217 series">E217系</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-E217TOKAIDO}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="E231 &amp; E217 Series (Fixed Ver.)">E231系・E217系FIXEDver</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E231TOKAIDO}" field="name" source="Tokaido Line">東海道線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E231TOKAIDO}" field="description" source="The first suburban variant of the E231 series, introduced to replace the 113 and 115 series. Trains for the Tokaido Line include two double-decker Green Cars.">113･115系置き換えのために登場した、E231系初の近郊型。東海道口の車両にはWデッカーのグリーン車が二両組み込まれている。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E217TOKAIDO}" field="name" source="Tokaido Line">東海道線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E217TOKAIDO}" field="description" source="E217 series transferred to the Tokaido Line. I originally made this as a joke, never imagining it would actually happen in real life...">東海道線に移籍したE217系。最初はおふざけで作ったつもりだったんだけど、まさか現実になろうとは・・・。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-209500SOUBU}" field="name" source="Chuo-Sobu Line (Local)">中央・総武線（緩行）</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-209500SOUBU}" field="description" source="Introduced to replace aging early-model 103 series trains. Its front end differs slightly from the E231 series on the same line.">旧式化した初期型103系置き換えのため登場。同線のE231とは前面が少し違う。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-7567-E231SOUBU}" field="name" source="Chuo-Sobu Line (Local)">中央・総武線（緩行）</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-7567-E231SOUBU}" field="description" source="Introduced after the 209 series 500 subseries to replace the remaining high-cab 103 series and 205 series trains. It shares the same body design as the 209 series 500 subseries.">209系500番台導入後、残された高運転台103系と205系の置き換えのため登場。209系500番代とは車体は共通。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-209500KEHIN}" field="name" source="Keihin-Tohoku Line">京浜東北線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-209500KEHIN}" field="description" source="Two formations of the 209 series 500 subseries introduced on the Chuo-Sobu Local Line were transferred to the Keihin-Tohoku Line to test a new ATC system. They operate in the same blue stripe as the existing 209 series.">中央・総武緩行線に導入された209系500番台のうち、新型ATCのﾃｽﾄのため、ニ編成が京浜東北線に移籍した。先任の209系と同じ青い帯を巻いて活躍中。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-7567-E231JOBAN}" field="name" source="Joban Rapid Line">常磐快速線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-7567-E231JOBAN}" field="description" source="Introduced to replace 103 series trains south of Toride. Naturally, it can only operate on DC sections.">取手以南の103系置き換えのため導入が開始された。無論、直流区間でしか走行できない。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-7567-E231500}" field="name" source="Yamanote Line">山手線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-7567-E231500}" field="description" source="Built to improve service on the Yamanote Line and free up aging 205 series trains for transfer to other lines.">山手線のサービス向上と経年化した205系の他線区への捻出を目的として製造された車両。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-E231TOKAIDO}" field="name" source="Utsunomiya &amp; Takasaki Lines">宇都宮・高崎線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-E231TOKAIDO}" field="description" source="The first suburban variant of the E231 series, introduced to replace the 113 and 115 series. This version does not include double-decker Green Cars.">113･115系置き換えのために登場した、E231系初の近郊型。こちらはWデッカーグリーン車を挟まない。</text>
       </locale>
     </localizations>
   </plug-in>

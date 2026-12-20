@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>建物(飲食)</title>
+		<title>Buildings (Restaurants)</title>
 		<!-- 一般飲食店 -->
 		<!-- ラーメン屋 -->
 		<contribution type="picture" id="{FreeTrain-Shika-picture-building-restaurant-lamian-01}">
@@ -17,7 +17,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-lamian-01-a}">
 			<group>Restaurants</group>
-			<name>ラーメン屋(1x1)</name>
+			<name>Ramen shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -40,7 +40,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>ラーメン屋A</design>
+			<design>Ramen shop A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -76,7 +76,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-lamian-02-a}">
 			<group>Restaurants</group>
-			<name>ラーメン屋(1x1)</name>
+			<name>Ramen shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -99,7 +99,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>ラーメン屋A(瓦屋根)</design>
+			<design>Ramen shop A (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -135,7 +135,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-lamian-01-b}">
 			<group>Restaurants</group>
-			<name>ラーメン屋(1x1)</name>
+			<name>Ramen shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -158,7 +158,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>ラーメン屋B</design>
+			<design>Ramen shop B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -194,7 +194,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-lamian-02-b}">
 			<group>Restaurants</group>
-			<name>ラーメン屋(1x1)</name>
+			<name>Ramen shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -217,7 +217,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>ラーメン屋B(瓦屋根)</design>
+			<design>Ramen shop B (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -253,7 +253,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-lamian-01-c}">
 			<group>Restaurants</group>
-			<name>ラーメン屋(1x1)</name>
+			<name>Ramen shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -276,7 +276,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>ラーメン屋C</design>
+			<design>Ramen shop C</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -312,7 +312,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-lamian-02-c}">
 			<group>Restaurants</group>
-			<name>ラーメン屋(1x1)</name>
+			<name>Ramen shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -335,7 +335,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>ラーメン屋C(瓦屋根)</design>
+			<design>Ramen shop C (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -371,7 +371,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-lamian-01-d}">
 			<group>Restaurants</group>
-			<name>ラーメン屋(1x1)</name>
+			<name>Ramen shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -394,7 +394,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>ラーメン屋D</design>
+			<design>Ramen shop D</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -430,7 +430,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-lamian-02-d}">
 			<group>Restaurants</group>
-			<name>ラーメン屋(1x1)</name>
+			<name>Ramen shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -453,7 +453,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>ラーメン屋D(瓦屋根)</design>
+			<design>Ramen shop D (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -500,7 +500,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-noodle-01-a}">
 			<group>Restaurants</group>
-			<name>うどん･そば屋(1x1)</name>
+			<name>Udon and soba shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -523,7 +523,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>うどん･そば屋A</design>
+			<design>Udon and soba shop A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -559,7 +559,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-noodle-02-a}">
 			<group>Restaurants</group>
-			<name>うどん･そば屋(1x1)</name>
+			<name>Udon and soba shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -582,7 +582,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>うどん･そば屋A(瓦屋根)</design>
+			<design>Udon and soba shop A (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -618,7 +618,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-noodle-01-b}">
 			<group>Restaurants</group>
-			<name>うどん･そば屋(1x1)</name>
+			<name>Udon and soba shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -641,7 +641,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>うどん･そば屋B</design>
+			<design>Udon and soba shop B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -677,7 +677,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-noodle-02-b}">
 			<group>Restaurants</group>
-			<name>うどん･そば屋(1x1)</name>
+			<name>Udon and soba shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -700,7 +700,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>うどん･そば屋B(瓦屋根)</design>
+			<design>Udon and soba shop B (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -736,7 +736,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-noodle-01-c}">
 			<group>Restaurants</group>
-			<name>うどん･そば屋(1x1)</name>
+			<name>Udon and soba shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -759,7 +759,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>うどん･そば屋C</design>
+			<design>Udon and soba shop C</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -795,7 +795,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-noodle-02-c}">
 			<group>Restaurants</group>
-			<name>うどん･そば屋(1x1)</name>
+			<name>Udon and soba shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -818,7 +818,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>うどん･そば屋C(瓦屋根)</design>
+			<design>Udon and soba shop C (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -854,7 +854,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-noodle-01-d}">
 			<group>Restaurants</group>
-			<name>うどん･そば屋(1x1)</name>
+			<name>Udon and soba shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -877,7 +877,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>うどん･そば屋D</design>
+			<design>Udon and soba shop D</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -913,7 +913,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-noodle-02-d}">
 			<group>Restaurants</group>
-			<name>うどん･そば屋(1x1)</name>
+			<name>Udon and soba shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -936,7 +936,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>うどん･そば屋D(瓦屋根)</design>
+			<design>Udon and soba shop D (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -983,7 +983,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-thin-01-a}">
 			<group>Restaurants</group>
-			<name>お好み焼き屋(1x1)</name>
+			<name>Okonomiyaki shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1006,7 +1006,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>お好み焼き屋A</design>
+			<design>Okonomiyaki shop A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -1042,7 +1042,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-thin-02-a}">
 			<group>Restaurants</group>
-			<name>お好み焼き屋(1x1)</name>
+			<name>Okonomiyaki shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1065,7 +1065,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>お好み焼き屋A(瓦屋根)</design>
+			<design>Okonomiyaki shop A (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -1101,7 +1101,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-thin-01-b}">
 			<group>Restaurants</group>
-			<name>お好み焼き屋(1x1)</name>
+			<name>Okonomiyaki shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1124,7 +1124,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>お好み焼き屋B</design>
+			<design>Okonomiyaki shop B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -1160,7 +1160,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-thin-02-b}">
 			<group>Restaurants</group>
-			<name>お好み焼き屋(1x1)</name>
+			<name>Okonomiyaki shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1183,7 +1183,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>お好み焼き屋B(瓦屋根)</design>
+			<design>Okonomiyaki shop B (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -1219,7 +1219,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-thin-01-c}">
 			<group>Restaurants</group>
-			<name>お好み焼き屋(1x1)</name>
+			<name>Okonomiyaki shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1242,7 +1242,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>お好み焼き屋C</design>
+			<design>Okonomiyaki shop C</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -1278,7 +1278,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-thin-02-c}">
 			<group>Restaurants</group>
-			<name>お好み焼き屋(1x1)</name>
+			<name>Okonomiyaki shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1301,7 +1301,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>お好み焼き屋C(瓦屋根)</design>
+			<design>Okonomiyaki shop C (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -1337,7 +1337,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-thin-01-d}">
 			<group>Restaurants</group>
-			<name>お好み焼き屋(1x1)</name>
+			<name>Okonomiyaki shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1360,7 +1360,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>お好み焼き屋D</design>
+			<design>Okonomiyaki shop D</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -1396,7 +1396,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-thin-02-d}">
 			<group>Restaurants</group>
-			<name>お好み焼き屋(1x1)</name>
+			<name>Okonomiyaki shop (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1419,7 +1419,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>お好み焼き屋D(瓦屋根)</design>
+			<design>Okonomiyaki shop D (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -1461,7 +1461,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-a}">
 			<group>Restaurants</group>
-			<name>茶店(1x1)</name>
+			<name>Teahouse (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1484,7 +1484,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>茶店A</design>
+			<design>Teahouse A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -1520,7 +1520,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-b}">
 			<group>Restaurants</group>
-			<name>茶店(1x1)</name>
+			<name>Teahouse (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1543,7 +1543,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>茶店B</design>
+			<design>Teahouse B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -1579,7 +1579,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-c}">
 			<group>Restaurants</group>
-			<name>茶店(1x1)</name>
+			<name>Teahouse (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1602,7 +1602,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>茶店C</design>
+			<design>Teahouse C</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -1638,7 +1638,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-d}">
 			<group>Restaurants</group>
-			<name>茶店(1x1)</name>
+			<name>Teahouse (1×1)</name>
 			<structure>
 				<category byid="4001" />
 				<category hide="true" byid="01" />
@@ -1661,7 +1661,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>茶店D</design>
+			<design>Teahouse D</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -1726,6 +1726,63 @@
 				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-b}" field="group" source="Restaurants">一般飲食店</text>
 				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-c}" field="group" source="Restaurants">一般飲食店</text>
 				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-d}" field="group" source="Restaurants">一般飲食店</text>
+				<text field="title" source="Buildings (Restaurants)">建物(飲食)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-01-a}" field="name" source="Ramen shop (1×1)">ラーメン屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-01-a}" field="design" source="Ramen shop A">ラーメン屋A</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-02-a}" field="name" source="Ramen shop (1×1)">ラーメン屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-02-a}" field="design" source="Ramen shop A (tile roof)">ラーメン屋A(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-01-b}" field="name" source="Ramen shop (1×1)">ラーメン屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-01-b}" field="design" source="Ramen shop B">ラーメン屋B</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-02-b}" field="name" source="Ramen shop (1×1)">ラーメン屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-02-b}" field="design" source="Ramen shop B (tile roof)">ラーメン屋B(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-01-c}" field="name" source="Ramen shop (1×1)">ラーメン屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-01-c}" field="design" source="Ramen shop C">ラーメン屋C</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-02-c}" field="name" source="Ramen shop (1×1)">ラーメン屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-02-c}" field="design" source="Ramen shop C (tile roof)">ラーメン屋C(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-01-d}" field="name" source="Ramen shop (1×1)">ラーメン屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-01-d}" field="design" source="Ramen shop D">ラーメン屋D</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-02-d}" field="name" source="Ramen shop (1×1)">ラーメン屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-lamian-02-d}" field="design" source="Ramen shop D (tile roof)">ラーメン屋D(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-01-a}" field="name" source="Udon and soba shop (1×1)">うどん･そば屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-01-a}" field="design" source="Udon and soba shop A">うどん･そば屋A</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-02-a}" field="name" source="Udon and soba shop (1×1)">うどん･そば屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-02-a}" field="design" source="Udon and soba shop A (tile roof)">うどん･そば屋A(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-01-b}" field="name" source="Udon and soba shop (1×1)">うどん･そば屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-01-b}" field="design" source="Udon and soba shop B">うどん･そば屋B</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-02-b}" field="name" source="Udon and soba shop (1×1)">うどん･そば屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-02-b}" field="design" source="Udon and soba shop B (tile roof)">うどん･そば屋B(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-01-c}" field="name" source="Udon and soba shop (1×1)">うどん･そば屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-01-c}" field="design" source="Udon and soba shop C">うどん･そば屋C</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-02-c}" field="name" source="Udon and soba shop (1×1)">うどん･そば屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-02-c}" field="design" source="Udon and soba shop C (tile roof)">うどん･そば屋C(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-01-d}" field="name" source="Udon and soba shop (1×1)">うどん･そば屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-01-d}" field="design" source="Udon and soba shop D">うどん･そば屋D</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-02-d}" field="name" source="Udon and soba shop (1×1)">うどん･そば屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-noodle-02-d}" field="design" source="Udon and soba shop D (tile roof)">うどん･そば屋D(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-01-a}" field="name" source="Okonomiyaki shop (1×1)">お好み焼き屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-01-a}" field="design" source="Okonomiyaki shop A">お好み焼き屋A</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-02-a}" field="name" source="Okonomiyaki shop (1×1)">お好み焼き屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-02-a}" field="design" source="Okonomiyaki shop A (tile roof)">お好み焼き屋A(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-01-b}" field="name" source="Okonomiyaki shop (1×1)">お好み焼き屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-01-b}" field="design" source="Okonomiyaki shop B">お好み焼き屋B</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-02-b}" field="name" source="Okonomiyaki shop (1×1)">お好み焼き屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-02-b}" field="design" source="Okonomiyaki shop B (tile roof)">お好み焼き屋B(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-01-c}" field="name" source="Okonomiyaki shop (1×1)">お好み焼き屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-01-c}" field="design" source="Okonomiyaki shop C">お好み焼き屋C</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-02-c}" field="name" source="Okonomiyaki shop (1×1)">お好み焼き屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-02-c}" field="design" source="Okonomiyaki shop C (tile roof)">お好み焼き屋C(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-01-d}" field="name" source="Okonomiyaki shop (1×1)">お好み焼き屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-01-d}" field="design" source="Okonomiyaki shop D">お好み焼き屋D</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-02-d}" field="name" source="Okonomiyaki shop (1×1)">お好み焼き屋(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-thin-02-d}" field="design" source="Okonomiyaki shop D (tile roof)">お好み焼き屋D(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-a}" field="name" source="Teahouse (1×1)">茶店(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-a}" field="design" source="Teahouse A">茶店A</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-b}" field="name" source="Teahouse (1×1)">茶店(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-b}" field="design" source="Teahouse B">茶店B</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-c}" field="name" source="Teahouse (1×1)">茶店(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-c}" field="design" source="Teahouse C">茶店C</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-d}" field="name" source="Teahouse (1×1)">茶店(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-building-restaurant-teahouse-001-d}" field="design" source="Teahouse D">茶店D</text>
 			</locale>
 		</localizations>
 	</plug-in>

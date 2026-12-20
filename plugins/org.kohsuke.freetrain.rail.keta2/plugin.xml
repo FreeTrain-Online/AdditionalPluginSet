@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Overhead line poles</title>
-		<author>Rekka Hanabishi</author>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="picture" id="{874B8BFD-1EF4-7008-9C5A-D0EA1049D28D}">
@@ -38,77 +38,77 @@
 			<picture src="ketaR05.png" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6000-9C5A-D0EA1049D28D}">
-			<name>橋桁(A)</name>
+			<name>Bridge girder (A)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-7008-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6001-9C5A-D0EA1049D28D}">
-			<name>橋桁(B)</name>
+			<name>Bridge girder (B)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-7009-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6002-9C5A-D0EA1049D28D}">
-			<name>橋桁(C)</name>
+			<name>Bridge girder (C)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-7007-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6003-9C5A-D0EA1049D28D}">
-			<name>橋桁(D)</name>
+			<name>Bridge girder (D)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-7006-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6004-9C5A-D0EA1049D28D}">
-			<name>橋桁(E)</name>
+			<name>Bridge girder (E)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-7005-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6005-9C5A-D0EA1049D28D}">
-			<name>橋桁(赤A)</name>
+			<name>Bridge girder (red A)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-1000-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6006-9C5A-D0EA1049D28D}">
-			<name>橋桁(赤B)</name>
+			<name>Bridge girder (red B)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-1001-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6007-9C5A-D0EA1049D28D}">
-			<name>橋桁(赤C)</name>
+			<name>Bridge girder (red C)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-1002-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6008-9C5A-D0EA1049D28D}">
-			<name>橋桁(赤D)</name>
+			<name>Bridge girder (red D)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-1003-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6009-9C5A-D0EA1049D28D}">
-			<name>橋桁(赤E)</name>
+			<name>Bridge girder (red E)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-1004-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{874B8BFD-1EF4-6010-9C5A-D0EA1049D28D}">
-			<name>橋桁(赤F)</name>
+			<name>Bridge girder (red F)</name>
 			<sprite>
 				<picture ref="{874B8BFD-1EF4-1005-9C5A-D0EA1049D28D}" />
 			</sprite>
@@ -117,7 +117,18 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text contribution="{874B8BFD-1EF4-6000-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (A)">橋桁(A)</text>
+				<text contribution="{874B8BFD-1EF4-6001-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (B)">橋桁(B)</text>
+				<text contribution="{874B8BFD-1EF4-6002-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (C)">橋桁(C)</text>
+				<text contribution="{874B8BFD-1EF4-6003-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (D)">橋桁(D)</text>
+				<text contribution="{874B8BFD-1EF4-6004-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (E)">橋桁(E)</text>
+				<text contribution="{874B8BFD-1EF4-6005-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (red A)">橋桁(赤A)</text>
+				<text contribution="{874B8BFD-1EF4-6006-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (red B)">橋桁(赤B)</text>
+				<text contribution="{874B8BFD-1EF4-6007-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (red C)">橋桁(赤C)</text>
+				<text contribution="{874B8BFD-1EF4-6008-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (red D)">橋桁(赤D)</text>
+				<text contribution="{874B8BFD-1EF4-6009-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (red E)">橋桁(赤E)</text>
+				<text contribution="{874B8BFD-1EF4-6010-9C5A-D0EA1049D28D}" field="name" source="Bridge girder (red F)">橋桁(赤F)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<depend on="FreeTrain.structure.piugin.2.shino" />
-		<title>建物総合コンバート　しの</title>
+		<title>Generic Structure Conversion: Shino</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{AE49208E-BEB2-4319-8477-F20E0BF1F1BB}-pict">
 			<picture src="shared/FreeTrain.structure.piugin.2.shino/koujyou1.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{AE49208E-BEB2-4319-8477-F20E0BF1F1BB}-gs">
-			<group>工場(大)</group>
+			<group>Factory (Large)</group>
 			<price>58000000</price>
 			<size>5,8</size>
 			<height>2</height>
@@ -24,6 +24,8 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
+				<text field="title" source="Generic Structure Conversion: Shino">建物総合コンバート　しの</text>
+				<text contribution="{AE49208E-BEB2-4319-8477-F20E0BF1F1BB}-gs" field="group" source="Factory (Large)">工場(大)</text>
 			</locale>
 		</localizations>
 	</plug-in>

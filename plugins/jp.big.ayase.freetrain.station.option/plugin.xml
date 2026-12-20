@@ -5,70 +5,70 @@
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01a}">
-			<name>橋上駅（通路用）</name>
+			<name>Bridge station (passage)</name>
 			<sprite>
 				<picture src="hasiue_a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01b}">
-			<name>橋上駅（右階段）</name>
+			<name>Bridge station (stairs-right)</name>
 			<sprite>
 				<picture src="hasiue_b.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01c}">
-			<name>橋上駅（左階段）</name>
+			<name>Bridge station (stairs-left)</name>
 			<sprite>
 				<picture src="hasiue_c.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01d}">
-			<name>橋上駅（右階段奥）</name>
+			<name>Bridge station (stairs-right behind)</name>
 			<sprite>
 				<picture src="hasiue_d.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01e}">
-			<name>橋上駅（左階段奥）</name>
+			<name>Bridge station (stairs-left behind)</name>
 			<sprite>
 				<picture src="hasiue_e.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01f}">
-			<name>橋上駅（通路用側壁あり）</name>
+			<name>Bridge station (passage, wall)</name>
 			<sprite>
 				<picture src="hasiue_f.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-02a}">
-			<name>ホーム屋根A1</name>
+			<name>Platform roof A1</name>
 			<sprite>
 				<picture src="yane_a1.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-02b}">
-			<name>ホーム屋根A2</name>
+			<name>Platform roof A2</name>
 			<sprite>
 				<picture src="yane_a2.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-02c}">
-			<name>ホーム屋根B1</name>
+			<name>Platform roof B1</name>
 			<sprite>
 				<picture src="yane_b1.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-02d}">
-			<name>ホーム屋根B2</name>
+			<name>Platform roof B2</name>
 			<sprite>
 				<picture src="yane_b2.png" />
 			</sprite>
@@ -78,6 +78,16 @@
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01a}" field="name" source="Bridge station (passage)">橋上駅（通路用）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01b}" field="name" source="Bridge station (stairs-right)">橋上駅（右階段）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01c}" field="name" source="Bridge station (stairs-left)">橋上駅（左階段）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01d}" field="name" source="Bridge station (stairs-right behind)">橋上駅（右階段奥）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01e}" field="name" source="Bridge station (stairs-left behind)">橋上駅（左階段奥）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-01f}" field="name" source="Bridge station (passage, wall)">橋上駅（通路用側壁あり）</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-02a}" field="name" source="Platform roof A1">ホーム屋根A1</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-02b}" field="name" source="Platform roof A2">ホーム屋根A2</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-02c}" field="name" source="Platform roof B1">ホーム屋根B1</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-StationOption-02d}" field="name" source="Platform roof B2">ホーム屋根B2</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -5,15 +5,14 @@
 		<depend on="shikashika.freetrain.traincar.locomotive" />
 		<depend on="shikashika.freetrain.traincar.passenger" />
 		<depend on="shikashika.freetrain.traincar.freight" />
-		<title>Trains (former Japanese National Railways)</title>
+		<title>Trains (Japanese National Railways)</title>
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-swallowangel}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 62</type>
-			<name>特急つばめ</name>
+			<name>Limited Express Tsubame</name>
 			<author>Shikashika</author>
-			<description>国鉄最大最後の旅客用機関車C62が牽引する、特急つばめです。客車はスハ44系で、最後尾には1等展望車を連結しています。
-		</description>
+			<description>Limited Express Tsubame hauled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 44 series passenger cars with a 1st-class observation car at the rear.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>120</amenity>
@@ -43,12 +42,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-hatukari-B}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 62</type>
-			<name>特急はつかり</name>
+			<name>Limited Express Hatsukari</name>
 			<author>Shikashika</author>
-			<description>国鉄最大最後の旅客用機関車C62が牽引する、特急はつかりです。客車は客車はスハ44系で、昭和39年以降の青に塗り替えられたものです。
-		</description>
+			<description>Limited Express Hatsukari hauled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 44 series passenger cars repainted in blue from 1964 onward.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>120</amenity>
@@ -80,12 +78,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 62</type>
-			<name>旧普通列車(茶)郵便車</name>
+			<name>Old Local Train (brown) Mail Car</name>
 			<author>Shikashika</author>
-			<description>国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、郵便車オユ10を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with an OYu 10 mail car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -114,12 +111,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani60}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 62</type>
-			<name>旧普通列車(茶)荷物車</name>
+			<name>Old Local Train (brown) Baggage Car</name>
 			<author>Shikashika</author>
-			<description>国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、荷物車マニ60を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with a MaNi 60 baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -148,12 +144,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 62</type>
-			<name>旧普通列車(茶)現金輸送荷物車</name>
+			<name>Old Local Train (brown) Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、最後尾に現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, with a MaNi 30 cash transport baggage car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -182,12 +177,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 62</type>
-			<name>旧普通列車(青)荷物車</name>
+			<name>Old Local Train (blue) Baggage Car</name>
 			<author>Shikashika</author>
-			<description>国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に荷物車を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses modernized SuHa 43 series passenger cars repainted in blue, with a baggage car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -216,12 +210,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-oyu10}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 62</type>
-			<name>旧普通列車(青)郵便車</name>
+			<name>Old Local Train (blue) Mail Car</name>
 			<author>Shikashika</author>
-			<description>国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に郵便車オユ10を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses modernized SuHa 43 series passenger cars repainted in blue, with an OYu 10 mail car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -250,12 +243,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 62</type>
-			<name>旧普通列車(青)現金輸送用荷物車</name>
+			<name>Old Local Train (blue) Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with a MaNi 30 cash transport baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -284,12 +276,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C57-ExpressTrain-yamagutigou}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 57</type>
-			<name>ＳＬ山口号(青)</name>
+			<name>SL Yamaguchi (blue)</name>
 			<author>Shikashika</author>
-			<description>貴婦人と呼ばれたC57が牽引するSL山口号です。C571号機には、白いラインが引かれ集煙装置が付けられています。客車は昭和44年に登場した12系の急行形客車を牽引しています。
-		</description>
+			<description>The SL Yamaguchi hauled by C57, nicknamed the "Noble Lady." Locomotive C57 1 features white trim lines and a smoke collector, hauling 12 series express passenger cars introduced in 1969.</description>
 			<fare>550</fare>
 			<price>40000000</price>
 			<amenity>120</amenity>
@@ -312,12 +303,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 57</type>
-			<name>旧普通列車(茶)郵便車</name>
+			<name>Old Local Train (brown) Mail Car</name>
 			<author>Shikashika</author>
-			<description>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、郵便車オユ10を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with an OYu 10 mail car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -346,12 +336,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani60}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 57</type>
-			<name>旧普通列車(茶)荷物車</name>
+			<name>Old Local Train (brown) Baggage Car</name>
 			<author>Shikashika</author>
-			<description>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、荷物車マニ60を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with a MaNi 60 baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -380,12 +369,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 57</type>
-			<name>旧普通列車(茶)現金輸送用荷物車</name>
+			<name>Old Local Train (brown) Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、最後尾に現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, with a MaNi 30 cash transport baggage car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -414,12 +402,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 57</type>
-			<name>旧普通列車(青)荷物車</name>
+			<name>Old Local Train (blue) Baggage Car</name>
 			<author>Shikashika</author>
-			<description>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に荷物車マニ60を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses modernized SuHa 43 series passenger cars repainted in blue, with a MaNi 60 baggage car coupled at the rear.</description>
 			<fare>500</fare>
 			<triprange>long</triprange>
 			<price>35000000</price>
@@ -448,12 +435,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-oyu10}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 57</type>
-			<name>旧普通列車(青)郵便車</name>
+			<name>Old Local Train (blue) Mail Car</name>
 			<author>Shikashika</author>
-			<description>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に郵便車オユ10を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses modernized SuHa 43 series passenger cars repainted in blue, with an OYu 10 mail car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -482,12 +468,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 57</type>
-			<name>旧普通列車(青)</name>
+			<name>Old Local Train (blue)</name>
 			<author>Shikashika</author>
-			<description>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with a MaNi 30 cash transport baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -516,12 +501,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>旧普通列車(茶)郵便車</name>
+			<name>Old Local Train (brown) Mail Car</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車のC58が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、郵便車オユ10を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with an OYu 10 mail car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -550,12 +534,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani60}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>旧普通列車(茶)荷物車</name>
+			<name>Old Local Train (brown) Baggage Car</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車のC58が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、荷物車マニ60を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with a MaNi 60 baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -584,12 +567,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>旧普通列車(茶)現金輸送用荷物車</name>
+			<name>Old Local Train (brown) Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車のC58が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、最後尾に現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, with a MaNi 30 cash transport baggage car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -618,12 +600,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>旧普通列車(青)荷物車</name>
+			<name>Old Local Train (blue) Baggage Car</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車のC58が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に荷物車を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses modernized SuHa 43 series passenger cars repainted in blue, with a baggage car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -652,12 +633,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-oyu10}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>旧普通列車(青)郵便車</name>
+			<name>Old Local Train (blue) Mail Car</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車のC58が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。郵便車オユ10を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with an OYu 10 mail car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -686,12 +666,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>旧普通列車(青)現金輸送用荷物車</name>
+			<name>Old Local Train (blue) Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車のC58が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses modernized SuHa 43 series passenger cars repainted in blue, with a MaNi 30 cash transport baggage car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -720,12 +699,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-swallowangel}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>特急つばめ</name>
+			<name>Limited Express Tsubame</name>
 			<author>Shikashika</author>
-			<description>昭和26年から製造された戦後初の急行旅客用機関車EF58が牽引する、特急つばめです。塗装はかつての電気機関車の標準色であったぶどう色です。客車はスハ44系で、最後尾には1等展望車を連結しています。
-		</description>
+			<description>Limited Express Tsubame hauled by EF58, the first postwar express passenger electric locomotive built from 1951, painted in the former standard dark brown livery for electric locomotives. Uses SuHa 44 series passenger cars with a 1st-class observation car at the rear.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>120</amenity>
@@ -759,12 +737,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-Pigeon-A}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>特急はと</name>
+			<name>Limited Express Hato</name>
 			<author>Shikashika</author>
-			<description>EF58(青大将色)が牽引する、特急はとです。客車はスハ44系で、青大将と呼ばれた淡緑色に塗装されています。昭和31年東海道全線電化に伴い新設されました。
-		</description>
+			<description>Limited Express Hato hauled by EF58 in Aodaisho livery. Uses SuHa 44 series passenger cars painted in the pale green livery nicknamed "Aodaisho," introduced in 1956 following the full electrification of the Tokaido Main Line.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>120</amenity>
@@ -798,12 +775,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-hatukari-B}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>特急はつかり</name>
+			<name>Limited Express Hatsukari</name>
 			<author>Shikashika</author>
-			<description>EF58(特急色)が牽引する、特急はつかりです。客車はスハ44系で、昭和39年以降の青に塗り替えられたものです。
-		</description>
+			<description>Limited Express Hatsukari hauled by EF58 in limited express livery. Uses SuHa 44 series passenger cars repainted in blue from 1964 onward.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>120</amenity>
@@ -838,12 +814,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Railroad-Train-EF58-LocalTrein}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>旧普通列車(茶)郵便車</name>
+			<name>Old Local Train (brown) Mail Car</name>
 			<author>Shikashika</author>
-			<description>EF58(ぶどう色)が牽引する、客車普通列車です。客車はスハ43系で、昔のぶどう色のものです。郵便車オユ10を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by EF58 (dark brown). Uses SuHa 43 series passenger cars in the classic dark brown livery, coupled with an OYu 10 mail car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -872,12 +847,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Railroad-Train-EF58-LocalTrein-mini60}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>旧普通列車(茶)荷物車</name>
+			<name>Old Local Train (brown) Baggage Car</name>
 			<author>Shikashika</author>
-			<description>EF58(ぶどう色)が牽引する、客車普通列車です。客車はスハ43系で、昔のぶどう色のものです。荷物車マニ60を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by EF58 (dark brown). Uses SuHa 43 series passenger cars in the classic dark brown livery, coupled with a MaNi 60 baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -906,12 +880,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Railroad-Train-EF58-LocalTrein-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>旧普通列車(茶)現金輸送用荷物車</name>
+			<name>Old Local Train (brown) Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>EF58(ぶどう色)が牽引する、客車普通列車です。客車はスハ43系で、昔のぶどう色のものです。現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by EF58 (dark brown). Uses SuHa 43 series passenger cars in the classic dark brown livery, coupled with a MaNi 30 cash transport baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -940,12 +913,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Railroad-Train-EF58-LocalTrein-B}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>旧普通列車(青)荷物車</name>
+			<name>Old Local Train (blue) Baggage Car</name>
 			<author>Shikashika</author>
-			<description>EF58(一般色)が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。荷物車マニ60を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by EF58 (standard livery). Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with a MaNi 60 baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -974,12 +946,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-oyu10}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>旧普通列車(青)郵便車</name>
+			<name>Old Local Train (blue) Mail Car</name>
 			<author>Shikashika</author>
-			<description>EF58(一般色)が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に郵便車オユ10を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by EF58 (standard livery). Uses modernized SuHa 43 series passenger cars repainted in blue, with an OYu 10 mail car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1008,12 +979,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>旧普通列車(青)現金輸送用荷物車</name>
+			<name>Old Local Train (blue) Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>EF58(一般色)が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by EF58 (standard livery). Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with a MaNi 30 cash transport baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1042,12 +1012,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-B-ex-LimitedExpressTrain-tugaru}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>特急津軽</name>
+			<name>Limited Express Tsugaru</name>
 			<author>Shikashika</author>
-			<description>EF58(一般色)が牽引する、特急津軽です。客車は14系特急形寝台客車と14系特急形客車の併結です。
-		</description>
+			<description>Limited Express Tsugaru hauled by EF58 (standard livery). Consists of 14 series limited express sleeping cars coupled with 14 series limited express seated coaches.</description>
 			<fare>850</fare>
 			<price>59500000</price>
 			<amenity>110</amenity>
@@ -1078,12 +1047,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-sakura}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 66</type>
-			<name>特急さくら</name>
+			<name>Limited Express Sakura</name>
 			<author>Shikashika</author>
-			<description>高速貨車用大型電気機関車EF66が牽引する、特急さくらです。客車は14系特急形寝台客車です。
-		</description>
+			<description>Limited Express Sakura hauled by EF66, a large high-speed freight electric locomotive. Uses 14 series limited express sleeping cars.</description>
 			<fare>1100</fare>
 			<price>77000000</price>
 			<amenity>120</amenity>
@@ -1118,12 +1086,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-hayabusa}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 66</type>
-			<name>特急はやぶさ</name>
+			<name>Limited Express Hayabusa</name>
 			<author>Shikashika</author>
-			<description>高速貨車用大型電気機関車EF66が牽引する、特急はやぶさです。客車は24系25形特急形寝台客車で、中間にロビーカーを連結しています。
-		</description>
+			<description>Limited Express Hayabusa hauled by EF66, a large high-speed freight electric locomotive. Uses 24 series Type 25 limited express sleeping cars with a lobby car in the middle.</description>
 			<fare>1100</fare>
 			<price>77000000</price>
 			<amenity>120</amenity>
@@ -1159,12 +1126,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-mani50}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>普通列車(50系)</name>
+			<name>Local Train (50 Series)</name>
 			<author>Shikashika</author>
-			<description>液体式ディーゼル機関車DD51が牽引する、客車普通列車です。客車は50系(オハ50、オハフ50)で、最後尾に荷物車マニ50を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by diesel-hydraulic locomotive DD51. Uses 50 series passenger cars (OHa 50 and OHaFu 50) with a MaNi 50 baggage car coupled at the rear.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1195,12 +1161,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-745-LocalTrein-50-mani50}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>745号機 普通列車(50系)</name>
+			<name>Engine no. 745 Local Train (50 Series)</name>
 			<author>Shikashika</author>
-			<description>三つ目(ヘッドライトが3灯ある)に改造された液体式ディーゼル機関車DD51-745号機が牽引する、客車普通列車です。客車は50系(オハ50、オハフ50)で、荷物車マニ50を併結しています。
-		</description>
+			<description>A locomotive-hauled local passenger train pulled by diesel-hydraulic locomotive DD51-745, modified into a "three-eyed" unit with three headlights. Uses 50 series passenger cars (OHa 50 and OHaFu 50) coupled with a MaNi 50 baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1232,12 +1197,11 @@
 		</contribution>
 		<!-- 貨物列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-D511115-Freight-Container}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>D 51</type>
-			<name>Container freight train</name>
+			<name>Container Freight Train</name>
 			<author>Shikashika</author>
-			<description>国鉄貨物用標準型機関車D51が牽引する、コンテナ貨物列車です。
-		</description>
+			<description>A container freight train hauled by D51, JNR's standard freight steam locomotive.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1280,12 +1244,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-D511115-Freight}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>D 51</type>
-			<name>荷物列車</name>
+			<name>Baggage Train</name>
 			<author>Shikashika</author>
-			<description>国鉄貨物用標準型機関車D51が牽引する、貨物列車です。最後尾に昭和50年に登場した車掌車を連結しています。
-		</description>
+			<description>A freight train hauled by D51, JNR's standard freight steam locomotive, with a caboose introduced in 1975 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1343,12 +1306,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-D51-Freight-Tank}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>D 51</type>
-			<name>タンカー列車</name>
+			<name>Tank Train</name>
 			<author>Shikashika</author>
-			<description>国鉄貨物用標準型機関車D51が牽引する、タンク貨物です。最後尾に昭和50年に登場した車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by D51, JNR's standard freight steam locomotive, with a caboose introduced in 1975 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1393,12 +1355,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-D51100-Freight}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>D 51</type>
-			<name>荷物列車(なめくじ)</name>
+			<name>Baggage Train (Namekuji)</name>
 			<author>Shikashika</author>
-			<description>煙突からスチームドームまでカバーされたなめくじドームタイプのD51が牽引する貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A freight train hauled by a "slug-dome" D51 with a streamlined casing from the chimney to the steam dome, with a caboose built from 1962 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1456,12 +1417,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>荷物列車</name>
+			<name>Baggage Train</name>
 			<author>Shikashika</author>
-			<description>国鉄客貨両用機関車C58が牽引する貨物です。ワキで編成しています。最後尾に緩急車を連結しています。
-		</description>
+			<description>A freight train hauled by JNR mixed-traffic locomotive C58, formed of WaKi boxcars with a brake van coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1497,12 +1457,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>荷物列車･現金輸送用荷物車</name>
+			<name>Baggage Train with Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>国鉄客貨両用機関車C58が牽引する貨物です。ワキで編成しています。現金輸送用荷物車マニ30や、最後尾に緩急車を連結しています。
-		</description>
+			<description>A freight train hauled by JNR mixed-traffic locomotive C58, formed of WaKi boxcars, including a MaNi 30 cash transport baggage car and a brake van at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1539,12 +1498,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-Freight-m}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>無蓋貨物列車</name>
+			<name>Open Freight Train</name>
 			<author>Shikashika</author>
-			<description>国鉄客貨両用機関車C58が牽引する、無蓋貨車です。最後尾には昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。
-		</description>
+			<description>An open-wagon freight train hauled by JNR mixed-traffic locomotive C58, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1574,12 +1532,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-Freight-long}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>長物輸送列車</name>
+			<name>Flatcar Train</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車C58が牽引する、長物輸送貨車(積荷は制作中の為、空荷)です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A long-load flatcar train hauled by mixed-traffic locomotive C58 (currently running empty as the cargo is still in progress), with a caboose built from 1962 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1608,12 +1565,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-Freight}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>貨物列車</name>
+			<name>Freight Train</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車C58が牽引する貨物です。最後尾に昭和50年に登場した車掌車を連結しています。
-		</description>
+			<description>A freight train hauled by mixed-traffic locomotive C58, with a caboose introduced in 1975 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1672,12 +1628,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-Freight-Tank}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>タンカー列車</name>
+			<name>Tank Train</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車C58が牽引する、タンク貨物です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by mixed-traffic locomotive C58, with a caboose built from 1962 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1722,12 +1677,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-C58-Freight-Test}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>C 58</type>
-			<name>テスト貨物</name>
+			<name>Test Freight</name>
 			<author>Shikashika</author>
-			<description>客貨両用機関車C58が牽引する、貨車製作用テスト列車です。制作中の貨車のテスト走行に使用しています。
-		</description>
+			<description>A freight-car development test train hauled by mixed-traffic locomotive C58, used for test runs of freight cars under construction.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1801,12 +1755,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-Freight-takara}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>コンテナ特急貨物たから</name>
+			<name>Container Limited Express Freight Takara</name>
 			<author>Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、コンテナ特急貨物列車たからです。コンテナと同じ色に塗られた車掌車を牽引しています。
-		</description>
+			<description>The Takara limited express container freight train hauled by heavy freight electric locomotive EH10, pulling a caboose painted to match the containers.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -1846,12 +1799,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>荷物列車</name>
+			<name>Baggage Train</name>
 			<author>Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、荷物列車です。
-		</description>
+			<description>A baggage train hauled by heavy freight electric locomotive EH10.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -1903,12 +1855,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>荷物列車･現金輸送用荷物車</name>
+			<name>Baggage Train with Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、荷物列車です。現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A baggage train hauled by heavy freight electric locomotive EH10, coupled with a MaNi 30 cash transport baggage car.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -1961,12 +1912,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-Freight-FreightLiner-Tank}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>タンカー列車</name>
+			<name>Tank Train</name>
 			<author>Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、タンク貨物です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by heavy freight electric locomotive EH10, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -2013,12 +1963,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-takara}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>*2コンテナ特急貨物たから</name>
+			<name>*2 Container Limited Express Freight Takara</name>
 			<author>Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、コンテナ特急貨物列車たからです。コンテナと同じ色に塗られた車掌車を牽引しています。
-		</description>
+			<description>The Takara limited express container freight train hauled by heavy freight electric locomotive EH10, pulling a caboose painted to match the containers.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -2059,12 +2008,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>*2荷物列車</name>
+			<name>*2 Baggage Train</name>
 			<author>Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、荷物列車です。
-		</description>
+			<description>A baggage train hauled by heavy freight electric locomotive EH10.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -2117,12 +2065,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>*2荷物列車･現金輸送用荷物車</name>
+			<name>*2 Baggage Train with Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、荷物列車です。現金輸送用荷物車マニ30を併結しています。
-		</description>
+			<description>A baggage train hauled by heavy freight electric locomotive EH10, coupled with a MaNi 30 cash transport baggage car.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -2176,12 +2123,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-FreightLiner-Tank}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>*2タンカー列車</name>
+			<name>*2 Tank Train</name>
 			<author>Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、タンク貨物です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by heavy freight electric locomotive EH10, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -2229,12 +2175,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF66-Freight-Freshfish}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 66</type>
-			<name>鮮魚特急貨物(とびうお号)</name>
+			<name>Fresh Fish Limited Express Freight Tobiuo</name>
 			<author>Shikashika</author>
-			<description>高速貨車用大型電気機関車EF66が牽引する、鮮魚特急貨物(通称とびうお号)です。冷凍魚や鮮魚輸送用の大型冷蔵車の編成で、前後に緩急車を連結しています。
-		</description>
+			<description>The Fresh Fish Express Freight (commonly known as Tobiuo), hauled by large high-speed freight electric locomotive EF66. Formed of large refrigerator cars for frozen and fresh fish, with brake vans coupled at both ends.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -2264,12 +2209,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner-Tank}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 66</type>
-			<name>タンカー列車</name>
+			<name>Tank Train</name>
 			<author>Shikashika</author>
-			<description>高速貨車用大型電気機関車EF66が牽引する、タンク貨物です。最後尾に昭和50年に登場した車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by large high-speed freight electric locomotive EF66, with a caboose introduced in 1975 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -2316,12 +2260,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 66</type>
-			<name>フレートライナー</name>
+			<name>Freight Liner</name>
 			<author>Shikashika</author>
-			<description>高速貨車用大型電気機関車EF66が牽引する、コンテナ貨物列車です。
-		</description>
+			<description>A container freight train hauled by large high-speed freight electric locomotive EF66.</description>
 			<fare>0</fare>
 			<price>42000000</price>
 			<amenity>100</amenity>
@@ -2362,12 +2305,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>荷物列車(デッキ付)</name>
+			<name>Baggage Train (with deck)</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF58(デッキ付)が牽引する、荷物列車です。最後尾に緩急車を連結しています。貨物ならFE18かもしれませんが…。
-		</description>
+			<description>A baggage train hauled by electric locomotive EF58 (with end decks), with a brake van coupled at the rear. For freight, it might really be an EF18, though...</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2405,12 +2347,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>荷物列車(デッキ付)現金輸送用荷物車</name>
+			<name>Baggage Train (with deck) with Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF58(デッキ付)が牽引する、荷物列車です。現金輸送用荷物車マニ30や、最後尾には緩急車を連結しています。貨物ならFE18かもしれませんが…。
-		</description>
+			<description>A baggage train hauled by electric locomotive EF58 (with end decks), coupled with a MaNi 30 cash transport baggage car and a brake van at the rear. For freight, it might really be an EF18, though...</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2449,12 +2390,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>荷物列車(茶)</name>
+			<name>Baggage Train (brown)</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF58(ぶどう色)が牽引する、荷物列車です。最後尾に緩急車を連結しています。
-		</description>
+			<description>A baggage train hauled by electric locomotive EF58 (dark brown), with a brake van coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2492,12 +2432,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>荷物列車(茶)現金輸送用荷物車</name>
+			<name>Baggage Train (brown) Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF58(ぶどう色)が牽引する、荷物列車です。現金輸送用荷物車マニ30や、最後尾には緩急車を連結しています。
-		</description>
+			<description>A baggage train hauled by electric locomotive EF58 (dark brown), coupled with a MaNi 30 cash transport baggage car and a brake van at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2536,12 +2475,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>急行荷物列車(青)</name>
+			<name>Express Baggage Train (blue)</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF58(一般色)が牽引する、急行荷物列車です。最後尾に緩急車を連結しています。
-		</description>
+			<description>An express baggage train hauled by electric locomotive EF58 (standard livery), with a brake van coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2578,12 +2516,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express-mani30}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>急行荷物列車(青)現金輸送用荷物車</name>
+			<name>Express Baggage Train (blue) with Cash Transport Car</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF58(一般色)が牽引する、急行荷物列車です。現金輸送用荷物車マニ30や、最後尾には緩急車を連結しています。
-		</description>
+			<description>An express baggage train hauled by electric locomotive EF58 (standard livery), coupled with a MaNi 30 cash transport baggage car and a brake van at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2621,12 +2558,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-FreightLiner}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>フレートライナー</name>
+			<name>Freight Liner</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF58(デッキ付)が牽引する、コンテナ貨物列車です。貨物ならFE18かもしれませんが…。
-		</description>
+			<description>A container freight train hauled by electric locomotive EF58 (with end decks). For freight, it might really be an EF18, though...</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2667,12 +2603,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Container-koki10000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>303号機 コンテナ貨物列車</name>
+			<name>Engine no. 303 Container Freight Train</name>
 			<author>Shikashika</author>
-			<description>関門海底トンネル区間用に煙害対策がされた交直両用電気機関車EF81(ステンレス無塗装)が牽引する、コンテナ貨物列車です。
-		</description>
+			<description>A container freight train hauled by dual-voltage electric locomotive EF81 (unpainted stainless steel), built with salt-corrosion protection for the Kanmon Undersea Tunnel section.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2740,12 +2675,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Tank-kaki43000-yo8000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>303号機 タンカー列車</name>
+			<name>Engine no. 303 Tank Train</name>
 			<author>Shikashika</author>
-			<description>関門海底トンネル区間用に煙害対策がされた交直両用電気機関車EF81(ステンレス無塗装)が牽引する、タンク貨物です。最後尾に昭和50年に登場した車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by dual-voltage electric locomotive EF81 (unpainted stainless steel), built with salt-corrosion protection for the Kanmon Undersea Tunnel section, with a caboose introduced in 1975 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2790,12 +2724,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-m-toki25000-yo5000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>303号機 無蓋貨物列車</name>
+			<name>Engine no. 303 Open Freight Train</name>
 			<author>Shikashika</author>
-			<description>関門海底トンネル区間用に煙害対策がされた交直両用電気機関車EF81(ステンレス無塗装)が牽引する、無蓋貨車です。最後尾には昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。
-		</description>
+			<description>An open-wagon freight train hauled by dual-voltage electric locomotive EF81 (unpainted stainless steel), built with salt-corrosion protection for the Kanmon Undersea Tunnel section, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2824,12 +2757,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Container-koki10000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>302号機 コンテナ貨物列車</name>
+			<name>Engine no. 302 Container Freight Train</name>
 			<author>Shikashika</author>
-			<description>交直両用電気機関車EF81(ステンレス赤13号塗装)が牽引する、コンテナ貨物列車です。元々は関門海底トンネル区間用でしたが、常磐線転属で塗装されました。
-		</description>
+			<description>A container freight train hauled by dual-voltage electric locomotive EF81 (stainless body painted in Red No. 13). Originally built for the Kanmon Undersea Tunnel section, it was painted when transferred to the Joban Line.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2897,12 +2829,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Tank-kaki43000-yo5000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>302号機 タンカー列車</name>
+			<name>Engine no. 302 Tank Train</name>
 			<author>Shikashika</author>
-			<description>交直両用電気機関車EF81(ステンレス赤13号塗装)が牽引する、タンク貨物です。元々は関門海底トンネル区間用でしたが、常磐線転属で塗装されました。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by dual-voltage electric locomotive EF81 (stainless body painted in Red No. 13). Originally built for the Kanmon Undersea Tunnel section, it was painted when transferred to the Joban Line. A caboose upgraded in 1959 to a maximum permitted speed of 85 km/h is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2947,12 +2878,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-m-toki25000-yo8000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>302号機 無蓋貨物列車</name>
+			<name>Engine no. 302 Open Freight Train</name>
 			<author>Shikashika</author>
-			<description>交直両用電気機関車EF81(ステンレス赤13号塗装)が牽引する、無蓋貨車です。元々は関門海底トンネル区間用でしたが、常磐線転属で塗装されました。最後尾に昭和50年に登場した車掌車を連結しています。
-		</description>
+			<description>An open-wagon freight train hauled by dual-voltage electric locomotive EF81 (stainless body painted in Red No. 13). Originally built for the Kanmon Undersea Tunnel section, it was painted when transferred to the Joban Line. A caboose introduced in 1975 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -2981,12 +2911,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Container-koki10000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>81号機 コンテナ貨物列車</name>
+			<name>Engine no. 81 Container Freight Train</name>
 			<author>Shikashika</author>
-			<description>交直両用電気機関車EF81(81号機お召し塗装)が牽引する、コンテナ貨物列車です。
-		</description>
+			<description>A container freight train hauled by dual-voltage electric locomotive EF81 (No. 81 Imperial Train livery).</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3053,12 +2982,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Tank-kaki43000-yo6000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>81号機 タンカー列車</name>
+			<name>Engine no. 81 Tank Train</name>
 			<author>Shikashika</author>
-			<description>交直両用電気機関車EF81(81号機お召し塗装)が牽引する、タンク貨物です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by dual-voltage electric locomotive EF81 (No. 81 Imperial Train livery), with a caboose built from 1962 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3100,12 +3028,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-m-toki25000-yo5000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>EF 81</type>
-			<name>81号機 無蓋貨物列車</name>
+			<name>Engine no. 81 Open Freight Train</name>
 			<author>Shikashika</author>
-			<description>交直両用電気機関車EF81(81号機お召し塗装)が牽引する、無蓋貨車です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。
-		</description>
+			<description>An open-wagon freight train hauled by dual-voltage electric locomotive EF81 (No. 81 Imperial Train livery), with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3134,12 +3061,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Container-koki10000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>745号機 コンテナ貨物列車</name>
+			<name>Engine no. 745 Container Freight Train</name>
 			<author>Shikashika</author>
-			<description>三つ目(ヘッドライトが3灯ある)に改造された液体式ディーゼル機関車DD51-745号機が牽引する、コンテナ貨物列車です。
-		</description>
+			<description>A container freight train hauled by diesel-hydraulic locomotive DD51-745, modified into a "three-eyed" unit with three headlights.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3208,12 +3134,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Tank-kaki43000-yo5000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>745号機 タンカー列車</name>
+			<name>Engine no. 745 Tank Train</name>
 			<author>Shikashika</author>
-			<description>三つ目(ヘッドライトが3灯ある)に改造された液体式ディーゼル機関車DD51-745号機が牽引する、タンク貨物です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by diesel-hydraulic locomotive DD51-745, modified into a "three-eyed" unit with three headlights, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3260,12 +3185,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-m-toki250000-yo6000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>745号機 無蓋貨物列車</name>
+			<name>Engine no. 745 Open Freight Train</name>
 			<author>Shikashika</author>
-			<description>三つ目(ヘッドライトが3灯ある)に改造された液体式ディーゼル機関車DD51-745号機が牽引する、無蓋貨車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>An open-wagon freight train hauled by diesel-hydraulic locomotive DD51-745, modified into a "three-eyed" unit with three headlights, with a caboose built from 1962 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3300,12 +3224,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Container-koki10000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>ユーロライナー コンテナ貨物列車</name>
+			<name>Euro Liner Container Freight Train</name>
 			<author>Shikashika</author>
-			<description>液体式ディーゼル機関車DD51(ユーロライナー)が牽引する、コンテナ貨物列車です。
-		</description>
+			<description>A container freight train hauled by diesel-hydraulic locomotive DD51 (Euroliner livery).</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3373,12 +3296,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Tank-kaki43000-yo8000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>ユーロライナー タンカー列車</name>
+			<name>Euro Liner Tank Train</name>
 			<author>Shikashika</author>
-			<description>液体式ディーゼル機関車DD51(ユーロライナー)が牽引する、タンク貨物です。最後尾に昭和50年に登場した車掌車を連結しています。
-		</description>
+			<description>A tank freight train hauled by diesel-hydraulic locomotive DD51 (Euroliner livery), with a caboose introduced in 1975 coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3425,12 +3347,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-m-toki25000-yo5000}">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 51</type>
-			<name>ユーロライナー 無蓋貨物列車</name>
+			<name>Euro Liner Open Freight Train</name>
 			<author>Shikashika</author>
-			<description>液体式ディーゼル機関車DD51(ユーロライナー)が牽引する、無蓋貨車です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。
-		</description>
+			<description>An open-wagon freight train hauled by diesel-hydraulic locomotive DD51 (Euroliner livery), with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -3470,166 +3391,323 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shikashika">しかしか</text>
-				<text field="title" source="Trains (former Japanese National Railways)">列車(旧日本国有鉄道)</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-swallowangel}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text field="title" source="Trains (Japanese National Railways)">列車(旧日本国有鉄道)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-swallowangel}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-swallowangel}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-hatukari-B}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-hatukari-B}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-hatukari-B}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani60}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani60}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani60}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-oyu10}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-oyu10}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-oyu10}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-ExpressTrain-yamagutigou}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-ExpressTrain-yamagutigou}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-ExpressTrain-yamagutigou}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani60}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani60}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani60}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-oyu10}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-oyu10}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-oyu10}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani60}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani60}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani60}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-oyu10}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-oyu10}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-oyu10}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-swallowangel}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-swallowangel}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-swallowangel}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-Pigeon-A}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-Pigeon-A}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-Pigeon-A}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-hatukari-B}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-hatukari-B}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-hatukari-B}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mini60}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mini60}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mini60}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-oyu10}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-oyu10}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-oyu10}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-ex-LimitedExpressTrain-tugaru}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-ex-LimitedExpressTrain-tugaru}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-ex-LimitedExpressTrain-tugaru}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-sakura}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-sakura}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-sakura}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-hayabusa}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-hayabusa}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-hayabusa}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-mani50}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-mani50}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-mani50}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-LocalTrein-50-mani50}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-LocalTrein-50-mani50}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-LocalTrein-50-mani50}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight-Container}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight-Container}" field="name" source="Container freight train">コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight-Container}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight-Container}" field="name" source="Container Freight Train">コンテナ貨物列車</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight-Container}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-D51-Freight-Tank}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D51-Freight-Tank}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-D51-Freight-Tank}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-D51100-Freight}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D51100-Freight}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-D51100-Freight}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-m}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-m}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-m}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-long}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-long}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-long}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Tank}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Tank}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Tank}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Test}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Test}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Test}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-takara}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-takara}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-takara}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-FreightLiner-Tank}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-FreightLiner-Tank}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-FreightLiner-Tank}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-takara}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-takara}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-takara}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-FreightLiner-Tank}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-FreightLiner-Tank}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-FreightLiner-Tank}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-Freshfish}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-Freshfish}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-Freshfish}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner-Tank}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner-Tank}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner-Tank}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express-mani30}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express-mani30}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express-mani30}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-FreightLiner}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-FreightLiner}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-FreightLiner}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Container-koki10000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Container-koki10000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Container-koki10000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Tank-kaki43000-yo8000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Tank-kaki43000-yo8000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Tank-kaki43000-yo8000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-m-toki25000-yo5000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-m-toki25000-yo5000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-m-toki25000-yo5000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Container-koki10000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Container-koki10000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Container-koki10000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Tank-kaki43000-yo5000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Tank-kaki43000-yo5000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Tank-kaki43000-yo5000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-m-toki25000-yo8000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-m-toki25000-yo8000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-m-toki25000-yo8000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Container-koki10000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Container-koki10000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Container-koki10000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Tank-kaki43000-yo6000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Tank-kaki43000-yo6000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Tank-kaki43000-yo6000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-m-toki25000-yo5000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-m-toki25000-yo5000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-m-toki25000-yo5000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Container-koki10000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Container-koki10000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Container-koki10000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Tank-kaki43000-yo5000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Tank-kaki43000-yo5000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Tank-kaki43000-yo5000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-m-toki250000-yo6000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-m-toki250000-yo6000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-m-toki250000-yo6000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Container-koki10000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Container-koki10000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Container-koki10000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Tank-kaki43000-yo8000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Tank-kaki43000-yo8000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Tank-kaki43000-yo8000}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-m-toki25000-yo5000}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-m-toki25000-yo5000}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-m-toki25000-yo5000}" field="author" source="Shikashika">しかしか</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight}" field="name" source="Baggage Train">荷物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight}" field="description" source="A freight train hauled by D51, JNR's standard freight steam locomotive, with a caboose introduced in 1975 coupled at the rear.">国鉄貨物用標準型機関車D51が牽引する、貨物列車です。最後尾に昭和50年に登場した車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local}" field="name" source="Baggage Train">荷物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local}" field="description" source="A freight train hauled by JNR mixed-traffic locomotive C58, formed of WaKi boxcars with a brake van coupled at the rear.">国鉄客貨両用機関車C58が牽引する貨物です。ワキで編成しています。最後尾に緩急車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local}" field="name" source="Baggage Train">荷物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local}" field="description" source="A baggage train hauled by heavy freight electric locomotive EH10.">重貨物用電気機関車EH10が牽引する、荷物列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-swallowangel}" field="name" source="Limited Express Tsubame">特急つばめ</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-swallowangel}" field="description" source="Limited Express Tsubame hauled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 44 series passenger cars with a 1st-class observation car at the rear.">国鉄最大最後の旅客用機関車C62が牽引する、特急つばめです。客車はスハ44系で、最後尾には1等展望車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-swallowangel}" field="name" source="Limited Express Tsubame">特急つばめ</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-swallowangel}" field="description" source="Limited Express Tsubame hauled by EF58, the first postwar express passenger electric locomotive built from 1951, painted in the former standard dark brown livery for electric locomotives. Uses SuHa 44 series passenger cars with a 1st-class observation car at the rear.">昭和26年から製造された戦後初の急行旅客用機関車EF58が牽引する、特急つばめです。塗装はかつての電気機関車の標準色であったぶどう色です。客車はスハ44系で、最後尾には1等展望車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-hatukari-B}" field="name" source="Limited Express Hatsukari">特急はつかり</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LimitedExpressTrain-hatukari-B}" field="description" source="Limited Express Hatsukari hauled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 44 series passenger cars repainted in blue from 1964 onward.">国鉄最大最後の旅客用機関車C62が牽引する、特急はつかりです。客車は客車はスハ44系で、昭和39年以降の青に塗り替えられたものです。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-hatukari-B}" field="name" source="Limited Express Hatsukari">特急はつかり</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-hatukari-B}" field="description" source="Limited Express Hatsukari hauled by EF58 in limited express livery. Uses SuHa 44 series passenger cars repainted in blue from 1964 onward.">EF58(特急色)が牽引する、特急はつかりです。客車はスハ44系で、昭和39年以降の青に塗り替えられたものです。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein}" field="name" source="Old Local Train (brown) Mail Car">旧普通列車(茶)郵便車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein}" field="description" source="A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with an OYu 10 mail car.">国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、郵便車オユ10を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein}" field="name" source="Old Local Train (brown) Mail Car">旧普通列車(茶)郵便車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein}" field="description" source='A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with an OYu 10 mail car.'>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、郵便車オユ10を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein}" field="name" source="Old Local Train (brown) Mail Car">旧普通列車(茶)郵便車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein}" field="description" source="A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with an OYu 10 mail car.">客貨両用機関車のC58が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、郵便車オユ10を併結しています。</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein}" field="name" source="Old Local Train (brown) Mail Car">旧普通列車(茶)郵便車</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein}" field="description" source="A locomotive-hauled local passenger train pulled by EF58 (dark brown). Uses SuHa 43 series passenger cars in the classic dark brown livery, coupled with an OYu 10 mail car.">EF58(ぶどう色)が牽引する、客車普通列車です。客車はスハ43系で、昔のぶどう色のものです。郵便車オユ10を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani60}" field="name" source="Old Local Train (brown) Baggage Car">旧普通列車(茶)荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani60}" field="description" source="A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with a MaNi 60 baggage car.">国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、荷物車マニ60を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani60}" field="name" source="Old Local Train (brown) Baggage Car">旧普通列車(茶)荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani60}" field="description" source='A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with a MaNi 60 baggage car.'>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、荷物車マニ60を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani60}" field="name" source="Old Local Train (brown) Baggage Car">旧普通列車(茶)荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani60}" field="description" source="A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, coupled with a MaNi 60 baggage car.">客貨両用機関車のC58が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、荷物車マニ60を併結しています。</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mini60}" field="name" source="Old Local Train (brown) Baggage Car">旧普通列車(茶)荷物車</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mini60}" field="description" source="A locomotive-hauled local passenger train pulled by EF58 (dark brown). Uses SuHa 43 series passenger cars in the classic dark brown livery, coupled with a MaNi 60 baggage car.">EF58(ぶどう色)が牽引する、客車普通列車です。客車はスハ43系で、昔のぶどう色のものです。荷物車マニ60を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani30}" field="name" source="Old Local Train (brown) Cash Transport Car">旧普通列車(茶)現金輸送荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-mani30}" field="description" source="A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, with a MaNi 30 cash transport baggage car coupled at the rear.">国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、最後尾に現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B}" field="name" source="Old Local Train (blue) Baggage Car">旧普通列車(青)荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B}" field="description" source="A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses modernized SuHa 43 series passenger cars repainted in blue, with a baggage car coupled at the rear.">国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に荷物車を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B}" field="name" source="Old Local Train (blue) Baggage Car">旧普通列車(青)荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B}" field="description" source='A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses modernized SuHa 43 series passenger cars repainted in blue, with a MaNi 60 baggage car coupled at the rear.'>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に荷物車マニ60を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B}" field="name" source="Old Local Train (blue) Baggage Car">旧普通列車(青)荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B}" field="description" source="A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses modernized SuHa 43 series passenger cars repainted in blue, with a baggage car coupled at the rear.">客貨両用機関車のC58が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に荷物車を併結しています。</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B}" field="name" source="Old Local Train (blue) Baggage Car">旧普通列車(青)荷物車</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B}" field="description" source="A locomotive-hauled local passenger train pulled by EF58 (standard livery). Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with a MaNi 60 baggage car.">EF58(一般色)が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。荷物車マニ60を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-oyu10}" field="name" source="Old Local Train (blue) Mail Car">旧普通列車(青)郵便車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-oyu10}" field="description" source="A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses modernized SuHa 43 series passenger cars repainted in blue, with an OYu 10 mail car coupled at the rear.">国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に郵便車オユ10を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-oyu10}" field="name" source="Old Local Train (blue) Mail Car">旧普通列車(青)郵便車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-oyu10}" field="description" source='A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses modernized SuHa 43 series passenger cars repainted in blue, with an OYu 10 mail car coupled at the rear.'>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に郵便車オユ10を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-oyu10}" field="name" source="Old Local Train (blue) Mail Car">旧普通列車(青)郵便車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-oyu10}" field="description" source="A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with an OYu 10 mail car.">客貨両用機関車のC58が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。郵便車オユ10を併結しています。</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-oyu10}" field="name" source="Old Local Train (blue) Mail Car">旧普通列車(青)郵便車</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-oyu10}" field="description" source="A locomotive-hauled local passenger train pulled by EF58 (standard livery). Uses modernized SuHa 43 series passenger cars repainted in blue, with an OYu 10 mail car coupled at the rear.">EF58(一般色)が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に郵便車オユ10を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-mani30}" field="name" source="Old Local Train (blue) Cash Transport Car">旧普通列車(青)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C622-LocalTrein-B-mani30}" field="description" source="A locomotive-hauled local passenger train pulled by C62, JNR's largest and last passenger steam locomotive. Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with a MaNi 30 cash transport baggage car.">国鉄最大最後の旅客用機関車C62が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-mani30}" field="name" source="Old Local Train (blue) Cash Transport Car">旧普通列車(青)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-B-mani30}" field="description" source="A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses modernized SuHa 43 series passenger cars repainted in blue, with a MaNi 30 cash transport baggage car coupled at the rear.">客貨両用機関車のC58が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。最後尾に現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-mani30}" field="name" source="Old Local Train (blue) Cash Transport Car">旧普通列車(青)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-B-mani30}" field="description" source="A locomotive-hauled local passenger train pulled by EF58 (standard livery). Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with a MaNi 30 cash transport baggage car.">EF58(一般色)が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-ExpressTrain-yamagutigou}" field="name" source="SL Yamaguchi (blue)">ＳＬ山口号(青)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-ExpressTrain-yamagutigou}" field="description" source='The SL Yamaguchi hauled by C57, nicknamed the "Noble Lady." Locomotive C57 1 features white trim lines and a smoke collector, hauling 12 series express passenger cars introduced in 1969.'>貴婦人と呼ばれたC57が牽引するSL山口号です。C571号機には、白いラインが引かれ集煙装置が付けられています。客車は昭和44年に登場した12系の急行形客車を牽引しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani30}" field="name" source="Old Local Train (brown) Cash Transport Car">旧普通列車(茶)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-mani30}" field="description" source='A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, with a MaNi 30 cash transport baggage car coupled at the rear.'>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、最後尾に現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani30}" field="name" source="Old Local Train (brown) Cash Transport Car">旧普通列車(茶)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-LocalTrein-mani30}" field="description" source="A locomotive-hauled local passenger train pulled by the mixed-traffic locomotive C58. Uses SuHa 43 series express 3rd-class coaches (including brake coaches) built from 1951, with a MaNi 30 cash transport baggage car coupled at the rear.">客貨両用機関車のC58が牽引する、客車普通列車です。客車は昭和26年から製造された急行用3等車(3等緩急車)スハ43系で、最後尾に現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mani30}" field="name" source="Old Local Train (brown) Cash Transport Car">旧普通列車(茶)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Railroad-Train-EF58-LocalTrein-mani30}" field="description" source="A locomotive-hauled local passenger train pulled by EF58 (dark brown). Uses SuHa 43 series passenger cars in the classic dark brown livery, coupled with a MaNi 30 cash transport baggage car.">EF58(ぶどう色)が牽引する、客車普通列車です。客車はスハ43系で、昔のぶどう色のものです。現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-mani30}" field="name" source="Old Local Train (blue)">旧普通列車(青)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C57-LocalTrein-B-mani30}" field="description" source='A locomotive-hauled local passenger train pulled by C57, nicknamed the "Noble Lady." Uses modernized SuHa 43 series passenger cars repainted in blue, coupled with a MaNi 30 cash transport baggage car.'>貴婦人と呼ばれたC57が牽引する、客車普通列車です。客車はスハ43系で、改良を施して青に塗り替えられたものです。現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-Pigeon-A}" field="name" source="Limited Express Hato">特急はと</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-LimitedExpressTrain-Pigeon-A}" field="description" source='Limited Express Hato hauled by EF58 in Aodaisho livery. Uses SuHa 44 series passenger cars painted in the pale green livery nicknamed "Aodaisho," introduced in 1956 following the full electrification of the Tokaido Main Line.'>EF58(青大将色)が牽引する、特急はとです。客車はスハ44系で、青大将と呼ばれた淡緑色に塗装されています。昭和31年東海道全線電化に伴い新設されました。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-ex-LimitedExpressTrain-tugaru}" field="name" source="Limited Express Tsugaru">特急津軽</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-ex-LimitedExpressTrain-tugaru}" field="description" source="Limited Express Tsugaru hauled by EF58 (standard livery). Consists of 14 series limited express sleeping cars coupled with 14 series limited express seated coaches.">EF58(一般色)が牽引する、特急津軽です。客車は14系特急形寝台客車と14系特急形客車の併結です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-sakura}" field="name" source="Limited Express Sakura">特急さくら</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-sakura}" field="description" source="Limited Express Sakura hauled by EF66, a large high-speed freight electric locomotive. Uses 14 series limited express sleeping cars.">高速貨車用大型電気機関車EF66が牽引する、特急さくらです。客車は14系特急形寝台客車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-hayabusa}" field="name" source="Limited Express Hayabusa">特急はやぶさ</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-LimitedExpressTrain-hayabusa}" field="description" source="Limited Express Hayabusa hauled by EF66, a large high-speed freight electric locomotive. Uses 24 series Type 25 limited express sleeping cars with a lobby car in the middle.">高速貨車用大型電気機関車EF66が牽引する、特急はやぶさです。客車は24系25形特急形寝台客車で、中間にロビーカーを連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-mani50}" field="name" source="Local Train (50 Series)">普通列車(50系)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-LocalTrein-50-mani50}" field="description" source="A locomotive-hauled local passenger train pulled by diesel-hydraulic locomotive DD51. Uses 50 series passenger cars (OHa 50 and OHaFu 50) with a MaNi 50 baggage car coupled at the rear.">液体式ディーゼル機関車DD51が牽引する、客車普通列車です。客車は50系(オハ50、オハフ50)で、最後尾に荷物車マニ50を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-LocalTrein-50-mani50}" field="name" source="Engine no. 745 Local Train (50 Series)">745号機 普通列車(50系)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-LocalTrein-50-mani50}" field="description" source='A locomotive-hauled local passenger train pulled by diesel-hydraulic locomotive DD51-745, modified into a "three-eyed" unit with three headlights. Uses 50 series passenger cars (OHa 50 and OHaFu 50) coupled with a MaNi 50 baggage car.'>三つ目(ヘッドライトが3灯ある)に改造された液体式ディーゼル機関車DD51-745号機が牽引する、客車普通列車です。客車は50系(オハ50、オハフ50)で、荷物車マニ50を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D511115-Freight-Container}" field="description" source="A container freight train hauled by D51, JNR's standard freight steam locomotive.">国鉄貨物用標準型機関車D51が牽引する、コンテナ貨物列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D51-Freight-Tank}" field="name" source="Tank Train">タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D51-Freight-Tank}" field="description" source="A tank freight train hauled by D51, JNR's standard freight steam locomotive, with a caboose introduced in 1975 coupled at the rear.">国鉄貨物用標準型機関車D51が牽引する、タンク貨物です。最後尾に昭和50年に登場した車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Tank}" field="name" source="Tank Train">タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Tank}" field="description" source="A tank freight train hauled by mixed-traffic locomotive C58, with a caboose built from 1962 coupled at the rear.">客貨両用機関車C58が牽引する、タンク貨物です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-FreightLiner-Tank}" field="name" source="Tank Train">タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-FreightLiner-Tank}" field="description" source="A tank freight train hauled by heavy freight electric locomotive EH10, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.">重貨物用電気機関車EH10が牽引する、タンク貨物です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner-Tank}" field="name" source="Tank Train">タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner-Tank}" field="description" source="A tank freight train hauled by large high-speed freight electric locomotive EF66, with a caboose introduced in 1975 coupled at the rear.">高速貨車用大型電気機関車EF66が牽引する、タンク貨物です。最後尾に昭和50年に登場した車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D51100-Freight}" field="name" source="Baggage Train (Namekuji)">荷物列車(なめくじ)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-D51100-Freight}" field="description" source='A freight train hauled by a "slug-dome" D51 with a streamlined casing from the chimney to the steam dome, with a caboose built from 1962 coupled at the rear.'>煙突からスチームドームまでカバーされたなめくじドームタイプのD51が牽引する貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local-mani30}" field="name" source="Baggage Train with Cash Transport Car">荷物列車･現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Local-mani30}" field="description" source="A freight train hauled by JNR mixed-traffic locomotive C58, formed of WaKi boxcars, including a MaNi 30 cash transport baggage car and a brake van at the rear.">国鉄客貨両用機関車C58が牽引する貨物です。ワキで編成しています。現金輸送用荷物車マニ30や、最後尾に緩急車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local-mani30}" field="name" source="Baggage Train with Cash Transport Car">荷物列車･現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-Local-mani30}" field="description" source="A baggage train hauled by heavy freight electric locomotive EH10, coupled with a MaNi 30 cash transport baggage car.">重貨物用電気機関車EH10が牽引する、荷物列車です。現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-m}" field="name" source="Open Freight Train">無蓋貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-m}" field="description" source="An open-wagon freight train hauled by JNR mixed-traffic locomotive C58, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.">国鉄客貨両用機関車C58が牽引する、無蓋貨車です。最後尾には昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-long}" field="name" source="Flatcar Train">長物輸送列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-long}" field="description" source="A long-load flatcar train hauled by mixed-traffic locomotive C58 (currently running empty as the cargo is still in progress), with a caboose built from 1962 coupled at the rear.">客貨両用機関車C58が牽引する、長物輸送貨車(積荷は制作中の為、空荷)です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight}" field="name" source="Freight Train">貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight}" field="description" source="A freight train hauled by mixed-traffic locomotive C58, with a caboose introduced in 1975 coupled at the rear.">客貨両用機関車C58が牽引する貨物です。最後尾に昭和50年に登場した車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Test}" field="name" source="Test Freight">テスト貨物</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-C58-Freight-Test}" field="description" source="A freight-car development test train hauled by mixed-traffic locomotive C58, used for test runs of freight cars under construction.">客貨両用機関車C58が牽引する、貨車製作用テスト列車です。制作中の貨車のテスト走行に使用しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-takara}" field="name" source="Container Limited Express Freight Takara">コンテナ特急貨物たから</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-Freight-takara}" field="description" source="The Takara limited express container freight train hauled by heavy freight electric locomotive EH10, pulling a caboose painted to match the containers.">重貨物用電気機関車EH10が牽引する、コンテナ特急貨物列車たからです。コンテナと同じ色に塗られた車掌車を牽引しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-takara}" field="description" source="The Takara limited express container freight train hauled by heavy freight electric locomotive EH10, pulling a caboose painted to match the containers.">重貨物用電気機関車EH10が牽引する、コンテナ特急貨物列車たからです。コンテナと同じ色に塗られた車掌車を牽引しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-takara}" field="name" source="*2 Container Limited Express Freight Takara">*2コンテナ特急貨物たから</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local}" field="description" source="A baggage train hauled by heavy freight electric locomotive EH10.">重貨物用電気機関車EH10が牽引する、荷物列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local}" field="name" source="*2 Baggage Train">*2荷物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local-mani30}" field="description" source="A baggage train hauled by heavy freight electric locomotive EH10, coupled with a MaNi 30 cash transport baggage car.">重貨物用電気機関車EH10が牽引する、荷物列車です。現金輸送用荷物車マニ30を併結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-Local-mani30}" field="name" source="*2 Baggage Train with Cash Transport Car">*2荷物列車･現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-FreightLiner-Tank}" field="description" source="A tank freight train hauled by heavy freight electric locomotive EH10, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.">重貨物用電気機関車EH10が牽引する、タンク貨物です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-FreightLiner-Tank}" field="name" source="*2 Tank Train">*2タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-Freshfish}" field="name" source="Fresh Fish Limited Express Freight Tobiuo">鮮魚特急貨物(とびうお号)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-Freshfish}" field="description" source="The Fresh Fish Express Freight (commonly known as Tobiuo), hauled by large high-speed freight electric locomotive EF66. Formed of large refrigerator cars for frozen and fresh fish, with brake vans coupled at both ends.">高速貨車用大型電気機関車EF66が牽引する、鮮魚特急貨物(通称とびうお号)です。冷凍魚や鮮魚輸送用の大型冷蔵車の編成で、前後に緩急車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner}" field="name" source="Freight Liner">フレートライナー</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF66-Freight-FreightLiner}" field="description" source="A container freight train hauled by large high-speed freight electric locomotive EF66.">高速貨車用大型電気機関車EF66が牽引する、コンテナ貨物列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-FreightLiner}" field="name" source="Freight Liner">フレートライナー</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-FreightLiner}" field="description" source="A container freight train hauled by electric locomotive EF58 (with end decks). For freight, it might really be an EF18, though...">電気機関車EF58(デッキ付)が牽引する、コンテナ貨物列車です。貨物ならFE18かもしれませんが…。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local}" field="name" source="Baggage Train (with deck)">荷物列車(デッキ付)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local}" field="description" source="A baggage train hauled by electric locomotive EF58 (with end decks), with a brake van coupled at the rear. For freight, it might really be an EF18, though...">電気機関車EF58(デッキ付)が牽引する、荷物列車です。最後尾に緩急車を連結しています。貨物ならFE18かもしれませんが…。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local-mani30}" field="name" source="Baggage Train (with deck) with Cash Transport Car">荷物列車(デッキ付)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Deck-Freight-Local-mani30}" field="description" source="A baggage train hauled by electric locomotive EF58 (with end decks), coupled with a MaNi 30 cash transport baggage car and a brake van at the rear. For freight, it might really be an EF18, though...">電気機関車EF58(デッキ付)が牽引する、荷物列車です。現金輸送用荷物車マニ30や、最後尾には緩急車を連結しています。貨物ならFE18かもしれませんが…。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local}" field="name" source="Baggage Train (brown)">荷物列車(茶)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local}" field="description" source="A baggage train hauled by electric locomotive EF58 (dark brown), with a brake van coupled at the rear.">電気機関車EF58(ぶどう色)が牽引する、荷物列車です。最後尾に緩急車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local-mani30}" field="name" source="Baggage Train (brown) Cash Transport Car">荷物列車(茶)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-Freight-Local-mani30}" field="description" source="A baggage train hauled by electric locomotive EF58 (dark brown), coupled with a MaNi 30 cash transport baggage car and a brake van at the rear.">電気機関車EF58(ぶどう色)が牽引する、荷物列車です。現金輸送用荷物車マニ30や、最後尾には緩急車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express}" field="name" source="Express Baggage Train (blue)">急行荷物列車(青)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express}" field="description" source="An express baggage train hauled by electric locomotive EF58 (standard livery), with a brake van coupled at the rear.">電気機関車EF58(一般色)が牽引する、急行荷物列車です。最後尾に緩急車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express-mani30}" field="name" source="Express Baggage Train (blue) with Cash Transport Car">急行荷物列車(青)現金輸送用荷物車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF58-B-Freight-express-mani30}" field="description" source="An express baggage train hauled by electric locomotive EF58 (standard livery), coupled with a MaNi 30 cash transport baggage car and a brake van at the rear.">電気機関車EF58(一般色)が牽引する、急行荷物列車です。現金輸送用荷物車マニ30や、最後尾には緩急車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Container-koki10000}" field="name" source="Engine no. 303 Container Freight Train">303号機 コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Container-koki10000}" field="description" source="A container freight train hauled by dual-voltage electric locomotive EF81 (unpainted stainless steel), built with salt-corrosion protection for the Kanmon Undersea Tunnel section.">関門海底トンネル区間用に煙害対策がされた交直両用電気機関車EF81(ステンレス無塗装)が牽引する、コンテナ貨物列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Tank-kaki43000-yo8000}" field="name" source="Engine no. 303 Tank Train">303号機 タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-Tank-kaki43000-yo8000}" field="description" source="A tank freight train hauled by dual-voltage electric locomotive EF81 (unpainted stainless steel), built with salt-corrosion protection for the Kanmon Undersea Tunnel section, with a caboose introduced in 1975 coupled at the rear.">関門海底トンネル区間用に煙害対策がされた交直両用電気機関車EF81(ステンレス無塗装)が牽引する、タンク貨物です。最後尾に昭和50年に登場した車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-m-toki25000-yo5000}" field="name" source="Engine no. 303 Open Freight Train">303号機 無蓋貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300s-Freight-m-toki25000-yo5000}" field="description" source="An open-wagon freight train hauled by dual-voltage electric locomotive EF81 (unpainted stainless steel), built with salt-corrosion protection for the Kanmon Undersea Tunnel section, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.">関門海底トンネル区間用に煙害対策がされた交直両用電気機関車EF81(ステンレス無塗装)が牽引する、無蓋貨車です。最後尾には昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Container-koki10000}" field="name" source="Engine no. 302 Container Freight Train">302号機 コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Container-koki10000}" field="description" source="A container freight train hauled by dual-voltage electric locomotive EF81 (stainless body painted in Red No. 13). Originally built for the Kanmon Undersea Tunnel section, it was painted when transferred to the Joban Line.">交直両用電気機関車EF81(ステンレス赤13号塗装)が牽引する、コンテナ貨物列車です。元々は関門海底トンネル区間用でしたが、常磐線転属で塗装されました。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Tank-kaki43000-yo5000}" field="name" source="Engine no. 302 Tank Train">302号機 タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-Tank-kaki43000-yo5000}" field="description" source="A tank freight train hauled by dual-voltage electric locomotive EF81 (stainless body painted in Red No. 13). Originally built for the Kanmon Undersea Tunnel section, it was painted when transferred to the Joban Line. A caboose upgraded in 1959 to a maximum permitted speed of 85 km/h is coupled at the rear.">交直両用電気機関車EF81(ステンレス赤13号塗装)が牽引する、タンク貨物です。元々は関門海底トンネル区間用でしたが、常磐線転属で塗装されました。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-m-toki25000-yo8000}" field="name" source="Engine no. 302 Open Freight Train">302号機 無蓋貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-300p-Freight-m-toki25000-yo8000}" field="description" source="An open-wagon freight train hauled by dual-voltage electric locomotive EF81 (stainless body painted in Red No. 13). Originally built for the Kanmon Undersea Tunnel section, it was painted when transferred to the Joban Line. A caboose introduced in 1975 is coupled at the rear.">交直両用電気機関車EF81(ステンレス赤13号塗装)が牽引する、無蓋貨車です。元々は関門海底トンネル区間用でしたが、常磐線転属で塗装されました。最後尾に昭和50年に登場した車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Container-koki10000}" field="name" source="Engine no. 81 Container Freight Train">81号機 コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Container-koki10000}" field="description" source="A container freight train hauled by dual-voltage electric locomotive EF81 (No. 81 Imperial Train livery).">交直両用電気機関車EF81(81号機お召し塗装)が牽引する、コンテナ貨物列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Tank-kaki43000-yo6000}" field="name" source="Engine no. 81 Tank Train">81号機 タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-Tank-kaki43000-yo6000}" field="description" source="A tank freight train hauled by dual-voltage electric locomotive EF81 (No. 81 Imperial Train livery), with a caboose built from 1962 coupled at the rear.">交直両用電気機関車EF81(81号機お召し塗装)が牽引する、タンク貨物です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-m-toki25000-yo5000}" field="name" source="Engine no. 81 Open Freight Train">81号機 無蓋貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-81-Freight-m-toki25000-yo5000}" field="description" source="An open-wagon freight train hauled by dual-voltage electric locomotive EF81 (No. 81 Imperial Train livery), with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.">交直両用電気機関車EF81(81号機お召し塗装)が牽引する、無蓋貨車です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Container-koki10000}" field="name" source="Engine no. 745 Container Freight Train">745号機 コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Container-koki10000}" field="description" source='A container freight train hauled by diesel-hydraulic locomotive DD51-745, modified into a "three-eyed" unit with three headlights.'>三つ目(ヘッドライトが3灯ある)に改造された液体式ディーゼル機関車DD51-745号機が牽引する、コンテナ貨物列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Tank-kaki43000-yo5000}" field="name" source="Engine no. 745 Tank Train">745号機 タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-Tank-kaki43000-yo5000}" field="description" source='A tank freight train hauled by diesel-hydraulic locomotive DD51-745, modified into a "three-eyed" unit with three headlights, with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.'>三つ目(ヘッドライトが3灯ある)に改造された液体式ディーゼル機関車DD51-745号機が牽引する、タンク貨物です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-m-toki250000-yo6000}" field="name" source="Engine no. 745 Open Freight Train">745号機 無蓋貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-745-Freight-m-toki250000-yo6000}" field="description" source='An open-wagon freight train hauled by diesel-hydraulic locomotive DD51-745, modified into a "three-eyed" unit with three headlights, with a caboose built from 1962 coupled at the rear.'>三つ目(ヘッドライトが3灯ある)に改造された液体式ディーゼル機関車DD51-745号機が牽引する、無蓋貨車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Container-koki10000}" field="name" source="Euro Liner Container Freight Train">ユーロライナー コンテナ貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Container-koki10000}" field="description" source="A container freight train hauled by diesel-hydraulic locomotive DD51 (Euroliner livery).">液体式ディーゼル機関車DD51(ユーロライナー)が牽引する、コンテナ貨物列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Tank-kaki43000-yo8000}" field="name" source="Euro Liner Tank Train">ユーロライナー タンカー列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-Tank-kaki43000-yo8000}" field="description" source="A tank freight train hauled by diesel-hydraulic locomotive DD51 (Euroliner livery), with a caboose introduced in 1975 coupled at the rear.">液体式ディーゼル機関車DD51(ユーロライナー)が牽引する、タンク貨物です。最後尾に昭和50年に登場した車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-m-toki25000-yo5000}" field="name" source="Euro Liner Open Freight Train">ユーロライナー 無蓋貨物列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-DD51-592-Freight-m-toki25000-yo5000}" field="description" source="An open-wagon freight train hauled by diesel-hydraulic locomotive DD51 (Euroliner livery), with a caboose upgraded in 1959 to a maximum permitted speed of 85 km/h coupled at the rear.">液体式ディーゼル機関車DD51(ユーロライナー)が牽引する、無蓋貨車です。最後尾に昭和34年に最高許容速度が85km/hに改造された車掌車を連結しています。</text>
 			</locale>
 		</localizations>
 	</plug-in>

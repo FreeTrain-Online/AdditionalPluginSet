@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>255系特急型電車車両プラグイン</title>
-		<author>Ichii</author>
+		<title>255 Series Limited Express Plug-in</title>
+		<author>Itchy</author>
 		<homepage>http://www.geocities.jp/cyber_express_1703d/freetrain/FT_plugin.html</homepage>
 		<!-- 255系先頭車 -->
 		<contribution type="trainCar" id="{187DF275-70DE-ec255-8F66-BF0E327B80CF}-h">
@@ -28,14 +28,14 @@
 		</contribution>
 		<contribution type="train" id="{187DF275-70DE-ec255-8F66-BF0E327B80CF}">
 			<company>JR East</company>
-			<type>255 series</type>
-			<name>房総ビューエクスプレス</name>
-			<author>Ichii</author>
-			<description>1993年、房総方面で活躍している183系の置き換え用として登場。
-南房総の観光客や通年利用のビジネスマン等の多目的な利用を考え、ハイブリットモビリティ（複合移動空間）というトータルコンセプトを元にデザインされた。 
-JR東日本の特急車両としては初めてVVVFインバータ制御を採用した車両で、従来の特急車に比べＭＴ比を下げて省エネ化を図っている。
-塗装は太平洋をイメージするブルーと砂浜・海辺をイメージするホワイトを基調にして、ドア付近と車端に菜の花をイメージするイエローを配色。 
-臨時列車で中央東線にも乗り入れする。運転最高速度は130km/h。</description>
+			<type>255 Series</type>
+			<name>Boso View Express</name>
+			<author>Itchy</author>
+			<description>Introduced in 1993 to replace the 183 series operating on Boso routes.
+Designed around the total concept of "Hybrid Mobility" (multi-purpose travel space) to accommodate diverse users ranging from South Boso tourists to year-round business travelers.
+It was JR East's first limited express train to adopt VVVF inverter control, reducing the motor-to-trailer (MT) ratio compared to conventional limited express trains for improved energy efficiency.
+Its livery features Pacific Ocean blue and sandy beach white as base colors, accented with rapeseed-blossom yellow around the doors and car ends.
+It also operates onto the Chuo East Line on seasonal trains. Maximum operating speed is 130 km/h.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<amenity>120</amenity>
@@ -49,10 +49,17 @@ JR東日本の特急車両としては初めてVVVFインバータ制御を採�
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Ichii">いっちー</text>
+				<text field="author" source="Itchy">いっちー</text>
 				<text contribution="{187DF275-70DE-ec255-8F66-BF0E327B80CF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{187DF275-70DE-ec255-8F66-BF0E327B80CF}" field="type" source="255 series">255系</text>
-				<text contribution="{187DF275-70DE-ec255-8F66-BF0E327B80CF}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{187DF275-70DE-ec255-8F66-BF0E327B80CF}" field="type" source="255 Series">255系</text>
+				<text contribution="{187DF275-70DE-ec255-8F66-BF0E327B80CF}" field="author" source="Itchy">いっちー</text>
+				<text field="title" source="255 Series Limited Express Plug-in">255系特急型電車車両プラグイン</text>
+				<text contribution="{187DF275-70DE-ec255-8F66-BF0E327B80CF}" field="name" source="Boso View Express">房総ビューエクスプレス</text>
+				<text contribution="{187DF275-70DE-ec255-8F66-BF0E327B80CF}" field="description" source="Introduced in 1993 to replace the 183 series operating on Boso routes.&#10;Designed around the total concept of &quot;Hybrid Mobility&quot; (multi-purpose travel space) to accommodate diverse users ranging from South Boso tourists to year-round business travelers.&#10;It was JR East's first limited express train to adopt VVVF inverter control, reducing the motor-to-trailer (MT) ratio compared to conventional limited express trains for improved energy efficiency.&#10;Its livery features Pacific Ocean blue and sandy beach white as base colors, accented with rapeseed-blossom yellow around the doors and car ends.&#10;It also operates onto the Chuo East Line on seasonal trains. Maximum operating speed is 130 km/h.">1993年、房総方面で活躍している183系の置き換え用として登場。
+南房総の観光客や通年利用のビジネスマン等の多目的な利用を考え、ハイブリットモビリティ（複合移動空間）というトータルコンセプトを元にデザインされた。 
+JR東日本の特急車両としては初めてVVVFインバータ制御を採用した車両で、従来の特急車に比べＭＴ比を下げて省エネ化を図っている。
+塗装は太平洋をイメージするブルーと砂浜・海辺をイメージするホワイトを基調にして、ドア付近と車端に菜の花をイメージするイエローを配色。 
+臨時列車で中央東線にも乗り入れする。運転最高速度は130km/h。</text>
 			</locale>
 		</localizations>
 	</plug-in>

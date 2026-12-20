@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>ジョイフルトレインセット</title>
+		<title>Joyful Train Set</title>
 		<homepage>http://www4.ocn.ne.jp/~presto/ft/</homepage>
 		<author>Hinoto</author>
 		<!-- 485系 シルフィード -->
@@ -29,14 +29,12 @@
 		</contribution>
 		<contribution type="train" id="{2E08F220-3DDB-11D8-968B-0800460222F0-titech-silpheed}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>シルフィード</name>
+			<type>485 Series</type>
+			<name>Sylpheed</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなった名鉄7500系を提供された477氏に感謝 -->
-			<description>
-「シルフィード」は485系交直流型特急電車をベースに、大幅な改造を加えて誕生した3両編成のジョイフルトレインです。
-機関車牽引による非電化区間への乗り入れを考慮し、先頭車に電源用ディーゼルエンジンを搭載しています。
-		</description>
+			<description>"Sylphide" is a 3-car Joyful Train created through extensive modifications to a 485 series dual-voltage (AC/DC) limited express EMU.
+To allow locomotive-hauled operation onto non-electrified lines, a diesel generator engine is installed in the lead car.</description>
 			<!-- かなーり間違っていると思うので誰か修正よろ -->
 			<fare>900</fare>
 			<price>63000000</price>
@@ -67,18 +65,16 @@
 			<base carRef="{B038C0A1-3D35-11D8-968B-0800460222F0-titech-fureaipal}-h" />
 		</contribution>
 		<contribution type="train" id="{B038C0A1-3D35-11D8-968B-0800460222F0-titech-fureaipal}">
-			<company>Former Japanese National Railways</company>
-			<type>KiHa 58 series</type>
-			<name>ふれあいパル</name>
+			<company>Japanese National Railways</company>
+			<type>KiHa 58 Series</type>
+			<name>Fureai Pal</name>
 			<author>HINOTO</author>
 			<fare>600</fare>
 			<price>42000000</price>
 			<amenity>120</amenity>
 			<!-- 画像のベースとなったキハ58を提供されたqra_ra氏に感謝 -->
-			<description>
-ふれあいパルは昭和61年3月に登場した山口鉄道部に所属する気動車2両のジョイフルトレイン。
-貫通扉撤去したうえ、助手席側を展望スペースにしているのが特徴。
-		</description>
+			<description>Fureai Pal is a 2-car diesel railcar Joyful Train assigned to the Yamaguchi Railway Department, introduced in March 1986.
+Its distinctive features include the removal of the front gangway door and an observation space on the assistant driver's side.</description>
 			<triprange>long</triprange>
 			<speed>slow</speed>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
@@ -105,8 +101,8 @@
 		</contribution>
 		<contribution type="train" id="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-niitsu-carpetl}">
 			<company>JR East</company>
-			<type>KiHa 58 series</type>
-			<name>カーペットカー</name>
+			<type>KiHa 58 Series</type>
+			<name>Carpet Car</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったキハ58を提供されたqra_ra氏に感謝 -->
 			<description>
@@ -170,8 +166,8 @@
 		</contribution>
 		<contribution type="train" id="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-y}">
 			<company>JR West</company>
-			<type>KiHa 65</type>
-			<name>シュプール＆リゾート(黄色)</name>
+			<type>KiHa 65 Series</type>
+			<name>Spur &amp; Resort (Yellow)</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったキハ58を提供されたqra_ra氏に感謝 -->
 			<description>
@@ -194,8 +190,8 @@
 		</contribution>
 		<contribution type="train" id="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-g}">
 			<company>JR West</company>
-			<type>KiHa 65</type>
-			<name>シュプール＆リゾート(緑色)</name>
+			<type>KiHa 65 Series</type>
+			<name>Spur &amp; Resort (Green)</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったキハ58を提供されたqra_ra氏に感謝 -->
 			<description>
@@ -218,8 +214,8 @@
 		</contribution>
 		<contribution type="train" id="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-gy}">
 			<company>JR West</company>
-			<type>KiHa 65</type>
-			<name>シュプール＆リゾート(2色)</name>
+			<type>KiHa 65 Series</type>
+			<name>Spur &amp; Resort (2 Colors)</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったキハ58を提供されたqra_ra氏に感謝 -->
 			<description>
@@ -272,8 +268,8 @@
 		</contribution>
 		<contribution type="train" id="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-aoike}">
 			<company>JR East</company>
-			<type>KiHa 40 series</type>
-			<name>リゾートしらかみ　青池編成</name>
+			<type>KiHa 40 Series</type>
+			<name>Resort Shirakami Aoike Formation</name>
 			<author>HINOTO</author>
 			<!-- 画像のベースとなったキハ58を提供されたqra_ra氏に感謝 -->
 			<description>
@@ -332,8 +328,8 @@
 		</contribution>
 		<contribution type="train" id="{46397FC0-4477-11D8-968B-0800460222F0-titech-tse}">
 			<company>JR Hokkaido</company>
-			<type>KiHa 80 series</type>
-			<name>トマムサホロエクスプレス</name>
+			<type>KiHa 80 Series</type>
+			<name>Tomamu Sahoro Express</name>
 			<author>HINOTO</author>
 			<description>
 
@@ -358,21 +354,34 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{2E08F220-3DDB-11D8-968B-0800460222F0-titech-silpheed}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{2E08F220-3DDB-11D8-968B-0800460222F0-titech-silpheed}" field="type" source="485 series">485系</text>
-				<text contribution="{B038C0A1-3D35-11D8-968B-0800460222F0-titech-fureaipal}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{B038C0A1-3D35-11D8-968B-0800460222F0-titech-fureaipal}" field="type" source="KiHa 58 series">キハ58系</text>
+				<text contribution="{2E08F220-3DDB-11D8-968B-0800460222F0-titech-silpheed}" field="type" source="485 Series">485系</text>
+				<text contribution="{B038C0A1-3D35-11D8-968B-0800460222F0-titech-fureaipal}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{B038C0A1-3D35-11D8-968B-0800460222F0-titech-fureaipal}" field="type" source="KiHa 58 Series">キハ58系</text>
 				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-niitsu-carpetl}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-niitsu-carpetl}" field="type" source="KiHa 58 series">キハ58系</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-niitsu-carpetl}" field="type" source="KiHa 58 Series">キハ58系</text>
 				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-y}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-y}" field="type" source="KiHa 65">キハ65形</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-y}" field="type" source="KiHa 65 Series">キハ65形</text>
 				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-g}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-g}" field="type" source="KiHa 65">キハ65形</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-g}" field="type" source="KiHa 65 Series">キハ65形</text>
 				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-gy}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-gy}" field="type" source="KiHa 65">キハ65形</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-gy}" field="type" source="KiHa 65 Series">キハ65形</text>
 				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-aoike}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-aoike}" field="type" source="KiHa 40 series">キハ40系</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-aoike}" field="type" source="KiHa 40 Series">キハ40系</text>
 				<text contribution="{46397FC0-4477-11D8-968B-0800460222F0-titech-tse}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{46397FC0-4477-11D8-968B-0800460222F0-titech-tse}" field="type" source="KiHa 80 series">キハ80系</text>
+				<text contribution="{46397FC0-4477-11D8-968B-0800460222F0-titech-tse}" field="type" source="KiHa 80 Series">キハ80系</text>
+				<text field="title" source="Joyful Train Set">ジョイフルトレインセット</text>
+				<text contribution="{2E08F220-3DDB-11D8-968B-0800460222F0-titech-silpheed}" field="name" source="Sylpheed">シルフィード</text>
+				<text contribution="{2E08F220-3DDB-11D8-968B-0800460222F0-titech-silpheed}" field="description" source='"Sylphide" is a 3-car Joyful Train created through extensive modifications to a 485 series dual-voltage (AC/DC) limited express EMU.&#10;To allow locomotive-hauled operation onto non-electrified lines, a diesel generator engine is installed in the lead car.'>「シルフィード」は485系交直流型特急電車をベースに、大幅な改造を加えて誕生した3両編成のジョイフルトレインです。
+機関車牽引による非電化区間への乗り入れを考慮し、先頭車に電源用ディーゼルエンジンを搭載しています。</text>
+				<text contribution="{B038C0A1-3D35-11D8-968B-0800460222F0-titech-fureaipal}" field="name" source="Fureai Pal">ふれあいパル</text>
+				<text contribution="{B038C0A1-3D35-11D8-968B-0800460222F0-titech-fureaipal}" field="description" source="Fureai Pal is a 2-car diesel railcar Joyful Train assigned to the Yamaguchi Railway Department, introduced in March 1986.&#10;Its distinctive features include the removal of the front gangway door and an observation space on the assistant driver's side.">ふれあいパルは昭和61年3月に登場した山口鉄道部に所属する気動車2両のジョイフルトレイン。
+貫通扉撤去したうえ、助手席側を展望スペースにしているのが特徴。</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-niitsu-carpetl}" field="name" source="Carpet Car">カーペットカー</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-y}" field="name" source="Spur &amp; Resort (Yellow)">シュプール＆リゾート(黄色)</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-g}" field="name" source="Spur &amp; Resort (Green)">シュプール＆リゾート(緑色)</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-jrw-rands-gy}" field="name" source="Spur &amp; Resort (2 Colors)">シュプール＆リゾート(2色)</text>
+				<text contribution="{B038C0A2-3D35-11D8-968B-0800460222F0-titech-aoike}" field="name" source="Resort Shirakami Aoike Formation">リゾートしらかみ　青池編成</text>
+				<text contribution="{46397FC0-4477-11D8-968B-0800460222F0-titech-tse}" field="name" source="Tomamu Sahoro Express">トマムサホロエクスプレス</text>
 			</locale>
 		</localizations>
 	</plug-in>

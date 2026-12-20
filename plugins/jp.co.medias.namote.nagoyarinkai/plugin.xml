@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>名古屋臨海高速鉄道</title>
-		<author>Namō</author>
+		<title>Nagoya Rinkai Kosoku Railway</title>
+		<author>Namo</author>
 		<homepage>http://www.medias.co.jp/~bell8528/freetrain/</homepage>
 		<!-- あおなみ線先頭 -->
 		<contribution type="trainCar" id="{DD0220E0-7998-4E8B-A17D-C6116089B1CF-1}">
@@ -27,17 +27,15 @@
 			<base carRef="{DD0220E0-7998-4E8B-A17D-C6116089B1CF-1}" />
 		</contribution>
 		<contribution type="train" id="{DD0220E0-7998-4E8B-A17D-C6116089B1CF}">
-			<company>名古屋臨海高速鉄道</company>
-			<type>1000 type</type>
-			<name>あおなみ線</name>
+			<company>Nagoya Rinkai Kosoku Railway</company>
+			<type>1000 Series</type>
+			<name>Aonami Line</name>
 			<speed>medium</speed>
-			<author>Namō</author>
+			<author>Namo</author>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
-			<description>
-国際港湾・名古屋港と名古屋都心部を直結する路線として、平成16年10月6日、全線開業いたしました。
-</description>
+			<description>Opened in full on October 6, 2004, as a line directly connecting the international Port of Nagoya with central Nagoya.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="前" ref="{DD0220E0-7998-4E8B-A17D-C6116089B1CF-1}" />
@@ -48,9 +46,13 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Namō">なもー</text>
-				<text contribution="{DD0220E0-7998-4E8B-A17D-C6116089B1CF}" field="type" source="1000 type">1000形</text>
-				<text contribution="{DD0220E0-7998-4E8B-A17D-C6116089B1CF}" field="author" source="Namō">なもー</text>
+				<text field="author" source="Namo">なもー</text>
+				<text contribution="{DD0220E0-7998-4E8B-A17D-C6116089B1CF}" field="type" source="1000 Series">1000形</text>
+				<text contribution="{DD0220E0-7998-4E8B-A17D-C6116089B1CF}" field="author" source="Namo">なもー</text>
+				<text field="title" source="Nagoya Rinkai Kosoku Railway">名古屋臨海高速鉄道</text>
+				<text contribution="{DD0220E0-7998-4E8B-A17D-C6116089B1CF}" field="name" source="Aonami Line">あおなみ線</text>
+				<text contribution="{DD0220E0-7998-4E8B-A17D-C6116089B1CF}" field="description" source="Opened in full on October 6, 2004, as a line directly connecting the international Port of Nagoya with central Nagoya.">国際港湾・名古屋港と名古屋都心部を直結する路線として、平成16年10月6日、全線開業いたしました。</text>
+				<text contribution="{DD0220E0-7998-4E8B-A17D-C6116089B1CF}" field="company" source="Nagoya Rinkai Kosoku Railway">名古屋臨海高速鉄道</text>
 			</locale>
 		</localizations>
 	</plug-in>

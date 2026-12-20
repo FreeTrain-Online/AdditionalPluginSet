@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>ソエビトスタイルアパート</title>
+    <title>Soviet-Style Apartment Building</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-building-SSA-picture-B8B9B3B1D2F9}">
       <picture src="SSA.png" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-SSA-C51CA251FBE8}">
-      <group>ソエビトスタイルアパート</group>
+      <group>Soviet-Style Apartment Building</group>
       <structure>
         <category byid="010201" />
       </structure>
@@ -47,6 +47,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Soviet-Style Apartment Building">ソエビトスタイルアパート</text>
+        <text contribution="{mogami-building-SSA-C51CA251FBE8}" field="group" source="Soviet-Style Apartment Building">ソエビトスタイルアパート</text>
       </locale>
     </localizations>
   </plug-in>

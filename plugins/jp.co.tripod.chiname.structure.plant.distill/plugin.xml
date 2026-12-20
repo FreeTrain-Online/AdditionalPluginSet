@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>プラント蒸留塔</title>
+		<title>Plant Distillation tower</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{D6D7F90F-1923-4B30-C477-91146BFC0BFD}">
@@ -10,7 +10,7 @@
 		</contribution>
 		<!-- distilling tower -->
 		<contribution type="GenericStructure" id="{ACBF75F4-9DE8-4972-C477-12633D583C38}-0">
-			<group>PM-蒸留塔</group>
+			<group>Plant-Distillation tower</group>
 			<structure>
 				<category byid="2150" />
 			</structure>
@@ -24,7 +24,7 @@
 			<category byid="2150" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ACBF75F4-9DE8-4972-C477-12633D583C38}-1">
-			<group>PM-蒸留塔</group>
+			<group>Plant-Distillation tower</group>
 			<structure>
 				<category byid="2150" />
 			</structure>
@@ -38,7 +38,7 @@
 			<category byid="2150" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ACBF75F4-9DE8-4972-C477-12633D583C38}-2">
-			<group>PM-蒸留塔</group>
+			<group>Plant-Distillation tower</group>
 			<structure>
 				<category byid="2150" />
 			</structure>
@@ -52,7 +52,7 @@
 			<category byid="2150" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ACBF75F4-9DE8-4972-C477-12633D583C38}-3">
-			<group>PM-蒸留塔</group>
+			<group>Plant-Distillation tower</group>
 			<structure>
 				<category byid="2150" />
 			</structure>
@@ -66,7 +66,7 @@
 			<category byid="2150" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ACBF75F4-9DE8-4972-C477-12633D583C38}-4">
-			<group>PM-蒸留塔</group>
+			<group>Plant-Distillation tower</group>
 			<structure>
 				<category byid="2150" />
 			</structure>
@@ -80,7 +80,7 @@
 			<category byid="2150" />
 		</contribution>
 		<contribution type="GenericStructure" id="{ACBF75F4-9DE8-4972-C477-12633D583C38}-5">
-			<group>PM-蒸留塔</group>
+			<group>Plant-Distillation tower</group>
 			<structure>
 				<category byid="2150" />
 			</structure>
@@ -96,6 +96,13 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Plant Distillation tower">プラント蒸留塔</text>
+				<text contribution="{ACBF75F4-9DE8-4972-C477-12633D583C38}-0" field="group" source="Plant-Distillation tower">PM-蒸留塔</text>
+				<text contribution="{ACBF75F4-9DE8-4972-C477-12633D583C38}-1" field="group" source="Plant-Distillation tower">PM-蒸留塔</text>
+				<text contribution="{ACBF75F4-9DE8-4972-C477-12633D583C38}-2" field="group" source="Plant-Distillation tower">PM-蒸留塔</text>
+				<text contribution="{ACBF75F4-9DE8-4972-C477-12633D583C38}-3" field="group" source="Plant-Distillation tower">PM-蒸留塔</text>
+				<text contribution="{ACBF75F4-9DE8-4972-C477-12633D583C38}-4" field="group" source="Plant-Distillation tower">PM-蒸留塔</text>
+				<text contribution="{ACBF75F4-9DE8-4972-C477-12633D583C38}-5" field="group" source="Plant-Distillation tower">PM-蒸留塔</text>
 			</locale>
 		</localizations>
 	</plug-in>

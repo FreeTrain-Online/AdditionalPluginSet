@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>高圧線鉄塔</title>
+		<title>Pylons</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{0525BBF9-BC20-4A08-C477-CA12C7E50B50}">
@@ -13,7 +13,7 @@
 			<picture src="tettou-s.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0525BBF9-BC20-4A08-C477-CA12C7E50B50}-1">
-			<group>高圧線鉄塔</group>
+			<group>Pylon</group>
 			<structure>
 				<category byid="219904" />
 			</structure>
@@ -30,7 +30,7 @@
 			<category byid="219904" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4A9FECE2-245C-48EA-C477-E0B8DFD9E982}-1">
-			<group>高圧線鉄塔</group>
+			<group>Pylon</group>
 			<structure>
 				<category byid="219904" />
 			</structure>
@@ -47,7 +47,7 @@
 			<category byid="219904" />
 		</contribution>
 		<contribution type="GenericStructure" id="{9B049E79-A43D-4493-C477-E2B206026436}-1">
-			<group>高圧線鉄塔</group>
+			<group>Pylon</group>
 			<structure>
 				<category byid="219904" />
 			</structure>
@@ -72,6 +72,10 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Pylons">高圧線鉄塔</text>
+				<text contribution="{0525BBF9-BC20-4A08-C477-CA12C7E50B50}-1" field="group" source="Pylon">高圧線鉄塔</text>
+				<text contribution="{4A9FECE2-245C-48EA-C477-E0B8DFD9E982}-1" field="group" source="Pylon">高圧線鉄塔</text>
+				<text contribution="{9B049E79-A43D-4493-C477-E2B206026436}-1" field="group" source="Pylon">高圧線鉄塔</text>
 			</locale>
 		</localizations>
 	</plug-in>

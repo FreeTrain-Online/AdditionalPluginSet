@@ -31,8 +31,7 @@
 			<type>1000 series</type>
 			<name />
 			<author>Hima</author>
-			<description>近鉄奈良線との相互直通運転を前に、2006年から製造を開始した次世代急行用車両である。尼崎～奈良間では10両編成でも運転される。
-		</description>
+			<description>A next-generation express train that began production in 2006 ahead of reciprocal through operation with the Kintetsu Nara Line. Between Amagasaki and Nara, it also operates in 10-car formations.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -56,6 +55,7 @@
 				<text contribution="{hs1000k-1001182341}" field="company" source="Hanshin Electric Railway">阪神電気鉄道</text>
 				<text contribution="{hs1000k-1001182341}" field="type" source="1000 series">1000系</text>
 				<text contribution="{hs1000k-1001182341}" field="author" source="Hima">暇</text>
+				<text contribution="{hs1000k-1001182341}" field="description" source="A next-generation express train that began production in 2006 ahead of reciprocal through operation with the Kintetsu Nara Line. Between Amagasaki and Nara, it also operates in 10-car formations.">近鉄奈良線との相互直通運転を前に、2006年から製造を開始した次世代急行用車両である。尼崎～奈良間では10両編成でも運転される。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>JR北海道セット</title>
+    <title>JR Hokkaido Set</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 711系先頭車 -->
@@ -199,7 +199,7 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-711}">
       <company>JR Hokkaido</company>
       <type>711 series</type>
-      <name>函館本線･室蘭本線</name>
+      <name>Hakodate &amp; Muroran Main Lines</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>480</fare>
@@ -219,8 +219,8 @@
     </contribution>
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-711-3}">
       <company>JR Hokkaido</company>
-      <type>711系(3ドア改造車)</type>
-      <name>函館本線･室蘭本線</name>
+      <type>711 series (3-door modified)</type>
+      <name>Hakodate &amp; Muroran Main Lines</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>480</fare>
@@ -241,7 +241,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-785}">
       <company>JR Hokkaido</company>
       <type>785 series</type>
-      <name>スーパーカムイ･すずらん</name>
+      <name>Super Kamui / Suzuran</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>50000000</price>
@@ -262,7 +262,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-7891000}">
       <company>JR Hokkaido</company>
       <type>789-1000 series</type>
-      <name>スーパーカムイ</name>
+      <name>Super Kamui</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>56000000</price>
@@ -278,8 +278,8 @@
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-KIHA281}">
       <company>JR Hokkaido</company>
-      <type>キハ281系(fixed by kitapoppoya)</type>
-      <name>スーパー北斗</name>
+      <type>KiHa 281 series (fixed by kitapoppoya)</type>
+      <name>Super Hokuto</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>800</fare>
@@ -296,7 +296,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-KIHA141}">
       <company>JR Hokkaido</company>
       <type>KiHa 141 series</type>
-      <name>学園都市線</name>
+      <name>Gakuentoshi Line</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>33000000</price>
@@ -319,7 +319,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-KIHA150NAE}">
       <company>JR Hokkaido</company>
       <type>KiHa 150 series</type>
-      <name>苗穂色</name>
+      <name>Naebo Livery</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>500</fare>
@@ -334,7 +334,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-KIHA150ASA}">
       <company>JR Hokkaido</company>
       <type>KiHa 150 series</type>
-      <name>旭川色</name>
+      <name>Asahikawa Livery</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>500</fare>
@@ -349,7 +349,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-KIHA150100}">
       <company>JR Hokkaido</company>
       <type>KiHa 150 series</type>
-      <name>100番台</name>
+      <name>100 Subseries</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>500</fare>
@@ -364,7 +364,7 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-50KAIKYO}">
       <company>JR Hokkaido</company>
       <type>ED 79</type>
-      <name>快速海峡</name>
+      <name>Rapid Kaikyo</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>400</fare>
@@ -414,6 +414,19 @@
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-KIHA150100}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-50KAIKYO}" field="company" source="JR Hokkaido">JR北海道</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-50KAIKYO}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="JR Hokkaido Set">JR北海道セット</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-711}" field="name" source="Hakodate &amp; Muroran Main Lines">函館本線･室蘭本線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-711-3}" field="name" source="Hakodate &amp; Muroran Main Lines">函館本線･室蘭本線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-711-3}" field="type" source="711 series (3-door modified)">711系(3ドア改造車)</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-785}" field="name" source="Super Kamui / Suzuran">スーパーカムイ･すずらん</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-7891000}" field="name" source="Super Kamui">スーパーカムイ</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-KIHA281}" field="name" source="Super Hokuto">スーパー北斗</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-KIHA281}" field="type" source="KiHa 281 series (fixed by kitapoppoya)">キハ281系(fixed by kitapoppoya)</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-KIHA141}" field="name" source="Gakuentoshi Line">学園都市線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-KIHA150NAE}" field="name" source="Naebo Livery">苗穂色</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-KIHA150ASA}" field="name" source="Asahikawa Livery">旭川色</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-KIHA150100}" field="name" source="100 Subseries">100番台</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-50KAIKYO}" field="name" source="Rapid Kaikyo">快速海峡</text>
       </locale>
     </localizations>
   </plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>札幌駅</title>
+		<title>Sapporo Station</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{59FAA85F-6A5C-4503-C477-6340DC0F460B}">
@@ -14,7 +14,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{E82EF732-605C-4284-C477-0239AD9521D7}-a0">
-			<group>札幌駅</group>
+			<group>Sapporo Station</group>
 			<price>180000000</price>
 			<height>4</height>
 			<operationCost>2400000</operationCost>
@@ -29,7 +29,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{E82EF732-605C-4284-C477-0239AD9521D7}-a1">
-			<group>札幌駅</group>
+			<group>Sapporo Station</group>
 			<price>180000000</price>
 			<height>4</height>
 			<operationCost>2400000</operationCost>
@@ -44,7 +44,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{E82EF732-605C-4284-C477-0239AD9521D7}-a2">
-			<group>札幌駅</group>
+			<group>Sapporo Station</group>
 			<price>180000000</price>
 			<height>4</height>
 			<operationCost>2400000</operationCost>
@@ -59,7 +59,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{E82EF732-605C-4284-C477-0239AD9521D7}-a3">
-			<group>札幌駅</group>
+			<group>Sapporo Station</group>
 			<price>180000000</price>
 			<height>4</height>
 			<operationCost>2400000</operationCost>
@@ -74,7 +74,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{99604146-2F69-437A-C477-96E5F6959A7B}-0">
-			<group>札幌JRタワー</group>
+			<group>Sapporo JR tower</group>
 			<price>200000000</price>
 			<height>13</height>
 			<size>5,5</size>
@@ -93,7 +93,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{99604146-2F69-437A-C477-96E5F6959A7B}-1">
-			<group>札幌JRタワー</group>
+			<group>Sapporo JR tower</group>
 			<price>200000000</price>
 			<height>13</height>
 			<size>5,5</size>
@@ -112,7 +112,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{99604146-2F69-437A-C477-96E5F6959A7B}-2">
-			<group>札幌JRタワー</group>
+			<group>Sapporo JR tower</group>
 			<price>200000000</price>
 			<height>13</height>
 			<size>5,5</size>
@@ -131,7 +131,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{99604146-2F69-437A-C477-96E5F6959A7B}-3">
-			<group>札幌JRタワー</group>
+			<group>Sapporo JR tower</group>
 			<price>200000000</price>
 			<height>13</height>
 			<size>5,5</size>
@@ -152,6 +152,15 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Sapporo Station">札幌駅</text>
+				<text contribution="{E82EF732-605C-4284-C477-0239AD9521D7}-a0" field="group" source="Sapporo Station">札幌駅</text>
+				<text contribution="{E82EF732-605C-4284-C477-0239AD9521D7}-a1" field="group" source="Sapporo Station">札幌駅</text>
+				<text contribution="{E82EF732-605C-4284-C477-0239AD9521D7}-a2" field="group" source="Sapporo Station">札幌駅</text>
+				<text contribution="{E82EF732-605C-4284-C477-0239AD9521D7}-a3" field="group" source="Sapporo Station">札幌駅</text>
+				<text contribution="{99604146-2F69-437A-C477-96E5F6959A7B}-0" field="group" source="Sapporo JR tower">札幌JRタワー</text>
+				<text contribution="{99604146-2F69-437A-C477-96E5F6959A7B}-1" field="group" source="Sapporo JR tower">札幌JRタワー</text>
+				<text contribution="{99604146-2F69-437A-C477-96E5F6959A7B}-2" field="group" source="Sapporo JR tower">札幌JRタワー</text>
+				<text contribution="{99604146-2F69-437A-C477-96E5F6959A7B}-3" field="group" source="Sapporo JR tower">札幌JRタワー</text>
 			</locale>
 		</localizations>
 	</plug-in>

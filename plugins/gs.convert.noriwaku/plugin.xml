@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　花菱烈火　法枠</title>
+		<title>Generic Structure Conversion: HanabishiRekka - Slope Cribwork</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-gsconvert-rekka-picture-0001}">
@@ -40,8 +40,8 @@
 			<picture src="shared/noriwaku/noriwaku12.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-0003-A0036A6ECDEB}-gs">
-			<group>法枠(PC)</group>
-			<design>直線</design>
+			<group>Precast Concrete Slope Cribwork</group>
+			<design>Straight</design>
 			<price>5000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -58,8 +58,8 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-0001-A0036A6ECDEB}-gs">
-			<group>法枠(PC)</group>
-			<design>角斜</design>
+			<group>Precast Concrete Slope Cribwork</group>
+			<design>Corner, diagonal</design>
 			<price>5000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -73,9 +73,9 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-0002-A0036A6ECDEB}-gs">
-			<group>法枠(PC)</group>
+			<group>Precast Concrete Slope Cribwork</group>
 			<price>5000000</price>
-			<design>凹 斜</design>
+			<design>Concave, diagonal</design>
 			<size>1,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="20">
@@ -94,8 +94,8 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-0005-A0036A6ECDEB}-gs">
-			<group>法枠(PC)</group>
-			<design>凹</design>
+			<group>Precast Concrete Slope Cribwork</group>
+			<design>Concave</design>
 			<price>5000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -109,8 +109,8 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-0006-A0036A6ECDEB}-gs">
-			<group>法枠(PC)</group>
-			<design>凸 角</design>
+			<group>Precast Concrete Slope Cribwork</group>
+			<design>Convex, corner</design>
 			<price>5000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -130,8 +130,8 @@
 			<category byid="8230" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-0009-A0036A6ECDEB}-gs">
-			<group>法枠(PC)</group>
-			<design>凸 斜</design>
+			<group>Precast Concrete Slope Cribwork</group>
+			<design>Convex, diagonal</design>
 			<price>5000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -150,6 +150,19 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
+				<text field="title" source="Generic Structure Conversion: HanabishiRekka - Slope Cribwork">建物総合コンバート　花菱烈火　法枠</text>
+				<text contribution="{rk-0003-A0036A6ECDEB}-gs" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0003-A0036A6ECDEB}-gs" field="design" source="Straight">直線</text>
+				<text contribution="{rk-0001-A0036A6ECDEB}-gs" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0001-A0036A6ECDEB}-gs" field="design" source="Corner, diagonal">角斜</text>
+				<text contribution="{rk-0002-A0036A6ECDEB}-gs" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0002-A0036A6ECDEB}-gs" field="design" source="Concave, diagonal">凹 斜</text>
+				<text contribution="{rk-0005-A0036A6ECDEB}-gs" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0005-A0036A6ECDEB}-gs" field="design" source="Concave">凹</text>
+				<text contribution="{rk-0006-A0036A6ECDEB}-gs" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0006-A0036A6ECDEB}-gs" field="design" source="Convex, corner">凸 角</text>
+				<text contribution="{rk-0009-A0036A6ECDEB}-gs" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
+				<text contribution="{rk-0009-A0036A6ECDEB}-gs" field="design" source="Convex, diagonal">凸 斜</text>
 			</locale>
 		</localizations>
 	</plug-in>

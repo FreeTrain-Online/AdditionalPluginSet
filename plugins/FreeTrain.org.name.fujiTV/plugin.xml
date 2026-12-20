@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>フジテレビ</title>
-		<author>周</author>
+		<title>Fuji TV Building</title>
+		<author>Shu</author>
 		<homepage />
 		<contribution type="commercial" id="{AACA403C-56ED-418C-8444-ED4CB868234C}">
-			<name>フジテレビ</name>
+			<name>Fuji TV Building</name>
 			<price>10000000</price>
 			<size>8,2</size>
 			<height>6</height>
@@ -16,6 +16,13 @@
 				<picture src="fuji.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1190" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Fuji TV Building">フジテレビ</text>
+				<text field="author" source="Shu">周</text>
+				<text contribution="{AACA403C-56ED-418C-8444-ED4CB868234C}" field="name" source="Fuji TV Building">フジテレビ</text>
+			</locale>
+		</localizations>
 	</plug-in>

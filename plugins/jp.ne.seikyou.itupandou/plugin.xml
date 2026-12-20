@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Roads</title>
-		<author>Rekka Hanabishi</author>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="road" id="{hana_003-C001-C000-1400-4C8B212DD67q}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="1" />
-			<name>田一般道(一車線)</name>
+			<name>Rural General Road (1-Lane)</name>
 			<style name="footpath" />
-			<description>一般道</description>
+			<description>General road</description>
 			<picture src="miti_tansen.png" size="32,32" offset="16">
 				<override when="summer" src="miti_tansen.png" />
 				<override when="autumn" src="miti_tansen_kaki.png" />
@@ -19,9 +19,9 @@
 		<contribution type="road" id="{hana_003-C002-C000-1400-4C8B212DD67q}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<name>田一般道(二車線)</name>
+			<name>Rural General Road (2-Lane)</name>
 			<style name="footpath" />
-			<description>一般道</description>
+			<description>General road</description>
 			<picture src="miti_hukusen.png" size="32,32" offset="16">
 				<override when="summer" src="miti_hukusen.png" />
 				<override when="autumn" src="miti_hukusen_aki.png" />
@@ -32,39 +32,51 @@
 		<contribution type="road" id="{hana_003-C003-C000-1400-4C8B212DD67q}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="1" />
-			<name>都一般道(一車線)</name>
-			<description>一般道</description>
+			<name>Urban General Road (1-Lane)</name>
+			<description>General road</description>
 			<picture src="miti_tansen2.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{hana_003-C004-C000-1400-4C8B212DD67q}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<name>都一般道(二車線)</name>
-			<description>一般道</description>
+			<name>Urban General Road (2-Lane)</name>
+			<description>General road</description>
 			<picture src="miti_hukusen2.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{hana_003-C005-C000-1400-4C8B212DD67q}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<name>都無一般道(二車線)</name>
-			<description>一般道</description>
+			<name>Urban General Road (Plain, 2-Lane)</name>
+			<description>General road</description>
 			<picture src="miti_hukusen_n.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{hana_003-C006-C000-1400-4C8B212DD67q}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="1" />
-			<name>都無一般道(一車線)</name>
-			<description>一般道</description>
+			<name>Urban General Road (Plain, 1-Lane)</name>
+			<description>General road</description>
 			<picture src="miti_tansen3.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Roads">道路</text>
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text contribution="{hana_003-C001-C000-1400-4C8B212DD67q}" field="name" source="Rural General Road (1-Lane)">田一般道(一車線)</text>
+				<text contribution="{hana_003-C001-C000-1400-4C8B212DD67q}" field="description" source="General road">一般道</text>
+				<text contribution="{hana_003-C002-C000-1400-4C8B212DD67q}" field="description" source="General road">一般道</text>
+				<text contribution="{hana_003-C002-C000-1400-4C8B212DD67q}" field="name" source="Rural General Road (2-Lane)">田一般道(二車線)</text>
+				<text contribution="{hana_003-C003-C000-1400-4C8B212DD67q}" field="description" source="General road">一般道</text>
+				<text contribution="{hana_003-C003-C000-1400-4C8B212DD67q}" field="name" source="Urban General Road (1-Lane)">都一般道(一車線)</text>
+				<text contribution="{hana_003-C004-C000-1400-4C8B212DD67q}" field="description" source="General road">一般道</text>
+				<text contribution="{hana_003-C004-C000-1400-4C8B212DD67q}" field="name" source="Urban General Road (2-Lane)">都一般道(二車線)</text>
+				<text contribution="{hana_003-C005-C000-1400-4C8B212DD67q}" field="description" source="General road">一般道</text>
+				<text contribution="{hana_003-C005-C000-1400-4C8B212DD67q}" field="name" source="Urban General Road (Plain, 2-Lane)">都無一般道(二車線)</text>
+				<text contribution="{hana_003-C006-C000-1400-4C8B212DD67q}" field="description" source="General road">一般道</text>
+				<text contribution="{hana_003-C006-C000-1400-4C8B212DD67q}" field="name" source="Urban General Road (Plain, 1-Lane)">都無一般道(一車線)</text>
 			</locale>
 		</localizations>
 	</plug-in>

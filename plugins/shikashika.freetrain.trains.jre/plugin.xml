@@ -5,15 +5,14 @@
 		<depend on="shikashika.freetrain.traincar.locomotive" />
 		<depend on="shikashika.freetrain.traincar.passenger" />
 		<depend on="shikashika.freetrain.traincar.freight" />
-		<title>列車(JR東日本)</title>
+		<title>Trains (JR East)</title>
 		<!-- 旅客列車の定義 -->
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-ED75-700-LocalTrein-50}">
 			<company>JR East</company>
 			<type>ED 75</type>
-			<name>700番台 普通列車(50系)</name>
+			<name>700 Subseries Local Train (50 Series)</name>
 			<author>Shikashika</author>
-			<description>電気機関車ED75-700番台が牽引する、50系(オハ50、オハフ50)客車普通列車です。
-		</description>
+			<description>50 Series local passenger train (OHa 50, OHaFu 50) pulled by the electric locomotive ED75-700.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -42,10 +41,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-hokuto-LocalTrein-50}">
 			<company>JR East</company>
 			<type>EF 81</type>
-			<name>北斗星色 普通列車(50系)</name>
+			<name>Hokutosei Colors Local Train (50 Series)</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF81(北斗星塗装)が牽引する、50系(オハ50、オハフ50)客車普通列車です。
-		</description>
+			<description>50 Series local passenger train (OHa 50, OHaFu 50) pulled by the electric locomotive EF81 (Hokutosei livery).</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -74,10 +72,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-1}">
 			<company>JR East</company>
 			<type>EF 81</type>
-			<name>カシオペア</name>
+			<name>Cassiopeia</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF81(カシオペア塗装)が牽引する、オール2階建寝台列車です。
-		</description>
+			<description>All two-story sleeper car pulled by the electric locomotive EF81 (Cassiopeia livery).</description>
 			<fare>2000</fare>
 			<price>140000000</price>
 			<amenity>150</amenity>
@@ -112,10 +109,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-2}">
 			<company>JR East</company>
 			<type>EF 81</type>
-			<name>カシオペア(予備)</name>
+			<name>Cassiopeia (reserve)</name>
 			<author>Shikashika</author>
-			<description>電気機関車EF81(カシオペア塗装)が牽引する、オール2階建寝台列車です。電源車は予備のカヤ２７です。
-		</description>
+			<description>All two-story sleeper car pulled by the electric locomotive EF81 (Cassiopeia livery). The power car is a reserve KaYa 27.</description>
 			<fare>2000</fare>
 			<price>140000000</price>
 			<amenity>150</amenity>
@@ -159,6 +155,15 @@
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-1}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-2}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-2}" field="author" source="Shikashika">しかしか</text>
+				<text field="title" source="Trains (JR East)">列車(JR東日本)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-ED75-700-LocalTrein-50}" field="name" source="700 Subseries Local Train (50 Series)">700番台 普通列車(50系)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-ED75-700-LocalTrein-50}" field="description" source="50 Series local passenger train (OHa 50, OHaFu 50) pulled by the electric locomotive ED75-700.">電気機関車ED75-700番台が牽引する、50系(オハ50、オハフ50)客車普通列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-hokuto-LocalTrein-50}" field="name" source="Hokutosei Colors Local Train (50 Series)">北斗星色 普通列車(50系)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-hokuto-LocalTrein-50}" field="description" source="50 Series local passenger train (OHa 50, OHaFu 50) pulled by the electric locomotive EF81 (Hokutosei livery).">電気機関車EF81(北斗星塗装)が牽引する、50系(オハ50、オハフ50)客車普通列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-1}" field="name" source="Cassiopeia">カシオペア</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-1}" field="description" source="All two-story sleeper car pulled by the electric locomotive EF81 (Cassiopeia livery).">電気機関車EF81(カシオペア塗装)が牽引する、オール2階建寝台列車です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-2}" field="name" source="Cassiopeia (reserve)">カシオペア(予備)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EF81-Cassiopeia-2}" field="description" source="All two-story sleeper car pulled by the electric locomotive EF81 (Cassiopeia livery). The power car is a reserve KaYa 27.">電気機関車EF81(カシオペア塗装)が牽引する、オール2階建寝台列車です。電源車は予備のカヤ２７です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>勾配線路グラフィック2</title>
+		<title>Gradient Track Graphics 2</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-picture-1003}">
@@ -425,7 +425,7 @@
 			<picture src="350.png" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB単線</group>
+			<group>Single-Track TB Gradient</group>
 			<name>Gradient 01</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -436,10 +436,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB単線</group>
+			<group>Single-Track TB Gradient</group>
 			<name>Gradient 02</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -450,10 +450,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB単線</group>
+			<group>Single-Track TB Gradient</group>
 			<name>Gradient 03</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -464,10 +464,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線</group>
+			<group>Single-Track TB Gradient</group>
 			<name>Gradient 04</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -478,10 +478,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A5-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線</group>
+			<group>Single-Track TB Gradient</group>
 			<name>Gradient 05</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -492,10 +492,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A6-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線</group>
+			<group>Single-Track TB Gradient</group>
 			<name>Gradient 06</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -506,10 +506,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A7-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線</group>
+			<group>Single-Track TB Gradient</group>
 			<name>Gradient 07</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -520,10 +520,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A8-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線</group>
+			<group>Single-Track TB Gradient</group>
 			<name>Gradient 08</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -534,10 +534,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A9-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線１</group>
+			<group>Double-Track TB Gradient 1</group>
 			<name>Gradient 09</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -548,10 +548,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A10-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線１</group>
+			<group>Double-Track TB Gradient 1</group>
 			<name>Gradient 10</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -562,10 +562,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A11-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線１</group>
+			<group>Double-Track TB Gradient 1</group>
 			<name>Gradient 11</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -576,10 +576,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A12-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線１</group>
+			<group>Double-Track TB Gradient 1</group>
 			<name>Gradient 12</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -590,10 +590,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A17-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線１</group>
+			<group>Double-Track TB Gradient 1</group>
 			<name>Gradient 09</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -604,10 +604,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A18-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線１</group>
+			<group>Double-Track TB Gradient 1</group>
 			<name>Gradient 10</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -618,10 +618,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A19-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線１</group>
+			<group>Double-Track TB Gradient 1</group>
 			<name>Gradient 11</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -632,10 +632,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A20-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線１</group>
+			<group>Double-Track TB Gradient 1</group>
 			<name>Gradient 12</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -646,10 +646,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A13-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線２</group>
+			<group>Double-Track TB Gradient 2</group>
 			<name>Gradient 09</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -660,10 +660,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A14-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線２</group>
+			<group>Double-Track TB Gradient 2</group>
 			<name>Gradient 10</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -674,10 +674,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A15-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線２</group>
+			<group>Double-Track TB Gradient 2</group>
 			<name>Gradient 11</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -688,10 +688,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A16-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線２</group>
+			<group>Double-Track TB Gradient 2</group>
 			<name>Gradient 12</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -702,10 +702,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A21-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線２</group>
+			<group>Double-Track TB Gradient 2</group>
 			<name>Gradient 21</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -716,10 +716,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A22-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線２</group>
+			<group>Double-Track TB Gradient 2</group>
 			<name>Gradient 22</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -730,10 +730,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A23-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線２</group>
+			<group>Double-Track TB Gradient 2</group>
 			<name>Gradient 23</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -744,10 +744,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A24-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線２</group>
+			<group>Double-Track TB Gradient 2</group>
 			<name>Gradient 24</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -758,10 +758,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A109-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土１</group>
+			<group>Double-Track TB Embankment Gradient 1</group>
 			<name>Gradient 109</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -772,10 +772,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A110-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土１</group>
+			<group>Double-Track TB Embankment Gradient 1</group>
 			<name>Gradient 110</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -786,10 +786,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A111-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土１</group>
+			<group>Double-Track TB Embankment Gradient 1</group>
 			<name>Gradient 111</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -800,10 +800,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A112-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土１</group>
+			<group>Double-Track TB Embankment Gradient 1</group>
 			<name>Gradient 112</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -814,10 +814,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A125-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土１</group>
+			<group>Double-Track TB Embankment Gradient 1</group>
 			<name>Gradient 125</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -828,10 +828,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A126-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土１</group>
+			<group>Double-Track TB Embankment Gradient 1</group>
 			<name>Gradient 126</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -842,10 +842,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A127-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土１</group>
+			<group>Double-Track TB Embankment Gradient 1</group>
 			<name>Gradient 127</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -856,10 +856,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A128-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土１</group>
+			<group>Double-Track TB Embankment Gradient 1</group>
 			<name>Gradient 128</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -870,10 +870,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A113-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土２</group>
+			<group>Double-Track TB Embankment Gradient 2</group>
 			<name>Gradient 113</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -884,10 +884,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A114-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土２</group>
+			<group>Double-Track TB Embankment Gradient 2</group>
 			<name>Gradient 114</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -898,10 +898,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A115-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土２</group>
+			<group>Double-Track TB Embankment Gradient 2</group>
 			<name>Gradient 115</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -912,10 +912,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A116-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土２</group>
+			<group>Double-Track TB Embankment Gradient 2</group>
 			<name>Gradient 116</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -926,10 +926,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A133-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土２</group>
+			<group>Double-Track TB Embankment Gradient 2</group>
 			<name>Gradient 133</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -940,10 +940,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A134-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土２</group>
+			<group>Double-Track TB Embankment Gradient 2</group>
 			<name>Gradient 134</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -954,10 +954,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A135-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土２</group>
+			<group>Double-Track TB Embankment Gradient 2</group>
 			<name>Gradient 135</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -968,10 +968,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A136-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土２</group>
+			<group>Double-Track TB Embankment Gradient 2</group>
 			<name>Gradient 136</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -982,10 +982,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A117-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土中</group>
+			<group>Double-Track TB Embankment Gradient (Middle)</group>
 			<name>Gradient 117</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -996,10 +996,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A118-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土中</group>
+			<group>Double-Track TB Embankment Gradient (Middle)</group>
 			<name>Gradient 118</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1010,10 +1010,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A119-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土中</group>
+			<group>Double-Track TB Embankment Gradient (Middle)</group>
 			<name>Gradient 119</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1024,10 +1024,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A120-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土中</group>
+			<group>Double-Track TB Embankment Gradient (Middle)</group>
 			<name>Gradient 120</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1038,10 +1038,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A121-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土中</group>
+			<group>Double-Track TB Embankment Gradient (Middle)</group>
 			<name>Gradient 121</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1052,10 +1052,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A122-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土中</group>
+			<group>Double-Track TB Embankment Gradient (Middle)</group>
 			<name>Gradient 122</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1066,10 +1066,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A123-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土中</group>
+			<group>Double-Track TB Embankment Gradient (Middle)</group>
 			<name>Gradient 123</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1080,10 +1080,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A124-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線盛土中</group>
+			<group>Double-Track TB Embankment Gradient (Middle)</group>
 			<name>Gradient 124</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1094,10 +1094,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A201-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB単線RC</group>
+			<group>Single-Track TB RC Gradient</group>
 			<name>Gradient 201</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1108,10 +1108,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A202-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB単線RC</group>
+			<group>Single-Track TB RC Gradient</group>
 			<name>Gradient 202</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1122,10 +1122,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A203-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB単線RC</group>
+			<group>Single-Track TB RC Gradient</group>
 			<name>Gradient 203</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1136,10 +1136,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A204-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線RC</group>
+			<group>Single-Track TB RC Gradient</group>
 			<name>Gradient 204</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1150,10 +1150,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A205-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB単線RC</group>
+			<group>Single-Track TB RC Gradient</group>
 			<name>Gradient 205</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1164,10 +1164,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A206-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB単線RC</group>
+			<group>Single-Track TB RC Gradient</group>
 			<name>Gradient 206</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1178,10 +1178,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A207-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB単線RC</group>
+			<group>Single-Track TB RC Gradient</group>
 			<name>Gradient 207</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1192,10 +1192,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A208-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線RC</group>
+			<group>Single-Track TB RC Gradient</group>
 			<name>Gradient 208</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1206,10 +1206,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A209-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線RC１</group>
+			<group>Double-Track TB RC Gradient 1</group>
 			<name>Gradient 209</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1220,10 +1220,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A210-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線RC１</group>
+			<group>Double-Track TB RC Gradient 1</group>
 			<name>Gradient 210</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1234,10 +1234,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A211-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線RC１</group>
+			<group>Double-Track TB RC Gradient 1</group>
 			<name>Gradient 211</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1248,10 +1248,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A212-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線RC１</group>
+			<group>Double-Track TB RC Gradient 1</group>
 			<name>Gradient 212</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1262,10 +1262,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A213-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線RC１</group>
+			<group>Double-Track TB RC Gradient 1</group>
 			<name>Gradient 213</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1276,10 +1276,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A214-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線RC１</group>
+			<group>Double-Track TB RC Gradient 1</group>
 			<name>Gradient 214</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1290,10 +1290,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A215-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線RC１</group>
+			<group>Double-Track TB RC Gradient 1</group>
 			<name>Gradient 215</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1304,10 +1304,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A216-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線RC１</group>
+			<group>Double-Track TB RC Gradient 1</group>
 			<name>Gradient 216</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1318,10 +1318,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A217-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線RC２</group>
+			<group>Double-Track TB RC Gradient 2</group>
 			<name>Gradient 217</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1332,10 +1332,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A218-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線RC２</group>
+			<group>Double-Track TB RC Gradient 2</group>
 			<name>Gradient 218</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1346,10 +1346,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A219-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線RC２</group>
+			<group>Double-Track TB RC Gradient 2</group>
 			<name>Gradient 219</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1360,10 +1360,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A220-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線RC２</group>
+			<group>Double-Track TB RC Gradient 2</group>
 			<name>Gradient 220</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1374,10 +1374,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A221-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線RC２</group>
+			<group>Double-Track TB RC Gradient 2</group>
 			<name>Gradient 221</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1388,10 +1388,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A222-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線RC２</group>
+			<group>Double-Track TB RC Gradient 2</group>
 			<name>Gradient 222</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1402,10 +1402,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A223-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線RC２</group>
+			<group>Double-Track TB RC Gradient 2</group>
 			<name>Gradient 223</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1416,10 +1416,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A224-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線RC２</group>
+			<group>Double-Track TB RC Gradient 2</group>
 			<name>Gradient 224</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1430,10 +1430,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A225-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB単線Ｔ</group>
+			<group>Single-Track TB T Gradient</group>
 			<name>Gradient 225</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1444,10 +1444,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A226-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB単線Ｔ</group>
+			<group>Single-Track TB T Gradient</group>
 			<name>Gradient 226</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1458,10 +1458,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A227-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB単線Ｔ</group>
+			<group>Single-Track TB T Gradient</group>
 			<name>Gradient 227</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1472,10 +1472,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A228-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線Ｔ</group>
+			<group>Single-Track TB T Gradient</group>
 			<name>Gradient 228</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1486,10 +1486,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A229-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB単線Ｔ</group>
+			<group>Single-Track TB T Gradient</group>
 			<name>Gradient 229</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1500,10 +1500,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A230-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB単線Ｔ</group>
+			<group>Single-Track TB T Gradient</group>
 			<name>Gradient 230</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1514,10 +1514,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A231-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB単線Ｔ</group>
+			<group>Single-Track TB T Gradient</group>
 			<name>Gradient 231</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1528,10 +1528,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A232-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線Ｔ</group>
+			<group>Single-Track TB T Gradient</group>
 			<name>Gradient 0232</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1542,10 +1542,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A233-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線Ｔ１</group>
+			<group>Double-Track TB T Gradient 1</group>
 			<name>Gradient 233</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1556,10 +1556,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A234-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線Ｔ１</group>
+			<group>Double-Track TB T Gradient 1</group>
 			<name>Gradient 234</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1570,10 +1570,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A235-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線Ｔ１</group>
+			<group>Double-Track TB T Gradient 1</group>
 			<name>Gradient 235</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1584,10 +1584,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A236-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線Ｔ１</group>
+			<group>Double-Track TB T Gradient 1</group>
 			<name>Gradient 0236</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1598,10 +1598,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A237-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線Ｔ１</group>
+			<group>Double-Track TB T Gradient 1</group>
 			<name>Gradient 237</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1612,10 +1612,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A238-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線Ｔ１</group>
+			<group>Double-Track TB T Gradient 1</group>
 			<name>Gradient 238</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1626,10 +1626,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A239-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線Ｔ１</group>
+			<group>Double-Track TB T Gradient 1</group>
 			<name>Gradient 239</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1640,10 +1640,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A240-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線Ｔ１</group>
+			<group>Double-Track TB T Gradient 1</group>
 			<name>Gradient 0240</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1654,10 +1654,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A241-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線Ｔ２</group>
+			<group>Double-Track TB T Gradient 2</group>
 			<name>Gradient 241</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1668,10 +1668,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A242-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線Ｔ２</group>
+			<group>Double-Track TB T Gradient 2</group>
 			<name>Gradient 242</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1682,10 +1682,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A243-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線Ｔ２</group>
+			<group>Double-Track TB T Gradient 2</group>
 			<name>Gradient 243</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1696,10 +1696,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A244-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線Ｔ２</group>
+			<group>Double-Track TB T Gradient 2</group>
 			<name>Gradient 0244</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1710,10 +1710,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A245-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線Ｔ２</group>
+			<group>Double-Track TB T Gradient 2</group>
 			<name>Gradient 245</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1724,10 +1724,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A246-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線Ｔ２</group>
+			<group>Double-Track TB T Gradient 2</group>
 			<name>Gradient 246</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1738,10 +1738,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A247-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線Ｔ２</group>
+			<group>Double-Track TB T Gradient 2</group>
 			<name>Gradient 247</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1752,10 +1752,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A248-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線Ｔ２</group>
+			<group>Double-Track TB T Gradient 2</group>
 			<name>Gradient 0248</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1766,10 +1766,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A249-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線Ｔ中１</group>
+			<group>Double-Track TB T Gradient (Middle 1)</group>
 			<name>Gradient 249</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1780,10 +1780,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A250-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線Ｔ中１</group>
+			<group>Double-Track TB T Gradient (Middle 1)</group>
 			<name>Gradient 250</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1794,10 +1794,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A251-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線Ｔ中１</group>
+			<group>Double-Track TB T Gradient (Middle 1)</group>
 			<name>Gradient 251</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1808,10 +1808,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A252-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線Ｔ中１</group>
+			<group>Double-Track TB T Gradient (Middle 1)</group>
 			<name>Gradient 0252</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1822,10 +1822,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A253-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線Ｔ中１</group>
+			<group>Double-Track TB T Gradient (Middle 1)</group>
 			<name>Gradient 253</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1836,10 +1836,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A254-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線Ｔ中１</group>
+			<group>Double-Track TB T Gradient (Middle 1)</group>
 			<name>Gradient 254</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1850,10 +1850,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A255-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線Ｔ中１</group>
+			<group>Double-Track TB T Gradient (Middle 1)</group>
 			<name>Gradient 255</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1864,10 +1864,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A256-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線Ｔ中１</group>
+			<group>Double-Track TB T Gradient (Middle 1)</group>
 			<name>Gradient 0256</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1878,10 +1878,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A257-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線Ｔ中２</group>
+			<group>Double-Track TB T Gradient (Middle 2)</group>
 			<name>Gradient 0257</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1892,10 +1892,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A258-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線Ｔ中３</group>
+			<group>Double-Track TB T Gradient (Middle 3)</group>
 			<name>Gradient 0258</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1906,10 +1906,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A300-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB単線丸</group>
+			<group>Single-Track TB Round Gradient</group>
 			<name>Gradient 300</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1920,10 +1920,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A301-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB単線丸</group>
+			<group>Single-Track TB Round Gradient</group>
 			<name>Gradient 301</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1934,10 +1934,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A302-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB単線丸</group>
+			<group>Single-Track TB Round Gradient</group>
 			<name>Gradient 302</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1948,10 +1948,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A303-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線丸</group>
+			<group>Single-Track TB Round Gradient</group>
 			<name>Gradient 303</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1962,10 +1962,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A304-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB単線丸</group>
+			<group>Single-Track TB Round Gradient</group>
 			<name>Gradient 304</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1976,10 +1976,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A305-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB単線丸</group>
+			<group>Single-Track TB Round Gradient</group>
 			<name>Gradient 305</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -1990,10 +1990,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A306-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB単線丸</group>
+			<group>Single-Track TB Round Gradient</group>
 			<name>Gradient 306</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2004,10 +2004,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A307-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB単線丸</group>
+			<group>Single-Track TB Round Gradient</group>
 			<name>Gradient 307</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2018,10 +2018,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A308-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線丸１</group>
+			<group>Double-Track TB Round Gradient 1</group>
 			<name>Gradient 308</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2032,10 +2032,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A309-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線丸１</group>
+			<group>Double-Track TB Round Gradient 1</group>
 			<name>Gradient 309</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2046,10 +2046,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A310-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線丸１</group>
+			<group>Double-Track TB Round Gradient 1</group>
 			<name>Gradient 310</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2060,10 +2060,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A311-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線丸１</group>
+			<group>Double-Track TB Round Gradient 1</group>
 			<name>Gradient 311</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2074,10 +2074,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A312-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線丸１</group>
+			<group>Double-Track TB Round Gradient 1</group>
 			<name>Gradient 312</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2088,10 +2088,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A313-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線丸１</group>
+			<group>Double-Track TB Round Gradient 1</group>
 			<name>Gradient 313</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2102,10 +2102,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A314-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線丸１</group>
+			<group>Double-Track TB Round Gradient 1</group>
 			<name>Gradient 314</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2116,10 +2116,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A315-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線丸１</group>
+			<group>Double-Track TB Round Gradient 1</group>
 			<name>Gradient 315</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2130,10 +2130,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A316-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線丸２</group>
+			<group>Double-Track TB Round Gradient 2</group>
 			<name>Gradient 316</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2144,10 +2144,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A317-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線丸２</group>
+			<group>Double-Track TB Round Gradient 2</group>
 			<name>Gradient 317</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2158,10 +2158,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A318-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線丸２</group>
+			<group>Double-Track TB Round Gradient 2</group>
 			<name>Gradient 318</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2172,10 +2172,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A319-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線丸２</group>
+			<group>Double-Track TB Round Gradient 2</group>
 			<name>Gradient 319</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2186,10 +2186,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A320-KobaiRailGraphic-fence-1011}">
-			<group>勾配TB複線丸２</group>
+			<group>Double-Track TB Round Gradient 2</group>
 			<name>Gradient 320</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2200,10 +2200,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A321-KobaiRailGraphic-fence-1012}">
-			<group>勾配TB複線丸２</group>
+			<group>Double-Track TB Round Gradient 2</group>
 			<name>Gradient 321</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2214,10 +2214,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A322-KobaiRailGraphic-fence-1013}">
-			<group>勾配TB複線丸２</group>
+			<group>Double-Track TB Round Gradient 2</group>
 			<name>Gradient 322</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2228,10 +2228,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A323-KobaiRailGraphic-fence-1014}">
-			<group>勾配TB複線丸２</group>
+			<group>Double-Track TB Round Gradient 2</group>
 			<name>Gradient 323</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2242,10 +2242,10 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{riorio-HanabishiRekka-00A350-KobaiRailGraphic-fence-1014}">
-			<group>勾配TBその他丸</group>
+			<group>Other TB Round Gradient</group>
 			<name>Gradient 350</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -2256,7 +2256,7 @@
 				<right_back>96,16</right_back>
 			</picture>
 			<price>30000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
@@ -2392,6 +2392,138 @@
 				<text contribution="{riorio-HanabishiRekka-00A322-KobaiRailGraphic-fence-1013}" field="name" source="Gradient 322">勾配322</text>
 				<text contribution="{riorio-HanabishiRekka-00A323-KobaiRailGraphic-fence-1014}" field="name" source="Gradient 323">勾配323</text>
 				<text contribution="{riorio-HanabishiRekka-00A350-KobaiRailGraphic-fence-1014}" field="name" source="Gradient 350">勾配350</text>
+				<text field="title" source="Gradient Track Graphics 2">勾配線路グラフィック2</text>
+				<text contribution="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-fence-1011}" field="group" source="Single-Track TB Gradient">勾配TB単線</text>
+				<text contribution="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-fence-1012}" field="group" source="Single-Track TB Gradient">勾配TB単線</text>
+				<text contribution="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-fence-1013}" field="group" source="Single-Track TB Gradient">勾配TB単線</text>
+				<text contribution="{riorio-HanabishiRekka-00A1-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB Gradient">勾配TB単線</text>
+				<text contribution="{riorio-HanabishiRekka-00A5-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB Gradient">勾配TB単線</text>
+				<text contribution="{riorio-HanabishiRekka-00A6-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB Gradient">勾配TB単線</text>
+				<text contribution="{riorio-HanabishiRekka-00A7-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB Gradient">勾配TB単線</text>
+				<text contribution="{riorio-HanabishiRekka-00A8-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB Gradient">勾配TB単線</text>
+				<text contribution="{riorio-HanabishiRekka-00A9-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 1">勾配TB複線１</text>
+				<text contribution="{riorio-HanabishiRekka-00A10-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 1">勾配TB複線１</text>
+				<text contribution="{riorio-HanabishiRekka-00A11-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 1">勾配TB複線１</text>
+				<text contribution="{riorio-HanabishiRekka-00A12-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 1">勾配TB複線１</text>
+				<text contribution="{riorio-HanabishiRekka-00A17-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 1">勾配TB複線１</text>
+				<text contribution="{riorio-HanabishiRekka-00A18-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 1">勾配TB複線１</text>
+				<text contribution="{riorio-HanabishiRekka-00A19-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 1">勾配TB複線１</text>
+				<text contribution="{riorio-HanabishiRekka-00A20-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 1">勾配TB複線１</text>
+				<text contribution="{riorio-HanabishiRekka-00A13-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 2">勾配TB複線２</text>
+				<text contribution="{riorio-HanabishiRekka-00A14-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 2">勾配TB複線２</text>
+				<text contribution="{riorio-HanabishiRekka-00A15-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 2">勾配TB複線２</text>
+				<text contribution="{riorio-HanabishiRekka-00A16-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 2">勾配TB複線２</text>
+				<text contribution="{riorio-HanabishiRekka-00A21-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 2">勾配TB複線２</text>
+				<text contribution="{riorio-HanabishiRekka-00A22-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 2">勾配TB複線２</text>
+				<text contribution="{riorio-HanabishiRekka-00A23-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 2">勾配TB複線２</text>
+				<text contribution="{riorio-HanabishiRekka-00A24-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Gradient 2">勾配TB複線２</text>
+				<text contribution="{riorio-HanabishiRekka-00A109-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 1">勾配TB複線盛土１</text>
+				<text contribution="{riorio-HanabishiRekka-00A110-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 1">勾配TB複線盛土１</text>
+				<text contribution="{riorio-HanabishiRekka-00A111-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 1">勾配TB複線盛土１</text>
+				<text contribution="{riorio-HanabishiRekka-00A112-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 1">勾配TB複線盛土１</text>
+				<text contribution="{riorio-HanabishiRekka-00A125-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 1">勾配TB複線盛土１</text>
+				<text contribution="{riorio-HanabishiRekka-00A126-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 1">勾配TB複線盛土１</text>
+				<text contribution="{riorio-HanabishiRekka-00A127-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 1">勾配TB複線盛土１</text>
+				<text contribution="{riorio-HanabishiRekka-00A128-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 1">勾配TB複線盛土１</text>
+				<text contribution="{riorio-HanabishiRekka-00A113-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 2">勾配TB複線盛土２</text>
+				<text contribution="{riorio-HanabishiRekka-00A114-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 2">勾配TB複線盛土２</text>
+				<text contribution="{riorio-HanabishiRekka-00A115-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 2">勾配TB複線盛土２</text>
+				<text contribution="{riorio-HanabishiRekka-00A116-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 2">勾配TB複線盛土２</text>
+				<text contribution="{riorio-HanabishiRekka-00A133-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 2">勾配TB複線盛土２</text>
+				<text contribution="{riorio-HanabishiRekka-00A134-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 2">勾配TB複線盛土２</text>
+				<text contribution="{riorio-HanabishiRekka-00A135-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 2">勾配TB複線盛土２</text>
+				<text contribution="{riorio-HanabishiRekka-00A136-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient 2">勾配TB複線盛土２</text>
+				<text contribution="{riorio-HanabishiRekka-00A117-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient (Middle)">勾配TB複線盛土中</text>
+				<text contribution="{riorio-HanabishiRekka-00A118-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient (Middle)">勾配TB複線盛土中</text>
+				<text contribution="{riorio-HanabishiRekka-00A119-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient (Middle)">勾配TB複線盛土中</text>
+				<text contribution="{riorio-HanabishiRekka-00A120-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient (Middle)">勾配TB複線盛土中</text>
+				<text contribution="{riorio-HanabishiRekka-00A121-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient (Middle)">勾配TB複線盛土中</text>
+				<text contribution="{riorio-HanabishiRekka-00A122-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient (Middle)">勾配TB複線盛土中</text>
+				<text contribution="{riorio-HanabishiRekka-00A123-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient (Middle)">勾配TB複線盛土中</text>
+				<text contribution="{riorio-HanabishiRekka-00A124-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Embankment Gradient (Middle)">勾配TB複線盛土中</text>
+				<text contribution="{riorio-HanabishiRekka-00A201-KobaiRailGraphic-fence-1011}" field="group" source="Single-Track TB RC Gradient">勾配TB単線RC</text>
+				<text contribution="{riorio-HanabishiRekka-00A202-KobaiRailGraphic-fence-1012}" field="group" source="Single-Track TB RC Gradient">勾配TB単線RC</text>
+				<text contribution="{riorio-HanabishiRekka-00A203-KobaiRailGraphic-fence-1013}" field="group" source="Single-Track TB RC Gradient">勾配TB単線RC</text>
+				<text contribution="{riorio-HanabishiRekka-00A204-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB RC Gradient">勾配TB単線RC</text>
+				<text contribution="{riorio-HanabishiRekka-00A205-KobaiRailGraphic-fence-1011}" field="group" source="Single-Track TB RC Gradient">勾配TB単線RC</text>
+				<text contribution="{riorio-HanabishiRekka-00A206-KobaiRailGraphic-fence-1012}" field="group" source="Single-Track TB RC Gradient">勾配TB単線RC</text>
+				<text contribution="{riorio-HanabishiRekka-00A207-KobaiRailGraphic-fence-1013}" field="group" source="Single-Track TB RC Gradient">勾配TB単線RC</text>
+				<text contribution="{riorio-HanabishiRekka-00A208-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB RC Gradient">勾配TB単線RC</text>
+				<text contribution="{riorio-HanabishiRekka-00A209-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB RC Gradient 1">勾配TB複線RC１</text>
+				<text contribution="{riorio-HanabishiRekka-00A210-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB RC Gradient 1">勾配TB複線RC１</text>
+				<text contribution="{riorio-HanabishiRekka-00A211-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB RC Gradient 1">勾配TB複線RC１</text>
+				<text contribution="{riorio-HanabishiRekka-00A212-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB RC Gradient 1">勾配TB複線RC１</text>
+				<text contribution="{riorio-HanabishiRekka-00A213-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB RC Gradient 1">勾配TB複線RC１</text>
+				<text contribution="{riorio-HanabishiRekka-00A214-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB RC Gradient 1">勾配TB複線RC１</text>
+				<text contribution="{riorio-HanabishiRekka-00A215-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB RC Gradient 1">勾配TB複線RC１</text>
+				<text contribution="{riorio-HanabishiRekka-00A216-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB RC Gradient 1">勾配TB複線RC１</text>
+				<text contribution="{riorio-HanabishiRekka-00A217-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB RC Gradient 2">勾配TB複線RC２</text>
+				<text contribution="{riorio-HanabishiRekka-00A218-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB RC Gradient 2">勾配TB複線RC２</text>
+				<text contribution="{riorio-HanabishiRekka-00A219-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB RC Gradient 2">勾配TB複線RC２</text>
+				<text contribution="{riorio-HanabishiRekka-00A220-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB RC Gradient 2">勾配TB複線RC２</text>
+				<text contribution="{riorio-HanabishiRekka-00A221-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB RC Gradient 2">勾配TB複線RC２</text>
+				<text contribution="{riorio-HanabishiRekka-00A222-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB RC Gradient 2">勾配TB複線RC２</text>
+				<text contribution="{riorio-HanabishiRekka-00A223-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB RC Gradient 2">勾配TB複線RC２</text>
+				<text contribution="{riorio-HanabishiRekka-00A224-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB RC Gradient 2">勾配TB複線RC２</text>
+				<text contribution="{riorio-HanabishiRekka-00A225-KobaiRailGraphic-fence-1011}" field="group" source="Single-Track TB T Gradient">勾配TB単線Ｔ</text>
+				<text contribution="{riorio-HanabishiRekka-00A226-KobaiRailGraphic-fence-1012}" field="group" source="Single-Track TB T Gradient">勾配TB単線Ｔ</text>
+				<text contribution="{riorio-HanabishiRekka-00A227-KobaiRailGraphic-fence-1013}" field="group" source="Single-Track TB T Gradient">勾配TB単線Ｔ</text>
+				<text contribution="{riorio-HanabishiRekka-00A228-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB T Gradient">勾配TB単線Ｔ</text>
+				<text contribution="{riorio-HanabishiRekka-00A229-KobaiRailGraphic-fence-1011}" field="group" source="Single-Track TB T Gradient">勾配TB単線Ｔ</text>
+				<text contribution="{riorio-HanabishiRekka-00A230-KobaiRailGraphic-fence-1012}" field="group" source="Single-Track TB T Gradient">勾配TB単線Ｔ</text>
+				<text contribution="{riorio-HanabishiRekka-00A231-KobaiRailGraphic-fence-1013}" field="group" source="Single-Track TB T Gradient">勾配TB単線Ｔ</text>
+				<text contribution="{riorio-HanabishiRekka-00A232-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB T Gradient">勾配TB単線Ｔ</text>
+				<text contribution="{riorio-HanabishiRekka-00A233-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB T Gradient 1">勾配TB複線Ｔ１</text>
+				<text contribution="{riorio-HanabishiRekka-00A234-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB T Gradient 1">勾配TB複線Ｔ１</text>
+				<text contribution="{riorio-HanabishiRekka-00A235-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB T Gradient 1">勾配TB複線Ｔ１</text>
+				<text contribution="{riorio-HanabishiRekka-00A236-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB T Gradient 1">勾配TB複線Ｔ１</text>
+				<text contribution="{riorio-HanabishiRekka-00A237-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB T Gradient 1">勾配TB複線Ｔ１</text>
+				<text contribution="{riorio-HanabishiRekka-00A238-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB T Gradient 1">勾配TB複線Ｔ１</text>
+				<text contribution="{riorio-HanabishiRekka-00A239-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB T Gradient 1">勾配TB複線Ｔ１</text>
+				<text contribution="{riorio-HanabishiRekka-00A240-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB T Gradient 1">勾配TB複線Ｔ１</text>
+				<text contribution="{riorio-HanabishiRekka-00A241-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB T Gradient 2">勾配TB複線Ｔ２</text>
+				<text contribution="{riorio-HanabishiRekka-00A242-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB T Gradient 2">勾配TB複線Ｔ２</text>
+				<text contribution="{riorio-HanabishiRekka-00A243-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB T Gradient 2">勾配TB複線Ｔ２</text>
+				<text contribution="{riorio-HanabishiRekka-00A244-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB T Gradient 2">勾配TB複線Ｔ２</text>
+				<text contribution="{riorio-HanabishiRekka-00A245-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB T Gradient 2">勾配TB複線Ｔ２</text>
+				<text contribution="{riorio-HanabishiRekka-00A246-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB T Gradient 2">勾配TB複線Ｔ２</text>
+				<text contribution="{riorio-HanabishiRekka-00A247-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB T Gradient 2">勾配TB複線Ｔ２</text>
+				<text contribution="{riorio-HanabishiRekka-00A248-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB T Gradient 2">勾配TB複線Ｔ２</text>
+				<text contribution="{riorio-HanabishiRekka-00A249-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB T Gradient (Middle 1)">勾配TB複線Ｔ中１</text>
+				<text contribution="{riorio-HanabishiRekka-00A250-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB T Gradient (Middle 1)">勾配TB複線Ｔ中１</text>
+				<text contribution="{riorio-HanabishiRekka-00A251-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB T Gradient (Middle 1)">勾配TB複線Ｔ中１</text>
+				<text contribution="{riorio-HanabishiRekka-00A252-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB T Gradient (Middle 1)">勾配TB複線Ｔ中１</text>
+				<text contribution="{riorio-HanabishiRekka-00A253-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB T Gradient (Middle 1)">勾配TB複線Ｔ中１</text>
+				<text contribution="{riorio-HanabishiRekka-00A254-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB T Gradient (Middle 1)">勾配TB複線Ｔ中１</text>
+				<text contribution="{riorio-HanabishiRekka-00A255-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB T Gradient (Middle 1)">勾配TB複線Ｔ中１</text>
+				<text contribution="{riorio-HanabishiRekka-00A256-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB T Gradient (Middle 1)">勾配TB複線Ｔ中１</text>
+				<text contribution="{riorio-HanabishiRekka-00A257-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB T Gradient (Middle 2)">勾配TB複線Ｔ中２</text>
+				<text contribution="{riorio-HanabishiRekka-00A258-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB T Gradient (Middle 3)">勾配TB複線Ｔ中３</text>
+				<text contribution="{riorio-HanabishiRekka-00A300-KobaiRailGraphic-fence-1011}" field="group" source="Single-Track TB Round Gradient">勾配TB単線丸</text>
+				<text contribution="{riorio-HanabishiRekka-00A301-KobaiRailGraphic-fence-1012}" field="group" source="Single-Track TB Round Gradient">勾配TB単線丸</text>
+				<text contribution="{riorio-HanabishiRekka-00A302-KobaiRailGraphic-fence-1013}" field="group" source="Single-Track TB Round Gradient">勾配TB単線丸</text>
+				<text contribution="{riorio-HanabishiRekka-00A303-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB Round Gradient">勾配TB単線丸</text>
+				<text contribution="{riorio-HanabishiRekka-00A304-KobaiRailGraphic-fence-1011}" field="group" source="Single-Track TB Round Gradient">勾配TB単線丸</text>
+				<text contribution="{riorio-HanabishiRekka-00A305-KobaiRailGraphic-fence-1012}" field="group" source="Single-Track TB Round Gradient">勾配TB単線丸</text>
+				<text contribution="{riorio-HanabishiRekka-00A306-KobaiRailGraphic-fence-1013}" field="group" source="Single-Track TB Round Gradient">勾配TB単線丸</text>
+				<text contribution="{riorio-HanabishiRekka-00A307-KobaiRailGraphic-fence-1014}" field="group" source="Single-Track TB Round Gradient">勾配TB単線丸</text>
+				<text contribution="{riorio-HanabishiRekka-00A308-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB Round Gradient 1">勾配TB複線丸１</text>
+				<text contribution="{riorio-HanabishiRekka-00A309-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB Round Gradient 1">勾配TB複線丸１</text>
+				<text contribution="{riorio-HanabishiRekka-00A310-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB Round Gradient 1">勾配TB複線丸１</text>
+				<text contribution="{riorio-HanabishiRekka-00A311-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Round Gradient 1">勾配TB複線丸１</text>
+				<text contribution="{riorio-HanabishiRekka-00A312-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB Round Gradient 1">勾配TB複線丸１</text>
+				<text contribution="{riorio-HanabishiRekka-00A313-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB Round Gradient 1">勾配TB複線丸１</text>
+				<text contribution="{riorio-HanabishiRekka-00A314-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB Round Gradient 1">勾配TB複線丸１</text>
+				<text contribution="{riorio-HanabishiRekka-00A315-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Round Gradient 1">勾配TB複線丸１</text>
+				<text contribution="{riorio-HanabishiRekka-00A316-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB Round Gradient 2">勾配TB複線丸２</text>
+				<text contribution="{riorio-HanabishiRekka-00A317-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB Round Gradient 2">勾配TB複線丸２</text>
+				<text contribution="{riorio-HanabishiRekka-00A318-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB Round Gradient 2">勾配TB複線丸２</text>
+				<text contribution="{riorio-HanabishiRekka-00A319-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Round Gradient 2">勾配TB複線丸２</text>
+				<text contribution="{riorio-HanabishiRekka-00A320-KobaiRailGraphic-fence-1011}" field="group" source="Double-Track TB Round Gradient 2">勾配TB複線丸２</text>
+				<text contribution="{riorio-HanabishiRekka-00A321-KobaiRailGraphic-fence-1012}" field="group" source="Double-Track TB Round Gradient 2">勾配TB複線丸２</text>
+				<text contribution="{riorio-HanabishiRekka-00A322-KobaiRailGraphic-fence-1013}" field="group" source="Double-Track TB Round Gradient 2">勾配TB複線丸２</text>
+				<text contribution="{riorio-HanabishiRekka-00A323-KobaiRailGraphic-fence-1014}" field="group" source="Double-Track TB Round Gradient 2">勾配TB複線丸２</text>
+				<text contribution="{riorio-HanabishiRekka-00A350-KobaiRailGraphic-fence-1014}" field="group" source="Other TB Round Gradient">勾配TBその他丸</text>
 			</locale>
 		</localizations>
 	</plug-in>

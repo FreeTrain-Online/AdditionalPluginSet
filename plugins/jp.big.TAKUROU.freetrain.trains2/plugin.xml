@@ -478,13 +478,11 @@
 		<!-- 編成の定義 -->
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW113-B}">
 			<company>JR West</company>
-			<type>113 series</type>
-			<name>7000番台阪和色(旧新快速色)</name>
+			<type>113 Series</type>
+			<name>7000 Subseries Hanwa Colors (Old Special Rapid Colors)</name>
 			<author>TAKUROU</author>
-			<description>最高速度110km/h対応の改造に伴い7000番代となった。
-塗装も阪和線快速色と呼ばれるものです。国鉄時代から存在したこの塗装も、最近では東海道線系統からの湘南色での転属車もあり、
-今後注目すべきものかもしれない。阪和線やきのくに(紀勢西)線で活躍。かつては阪和線新快速にも使われていた。
-		</description>
+			<description>Reclassified as the 7000 subseries following modifications for 110 km/h top speed.
+Its paint scheme is known as the Hanwa Line Rapid livery. Existing since the JNR era, this livery has recently been joined by transfers from the Tokaido Line in Shonan livery, making its future worth watching. Active on the Hanwa and Kinokuni (Kisei West) lines, and formerly used on Hanwa Line Special Rapid services.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -504,13 +502,12 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW105-H}">
 			<company>JR West</company>
-			<type>105 series</type>
-			<name>広島地区対応色</name>
+			<type>105 Series</type>
+			<name>Hiroshima Area Colors</name>
 			<author>TAKUROU</author>
-			<description>新性能電車は電動車2両ユニットが原則であったが、地方線区は輸送量の少ない所が多く、MMユニット方式では全電動車となって性能過剰となってしまう。
-このため福塩線や宇部線・小野田線の新性能化の際、1M方式の105系が製造された。
-新製車は鋼製３扉ロングシート車である。
-		</description>
+			<description>Although modern EMUs generally used two-car motor units (MM units), many regional lines had low ridership where an all-motor configuration would be overpowered.
+Accordingly, the single-motor (1M) 105 series was built when modernizing the Fukuen, Ube, and Onoda lines.
+Newly built cars feature steel bodies with 3 doors per side and longitudinal seating.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -526,13 +523,12 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW113-F}">
 			<company>JR West</company>
-			<type>115 series</type>
-			<name>福知山色</name>
+			<type>115 Series</type>
+			<name>Fukuchiyama Colors</name>
 			<author>TAKUROU</author>
-			<description>115系は、当初1995(平成７)年の阪神淡路大震災後、阪神間の輸送力増強用として広島区より網干区に転入したもので、その後福知山区が借入した。
-その時に福知山色に塗色変更している｡
-当初115系６連貫通編成として運転。その後クハ111が1995(平成７)年10月改造落成し編成を組んだ。
-		</description>
+			<description>This 115 series was originally transferred from Hiroshima Depot to Aboshi Depot to boost capacity between Osaka and Kobe after the 1995 Great Hanshin-Awaji Earthquake, and was later loaned to Fukuchiyama Depot.
+It was repainted into Fukuchiyama livery at that time.
+Initially operated as a fixed 6-car 115 series formation, it was later paired with a KuHa 111 cab car rebuilt in October 1995.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -551,14 +547,12 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECJ113-Y}">
-			<company>Former Japanese National Railways</company>
-			<type>113 series</type>
-			<name>800番台旧福知山線色</name>
+			<company>Japanese National Railways</company>
+			<type>113 Series</type>
+			<name>800 Subseries Old Fukuchiyama Line Colors</name>
 			<author>TAKUROU</author>
-			<description>1986(昭和61)年の城崎電化に際して、当時の国鉄財政状況から新車投入は見合わされ、
-各地の各地より捻出した113系０番台を降雪地帯の運用もあるため、耐寒耐雪改造を施した113系800番台となりました。
-後に岡山運転所から転属した115系があります。
-		</description>
+			<description>For the 1986 electrification to Kinosaki, JNR's financial situation prevented introducing new trains, so 113 series 0 subseries cars gathered from across the network were winterized for snowy-region operation as the 113 series 800 subseries.
+115 series cars transferred from Okayama Depot were also added later.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -574,14 +568,12 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW113-R}">
-			<company>Former Japanese National Railways</company>
-			<type>113 series</type>
-			<name>春日色(旧関西本線快速)</name>
+			<company>Japanese National Railways</company>
+			<type>113 Series</type>
+			<name>Kasuga Colors (Old Kansai Main Line Rapid)</name>
 			<author>TAKUROU</author>
-			<description>1972(昭和47)年に関西本線(湊町～奈良間)の電化によって投入された。
-以降、桜井・和歌山・奈良線が電化されると４両編成が誕生した。ＪＲ化後の1989(平成元)年に221系が投入されて、
-大阪環状線直通列車(現大和路快速)から撤退。奈良地区の普通列車も103・105系が投入されて、現在では消滅。
-		</description>
+			<description>Introduced in 1972 with the electrification of the Kansai Main Line (Minatomachi–Nara).
+Later, 4-car formations were formed as the Sakurai, Wakayama, and Nara lines were electrified. Following JR privatization, the 221 series entered service in 1989, replacing it on Osaka Loop Line through services (now Yamatoji Rapid). Local services in the Nara area also transitioned to 103 and 105 series trains, ending its operation.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -601,13 +593,12 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW105-Y}">
 			<company>JR West</company>
-			<type>105 series</type>
-			<name>福塩線色</name>
+			<type>105 Series</type>
+			<name>Fukuen Line Colors</name>
 			<author>TAKUROU</author>
-			<description>新性能電車は電動車2両ユニットが原則であったが、地方線区は輸送量の少ない所が多く、MMユニット方式では全電動車となって性能過剰となってしまう。
-このため福塩線や宇部線・小野田線の新性能化の際、1M方式の105系が製造された。
-新製車は鋼製３扉ロングシート車である。
-		</description>
+			<description>Although modern EMUs generally used two-car motor units (MM units), many regional lines had low ridership where an all-motor configuration would be overpowered.
+Accordingly, the single-motor (1M) 105 series was built when modernizing the Fukuen, Ube, and Onoda lines.
+Newly built cars feature steel bodies with 3 doors per side and longitudinal seating.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -623,11 +614,10 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW115-H}">
 			<company>JR West</company>
-			<type>115 series</type>
-			<name>山陽色</name>
+			<type>115 Series</type>
+			<name>Sanyo Colors</name>
 			<author>TAKUROU</author>
-			<description>主に山陽本線の、広島・山口県を走る電車。揺れるわトイレがない車両があるわ・・・。
-		</description>
+			<description>An EMU running mainly on the Sanyo Main Line through Hiroshima and Yamaguchi prefectures. It rides rough, and some cars don't even have restrooms...</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -647,13 +637,11 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW115_3000-S}">
 			<company>JR West</company>
-			<type>115 series</type>
-			<name>山陽シティライナー</name>
+			<type>115 Series</type>
+			<name>Sanyo City Liner</name>
 			<author>TAKUROU</author>
-			<description>1982(昭和57)年のダイヤ改正で広島地区の輸送改善の一貫として投入された。
-113系ベースでありながら、117系と同様のシートや２扉の設計がされてある。関西地区での転属で中間車を先頭化させ、
-４両編成を基本としている。1993(平成5)年に下関運転所から広島運転所に転属して、現在の瀬戸内カラーに変更した。
-		</description>
+			<description>Introduced in the 1982 timetable revision as part of transport improvements in the Hiroshima area.
+Although based on the 113 series, it features 2 doors per side and seating similar to the 117 series. Intermediate cars were fitted with driver cabs upon transfer to the Kansai area, forming a standard 4-car consist. In 1993, it transferred from Shimonoseki Depot to Hiroshima Depot and adopted its current Setouchi livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -673,14 +661,12 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW113-W}">
 			<company>JR West</company>
-			<type>113 series</type>
-			<name>Shōnan livery</name>
+			<type>113 Series</type>
+			<name>Shonan Colors</name>
 			<author>TAKUROU</author>
-			<description>関西圏で活躍する113系関西圏は比較的古い型の113系が多い。
-特に京阪神地区は私鉄とのスピード輸送サービスで110km/h対応に改造されている。
-京阪神地区で快速電車として親しまれていたが､223系が新快速車として量産され、221系が快速運用するようになり、
-113系は徐々に他線区への転属が多くなり東海道山陽本線から引退する傾向にある。
-		</description>
+			<description>The 113 series active in the Kansai region includes many relatively early variants.
+In the Keihanshin area especially, units were modified for 110 km/h operation to compete on speed with private railways.
+Long familiar as a Rapid train in the Keihanshin area, the mass production of the 223 series for Special Rapid services and reassignment of the 221 series to Rapid duties have led to the 113 series being gradually transferred to other lines and phased out of the Tokaido and Sanyo Main Lines.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -703,13 +689,12 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW113-N}">
 			<company>JR West</company>
-			<type>113 series</type>
-			<name>N40リニューアル車</name>
+			<type>113 Series</type>
+			<name>N40 Refurbished Train</name>
 			<author>TAKUROU</author>
-			<description>ＪＲ西日本で他車種にわたって行われているリニューアル更新車が登場している。
-カラーも湘南色からアーバンネットワークカラーに変更されて113系の面影が半減した。
-現在、東海道山陽本線快速運用(一部湘南色と混編成有り)や湖西・草津線などにも登場している。
-		</description>
+			<description>Part of JR West's refurbishment program carried out across multiple train types.
+Repainted from Shonan livery into Urban Network livery, leaving only half the original look of the 113 series.
+Currently operated on Tokaido and Sanyo Main Line Rapid services (sometimes mixed with Shonan-livery cars) as well as the Kosei and Kusatsu lines.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>105</amenity>
@@ -735,13 +720,11 @@
 		</contribution>
 		<contribution type="train" id="{AD070310-7653-11D7-A4B7-ECW115-N}">
 			<company>JR West</company>
-			<type>115 series</type>
-			<name>N40リニューアル車</name>
+			<type>115 Series</type>
+			<name>N40 Refurbished Train</name>
 			<author>TAKUROU</author>
-			<description>ＪＲ西日本では新製車の投入を進める一方、在来車でまだ活躍が見込める車両についてリニューアル改造を行い新車同様に活躍出来るよう、
-ハイ・ローミックスの体制で車両サービスの向上を図っています。
-115系も大幅なリニューアルが図られ、関西地区に登場したN40改造車と同じ規模の改善が図られています。関西のものとはクリーム色の部分がより白いものとなっています。
-		</description>
+			<description>While introducing newly built rolling stock, JR West also refurbishes serviceable existing trains so they can perform on par with new ones, improving fleet quality through a high-low mix strategy.
+The 115 series underwent extensive refurbishment on the same scale as the N40 rebuilds introduced in the Kansai region, with a whiter shade used for the cream-colored sections compared to the Kansai units.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -766,28 +749,70 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-B}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-B}" field="type" source="113 series">113系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-B}" field="type" source="113 Series">113系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-H}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-H}" field="type" source="105 series">105系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-H}" field="type" source="105 Series">105系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-F}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-F}" field="type" source="115 series">115系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ113-Y}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECJ113-Y}" field="type" source="113 series">113系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-R}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-R}" field="type" source="113 series">113系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-F}" field="type" source="115 Series">115系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ113-Y}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ113-Y}" field="type" source="113 Series">113系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-R}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-R}" field="type" source="113 Series">113系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-Y}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-Y}" field="type" source="105 series">105系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-Y}" field="type" source="105 Series">105系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-H}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-H}" field="type" source="115 series">115系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-H}" field="type" source="115 Series">115系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW115_3000-S}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW115_3000-S}" field="type" source="115 series">115系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115_3000-S}" field="type" source="115 Series">115系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-W}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-W}" field="type" source="113 series">113系</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-W}" field="name" source="Shōnan livery">湘南色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-W}" field="type" source="113 Series">113系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-W}" field="name" source="Shonan Colors">湘南色</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-N}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-N}" field="type" source="113 series">113系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-N}" field="type" source="113 Series">113系</text>
 				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-N}" field="company" source="JR West">JR西日本</text>
-				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-N}" field="type" source="115 series">115系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-N}" field="type" source="115 Series">115系</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-B}" field="name" source="7000 Subseries Hanwa Colors (Old Special Rapid Colors)">7000番台阪和色(旧新快速色)</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-B}" field="description" source="Reclassified as the 7000 subseries following modifications for 110 km/h top speed.&#10;Its paint scheme is known as the Hanwa Line Rapid livery. Existing since the JNR era, this livery has recently been joined by transfers from the Tokaido Line in Shonan livery, making its future worth watching. Active on the Hanwa and Kinokuni (Kisei West) lines, and formerly used on Hanwa Line Special Rapid services.">最高速度110km/h対応の改造に伴い7000番代となった。
+塗装も阪和線快速色と呼ばれるものです。国鉄時代から存在したこの塗装も、最近では東海道線系統からの湘南色での転属車もあり、
+今後注目すべきものかもしれない。阪和線やきのくに(紀勢西)線で活躍。かつては阪和線新快速にも使われていた。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-H}" field="name" source="Hiroshima Area Colors">広島地区対応色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-H}" field="description" source="Although modern EMUs generally used two-car motor units (MM units), many regional lines had low ridership where an all-motor configuration would be overpowered.&#10;Accordingly, the single-motor (1M) 105 series was built when modernizing the Fukuen, Ube, and Onoda lines.&#10;Newly built cars feature steel bodies with 3 doors per side and longitudinal seating.">新性能電車は電動車2両ユニットが原則であったが、地方線区は輸送量の少ない所が多く、MMユニット方式では全電動車となって性能過剰となってしまう。
+このため福塩線や宇部線・小野田線の新性能化の際、1M方式の105系が製造された。
+新製車は鋼製３扉ロングシート車である。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-Y}" field="description" source="Although modern EMUs generally used two-car motor units (MM units), many regional lines had low ridership where an all-motor configuration would be overpowered.&#10;Accordingly, the single-motor (1M) 105 series was built when modernizing the Fukuen, Ube, and Onoda lines.&#10;Newly built cars feature steel bodies with 3 doors per side and longitudinal seating.">新性能電車は電動車2両ユニットが原則であったが、地方線区は輸送量の少ない所が多く、MMユニット方式では全電動車となって性能過剰となってしまう。
+このため福塩線や宇部線・小野田線の新性能化の際、1M方式の105系が製造された。
+新製車は鋼製３扉ロングシート車である。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW105-Y}" field="name" source="Fukuen Line Colors">福塩線色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-F}" field="name" source="Fukuchiyama Colors">福知山色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-F}" field="description" source="This 115 series was originally transferred from Hiroshima Depot to Aboshi Depot to boost capacity between Osaka and Kobe after the 1995 Great Hanshin-Awaji Earthquake, and was later loaned to Fukuchiyama Depot.&#10;It was repainted into Fukuchiyama livery at that time.&#10;Initially operated as a fixed 6-car 115 series formation, it was later paired with a KuHa 111 cab car rebuilt in October 1995.">115系は、当初1995(平成７)年の阪神淡路大震災後、阪神間の輸送力増強用として広島区より網干区に転入したもので、その後福知山区が借入した。
+その時に福知山色に塗色変更している｡
+当初115系６連貫通編成として運転。その後クハ111が1995(平成７)年10月改造落成し編成を組んだ。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ113-Y}" field="name" source="800 Subseries Old Fukuchiyama Line Colors">800番台旧福知山線色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECJ113-Y}" field="description" source="For the 1986 electrification to Kinosaki, JNR's financial situation prevented introducing new trains, so 113 series 0 subseries cars gathered from across the network were winterized for snowy-region operation as the 113 series 800 subseries.&#10;115 series cars transferred from Okayama Depot were also added later.">1986(昭和61)年の城崎電化に際して、当時の国鉄財政状況から新車投入は見合わされ、
+各地の各地より捻出した113系０番台を降雪地帯の運用もあるため、耐寒耐雪改造を施した113系800番台となりました。
+後に岡山運転所から転属した115系があります。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-R}" field="name" source="Kasuga Colors (Old Kansai Main Line Rapid)">春日色(旧関西本線快速)</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-R}" field="description" source="Introduced in 1972 with the electrification of the Kansai Main Line (Minatomachi–Nara).&#10;Later, 4-car formations were formed as the Sakurai, Wakayama, and Nara lines were electrified. Following JR privatization, the 221 series entered service in 1989, replacing it on Osaka Loop Line through services (now Yamatoji Rapid). Local services in the Nara area also transitioned to 103 and 105 series trains, ending its operation.">1972(昭和47)年に関西本線(湊町～奈良間)の電化によって投入された。
+以降、桜井・和歌山・奈良線が電化されると４両編成が誕生した。ＪＲ化後の1989(平成元)年に221系が投入されて、
+大阪環状線直通列車(現大和路快速)から撤退。奈良地区の普通列車も103・105系が投入されて、現在では消滅。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-H}" field="name" source="Sanyo Colors">山陽色</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-H}" field="description" source="An EMU running mainly on the Sanyo Main Line through Hiroshima and Yamaguchi prefectures. It rides rough, and some cars don't even have restrooms...">主に山陽本線の、広島・山口県を走る電車。揺れるわトイレがない車両があるわ・・・。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115_3000-S}" field="name" source="Sanyo City Liner">山陽シティライナー</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115_3000-S}" field="description" source="Introduced in the 1982 timetable revision as part of transport improvements in the Hiroshima area.&#10;Although based on the 113 series, it features 2 doors per side and seating similar to the 117 series. Intermediate cars were fitted with driver cabs upon transfer to the Kansai area, forming a standard 4-car consist. In 1993, it transferred from Shimonoseki Depot to Hiroshima Depot and adopted its current Setouchi livery.">1982(昭和57)年のダイヤ改正で広島地区の輸送改善の一貫として投入された。
+113系ベースでありながら、117系と同様のシートや２扉の設計がされてある。関西地区での転属で中間車を先頭化させ、
+４両編成を基本としている。1993(平成5)年に下関運転所から広島運転所に転属して、現在の瀬戸内カラーに変更した。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-W}" field="description" source="The 113 series active in the Kansai region includes many relatively early variants.&#10;In the Keihanshin area especially, units were modified for 110 km/h operation to compete on speed with private railways.&#10;Long familiar as a Rapid train in the Keihanshin area, the mass production of the 223 series for Special Rapid services and reassignment of the 221 series to Rapid duties have led to the 113 series being gradually transferred to other lines and phased out of the Tokaido and Sanyo Main Lines.">関西圏で活躍する113系関西圏は比較的古い型の113系が多い。
+特に京阪神地区は私鉄とのスピード輸送サービスで110km/h対応に改造されている。
+京阪神地区で快速電車として親しまれていたが､223系が新快速車として量産され、221系が快速運用するようになり、
+113系は徐々に他線区への転属が多くなり東海道山陽本線から引退する傾向にある。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-N}" field="name" source="N40 Refurbished Train">N40リニューアル車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW113-N}" field="description" source="Part of JR West's refurbishment program carried out across multiple train types.&#10;Repainted from Shonan livery into Urban Network livery, leaving only half the original look of the 113 series.&#10;Currently operated on Tokaido and Sanyo Main Line Rapid services (sometimes mixed with Shonan-livery cars) as well as the Kosei and Kusatsu lines.">ＪＲ西日本で他車種にわたって行われているリニューアル更新車が登場している。
+カラーも湘南色からアーバンネットワークカラーに変更されて113系の面影が半減した。
+現在、東海道山陽本線快速運用(一部湘南色と混編成有り)や湖西・草津線などにも登場している。</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-N}" field="name" source="N40 Refurbished Train">N40リニューアル車</text>
+				<text contribution="{AD070310-7653-11D7-A4B7-ECW115-N}" field="description" source="While introducing newly built rolling stock, JR West also refurbishes serviceable existing trains so they can perform on par with new ones, improving fleet quality through a high-low mix strategy.&#10;The 115 series underwent extensive refurbishment on the same scale as the N40 rebuilds introduced in the Kansai region, with a whiter shade used for the cream-colored sections compared to the Kansai units.">ＪＲ西日本では新製車の投入を進める一方、在来車でまだ活躍が見込める車両についてリニューアル改造を行い新車同様に活躍出来るよう、
+ハイ・ローミックスの体制で車両サービスの向上を図っています。
+115系も大幅なリニューアルが図られ、関西地区に登場したN40改造車と同じ規模の改善が図られています。関西のものとはクリーム色の部分がより白いものとなっています。</text>
 			</locale>
 		</localizations>
 	</plug-in>

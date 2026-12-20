@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>山陽電気鉄道 車両キット</title>
+		<title>Sanyo Electric Railway Train Kit</title>
 		<author>masashi</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!--  -->
@@ -12,18 +12,13 @@
 		</contribution>
 		<contribution type="train" id="{BEF87D95-5D62-4374-A5D2-8613E3C4F6DC}">
 			<company>Sanyo Electric Railway</company>
-			<type>3000 series</type>
-			<name>普通</name>
+			<type>3000 Series</type>
+			<name>Local</name>
 			<author>masashi</author>
-			<description>主に普通に使われる車両。
-ごくまれに特急として使われる。
-区間は
-
-姫路＞阪神三宮
-　　＞阪急三宮
-
-飾磨＞山陽網干である
-		</description>
+			<description>Primarily used on Local services, and very rarely as a Limited Express.
+Routes:
+Himeji - Hanshin Sannomiya / Hankyu Sannomiya
+Shikama - Sanyo Aboshi</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -41,17 +36,13 @@
 		</contribution>
 		<contribution type="train" id="{1F80A2E8-1A5D-4a8d-8830-CB89AC3B0AA6}">
 			<company>Sanyo Electric Railway</company>
-			<type>5000 series</type>
-			<name>特急</name>
+			<type>5000 Series</type>
+			<name>Limited Express</name>
 			<author>masashi</author>
-			<description>主に特急、直通特急に使われる車両。
-区間は
-特急
-山陽姫路＞阪神三宮
-直通特急
-山陽姫路＞阪神梅田
-である
-</description>
+			<description>Primarily used on Limited Express and Through Limited Express services.
+Routes:
+Limited Express: Sanyo Himeji - Hanshin Sannomiya
+Through Limited Express: Sanyo Himeji - Hanshin Umeda</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -64,11 +55,29 @@
 			<locale lang="ja">
 				<text field="author" source="masashi">masashiさん</text>
 				<text contribution="{BEF87D95-5D62-4374-A5D2-8613E3C4F6DC}" field="company" source="Sanyo Electric Railway">山陽電気鉄道</text>
-				<text contribution="{BEF87D95-5D62-4374-A5D2-8613E3C4F6DC}" field="type" source="3000 series">3000系</text>
+				<text contribution="{BEF87D95-5D62-4374-A5D2-8613E3C4F6DC}" field="type" source="3000 Series">3000系</text>
 				<text contribution="{BEF87D95-5D62-4374-A5D2-8613E3C4F6DC}" field="author" source="masashi">masashiさん</text>
 				<text contribution="{1F80A2E8-1A5D-4a8d-8830-CB89AC3B0AA6}" field="company" source="Sanyo Electric Railway">山陽電気鉄道</text>
-				<text contribution="{1F80A2E8-1A5D-4a8d-8830-CB89AC3B0AA6}" field="type" source="5000 series">5000系</text>
+				<text contribution="{1F80A2E8-1A5D-4a8d-8830-CB89AC3B0AA6}" field="type" source="5000 Series">5000系</text>
 				<text contribution="{1F80A2E8-1A5D-4a8d-8830-CB89AC3B0AA6}" field="author" source="masashi">masashiさん</text>
+				<text field="title" source="Sanyo Electric Railway Train Kit">山陽電気鉄道 車両キット</text>
+				<text contribution="{BEF87D95-5D62-4374-A5D2-8613E3C4F6DC}" field="name" source="Local">普通</text>
+				<text contribution="{BEF87D95-5D62-4374-A5D2-8613E3C4F6DC}" field="description" source="Primarily used on Local services, and very rarely as a Limited Express.&#10;Routes:&#10;Himeji - Hanshin Sannomiya / Hankyu Sannomiya&#10;Shikama - Sanyo Aboshi">主に普通に使われる車両。
+ごくまれに特急として使われる。
+区間は
+
+姫路＞阪神三宮
+　　＞阪急三宮
+
+飾磨＞山陽網干である</text>
+				<text contribution="{1F80A2E8-1A5D-4a8d-8830-CB89AC3B0AA6}" field="name" source="Limited Express">特急</text>
+				<text contribution="{1F80A2E8-1A5D-4a8d-8830-CB89AC3B0AA6}" field="description" source="Primarily used on Limited Express and Through Limited Express services.&#10;Routes:&#10;Limited Express: Sanyo Himeji - Hanshin Sannomiya&#10;Through Limited Express: Sanyo Himeji - Hanshin Umeda">主に特急、直通特急に使われる車両。
+区間は
+特急
+山陽姫路＞阪神三宮
+直通特急
+山陽姫路＞阪神梅田
+である</text>
 			</locale>
 		</localizations>
 	</plug-in>

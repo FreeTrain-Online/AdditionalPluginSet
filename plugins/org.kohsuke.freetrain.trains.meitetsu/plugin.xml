@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>名古屋鉄道 車両キット</title>
+		<title>Nagoya Railroad Train Kit</title>
 		<author>477</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- 1000系先頭車両 -->
@@ -28,15 +28,10 @@
 		</contribution>
 		<contribution type="train" id="{EB30F347-A83A-46e2-8E3B-35BAF50E96BC}">
 			<company>Nagoya Railroad</company>
-			<type>1000 series</type>
-			<name>パノラマSuper</name>
+			<type>1000 Series</type>
+			<name>Panorama Super</name>
 			<author>477</author>
-			<description>昭和63年、7000系の後継車として登場した名鉄の看板車両。
-車内電話、飲料水販売機、ＬＥＤ式案内装置など
-車内設備も7000系に比べ格段に充実した特急専用車。
-先頭部ハイデッカー構造の展望席となっており(運転席は１階)
-パノラマsuperの愛称で呼ばれる。
-		</description>
+			<description>Meitetsu's flagship train, introduced in 1988 as the successor to the 7000 series. This dedicated Limited Express train features vastly upgraded onboard amenities compared to the 7000 series, including onboard telephones, drink vending machines, and LED information displays. Its high-decker front observation lounge (with the driver's cab on the lower level) earned it the nickname "Panorama Super".</description>
 			<fare>650</fare>
 			<price>45500000</price>
 			<amenity>120</amenity>
@@ -73,15 +68,10 @@
 		</contribution>
 		<contribution type="train" id="{50313BB1-442B-4017-BB52-D158809C6724}">
 			<company>Nagoya Railroad</company>
-			<type>7500 series</type>
-			<name>パノラマカー</name>
+			<type>7500 Series</type>
+			<name>Panorama Car</name>
 			<author>477</author>
-			<description>昭和38年、7000系をベースに定速度制御（現在は撤去）、
-回生ブレーキなど下回りを大幅に改良して登場。
-外見は7000系に似るが、低重心化のため床が低い。
-先頭車両に展望席を持ち、パノラマカーの愛称で呼ばれる。
-全Ｍ組成。
-		</description>
+			<description>Introduced in 1963 based on the 7000 series with major underfloor upgrades including constant-speed control (later removed) and regenerative braking. While similar in appearance to the 7000 series, it has a lower floor for a lower center of gravity. Featuring observation seating in the end cars, it is nicknamed "Panorama Car". All-motor formation.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>110</amenity>
@@ -97,11 +87,24 @@
 			<locale lang="ja">
 				<text field="author" source="477">477さん</text>
 				<text contribution="{EB30F347-A83A-46e2-8E3B-35BAF50E96BC}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{EB30F347-A83A-46e2-8E3B-35BAF50E96BC}" field="type" source="1000 series">1000系</text>
+				<text contribution="{EB30F347-A83A-46e2-8E3B-35BAF50E96BC}" field="type" source="1000 Series">1000系</text>
 				<text contribution="{EB30F347-A83A-46e2-8E3B-35BAF50E96BC}" field="author" source="477">477さん</text>
 				<text contribution="{50313BB1-442B-4017-BB52-D158809C6724}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{50313BB1-442B-4017-BB52-D158809C6724}" field="type" source="7500 series">7500系</text>
+				<text contribution="{50313BB1-442B-4017-BB52-D158809C6724}" field="type" source="7500 Series">7500系</text>
 				<text contribution="{50313BB1-442B-4017-BB52-D158809C6724}" field="author" source="477">477さん</text>
+				<text field="title" source="Nagoya Railroad Train Kit">名古屋鉄道 車両キット</text>
+				<text contribution="{EB30F347-A83A-46e2-8E3B-35BAF50E96BC}" field="name" source="Panorama Super">パノラマSuper</text>
+				<text contribution="{EB30F347-A83A-46e2-8E3B-35BAF50E96BC}" field="description" source="Meitetsu's flagship train, introduced in 1988 as the successor to the 7000 series. This dedicated Limited Express train features vastly upgraded onboard amenities compared to the 7000 series, including onboard telephones, drink vending machines, and LED information displays. Its high-decker front observation lounge (with the driver's cab on the lower level) earned it the nickname &quot;Panorama Super&quot;.">昭和63年、7000系の後継車として登場した名鉄の看板車両。
+車内電話、飲料水販売機、ＬＥＤ式案内装置など
+車内設備も7000系に比べ格段に充実した特急専用車。
+先頭部ハイデッカー構造の展望席となっており(運転席は１階)
+パノラマsuperの愛称で呼ばれる。</text>
+				<text contribution="{50313BB1-442B-4017-BB52-D158809C6724}" field="name" source="Panorama Car">パノラマカー</text>
+				<text contribution="{50313BB1-442B-4017-BB52-D158809C6724}" field="description" source='Introduced in 1963 based on the 7000 series with major underfloor upgrades including constant-speed control (later removed) and regenerative braking. While similar in appearance to the 7000 series, it has a lower floor for a lower center of gravity. Featuring observation seating in the end cars, it is nicknamed "Panorama Car". All-motor formation.'>昭和38年、7000系をベースに定速度制御（現在は撤去）、
+回生ブレーキなど下回りを大幅に改良して登場。
+外見は7000系に似るが、低重心化のため床が低い。
+先頭車両に展望席を持ち、パノラマカーの愛称で呼ばれる。
+全Ｍ組成。</text>
 			</locale>
 		</localizations>
 	</plug-in>

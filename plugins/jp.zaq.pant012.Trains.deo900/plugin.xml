@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>デオ900</title>
+		<title>DeO 900</title>
 		<author>Teha</author>
 		<homepage>http://www.cwo.zaq.ne.jp/pant012/freetrain/</homepage>
 		<contribution type="picture" id="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-1}">
@@ -83,12 +83,10 @@
 		</contribution>
 		<contribution type="train" id="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-901}">
 			<company>Eizan Electric Railway</company>
-			<type>デオ900</type>
-			<name>きらら　紅色(901編成)</name>
+			<type>DeO 900</type>
+			<name>Kirara Crimson (901 Formation)</name>
 			<author>Teha</author>
-			<description>
-出町柳～鞍馬を結ぶ観光用電車として平成9年に誕生した電車です。窓を大きく取ったダイナミックなデザイン、叡電初のクロスシート等、乗っていて楽しい電車です。(中間車を連結していますが、実車には中間車はありません)
-		</description>
+			<description>Introduced in 1997 as a sightseeing train linking Demachiyanagi and Kurama. With its dynamic large-window design and Eiden's first transverse seats, it is a joy to ride. (An intermediate car is included here, though the real train has none.)</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -102,12 +100,10 @@
 		</contribution>
 		<contribution type="train" id="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-903}">
 			<company>Eizan Electric Railway</company>
-			<type>デオ900</type>
-			<name>きらら　朱色(903編成)</name>
+			<type>DeO 900</type>
+			<name>Kirara Vermilion (903 Formation)</name>
 			<author>Teha</author>
-			<description>
-第一編成が好評だった為、急遽製造された第二編成です。ちなみに車名の"きらら"とは沿線近くにある｢雲母坂(きらら坂)｣から命名された。(中間車を連結していますが、実車には中間車はありません)
-		</description>
+			<description>The second formation, hurriedly built due to the popularity of the first. Incidentally, the name "Kirara" comes from Kirarazaka, a historic slope near the line. (An intermediate car is included here, though the real train has none.)</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>120</amenity>
@@ -130,11 +126,10 @@
 		</contribution>
 		<contribution type="train" id="{nyaganyaga-deo600}">
 			<company>Eizan Electric Railway</company>
-			<type>デオ600</type>
+			<type>DeO 600</type>
 			<name />
 			<author>Teha</author>
-			<description>
-デナ500の足回りを使用して製作された車両。冷房化されていないので現在2両を残すのみです。</description>
+			<description>Built using the running gear of the DeNa 500. Because they lack air conditioning, only two cars remain in service.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -155,11 +150,10 @@
 		</contribution>
 		<contribution type="train" id="{nyaganyaga-deo700}">
 			<company>Eizan Electric Railway</company>
-			<type>デオ700</type>
+			<type>DeO 700</type>
 			<name />
 			<author>Teha</author>
-			<description>
-叡電初の冷房車でワンマン対応の車両です。余談ながら叡電の車両は武庫川車両製で阪神の部品がかなり使われています</description>
+			<description>Eiden's first air-conditioned car, equipped for driver-only operation. As a side note, Eiden's trains were built by Mukogawa Vehicle Industry and use quite a few Hanshin components.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -180,6 +174,17 @@
 				<text contribution="{nyaganyaga-deo600}" field="author" source="Teha">ては</text>
 				<text contribution="{nyaganyaga-deo700}" field="company" source="Eizan Electric Railway">叡山電鉄</text>
 				<text contribution="{nyaganyaga-deo700}" field="author" source="Teha">ては</text>
+				<text field="title" source="DeO 900">デオ900</text>
+				<text contribution="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-901}" field="name" source="Kirara Crimson (901 Formation)">きらら　紅色(901編成)</text>
+				<text contribution="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-901}" field="description" source="Introduced in 1997 as a sightseeing train linking Demachiyanagi and Kurama. With its dynamic large-window design and Eiden's first transverse seats, it is a joy to ride. (An intermediate car is included here, though the real train has none.)">出町柳～鞍馬を結ぶ観光用電車として平成9年に誕生した電車です。窓を大きく取ったダイナミックなデザイン、叡電初のクロスシート等、乗っていて楽しい電車です。(中間車を連結していますが、実車には中間車はありません)</text>
+				<text contribution="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-901}" field="type" source="DeO 900">デオ900</text>
+				<text contribution="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-903}" field="type" source="DeO 900">デオ900</text>
+				<text contribution="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-903}" field="name" source="Kirara Vermilion (903 Formation)">きらら　朱色(903編成)</text>
+				<text contribution="{7661CAC2-57EE-4F0B-957A-E6DF86A148C4-903}" field="description" source='The second formation, hurriedly built due to the popularity of the first. Incidentally, the name "Kirara" comes from Kirarazaka, a historic slope near the line. (An intermediate car is included here, though the real train has none.)'>第一編成が好評だった為、急遽製造された第二編成です。ちなみに車名の"きらら"とは沿線近くにある｢雲母坂(きらら坂)｣から命名された。(中間車を連結していますが、実車には中間車はありません)</text>
+				<text contribution="{nyaganyaga-deo600}" field="description" source="Built using the running gear of the DeNa 500. Because they lack air conditioning, only two cars remain in service.">デナ500の足回りを使用して製作された車両。冷房化されていないので現在2両を残すのみです。</text>
+				<text contribution="{nyaganyaga-deo600}" field="type" source="DeO 600">デオ600</text>
+				<text contribution="{nyaganyaga-deo700}" field="description" source="Eiden's first air-conditioned car, equipped for driver-only operation. As a side note, Eiden's trains were built by Mukogawa Vehicle Industry and use quite a few Hanshin components.">叡電初の冷房車でワンマン対応の車両です。余談ながら叡電の車両は武庫川車両製で阪神の部品がかなり使われています</text>
+				<text contribution="{nyaganyaga-deo700}" field="type" source="DeO 700">デオ700</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>鉄骨架線柱</title>
+		<title>Rail Gantry</title>
 		<author>Hima</author>
 		<homepage />
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{200305100047-0001}">
-			<name>鉄骨架線柱単線用</name>
+			<name>Single Track Gantry</name>
 			<sprite>
 				<picture src="GantryA.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200305100047-0002}">
-			<name>鉄骨架線柱複線用左</name>
+			<name>Double Track Gantry (Left)</name>
 			<sprite>
 				<picture src="GantryAL.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200305100047-0003}">
-			<name>鉄骨架線柱複線用中央</name>
+			<name>Double Track Gantry (Center)</name>
 			<sprite>
 				<picture src="GantryAC.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200305100047-0004}">
-			<name>鉄骨架線柱複線用右</name>
+			<name>Double Track Gantry (Right)</name>
 			<sprite>
 				<picture src="GantryAR.png" />
 			</sprite>
@@ -35,6 +35,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Hima">暇</text>
+				<text field="title" source="Rail Gantry">鉄骨架線柱</text>
+				<text contribution="{200305100047-0001}" field="name" source="Single Track Gantry">鉄骨架線柱単線用</text>
+				<text contribution="{200305100047-0002}" field="name" source="Double Track Gantry (Left)">鉄骨架線柱複線用左</text>
+				<text contribution="{200305100047-0003}" field="name" source="Double Track Gantry (Center)">鉄骨架線柱複線用中央</text>
+				<text contribution="{200305100047-0004}" field="name" source="Double Track Gantry (Right)">鉄骨架線柱複線用右</text>
 			</locale>
 		</localizations>
 	</plug-in>

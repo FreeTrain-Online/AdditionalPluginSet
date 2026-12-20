@@ -5,8 +5,8 @@
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.others" />
 		<contribution type="GenericStructure" id="{B83A15E9-9284-4569-A1BF-266DF9B1560A}-gs">
-			<name>弁当屋</name>
-			<design>ほっかほっか亭</design>
+			<name>Bento Shop</name>
+			<design>Hokka Hokka Tei</design>
 			<structure>
 				<category byid="401101" />
 			</structure>
@@ -23,8 +23,8 @@
 			<category byid="401101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{8CE18936-7C28-4a91-8B40-9CCED1F48968}-gs">
-			<name>マンション(4x2)</name>
-			<design>高級マンション</design>
+			<name>Apartment Building (4×2)</name>
+			<design>Luxury condo</design>
 			<structure>
 				<category byid="010401" />
 			</structure>
@@ -44,6 +44,10 @@
 			<locale lang="ja">
 				<text field="title" source="Building Set">建物セット</text>
 				<text field="author" source="Sonota no Nanashi">その他の名無しさん</text>
+				<text contribution="{B83A15E9-9284-4569-A1BF-266DF9B1560A}-gs" field="name" source="Bento Shop">弁当屋</text>
+				<text contribution="{B83A15E9-9284-4569-A1BF-266DF9B1560A}-gs" field="design" source="Hokka Hokka Tei">ほっかほっか亭</text>
+				<text contribution="{8CE18936-7C28-4a91-8B40-9CCED1F48968}-gs" field="name" source="Apartment Building (4×2)">マンション(4x2)</text>
+				<text contribution="{8CE18936-7C28-4a91-8B40-9CCED1F48968}-gs" field="design" source="Luxury condo">高級マンション</text>
 			</locale>
 		</localizations>
 	</plug-in>

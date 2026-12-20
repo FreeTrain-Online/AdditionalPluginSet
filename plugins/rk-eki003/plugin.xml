@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki003-001}">
-			<group>高架駅舎02(本体)</group>
+			<group>Elevated Station Building 02 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -20,7 +20,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki003-002}">
-			<group>高架駅舎02(本体)</group>
+			<group>Elevated Station Building 02 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -34,7 +34,7 @@
 			<picture src="kandan001.png" />
 		</contribution>
 		<contribution type="land" id="{474B8BFD-rk001-eki003-kandan-001}">
-			<group>高架駅舎(階段)</group>
+			<group>Elevated Station Building (Stairs)</group>
 			<name>Advertising billboard</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -45,13 +45,16 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Station Buildings">駅舎プラグイン</text>
 				<text field="author" source="Hanabishi">花菱</text>
 				<text contribution="{474B8BFD-rk001-eki003-kandan-001}" field="name" source="Advertising billboard">広告看板</text>
+				<text contribution="{474B8BFD-rk001-eki003-001}" field="group" source="Elevated Station Building 02 (Main)">高架駅舎02(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki003-002}" field="group" source="Elevated Station Building 02 (Main)">高架駅舎02(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki003-kandan-001}" field="group" source="Elevated Station Building (Stairs)">高架駅舎(階段)</text>
 			</locale>
 		</localizations>
 	</plug-in>

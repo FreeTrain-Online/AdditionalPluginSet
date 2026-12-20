@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>西武鉄道車両パックVer2.0</title>
+		<title>Seibu Railway Train Pack Ver 2.0</title>
 		<author>Altima</author>
 		<homepage>http://zero-d.web.infoseek.co.jp/</homepage>
 		<contribution type="picture" id="{AltimaTRAINS-EC-SEIBU-101-PIC01}">
@@ -50,10 +50,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-101}">
 			<company>Seibu Railway</company>
-			<type>101系 ツートン塗装</type>
+			<type>101 Series Two-Tone Livery</type>
 			<name />
 			<author>Altima</author>
-			<description>1969年に登場。同年に開業した秩父線の山岳路線に対応するため、大容量のモーターや抑速ブレーキを搭載している。廃車が進んでおり、多摩川線用のワンマン車など数本が残るのみ。</description>
+			<description>Introduced in 1969. Equipped with high-output traction motors and dynamic holding brakes to handle the mountain grades of the Chichibu Line, which opened the same year. Retirements have progressed, leaving only a few sets such as driver-only operation cars on the Tamagawa Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -115,10 +115,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-101-s}">
 			<company>Seibu Railway</company>
-			<type>101系 単色塗装</type>
+			<type>101 Series Solid Livery</type>
 			<name />
 			<author>Altima</author>
-			<description>1996年頃より、黄色とベージュのツートン塗装から黄色一色になった。</description>
+			<description>From around 1996, the yellow-and-beige two-tone livery was changed to solid yellow.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -163,10 +163,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-n101}">
 			<company>Seibu Railway</company>
-			<type>新101系/301系 ツートン塗装</type>
+			<type>New 101 Series / 301 Series Two-Tone Livery</type>
 			<name />
 			<author>Altima</author>
-			<description>1979年に登場。メカニズム面では101系と大差無いが、高運転台やブラックフェイス化などでデザインが変更された。8連車は301系となっている。</description>
+			<description>Introduced in 1979. Mechanically similar to the 101 series, its design was updated with a high-mounted cab and black-face front. Eight-car formations are designated as the 301 series.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -233,10 +233,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-n101-s}">
 			<company>Seibu Railway</company>
-			<type>新101系/301系 単色塗装</type>
+			<type>New 101 Series / 301 Series Solid Livery</type>
 			<name />
 			<author>Altima</author>
-			<description>1996年頃より、黄色とベージュのツートン塗装から黄色一色になった。</description>
+			<description>From around 1996, the yellow-and-beige two-tone livery was changed to solid yellow.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -279,10 +279,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-2000}">
 			<company>Seibu Railway</company>
-			<type>2000 series</type>
+			<type>2000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>新宿線用に1977年に登場。両開き4扉や界磁チョッパなど西武初の試みが多い車両。新旧合わせて400両以上の大所帯となっている。</description>
+			<description>Introduced in 1977 for the Shinjuku Line. Featured many firsts for Seibu, including four double-leaf doors per side and field chopper control. Combining original and New 2000 series units, the fleet numbers over 400 cars.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -311,10 +311,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-2000-re}">
 			<company>Seibu Railway</company>
-			<type>2000系更新車</type>
+			<type>2000 Series Refurbished Train</type>
 			<name />
 			<author>Altima</author>
-			<description>1996年より更新工事を受けた車両が登場した。スカートの取り付けやシートの交換、近年の工事ではシングルアームパンタやLED表示器の採用などを実施。</description>
+			<description>Refurbished cars began appearing from 1996, receiving skirts and replacement seating, with more recent refurbishments adding single-arm pantographs and LED displays.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -352,10 +352,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-n2000}">
 			<company>Seibu Railway</company>
-			<type>新2000系</type>
+			<type>New 2000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>1988年に登場した2000系のマイナーチェンジ車。制御機器に変更は無く界磁チョッパを採用。前面のブラックフェイス化など外装、内装とも変化した。2連、4連、6連、8連が揃い、多摩川線を除く全線で運用される。</description>
+			<description>A minor-change version of the 2000 series introduced in 1988. Retaining the same field chopper control equipment, both exterior and interior were updated, including a black-face front. Available in 2-, 4-, 6-, and 8-car formations, it operates on all lines except the Tamagawa Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -400,10 +400,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-3000}">
 			<company>Seibu Railway</company>
-			<type>3000系 ツートン塗装</type>
+			<type>3000 Series Two-Tone Livery</type>
 			<name />
 			<author>Altima</author>
-			<description>池袋線向けに1983年に登場した車両。車体は新101系をベースとした3扉だが、界磁チョッパなど2000系と同一の機器類を採用している。全車8両固定編成。</description>
+			<description>Introduced in 1983 for the Ikebukuro Line. While its 3-door car body is based on the New 101 series, it uses the same equipment as the 2000 series, including field chopper control. All units are fixed 8-car formations.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -470,10 +470,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-3000-s}">
 			<company>Seibu Railway</company>
-			<type>3000系 単色塗装</type>
+			<type>3000 Series Solid Livery</type>
 			<name />
 			<author>Altima</author>
-			<description>1996年頃より、黄色とベージュのツートン塗装から黄色一色になった。</description>
+			<description>From around 1996, the yellow-and-beige two-tone livery was changed to solid yellow.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -539,10 +539,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-6000}">
 			<company>Seibu Railway</company>
-			<type>6000 series</type>
+			<type>6000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>地下鉄乗入対応車として1992年に登場。西武初のステンレス製車体にGTO-VVVF、黄帯の有楽町線との誤乗防止のためブルーの帯を纏い、従来の西武電車とは大きくイメージが異なる車両となった。10両編成のみで、当初池袋線に投入されたが、直通運用のできない初期車は転属し、新宿線・拝島線で運用されている。</description>
+			<description>Introduced in 1992 for subway through operation. Seibu's first stainless-steel-bodied GTO-VVVF train, it wears blue stripes to prevent passengers from confusing it with yellow-striped Yurakucho Line trains, giving it a dramatically different image from traditional Seibu trains. Built exclusively in 10-car formations and initially deployed on the Ikebukuro Line, early units incompatible with through service were transferred to operate on the Shinjuku and Haijima lines.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -608,10 +608,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-6050}">
 			<company>Seibu Railway</company>
-			<type>6050 series</type>
+			<type>6050 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>1996年からはアルミ車体を採用し軽量化した6050系が登場。2年後の最終増備車は戸袋窓の廃止などさらに軽量化を進めた。</description>
+			<description>From 1996, the lighter aluminum-bodied 6050 series was introduced. The final batch built two years later achieved further weight reduction by eliminating door pocket windows and making other changes.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -649,10 +649,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-10000}">
 			<company>Seibu Railway</company>
-			<type>10000 series</type>
+			<type>10000 Series</type>
 			<name>NRA</name>
 			<author>Altima</author>
-			<description>5000系レッドアローの後継として1993年に登場。一部編成以外の足回りは101系の流用品。</description>
+			<description>Introduced in 1993 as the successor to the 5000 series Red Arrow. Except for certain sets, its underframe equipment was reused from the 101 series.</description>
 			<fare>750</fare>
 			<price>50000000</price>
 			<amenity>120</amenity>
@@ -691,10 +691,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-SEIBU-20000}">
 			<company>Seibu Railway</company>
-			<type>20000 series</type>
+			<type>20000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>新宿線向けの地上線専用車として2000年に登場。IGBT-VVVFや無塗装アルミ車体などを採用し省エネ、騒音やサイクルコストの低減などを実現している。10連と8連があり、現在は池袋線でも運用されている。</description>
+			<description>Introduced in 2000 as an above-ground-only train for the Shinjuku Line. Adopting IGBT-VVVF control and an unpainted aluminum body, it achieves energy savings along with reduced noise and lifecycle costs. Built in 10- and 8-car formations, it now also operates on the Ikebukuro Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -713,19 +713,41 @@
 				<text contribution="{AltimaTRAINS-EC-SEIBU-n101}" field="company" source="Seibu Railway">西武鉄道</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-n101-s}" field="company" source="Seibu Railway">西武鉄道</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-2000}" field="company" source="Seibu Railway">西武鉄道</text>
-				<text contribution="{AltimaTRAINS-EC-SEIBU-2000}" field="type" source="2000 series">2000系</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-2000}" field="type" source="2000 Series">2000系</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-2000-re}" field="company" source="Seibu Railway">西武鉄道</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-n2000}" field="company" source="Seibu Railway">西武鉄道</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-3000}" field="company" source="Seibu Railway">西武鉄道</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-3000-s}" field="company" source="Seibu Railway">西武鉄道</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-6000}" field="company" source="Seibu Railway">西武鉄道</text>
-				<text contribution="{AltimaTRAINS-EC-SEIBU-6000}" field="type" source="6000 series">6000系</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-6000}" field="type" source="6000 Series">6000系</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-6050}" field="company" source="Seibu Railway">西武鉄道</text>
-				<text contribution="{AltimaTRAINS-EC-SEIBU-6050}" field="type" source="6050 series">6050系</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-6050}" field="type" source="6050 Series">6050系</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-10000}" field="company" source="Seibu Railway">西武鉄道</text>
-				<text contribution="{AltimaTRAINS-EC-SEIBU-10000}" field="type" source="10000 series">10000系</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-10000}" field="type" source="10000 Series">10000系</text>
 				<text contribution="{AltimaTRAINS-EC-SEIBU-20000}" field="company" source="Seibu Railway">西武鉄道</text>
-				<text contribution="{AltimaTRAINS-EC-SEIBU-20000}" field="type" source="20000 series">20000系</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-20000}" field="type" source="20000 Series">20000系</text>
+				<text field="title" source="Seibu Railway Train Pack Ver 2.0">西武鉄道車両パックVer2.0</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-101}" field="description" source="Introduced in 1969. Equipped with high-output traction motors and dynamic holding brakes to handle the mountain grades of the Chichibu Line, which opened the same year. Retirements have progressed, leaving only a few sets such as driver-only operation cars on the Tamagawa Line.">1969年に登場。同年に開業した秩父線の山岳路線に対応するため、大容量のモーターや抑速ブレーキを搭載している。廃車が進んでおり、多摩川線用のワンマン車など数本が残るのみ。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-101}" field="type" source="101 Series Two-Tone Livery">101系 ツートン塗装</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-101-s}" field="description" source="From around 1996, the yellow-and-beige two-tone livery was changed to solid yellow.">1996年頃より、黄色とベージュのツートン塗装から黄色一色になった。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-101-s}" field="type" source="101 Series Solid Livery">101系 単色塗装</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-n101-s}" field="description" source="From around 1996, the yellow-and-beige two-tone livery was changed to solid yellow.">1996年頃より、黄色とベージュのツートン塗装から黄色一色になった。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-n101-s}" field="type" source="New 101 Series / 301 Series Solid Livery">新101系/301系 単色塗装</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-3000-s}" field="description" source="From around 1996, the yellow-and-beige two-tone livery was changed to solid yellow.">1996年頃より、黄色とベージュのツートン塗装から黄色一色になった。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-3000-s}" field="type" source="3000 Series Solid Livery">3000系 単色塗装</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-n101}" field="description" source="Introduced in 1979. Mechanically similar to the 101 series, its design was updated with a high-mounted cab and black-face front. Eight-car formations are designated as the 301 series.">1979年に登場。メカニズム面では101系と大差無いが、高運転台やブラックフェイス化などでデザインが変更された。8連車は301系となっている。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-n101}" field="type" source="New 101 Series / 301 Series Two-Tone Livery">新101系/301系 ツートン塗装</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-2000}" field="description" source="Introduced in 1977 for the Shinjuku Line. Featured many firsts for Seibu, including four double-leaf doors per side and field chopper control. Combining original and New 2000 series units, the fleet numbers over 400 cars.">新宿線用に1977年に登場。両開き4扉や界磁チョッパなど西武初の試みが多い車両。新旧合わせて400両以上の大所帯となっている。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-2000-re}" field="description" source="Refurbished cars began appearing from 1996, receiving skirts and replacement seating, with more recent refurbishments adding single-arm pantographs and LED displays.">1996年より更新工事を受けた車両が登場した。スカートの取り付けやシートの交換、近年の工事ではシングルアームパンタやLED表示器の採用などを実施。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-2000-re}" field="type" source="2000 Series Refurbished Train">2000系更新車</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-n2000}" field="description" source="A minor-change version of the 2000 series introduced in 1988. Retaining the same field chopper control equipment, both exterior and interior were updated, including a black-face front. Available in 2-, 4-, 6-, and 8-car formations, it operates on all lines except the Tamagawa Line.">1988年に登場した2000系のマイナーチェンジ車。制御機器に変更は無く界磁チョッパを採用。前面のブラックフェイス化など外装、内装とも変化した。2連、4連、6連、8連が揃い、多摩川線を除く全線で運用される。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-n2000}" field="type" source="New 2000 Series">新2000系</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-3000}" field="description" source="Introduced in 1983 for the Ikebukuro Line. While its 3-door car body is based on the New 101 series, it uses the same equipment as the 2000 series, including field chopper control. All units are fixed 8-car formations.">池袋線向けに1983年に登場した車両。車体は新101系をベースとした3扉だが、界磁チョッパなど2000系と同一の機器類を採用している。全車8両固定編成。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-3000}" field="type" source="3000 Series Two-Tone Livery">3000系 ツートン塗装</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-6000}" field="description" source="Introduced in 1992 for subway through operation. Seibu's first stainless-steel-bodied GTO-VVVF train, it wears blue stripes to prevent passengers from confusing it with yellow-striped Yurakucho Line trains, giving it a dramatically different image from traditional Seibu trains. Built exclusively in 10-car formations and initially deployed on the Ikebukuro Line, early units incompatible with through service were transferred to operate on the Shinjuku and Haijima lines.">地下鉄乗入対応車として1992年に登場。西武初のステンレス製車体にGTO-VVVF、黄帯の有楽町線との誤乗防止のためブルーの帯を纏い、従来の西武電車とは大きくイメージが異なる車両となった。10両編成のみで、当初池袋線に投入されたが、直通運用のできない初期車は転属し、新宿線・拝島線で運用されている。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-6050}" field="description" source="From 1996, the lighter aluminum-bodied 6050 series was introduced. The final batch built two years later achieved further weight reduction by eliminating door pocket windows and making other changes.">1996年からはアルミ車体を採用し軽量化した6050系が登場。2年後の最終増備車は戸袋窓の廃止などさらに軽量化を進めた。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-10000}" field="description" source="Introduced in 1993 as the successor to the 5000 series Red Arrow. Except for certain sets, its underframe equipment was reused from the 101 series.">5000系レッドアローの後継として1993年に登場。一部編成以外の足回りは101系の流用品。</text>
+				<text contribution="{AltimaTRAINS-EC-SEIBU-20000}" field="description" source="Introduced in 2000 as an above-ground-only train for the Shinjuku Line. Adopting IGBT-VVVF control and an unpainted aluminum body, it achieves energy savings along with reduced noise and lifecycle costs. Built in 10- and 8-car formations, it now also operates on the Ikebukuro Line.">新宿線向けの地上線専用車として2000年に登場。IGBT-VVVFや無塗装アルミ車体などを採用し省エネ、騒音やサイクルコストの低減などを実現している。10連と8連があり、現在は池袋線でも運用されている。</text>
 			</locale>
 		</localizations>
 	</plug-in>

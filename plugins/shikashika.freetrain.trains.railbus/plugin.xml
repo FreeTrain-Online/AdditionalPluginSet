@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>車輌(気動車:レールバス)</title>
+		<title>Rail Vehicle (Railcar: Railbus)</title>
 		<!-- イメージ画像定義 -->
 		<!-- 気動車 キハ01系 -->
 		<contribution type="picture" id="{FreeTrain-Shika-DieselRailcar-RailBus-picture-kiha01}">
@@ -177,12 +177,11 @@
 		</contribution>
 		<!-- 列車定義 -->
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-kiha01-railbus}">
-			<company>Former Japanese National Railways</company>
-			<type>キハ01</type>
+			<company>Japanese National Railways</company>
+			<type>KiHa 01</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>レールバスと呼ばれた小型ディーゼルカーです。1954年から12両製造されています。製造当初はキハ10000～11でしたが、1957年に旧キハ10000～03がキハ01の1～4に、旧キハ10004～11がキハ01の51～58に改番されています。
-		</description>
+			<description>A small sized diesel railbus. 12 were built in 1954. Model numbers were initially KiHa 10000-11, but in 1957, KiHa 10000-03 became KiHa 01 (#01 - #04) while KiHa 10004-11 became KiHa 01 (#51-#58).</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -196,12 +195,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-kiyuni01-railbus}">
-			<company>Former Japanese National Railways</company>
-			<type>キユニ01</type>
+			<company>Japanese National Railways</company>
+			<type>KiYuNi 01</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>1952年にキハ01-55の室内のみを改造しキユニ01-1としたもので、1両のみ製造されました。山陰本線と三江北線で使用され、昭和42年に廃車されています。
-		</description>
+			<description>In 1952, KiHa 01 - 55 had their interior remodelled and became KiYuNi 01-1. Only one was built. It was used on the Sanin Main Line and North Sanko Line, stopping in 1967.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -216,12 +214,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-kiha02-railbus}">
-			<company>Former Japanese National Railways</company>
-			<type>キハ02</type>
+			<company>Japanese National Railways</company>
+			<type>KiHa 02</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>レールバスと呼ばれた小型ディーゼルカーです。キハ02系は17両製造されました。製造当初はキハ10012～28でしたが、1957年にキハ02 1～17に改番されています。
-		</description>
+			<description>This is a small-sized diesel railbus. There were 17 of the KiHa 02 Series produced. From the beginning, they were numbered KiHa 10012-28, but in 1957, they became KiHa 02 (#01-#17).</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -235,12 +232,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-kiha03-railbus}">
-			<company>Former Japanese National Railways</company>
-			<type>キハ03</type>
+			<company>Japanese National Railways</company>
+			<type>KiHa 03</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>1956年に東急車輌でキハ02を基本に北海道向けとして製造された極寒仕様のレールバスです。客窓は二重窓になり、暖房装置が強化が図られています。製造当初はキハ10200～10219でしたが、1957年にキハ03 1～20に改番されています。1966年までに全車廃車となっています。
-		</description>
+			<description>This is a railbus based on the KiHa 02 built in 1956 for the extreme cold conditions in Hokkaido, with double windows and better heating. From the beginning, they were numbered KiHa 10200-10219, but in 1957, they became KiHa 03 (#01-#20). By 1966, they had all been retired.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -254,12 +250,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-nanbu-kiha10-railbus}">
-			<company>南部縦貫鉄道</company>
-			<type>キハ10</type>
+			<company>Nambu Jukan Railway</company>
+			<type>KiHa 10</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>1962(昭和37)年10月20日の南部縦貫鉄道の開業に合わせて富士重工で製造されました。1996年にエバーグリーン賞受賞。なお南部縦貫鉄道は1997(平成9)年5月5日に営業休止となり、後の2002(平成14)年8月1日をもって鉄道事業廃止となっています。
-		</description>
+			<description>In 1962, on the 20th of October, The Nambu Jukan Railway opened and used these vehicles produced by Fuji Heavy Industries. In 1996, they won the Evergreen award. The Nambu Jukan Railway paused on 5th May 1997 and was abolished on the 1st of August 2002.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -272,12 +267,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-tarumi-haimo180-railbus}">
-			<company>樽見鉄道</company>
-			<type>ハイモ180</type>
+			<company>Tarumi Railway</company>
+			<type>Haimo 180</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。クロスシートとロングシートの3両ありましたが、クロスシートだった1両は和歌山県の有田鉄道に譲渡されました。
-		</description>
+			<description>Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. 3 cars were built with cross-seats and long-seats and one car with cross-seats was transferred to Wakayama Prefecture's Arida Railway.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -291,12 +285,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-arita-haimo180-railbus}">
-			<company>有田鉄道</company>
-			<type>ハイモ180</type>
+			<company>Arida Railway</company>
+			<type>Haimo 180</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。樽見鉄道より譲渡されたもので、クロスシート34席定員70名です。
-		</description>
+			<description>Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. Transferred from Tarumi Railway, it had cross-seats and could seat 34, with 70 passengers in total.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -309,12 +302,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-miki-miki180-railbus}">
-			<company>三木鉄道</company>
-			<type>ミキ180</type>
+			<company>Miki Railway</company>
+			<type>Miki 180</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。
-		</description>
+			<description>Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -327,12 +319,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-1-railbus}">
-			<company>Hōjō Railway</company>
-			<type>フラワ1985-1</type>
+			<company>Hojo Railway</company>
+			<type>Flower 1985-1</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。塗装は1号車が白地に赤に黄緑､2号車は赤に青､3号車は赤に緑色の帯です。
-		</description>
+			<description>Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. The first car was painted red and yellow-green on white base, the second car was painted blue and red, and the third car was painted red with a green stripe.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -348,12 +339,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-2-railbus}">
-			<company>Hōjō Railway</company>
-			<type>フラワ1985-2</type>
+			<company>Hojo Railway</company>
+			<type>Flower 1985-2</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。塗装は1号車が白地に赤に黄緑､2号車は赤に青､3号車は赤に緑色の帯です。
-		</description>
+			<description>Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. The first car was painted red and yellow-green on white base, the second car was painted blue and red, and the third car was painted red with a green stripe.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -369,12 +359,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-3-railbus}">
-			<company>Hōjō Railway</company>
-			<type>フラワ1985-3</type>
+			<company>Hojo Railway</company>
+			<type>Flower 1985-3</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。塗装は1号車が白地に赤に黄緑､2号車は赤に青､3号車は赤に緑色の帯です。
-		</description>
+			<description>Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. The first car was painted red and yellow-green on white base, the second car was painted blue and red, and the third car was painted red with a green stripe.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -391,11 +380,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-meitetu-kiha10-railbus}">
 			<company>Nagoya Railroad</company>
-			<type>キハ10</type>
+			<type>KiHa 10</type>
 			<name>Railbus</name>
 			<author>Shikashika</author>
-			<description>八百津線と三河線用に1984(昭和59)年に富士重工で非冷房車が製造され、1985(昭和60)年に冷房車が製造されました。1995(平成7)年に全車廃車となっていますが、冷房車2両(キハ15･16)はくりはら田園鉄道に移籍されました。
-		</description>
+			<description>Built by Fuji Heavy Industries for the Yaotsu and Mikawa Lines, with non-air-conditioned cars built in 1984 and air-conditioned cars in 1985. All were retired in 1995, though two air-conditioned cars (KiHa 15 and 16) were transferred to the Kurihara Den'en Railway.</description>
 			<fare>500</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -410,16 +398,16 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha01-railbus}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha01-railbus}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha01-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha01-railbus}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-kiyuni01-railbus}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiyuni01-railbus}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-kiyuni01-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-kiyuni01-railbus}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha02-railbus}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha02-railbus}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha02-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha02-railbus}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha03-railbus}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha03-railbus}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha03-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha03-railbus}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-nanbu-kiha10-railbus}" field="name" source="Railbus">レールバス</text>
@@ -430,18 +418,47 @@
 				<text contribution="{FreeTrain-Shika-RailroadTrain-arita-haimo180-railbus}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-miki180-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-miki180-railbus}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-1-railbus}" field="company" source="Hōjō Railway">北条鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-1-railbus}" field="company" source="Hojo Railway">北条鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-1-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-1-railbus}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-2-railbus}" field="company" source="Hōjō Railway">北条鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-2-railbus}" field="company" source="Hojo Railway">北条鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-2-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-2-railbus}" field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-3-railbus}" field="company" source="Hōjō Railway">北条鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-3-railbus}" field="company" source="Hojo Railway">北条鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-3-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-3-railbus}" field="author" source="Shikashika">しかしか</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-meitetu-kiha10-railbus}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-meitetu-kiha10-railbus}" field="name" source="Railbus">レールバス</text>
 				<text contribution="{FreeTrain-Shika-RailroadTrain-meitetu-kiha10-railbus}" field="author" source="Shikashika">しかしか</text>
+				<text field="title" source="Rail Vehicle (Railcar: Railbus)">車輌(気動車:レールバス)</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha01-railbus}" field="description" source="A small sized diesel railbus. 12 were built in 1954. Model numbers were initially KiHa 10000-11, but in 1957, KiHa 10000-03 became KiHa 01 (#01 - #04) while KiHa 10004-11 became KiHa 01 (#51-#58).">レールバスと呼ばれた小型ディーゼルカーです。1954年から12両製造されています。製造当初はキハ10000～11でしたが、1957年に旧キハ10000～03がキハ01の1～4に、旧キハ10004～11がキハ01の51～58に改番されています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha01-railbus}" field="type" source="KiHa 01">キハ01</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiyuni01-railbus}" field="description" source="In 1952, KiHa 01 - 55 had their interior remodelled and became KiYuNi 01-1. Only one was built. It was used on the Sanin Main Line and North Sanko Line, stopping in 1967.">1952年にキハ01-55の室内のみを改造しキユニ01-1としたもので、1両のみ製造されました。山陰本線と三江北線で使用され、昭和42年に廃車されています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiyuni01-railbus}" field="type" source="KiYuNi 01">キユニ01</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha02-railbus}" field="description" source="This is a small-sized diesel railbus. There were 17 of the KiHa 02 Series produced. From the beginning, they were numbered KiHa 10012-28, but in 1957, they became KiHa 02 (#01-#17).">レールバスと呼ばれた小型ディーゼルカーです。キハ02系は17両製造されました。製造当初はキハ10012～28でしたが、1957年にキハ02 1～17に改番されています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha02-railbus}" field="type" source="KiHa 02">キハ02</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha03-railbus}" field="description" source="This is a railbus based on the KiHa 02 built in 1956 for the extreme cold conditions in Hokkaido, with double windows and better heating. From the beginning, they were numbered KiHa 10200-10219, but in 1957, they became KiHa 03 (#01-#20). By 1966, they had all been retired.">1956年に東急車輌でキハ02を基本に北海道向けとして製造された極寒仕様のレールバスです。客窓は二重窓になり、暖房装置が強化が図られています。製造当初はキハ10200～10219でしたが、1957年にキハ03 1～20に改番されています。1966年までに全車廃車となっています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-kiha03-railbus}" field="type" source="KiHa 03">キハ03</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-nanbu-kiha10-railbus}" field="description" source="In 1962, on the 20th of October, The Nambu Jukan Railway opened and used these vehicles produced by Fuji Heavy Industries. In 1996, they won the Evergreen award. The Nambu Jukan Railway paused on 5th May 1997 and was abolished on the 1st of August 2002.">1962(昭和37)年10月20日の南部縦貫鉄道の開業に合わせて富士重工で製造されました。1996年にエバーグリーン賞受賞。なお南部縦貫鉄道は1997(平成9)年5月5日に営業休止となり、後の2002(平成14)年8月1日をもって鉄道事業廃止となっています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-nanbu-kiha10-railbus}" field="company" source="Nambu Jukan Railway">南部縦貫鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-nanbu-kiha10-railbus}" field="type" source="KiHa 10">キハ10</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-meitetu-kiha10-railbus}" field="type" source="KiHa 10">キハ10</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-meitetu-kiha10-railbus}" field="description" source="Built by Fuji Heavy Industries for the Yaotsu and Mikawa Lines, with non-air-conditioned cars built in 1984 and air-conditioned cars in 1985. All were retired in 1995, though two air-conditioned cars (KiHa 15 and 16) were transferred to the Kurihara Den'en Railway.">八百津線と三河線用に1984(昭和59)年に富士重工で非冷房車が製造され、1985(昭和60)年に冷房車が製造されました。1995(平成7)年に全車廃車となっていますが、冷房車2両(キハ15･16)はくりはら田園鉄道に移籍されました。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-tarumi-haimo180-railbus}" field="description" source="Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. 3 cars were built with cross-seats and long-seats and one car with cross-seats was transferred to Wakayama Prefecture's Arida Railway.">富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。クロスシートとロングシートの3両ありましたが、クロスシートだった1両は和歌山県の有田鉄道に譲渡されました。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-tarumi-haimo180-railbus}" field="company" source="Tarumi Railway">樽見鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-tarumi-haimo180-railbus}" field="type" source="Haimo 180">ハイモ180</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-arita-haimo180-railbus}" field="type" source="Haimo 180">ハイモ180</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-arita-haimo180-railbus}" field="description" source="Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. Transferred from Tarumi Railway, it had cross-seats and could seat 34, with 70 passengers in total.">富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。樽見鉄道より譲渡されたもので、クロスシート34席定員70名です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-arita-haimo180-railbus}" field="company" source="Arida Railway">有田鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-miki180-railbus}" field="description" source="Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus.">富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-miki180-railbus}" field="company" source="Miki Railway">三木鉄道</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-miki180-railbus}" field="type" source="Miki 180">ミキ180</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-1-railbus}" field="description" source="Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. The first car was painted red and yellow-green on white base, the second car was painted blue and red, and the third car was painted red with a green stripe.">富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。塗装は1号車が白地に赤に黄緑､2号車は赤に青､3号車は赤に緑色の帯です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-1-railbus}" field="type" source="Flower 1985-1">フラワ1985-1</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-2-railbus}" field="description" source="Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. The first car was painted red and yellow-green on white base, the second car was painted blue and red, and the third car was painted red with a green stripe.">富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。塗装は1号車が白地に赤に黄緑､2号車は赤に青､3号車は赤に緑色の帯です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-2-railbus}" field="type" source="Flower 1985-2">フラワ1985-2</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-3-railbus}" field="description" source="Fuji Heavy Industries produced this LE-Car (Light-Economy, Diesel Car) railbus. The first car was painted red and yellow-green on white base, the second car was painted blue and red, and the third car was painted red with a green stripe.">富士重工製造のLE-Car(ライトエコノミー・ディーゼルカー)のレールバスです。塗装は1号車が白地に赤に黄緑､2号車は赤に青､3号車は赤に緑色の帯です。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-miki-hurawa1985-3-railbus}" field="type" source="Flower 1985-3">フラワ1985-3</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>車輌(貨車:旧国鉄及びJR各社)</title>
+		<title>Traincars (Freight Cars: JNR or JR)</title>
 		<!-- 無蓋車 -->
 		<!-- イメージ画像定義 -->
 		<!-- 貨車 トキ25000 -->
@@ -12974,6 +12974,7 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shikashika">しかしか</text>
+				<text field="title" source="Traincars (Freight Cars: JNR or JR)">車輌(貨車:旧国鉄及びJR各社)</text>
 			</locale>
 		</localizations>
 	</plug-in>

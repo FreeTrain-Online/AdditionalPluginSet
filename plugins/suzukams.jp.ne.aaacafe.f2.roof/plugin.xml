@@ -1,67 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Platform canopies</title>
+		<title>Roof for platform</title>
 		<author>Hima</author>
 		<homepage />
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{200405290950Roof01A}12457">
-			<name>HIMA屋根01A</name>
+			<name>Roof HIMA01A</name>
 			<sprite>
 				<picture src="Roof01AA.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200405291007Roof01B}16477">
-			<name>HIMA屋根01B</name>
+			<name>Roof HIMA01B</name>
 			<sprite>
 				<picture src="Roof01AB.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200405291007Roof01C}12587">
-			<name>HIMA屋根01C</name>
+			<name>Roof HIMA01C</name>
 			<sprite>
 				<picture src="Roof01AC.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200405291107Roof01A}42457">
-			<name>HIMA屋根02A</name>
+			<name>Roof HIMA02A</name>
 			<sprite>
 				<picture src="Roof02AA.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200405291107Roof01B}10477">
-			<name>HIMA屋根02B</name>
+			<name>Roof HIMA02B</name>
 			<sprite>
 				<picture src="Roof01AB.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200405291107Roof01C}22587">
-			<name>HIMA屋根02C</name>
+			<name>Roof HIMA02C</name>
 			<sprite>
 				<picture src="Roof02AC.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200405300146Roof01A}4212747">
-			<name>HIMA屋根03A</name>
+			<name>Roof HIMA03A</name>
 			<sprite>
 				<picture src="Roof03AA.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200405300146Roof01B}45865737">
-			<name>HIMA屋根03B</name>
+			<name>Roof HIMA03B</name>
 			<sprite>
 				<picture src="Roof01AB.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200405300146Roof01C}22478947">
-			<name>HIMA屋根03C</name>
+			<name>Roof HIMA03C</name>
 			<sprite>
 				<picture src="Roof03AC.png" />
 			</sprite>
@@ -69,8 +69,17 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Platform canopies">ホーム屋根</text>
+				<text field="title" source="Roof for platform">ホーム屋根</text>
 				<text field="author" source="Hima">暇</text>
+				<text contribution="{200405290950Roof01A}12457" field="name" source="Roof HIMA01A">HIMA屋根01A</text>
+				<text contribution="{200405291007Roof01B}16477" field="name" source="Roof HIMA01B">HIMA屋根01B</text>
+				<text contribution="{200405291007Roof01C}12587" field="name" source="Roof HIMA01C">HIMA屋根01C</text>
+				<text contribution="{200405291107Roof01A}42457" field="name" source="Roof HIMA02A">HIMA屋根02A</text>
+				<text contribution="{200405291107Roof01B}10477" field="name" source="Roof HIMA02B">HIMA屋根02B</text>
+				<text contribution="{200405291107Roof01C}22587" field="name" source="Roof HIMA02C">HIMA屋根02C</text>
+				<text contribution="{200405300146Roof01A}4212747" field="name" source="Roof HIMA03A">HIMA屋根03A</text>
+				<text contribution="{200405300146Roof01B}45865737" field="name" source="Roof HIMA03B">HIMA屋根03B</text>
+				<text contribution="{200405300146Roof01C}22478947" field="name" source="Roof HIMA03C">HIMA屋根03C</text>
 			</locale>
 		</localizations>
 	</plug-in>

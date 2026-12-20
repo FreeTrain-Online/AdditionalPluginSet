@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>プラントパイプライン</title>
+		<title>Plant Pipeline</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="road" id="{3B7AC01D-FB25-453B-C477-7FBD850FE893}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>パイプライン(青)</name>
-			<description>ブルー</description>
+			<name>Pipeline (blue)</name>
+			<description>Blue pipes</description>
 			<picture src="plant_pipe1.png" size="32,32" offset="16">
 		</picture>
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{F53F79E8-CCAA-40BD-C477-1F749B1D03B7}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>パイプライン(銀)</name>
-			<description>シルバー</description>
+			<name>Pipeline (silver)</name>
+			<description>Silver pipes</description>
 			<picture src="plant_pipe2.png" size="32,32" offset="16">
 		</picture>
 			<category byid="81" />
@@ -22,6 +22,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Plant Pipeline">プラントパイプライン</text>
+				<text contribution="{3B7AC01D-FB25-453B-C477-7FBD850FE893}" field="name" source="Pipeline (blue)">パイプライン(青)</text>
+				<text contribution="{3B7AC01D-FB25-453B-C477-7FBD850FE893}" field="description" source="Blue pipes">ブルー</text>
+				<text contribution="{F53F79E8-CCAA-40BD-C477-1F749B1D03B7}" field="name" source="Pipeline (silver)">パイプライン(銀)</text>
+				<text contribution="{F53F79E8-CCAA-40BD-C477-1F749B1D03B7}" field="description" source="Silver pipes">シルバー</text>
 			</locale>
 		</localizations>
 	</plug-in>

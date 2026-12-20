@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>ガラスチューブ</title>
+    <title>Glass Tube</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <depends on="org.kohsuke.freetrain.rail.electricPole" />
@@ -10,7 +10,7 @@
       </picture>
     </contribution>
     <contribution type="electricPole" id="{mogami-katyusen-chube-B356FF43S5G}">
-      <name>ガラスチューブ</name>
+      <name>Glass Tube</name>
       <sprite origin=" 0, 0" offset="16">
         <picture ref="{mogami-katyusen-chube-picture-01B356F4352}" />
       </sprite>
@@ -19,6 +19,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Glass Tube">ガラスチューブ</text>
+        <text contribution="{mogami-katyusen-chube-B356FF43S5G}" field="name" source="Glass Tube">ガラスチューブ</text>
       </locale>
     </localizations>
   </plug-in>

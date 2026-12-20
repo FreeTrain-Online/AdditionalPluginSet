@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物"picture"(FreeTrain-想作館)</title>
+		<title>Buildings "picture" (FreeTrain-Sousakukan)</title>
 		<author>haru</author>
 		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
 		<!-- 超高層マンション -->
@@ -22,7 +22,7 @@
 		</contribution>
 		<!-- 超高層マンション -->
 		<contribution type="GenericStructure" id="{vhbi_014-GenericStructure-C001-0000-4C8B212Dharu}">
-			<name>超高層マンション</name>
+			<name>High-Rise Condominium</name>
 			<design>3x4</design>
 			<structure>
 				<category byid="010401" />
@@ -121,4 +121,10 @@
 			</pictures>
 			<category byid="010401" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source='Buildings "picture" (FreeTrain-Sousakukan)'>建物"picture"(FreeTrain-想作館)</text>
+				<text contribution="{vhbi_014-GenericStructure-C001-0000-4C8B212Dharu}" field="name" source="High-Rise Condominium">超高層マンション</text>
+			</locale>
+		</localizations>
 	</plug-in>

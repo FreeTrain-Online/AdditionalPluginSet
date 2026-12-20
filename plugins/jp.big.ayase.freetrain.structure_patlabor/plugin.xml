@@ -7,7 +7,7 @@
 			<picture src="patlabor.png" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-Patlabor01a}">
-			<group>特車２課棟</group>
+			<group>Special Vehicle Division 2 Headquarters</group>
 			<price>3000000</price>
 			<size>3,3</size>
 			<height>2</height>
@@ -15,10 +15,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImg-Patlabor01}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="7066" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-Patlabor01b}">
-			<group>特車２課棟</group>
+			<group>Special Vehicles Section 2 Building</group>
 			<price>3000000</price>
 			<size>3,3</size>
 			<height>2</height>
@@ -26,12 +26,14 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImg-Patlabor01}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="7066" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Buildings">建物プラグイン</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-Patlabor01a}" field="group" source="Special Vehicle Division 2 Headquarters">特車２課棟</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-Patlabor01b}" field="group" source="Special Vehicles Section 2 Building">特車２課棟</text>
 			</locale>
 		</localizations>
 	</plug-in>

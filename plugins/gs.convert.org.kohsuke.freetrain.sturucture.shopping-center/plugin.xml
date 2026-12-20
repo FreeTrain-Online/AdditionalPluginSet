@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　TAKUROU</title>
+		<title>Generic Structure Conversion: TAKUROU</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.sturucture.shopping-center" />
@@ -45,7 +45,7 @@
 			<category byid="1012" />
 		</contribution>
 		<contribution type="GenericStructure" id="{88FE7702-7343-11D7-A4B7-A959391A9B37}-gs">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (Medium-Sized)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -62,7 +62,7 @@
 			<category byid="1020" />
 		</contribution>
 		<contribution type="GenericStructure" id="{88FE7704-7343-11D7-A4B7-A959391A9B37}-gs">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (Medium-Sized)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -79,7 +79,7 @@
 			<category byid="1020" />
 		</contribution>
 		<contribution type="GenericStructure" id="{88FE7706-7343-11D7-A4B7-A959391A9B37}-gs">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (Medium-Sized)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -100,6 +100,10 @@
 				<text field="author" source="Riorio">りおりお</text>
 				<text contribution="{88FE76FB-7343-11D7-A4B7-A959391A9B37}-gs" field="group" source="Drugstores">ドラッグストアー</text>
 				<text contribution="{88FE76FF-7343-11D7-A4B7-A959391A9B37}-gs" field="group" source="Drugstores">ドラッグストアー</text>
+				<text field="title" source="Generic Structure Conversion: TAKUROU">建物総合コンバート　TAKUROU</text>
+				<text contribution="{88FE7702-7343-11D7-A4B7-A959391A9B37}-gs" field="group" source="Supermarket (Medium-Sized)">スーパーマーケット（中型店）</text>
+				<text contribution="{88FE7704-7343-11D7-A4B7-A959391A9B37}-gs" field="group" source="Supermarket (Medium-Sized)">スーパーマーケット（中型店）</text>
+				<text contribution="{88FE7706-7343-11D7-A4B7-A959391A9B37}-gs" field="group" source="Supermarket (Medium-Sized)">スーパーマーケット（中型店）</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Railway Facilities</title>
+		<title>Railroad facilities</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<contribution type="picture" id="{000000-2002-1212-AYASE-RailStructure-img01}">
@@ -10,7 +10,7 @@
 			<picture src="stoprail2.png" />
 		</contribution>
 		<contribution type="railStationary" id="{2CF891C2-5789-454F-947C-B672F9BCD4BC}">
-			<group>車止め(駅)</group>
+			<group>Buffer stop (station)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -20,7 +20,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{90CD13F6-F9C7-4081-8A78-E210C221EEC1}">
-			<group>車止め(駅)</group>
+			<group>Buffer stop (station)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -30,7 +30,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{6E3B5FC7-9294-4171-92EE-F717AD4E356C}">
-			<group>車止め(駅)</group>
+			<group>Buffer stop (station)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -40,7 +40,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{0CA2C73B-BBC9-4785-8ED6-B5E6ECD94124}">
-			<group>車止め(駅)</group>
+			<group>Buffer stop (station)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -50,7 +50,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{E9A0A382-EC6E-4B73-AD55-51B580FBEE4D}">
-			<group>車止め(駅)</group>
+			<group>Buffer stop (station)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -60,7 +60,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{651EC2AB-72DC-4E7B-82BF-D5CCF104BE4C}">
-			<group>車止め(駅)</group>
+			<group>Buffer stop (station)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -70,7 +70,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{1F35F6A9-F160-4546-8BB8-186CD660011F}">
-			<group>車止め(駅)</group>
+			<group>Buffer stop (station)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -80,7 +80,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{450876F7-2A56-4187-90FB-E725B2058DA6}">
-			<group>車止め(駅)</group>
+			<group>Buffer stop (station)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -90,7 +90,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{66D8CEFC-B0A5-44E9-BA8E-53F2986E3D8F}">
-			<group>車止め(一般)</group>
+			<group>Buffer stop (general)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -100,7 +100,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{60EA6394-DDD7-4C97-822C-1B06458D42B4}">
-			<group>車止め(一般)</group>
+			<group>Buffer stop (general)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -110,7 +110,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{988C4797-0124-478F-BB3D-34F1E1ACD2D5}">
-			<group>車止め(一般)</group>
+			<group>Buffer stop (general)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -120,7 +120,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{5A9F67BA-3696-4248-A6AA-FE2CFBA0C76F}">
-			<group>車止め(一般)</group>
+			<group>Buffer stop (general)</group>
 			<price>100000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -131,8 +131,20 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Railway Facilities">鉄道施設プラグイン</text>
+				<text field="title" source="Railroad facilities">鉄道施設プラグイン</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{2CF891C2-5789-454F-947C-B672F9BCD4BC}" field="group" source="Buffer stop (station)">車止め(駅)</text>
+				<text contribution="{90CD13F6-F9C7-4081-8A78-E210C221EEC1}" field="group" source="Buffer stop (station)">車止め(駅)</text>
+				<text contribution="{6E3B5FC7-9294-4171-92EE-F717AD4E356C}" field="group" source="Buffer stop (station)">車止め(駅)</text>
+				<text contribution="{0CA2C73B-BBC9-4785-8ED6-B5E6ECD94124}" field="group" source="Buffer stop (station)">車止め(駅)</text>
+				<text contribution="{E9A0A382-EC6E-4B73-AD55-51B580FBEE4D}" field="group" source="Buffer stop (station)">車止め(駅)</text>
+				<text contribution="{651EC2AB-72DC-4E7B-82BF-D5CCF104BE4C}" field="group" source="Buffer stop (station)">車止め(駅)</text>
+				<text contribution="{1F35F6A9-F160-4546-8BB8-186CD660011F}" field="group" source="Buffer stop (station)">車止め(駅)</text>
+				<text contribution="{450876F7-2A56-4187-90FB-E725B2058DA6}" field="group" source="Buffer stop (station)">車止め(駅)</text>
+				<text contribution="{66D8CEFC-B0A5-44E9-BA8E-53F2986E3D8F}" field="group" source="Buffer stop (general)">車止め(一般)</text>
+				<text contribution="{60EA6394-DDD7-4C97-822C-1B06458D42B4}" field="group" source="Buffer stop (general)">車止め(一般)</text>
+				<text contribution="{988C4797-0124-478F-BB3D-34F1E1ACD2D5}" field="group" source="Buffer stop (general)">車止め(一般)</text>
+				<text contribution="{5A9F67BA-3696-4248-A6AA-FE2CFBA0C76F}" field="group" source="Buffer stop (general)">車止め(一般)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>415系1900番台 りくわいあーどQua_Ra氏415系1500番台</title>
+    <title>415 Series 1900 Subseries (Requires Qua_Ra's 415 Series 1500 Subseries)</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 415系1900番台先頭車 -->
@@ -31,9 +31,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC3-B-4151901H}">
       <company>JR East</company>
       <type>415-1500 series</type>
-      <name>常磐線1901番台先頭</name>
+      <name>Joban Line (1901 Subseries at Front)</name>
       <author>Kita no Kisha-ya</author>
-      <description>急増する常磐線の通勤客に対応し、なおかつ着席通勤率を向上させるために一両だけ生産された415系のダブルデッカー車を組み込む編成。</description>
+      <description>A formation incorporating the sole double-decker 415 series car built to handle surging Joban Line commuter demand while increasing seated commuting capacity.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -48,9 +48,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC3-B-4151901T}">
       <company>JR East</company>
       <type>415-1500 series</type>
-      <name>常磐線1901番台最後尾</name>
+      <name>Joban Line (1901 Subseries at Rear)</name>
       <author>Kita no Kisha-ya</author>
-      <description>急増する常磐線の通勤客に対応し、なおかつ着席通勤率を向上させるために一両だけ生産された415系のダブルデッカー車を組み込む編成。最後尾に連結したい場合はこちらをどうぞ。</description>
+      <description>A formation incorporating the sole double-decker 415 series car built to handle surging Joban Line commuter demand while increasing seated commuting capacity. Choose this version if you want it coupled at the rear.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -65,9 +65,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC3-B-4151900}">
       <company>JR East</company>
       <type>415-1900 series</type>
-      <name>常磐線</name>
+      <name>Joban Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>おふざけが過ぎました・・・orz。電装機器はどこへｲｯﾁﾏｯﾀﾝﾀﾞ・・・？</description>
+      <description>I went a bit too far with this joke... orz. Where on earth did the electrical equipment go...?</description>
       <fare>500</fare>
       <price>45000000</price>
       <triprange>middle</triprange>
@@ -91,6 +91,13 @@
         <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151900}" field="company" source="JR East">JR東日本</text>
         <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151900}" field="type" source="415-1900 series">415系1900番台</text>
         <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151900}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="415 Series 1900 Subseries (Requires Qua_Ra's 415 Series 1500 Subseries)">415系1900番台 りくわいあーどQua_Ra氏415系1500番台</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151901H}" field="name" source="Joban Line (1901 Subseries at Front)">常磐線1901番台先頭</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151901H}" field="description" source="A formation incorporating the sole double-decker 415 series car built to handle surging Joban Line commuter demand while increasing seated commuting capacity.">急増する常磐線の通勤客に対応し、なおかつ着席通勤率を向上させるために一両だけ生産された415系のダブルデッカー車を組み込む編成。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151901T}" field="name" source="Joban Line (1901 Subseries at Rear)">常磐線1901番台最後尾</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151901T}" field="description" source="A formation incorporating the sole double-decker 415 series car built to handle surging Joban Line commuter demand while increasing seated commuting capacity. Choose this version if you want it coupled at the rear.">急増する常磐線の通勤客に対応し、なおかつ着席通勤率を向上させるために一両だけ生産された415系のダブルデッカー車を組み込む編成。最後尾に連結したい場合はこちらをどうぞ。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151900}" field="name" source="Joban Line">常磐線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC3-B-4151900}" field="description" source="I went a bit too far with this joke... orz. Where on earth did the electrical equipment go...?">おふざけが過ぎました・・・orz。電装機器はどこへｲｯﾁﾏｯﾀﾝﾀﾞ・・・？</text>
       </locale>
     </localizations>
   </plug-in>

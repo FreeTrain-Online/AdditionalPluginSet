@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Overhead line poles</title>
-		<author>Rekka Hanabishi</author>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="picture" id="{10000000-1000-2000-9C5A-D0EA1049D28D}">
@@ -17,42 +17,42 @@
 			<picture src="JRW-Simomatu3-b.png" />
 		</contribution>
 		<contribution type="electricPole" id="{10000000-1000-2004-9C5A-D0EA1049D28D}">
-			<name>下松駅駅（左階段奥）</name>
+			<name>Kudamatsu Station (left stairs behind)</name>
 			<sprite>
 				<picture src="JRW-Simomatu6.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{10000000-1000-2005-9C5A-D0EA1049D28D}">
-			<name>下松駅駅（右階段奥）</name>
+			<name>Kudamatsu Station (right stairs behind)</name>
 			<sprite>
 				<picture src="JRW-Simomatu7.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200000000-1000-3001-9C5A-D0EA1049D28D}">
-			<name>下松駅駅舎Ａ0</name>
+			<name>Kudamatsu Station building-A0</name>
 			<sprite>
 				<picture ref="{10000000-1000-2000-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200000000-1001-3001-9C5A-D0EA1049D28D}">
-			<name>下松駅駅舎Ｂ</name>
+			<name>Kudamatsu Station building-B</name>
 			<sprite>
 				<picture ref="{10000000-1000-2001-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200000000-1002-3001-9C5A-D0EA1049D28D}">
-			<name>下松駅駅舎Ｃ</name>
+			<name>Kudamatsu Station building-C</name>
 			<sprite>
 				<picture ref="{10000000-1000-2002-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{200000000-1003-3001-9C5A-D0EA1049D28D}">
-			<name>下松駅駅舎Ａ0</name>
+			<name>Kudamatsu Station building-A0</name>
 			<sprite>
 				<picture ref="{10000000-1000-2003-9C5A-D0EA1049D28D}" />
 			</sprite>
@@ -69,7 +69,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{s0000100-0001-1000-b400-12300000000A}">
-			<group>下松駅1</group>
+			<group>Kudamatsu Station 1</group>
 			<price>10000000</price>
 			<height>1</height>
 			<operationCost>200000</operationCost>
@@ -80,7 +80,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{s0000100-0001-1000-b400-12300000000B}">
-			<group>下松駅1</group>
+			<group>Kudamatsu Station 1</group>
 			<price>10000000</price>
 			<height>1</height>
 			<operationCost>200000</operationCost>
@@ -91,7 +91,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{s0000100-0001-2202-b400-12300000000A}">
-			<group>下松駅2</group>
+			<group>Kudamatsu Station 2</group>
 			<price>10000000</price>
 			<height>1</height>
 			<operationCost>200000</operationCost>
@@ -102,7 +102,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{s0000100-0001-2202-b400-12300000000B}">
-			<group>下松駅2</group>
+			<group>Kudamatsu Station 2</group>
 			<price>10000000</price>
 			<height>1</height>
 			<operationCost>200000</operationCost>
@@ -115,7 +115,17 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text contribution="{10000000-1000-2004-9C5A-D0EA1049D28D}" field="name" source="Kudamatsu Station (left stairs behind)">下松駅駅（左階段奥）</text>
+				<text contribution="{10000000-1000-2005-9C5A-D0EA1049D28D}" field="name" source="Kudamatsu Station (right stairs behind)">下松駅駅（右階段奥）</text>
+				<text contribution="{200000000-1000-3001-9C5A-D0EA1049D28D}" field="name" source="Kudamatsu Station building-A0">下松駅駅舎Ａ0</text>
+				<text contribution="{200000000-1003-3001-9C5A-D0EA1049D28D}" field="name" source="Kudamatsu Station building-A0">下松駅駅舎Ａ0</text>
+				<text contribution="{200000000-1001-3001-9C5A-D0EA1049D28D}" field="name" source="Kudamatsu Station building-B">下松駅駅舎Ｂ</text>
+				<text contribution="{200000000-1002-3001-9C5A-D0EA1049D28D}" field="name" source="Kudamatsu Station building-C">下松駅駅舎Ｃ</text>
+				<text contribution="{s0000100-0001-1000-b400-12300000000A}" field="group" source="Kudamatsu Station 1">下松駅1</text>
+				<text contribution="{s0000100-0001-1000-b400-12300000000B}" field="group" source="Kudamatsu Station 1">下松駅1</text>
+				<text contribution="{s0000100-0001-2202-b400-12300000000A}" field="group" source="Kudamatsu Station 2">下松駅2</text>
+				<text contribution="{s0000100-0001-2202-b400-12300000000B}" field="group" source="Kudamatsu Station 2">下松駅2</text>
 			</locale>
 		</localizations>
 	</plug-in>

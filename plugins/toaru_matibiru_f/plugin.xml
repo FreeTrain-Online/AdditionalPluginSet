@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>町ビルF</title>
+		<title>Town Building F</title>
 		<author>toaru</author>
 		<homepage> / </homepage>
 		<contribution type="picture" id="{5B3FD586-31C2-4F1F-BB2E-1352BFB51E1C}">
@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{974E127D-910B-440C-920E-E135EBFDA10C}">
-			<name>町ビルF</name>
+			<name>Town Building F</name>
 			<price>160000000</price>
 			<size>1,1</size>
 			<structure>
@@ -47,7 +47,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{79D5F4D9-9312-410D-B542-1232212768E4}">
-			<name>町ビルF</name>
+			<name>Town Building F</name>
 			<price>160000000</price>
 			<size>1,1</size>
 			<structure>
@@ -85,7 +85,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{A4DB259A-AE6E-4911-8DA4-2A95EE06EEEC}">
-			<name>町ビルF</name>
+			<name>Town Building F</name>
 			<price>160000000</price>
 			<size>1,1</size>
 			<structure>
@@ -123,7 +123,7 @@
 			<category byid="1101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6D037F84-DEBA-4ECD-A207-437DAED4B90B}">
-			<name>町ビルF</name>
+			<name>Town Building F</name>
 			<price>160000000</price>
 			<size>1,1</size>
 			<structure>
@@ -166,4 +166,13 @@
 			</spriteType>
 			<category byid="1101" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Town Building F">町ビルF</text>
+				<text contribution="{974E127D-910B-440C-920E-E135EBFDA10C}" field="name" source="Town Building F">町ビルF</text>
+				<text contribution="{79D5F4D9-9312-410D-B542-1232212768E4}" field="name" source="Town Building F">町ビルF</text>
+				<text contribution="{A4DB259A-AE6E-4911-8DA4-2A95EE06EEEC}" field="name" source="Town Building F">町ビルF</text>
+				<text contribution="{6D037F84-DEBA-4ECD-A207-437DAED4B90B}" field="name" source="Town Building F">町ビルF</text>
+			</locale>
+		</localizations>
 	</plug-in>

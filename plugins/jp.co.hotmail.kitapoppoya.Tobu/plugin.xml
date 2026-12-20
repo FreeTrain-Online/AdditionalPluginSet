@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>東武パック</title>
+		<title>Tobu Pack</title>
 		<author>Kita no Kisha-ya</author>
 		<homepage>http://www.geocities.jp/kitapoppoya/</homepage>
 		<contribution type="picture" id="{C2CC877A-466D-43FC-81E7-69D8A0C35D-tb10000-1}">
@@ -278,12 +278,10 @@
 		</contribution>
 		<contribution type="train" id="{C2CC877A-466D-43FC-81E7-690D8A00C35D-tb9000}">
 			<company>Tobu Railway</company>
-			<type>10000系系列</type>
+			<type>10000 series family</type>
 			<name>9000 series</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-東武東上線から東京メトロ有楽町線に直通乗り入れする車両のうち、初期のものです。
-		</description>
+			<description>An early model among the trains operating through services from the Tobu Tojo Line onto the Tokyo Metro Yurakucho Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -296,12 +294,10 @@
 		</contribution>
 		<contribution type="train" id="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb10000}">
 			<company>Tobu Railway</company>
-			<type>10000系系列</type>
+			<type>10000 series family</type>
 			<name>10000 series</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-1985年から製造された地上線用20m級通勤電車。本線系統では2・6両編成を連結して、東上線では10両編成で運用されている。
-		</description>
+			<description>20 m-class commuter EMU for surface lines, built starting in 1985. On the Main Line network it runs in coupled 2- and 6-car formations, and on the Tojo Line in 10-car formations.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -314,12 +310,10 @@
 		</contribution>
 		<contribution type="train" id="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb10030}">
 			<company>Tobu Railway</company>
-			<type>10000系系列</type>
+			<type>10000 series family</type>
 			<name>10030 series</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-10000系列のマイナーチェンジ型で、前面マスクが現代的な容貌になった。本線系統・東上線で見ることができる。
-		</description>
+			<description>A minor-change version of the 10000 series family with a modernized front face. Seen on both the Main Line network and the Tojo Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -332,12 +326,10 @@
 		</contribution>
 		<contribution type="train" id="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb20000}">
 			<company>Tobu Railway</company>
-			<type>20000系系列</type>
+			<type>20000 series family</type>
 			<name>20000 series</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-東武本線系統から東京メトロ日比谷線に直通するために製造された18m級通勤電車。日比谷線での冷房化をはじめとする接客設備改善に働いた。
-		</description>
+			<description>18 m-class commuter EMU built for through services from the Tobu Main Line network onto the Tokyo Metro Hibiya Line. Contributed to passenger amenity upgrades on the Hibiya Line, including air conditioning.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -350,12 +342,10 @@
 		</contribution>
 		<contribution type="train" id="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb20050}">
 			<company>Tobu Railway</company>
-			<type>20000系系列</type>
+			<type>20000 series family</type>
 			<name>20050 series</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-東武本線系統から東京メトロ日比谷線に直通するために製造された18m級通勤電車。先頭車が5扉から3扉に再び戻った。
-		</description>
+			<description>18 m-class commuter EMU built for through services from the Tobu Main Line network onto the Tokyo Metro Hibiya Line. The end cars reverted from 5 doors back to 3 doors.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -404,9 +394,7 @@
 			<type>8000 series</type>
 			<name>8000 series</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-本線系統・東上線の全線にわたり幅広く活躍する20m級通勤電車。あまりに多数のファミリーを持つため、「私鉄の103系」と呼ばれたこともある。
-		</description>
+			<description>20 m-class commuter EMU operating widely across the entire Main Line network and Tojo Line. With so many units built, it was even nicknamed the "103 series of private railways."</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -420,11 +408,9 @@
 		<contribution type="train" id="{C2CC877A-466D-43FC-81E7-690D8A003C35D-tb8000-2}">
 			<company>Tobu Railway</company>
 			<type>8000 series</type>
-			<name>8000系　更新車</name>
+			<name>8000 Series (Refurbished)</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-8000系をまだまだ使い続けるつもりの東武は、ヘッドライトのHID化など更新工事を進めている。
-		</description>
+			<description>Intending to keep the 8000 series in service for years to come, Tobu has been carrying out refurbishment work including upgrading the headlights to HID.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>10</amenity>
@@ -438,11 +424,9 @@
 		<contribution type="train" id="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb200}">
 			<company>Tobu Railway</company>
 			<type>200 series</type>
-			<name>りょうもう</name>
+			<name>Ryomo</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-有料特急「りょうもう」に使用されている特急電車です。
-		</description>
+			<description>Limited Express EMU used for the surcharge-required "Ryomo" Limited Express.</description>
 			<triprange>long</triprange>
 			<fare>750</fare>
 			<price>52500000</price>
@@ -457,11 +441,9 @@
 		<contribution type="train" id="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb100}">
 			<company>Tobu Railway</company>
 			<type>100 series</type>
-			<name>スペーシア</name>
+			<name>Spacia</name>
 			<author>Kita no Kisha-ya</author>
-			<description>
-東武浅草から日光方面に向かう「きぬ」「けごん」に使用されている特急電車。JRとの直通運転が開始され、新宿・池袋にも顔をだすようになった。
-		</description>
+			<description>Limited Express EMU used on "Kinu" and "Kegon" services from Tobu Asakusa toward Nikko. With the start of through services with JR, it also makes appearances at Shinjuku and Ikebukuro.</description>
 			<triprange>long</triprange>
 			<fare>800</fare>
 			<price>57000000</price>
@@ -530,6 +512,24 @@
 				<text contribution="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb300}" field="type" source="300 series">300系</text>
 				<text contribution="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb300}" field="name" source="300 series">300系</text>
 				<text contribution="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb300}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+				<text field="title" source="Tobu Pack">東武パック</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A00C35D-tb9000}" field="description" source="An early model among the trains operating through services from the Tobu Tojo Line onto the Tokyo Metro Yurakucho Line.">東武東上線から東京メトロ有楽町線に直通乗り入れする車両のうち、初期のものです。</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A00C35D-tb9000}" field="type" source="10000 series family">10000系系列</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb10000}" field="type" source="10000 series family">10000系系列</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb10000}" field="description" source="20 m-class commuter EMU for surface lines, built starting in 1985. On the Main Line network it runs in coupled 2- and 6-car formations, and on the Tojo Line in 10-car formations.">1985年から製造された地上線用20m級通勤電車。本線系統では2・6両編成を連結して、東上線では10両編成で運用されている。</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb10030}" field="type" source="10000 series family">10000系系列</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb10030}" field="description" source="A minor-change version of the 10000 series family with a modernized front face. Seen on both the Main Line network and the Tojo Line.">10000系列のマイナーチェンジ型で、前面マスクが現代的な容貌になった。本線系統・東上線で見ることができる。</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb20000}" field="description" source="18 m-class commuter EMU built for through services from the Tobu Main Line network onto the Tokyo Metro Hibiya Line. Contributed to passenger amenity upgrades on the Hibiya Line, including air conditioning.">東武本線系統から東京メトロ日比谷線に直通するために製造された18m級通勤電車。日比谷線での冷房化をはじめとする接客設備改善に働いた。</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb20000}" field="type" source="20000 series family">20000系系列</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb20050}" field="type" source="20000 series family">20000系系列</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A03C35D-tb20050}" field="description" source="18 m-class commuter EMU built for through services from the Tobu Main Line network onto the Tokyo Metro Hibiya Line. The end cars reverted from 5 doors back to 3 doors.">東武本線系統から東京メトロ日比谷線に直通するために製造された18m級通勤電車。先頭車が5扉から3扉に再び戻った。</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A003C35D-tb8000-1}" field="description" source='20 m-class commuter EMU operating widely across the entire Main Line network and Tojo Line. With so many units built, it was even nicknamed the "103 series of private railways."'>本線系統・東上線の全線にわたり幅広く活躍する20m級通勤電車。あまりに多数のファミリーを持つため、「私鉄の103系」と呼ばれたこともある。</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A003C35D-tb8000-2}" field="name" source="8000 Series (Refurbished)">8000系　更新車</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-690D8A003C35D-tb8000-2}" field="description" source="Intending to keep the 8000 series in service for years to come, Tobu has been carrying out refurbishment work including upgrading the headlights to HID.">8000系をまだまだ使い続けるつもりの東武は、ヘッドライトのHID化など更新工事を進めている。</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb200}" field="name" source="Ryomo">りょうもう</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb200}" field="description" source='Limited Express EMU used for the surcharge-required "Ryomo" Limited Express.'>有料特急「りょうもう」に使用されている特急電車です。</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb100}" field="name" source="Spacia">スペーシア</text>
+				<text contribution="{C2CC877A-466D-43FC-81E7-69D8A00C35DA-tb100}" field="description" source='Limited Express EMU used on "Kinu" and "Kegon" services from Tobu Asakusa toward Nikko. With the start of through services with JR, it also makes appearances at Shinjuku and Ikebukuro.'>東武浅草から日光方面に向かう「きぬ」「けごん」に使用されている特急電車。JRとの直通運転が開始され、新宿・池袋にも顔をだすようになった。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>E233系パック</title>
+    <title>E233 Series Pack</title>
     <author>Kita no Kisha-ya</author>
     <homepage>http://www.geocities.jp/kitapoppoya/</homepage>
     <!-- E233中央線先頭車 -->
@@ -75,10 +75,9 @@
     <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-E233CHUO}">
       <company>JR East</company>
       <type>E233 series</type>
-      <name>中央･総武快速線</name>
+      <name>Chuo &amp; Sobu Rapid Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>201系置き換えのため登場した新形式。E231系で習得した新機軸が導入されている。
-</description>
+      <description>New train type introduced to replace the 201 series, incorporating innovations developed through the E231 series.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -93,10 +92,9 @@
     <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-E233KEHINTOHOKU}">
       <company>JR East</company>
       <type>E233 series</type>
-      <name>京浜東北線</name>
+      <name>Keihin-Tohoku Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>209系置き換えのため登場した新形式。E231系で習得した新機軸が導入されている。
-</description>
+      <description>New train type introduced to replace the 209 series, incorporating innovations developed through the E231 series.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -111,10 +109,9 @@
     <contribution type="train" id="{5ACFD81E-6A4E-4981-AEAF-D-E233JOBAN}">
       <company>JR East</company>
       <type>E233 series</type>
-      <name>常磐緩行･千代田線</name>
+      <name>Joban Local &amp; Chiyoda Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>203系置き換えのため登場した新形式。胴体はE231系800番台や209系1000番台と同様一般形である。
-</description>
+      <description>New train type introduced to replace the 203 series. Like the E231 series 800 subseries and 209 series 1000 subseries, it uses a standard-width car body.</description>
       <fare>400</fare>
       <price>30000000</price>
       <amenity>100</amenity>
@@ -138,6 +135,13 @@
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233JOBAN}" field="company" source="JR East">JR東日本</text>
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233JOBAN}" field="type" source="E233 series">E233系</text>
         <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233JOBAN}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="E233 Series Pack">E233系パック</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233KEHINTOHOKU}" field="name" source="Keihin-Tohoku Line">京浜東北線</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233KEHINTOHOKU}" field="description" source="New train type introduced to replace the 209 series, incorporating innovations developed through the E231 series.">209系置き換えのため登場した新形式。E231系で習得した新機軸が導入されている。</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233CHUO}" field="name" source="Chuo &amp; Sobu Rapid Line">中央･総武快速線</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233CHUO}" field="description" source="New train type introduced to replace the 201 series, incorporating innovations developed through the E231 series.">201系置き換えのため登場した新形式。E231系で習得した新機軸が導入されている。</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233JOBAN}" field="name" source="Joban Local &amp; Chiyoda Line">常磐緩行･千代田線</text>
+        <text contribution="{5ACFD81E-6A4E-4981-AEAF-D-E233JOBAN}" field="description" source="New train type introduced to replace the 203 series. Like the E231 series 800 subseries and 209 series 1000 subseries, it uses a standard-width car body.">203系置き換えのため登場した新形式。胴体はE231系800番台や209系1000番台と同様一般形である。</text>
       </locale>
     </localizations>
   </plug-in>

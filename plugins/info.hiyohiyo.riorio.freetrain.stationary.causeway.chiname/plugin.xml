@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>盛土高架・架線柱追加と地平バラスト追加</title>
-		<author>Riorio ← C477@2-ryome and Rekka Hanabishi and TAKUROU</author>
+		<title>Raised Embankment Overhead-Line Pole &amp; Ground-Level Ballast Add-on</title>
+		<author>Riorio ← C477@2-ryome and HanabishiRekka and TAKUROU</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-c477-causeway-electricpolepicture-9EB722F4939B}">
 			<picture src="causeway_epole.png" />
@@ -19,7 +19,7 @@
 			</picture>
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-15B32B21C8C8}">
-			<group>盛土高架・架線柱</group>
+			<group>Raised Embankment &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -29,7 +29,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-15B32B21C8C8}-1,0">
-			<group>盛土高架・架線柱</group>
+			<group>Raised Embankment &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -39,7 +39,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-15B32B21C8C8}-2,0">
-			<group>盛土高架・架線柱</group>
+			<group>Raised Embankment &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -49,7 +49,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-15B32B21C8C8}-3,0">
-			<group>盛土高架・架線柱</group>
+			<group>Raised Embankment &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -59,7 +59,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-15B32B21C8C8}-0,1">
-			<group>盛土高架・架線柱</group>
+			<group>Raised Embankment &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -69,7 +69,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-15B32B21C8C8}-1,1">
-			<group>盛土高架・架線柱</group>
+			<group>Raised Embankment &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -79,7 +79,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-15B32B21C8C8}-2,1">
-			<group>盛土高架・架線柱</group>
+			<group>Raised Embankment &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -89,7 +89,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-15B32B21C8C8}-3,1">
-			<group>盛土高架・架線柱</group>
+			<group>Raised Embankment &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -99,7 +99,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -109,7 +109,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-1,0">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -119,7 +119,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-2,0">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -129,7 +129,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-0,1">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -139,7 +139,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-1,1">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -149,7 +149,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-2,1">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -159,7 +159,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-0,2">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -169,7 +169,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-1,2">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -179,7 +179,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-2,2">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -189,7 +189,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-0,3">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -199,7 +199,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-1,3">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -209,7 +209,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-2,3">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -219,7 +219,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-0,4">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -229,7 +229,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-1,4">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -239,7 +239,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-F6A827D00951}-2,4">
-			<group>盛土高架・砂利</group>
+			<group>Raised Embankment - Gravel</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -249,7 +249,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -259,7 +259,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-1,0">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -269,7 +269,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-2,0">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -279,7 +279,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-3,0">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -289,7 +289,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-4,0">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -299,7 +299,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-0,1">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -309,7 +309,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-1,1">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -319,7 +319,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-2,1">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -329,7 +329,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-3,1">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -339,7 +339,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-4,1">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -349,7 +349,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-0,2">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -359,7 +359,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-1,2">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -369,7 +369,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-2,2">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -379,7 +379,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-3,2">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -389,7 +389,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-4,2">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -399,7 +399,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-0,3">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -409,7 +409,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-1,3">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -419,7 +419,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-2,3">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -429,7 +429,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-3,3">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -439,7 +439,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{riorio-c477-causeway-railstationary-36247AF81E7A}-4,3">
-			<group>盛土高架・砂利架線柱</group>
+			<group>Raised Embankment - Gravel &amp; Overhead-Line Poles</group>
 			<price>250000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -450,7 +450,51 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio ← C477@2-ryome and Rekka Hanabishi and TAKUROU">りおりお　←C477@2両目・花菱烈火・TAKUROU</text>
+				<text field="author" source="Riorio ← C477@2-ryome and HanabishiRekka and TAKUROU">りおりお　←C477@2両目・花菱烈火・TAKUROU</text>
+				<text field="title" source="Raised Embankment Overhead-Line Pole &amp; Ground-Level Ballast Add-on">盛土高架・架線柱追加と地平バラスト追加</text>
+				<text contribution="{riorio-c477-causeway-railstationary-15B32B21C8C8}" field="group" source="Raised Embankment &amp; Overhead-Line Poles">盛土高架・架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-15B32B21C8C8}-1,0" field="group" source="Raised Embankment &amp; Overhead-Line Poles">盛土高架・架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-15B32B21C8C8}-2,0" field="group" source="Raised Embankment &amp; Overhead-Line Poles">盛土高架・架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-15B32B21C8C8}-3,0" field="group" source="Raised Embankment &amp; Overhead-Line Poles">盛土高架・架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-15B32B21C8C8}-0,1" field="group" source="Raised Embankment &amp; Overhead-Line Poles">盛土高架・架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-15B32B21C8C8}-1,1" field="group" source="Raised Embankment &amp; Overhead-Line Poles">盛土高架・架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-15B32B21C8C8}-2,1" field="group" source="Raised Embankment &amp; Overhead-Line Poles">盛土高架・架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-15B32B21C8C8}-3,1" field="group" source="Raised Embankment &amp; Overhead-Line Poles">盛土高架・架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-1,0" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-2,0" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-0,1" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-1,1" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-2,1" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-0,2" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-1,2" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-2,2" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-0,3" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-1,3" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-2,3" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-0,4" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-1,4" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-F6A827D00951}-2,4" field="group" source="Raised Embankment - Gravel">盛土高架・砂利</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-1,0" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-2,0" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-3,0" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-4,0" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-0,1" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-1,1" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-2,1" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-3,1" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-4,1" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-0,2" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-1,2" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-2,2" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-3,2" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-4,2" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-0,3" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-1,3" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-2,3" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-3,3" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
+				<text contribution="{riorio-c477-causeway-railstationary-36247AF81E7A}-4,3" field="group" source="Raised Embankment - Gravel &amp; Overhead-Line Poles">盛土高架・砂利架線柱</text>
 			</locale>
 		</localizations>
 	</plug-in>

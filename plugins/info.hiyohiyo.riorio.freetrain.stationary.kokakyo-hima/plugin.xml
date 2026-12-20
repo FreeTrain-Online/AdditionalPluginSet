@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>バラストつきコンクリート高架橋</title>
+		<title>Ballasted Concrete Viaduct</title>
 		<author>Riorio ← Hima</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-hima-kokakyo-ballast01-7B84EED12DD8}">
@@ -734,6 +734,7 @@
 				<text contribution="{riorio-hima-kokakyo-ballast04-rk-3740BE653D45}-F" field="group" source="Concrete viaduct (ballasted)">コンクリート高架橋(バラスト)</text>
 				<text contribution="{riorio-hima-kokakyo-ballast04-rk-3740BE653D45}-G" field="group" source="Concrete viaduct (ballasted)">コンクリート高架橋(バラスト)</text>
 				<text contribution="{riorio-hima-kokakyo-ballast04-rk-3740BE653D45}-H" field="group" source="Concrete viaduct (ballasted)">コンクリート高架橋(バラスト)</text>
+				<text field="title" source="Ballasted Concrete Viaduct">バラストつきコンクリート高架橋</text>
 			</locale>
 		</localizations>
 	</plug-in>

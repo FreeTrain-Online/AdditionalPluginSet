@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>炭鉱</title>
+    <title>Coal Mine</title>
     <author>Mogami</author>
     <homepage>hhttp://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{E7785798-1B39-487B-8647-6E7BB8B2DBDF}">
@@ -8,7 +8,7 @@
   </picture>
     </contribution>
     <contribution type="GenericStructure" id="{14B295A3-7EC2-4265-842F-650B3F089A6A}-0">
-      <group>炭鉱・事務所</group>
+      <group>Coal Mine - Office</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -22,7 +22,7 @@
       <category byid="315001" />
     </contribution>
     <contribution type="GenericStructure" id="{14B295A3-7EC2-4265-842F-650B3F089A6A}-1">
-      <group>炭坑・竪抗櫓</group>
+      <group>Coal Mine - Shaft Headframe</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -36,7 +36,7 @@
       <category byid="315001" />
     </contribution>
     <contribution type="GenericStructure" id="{14B295A3-7EC2-4265-842F-650B3F089A6A}-2">
-      <group>炭坑・ドルシックナー</group>
+      <group>Coal Mine - Dorr Thickener</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -50,7 +50,7 @@
       <category byid="315001" />
     </contribution>
     <contribution type="GenericStructure" id="{14B295A3-7EC2-4265-842F-650B3F089A6A}-3">
-      <group>炭坑・ベルトコンベアー1</group>
+      <group>Coal Mine - Belt Conveyor 1</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -64,7 +64,7 @@
       <category byid="315001" />
     </contribution>
     <contribution type="GenericStructure" id="{14B295A3-7EC2-4265-842F-650B3F089A6A}-4">
-      <group>炭坑・ベルトコンベアー2</group>
+      <group>Coal Mine - Belt Conveyor 2</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -78,7 +78,7 @@
       <category byid="315001" />
     </contribution>
     <contribution type="GenericStructure" id="{14B295A3-7EC2-4265-842F-650B3F089A6A}-5">
-      <group>炭坑・倉庫諸施設</group>
+      <group>Coal Mine - Warehouses &amp; Facilities</group>
       <structure>
         <category byid="315001" />
       </structure>
@@ -94,6 +94,13 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Coal Mine">炭鉱</text>
+        <text contribution="{14B295A3-7EC2-4265-842F-650B3F089A6A}-0" field="group" source="Coal Mine - Office">炭鉱・事務所</text>
+        <text contribution="{14B295A3-7EC2-4265-842F-650B3F089A6A}-1" field="group" source="Coal Mine - Shaft Headframe">炭坑・竪抗櫓</text>
+        <text contribution="{14B295A3-7EC2-4265-842F-650B3F089A6A}-2" field="group" source="Coal Mine - Dorr Thickener">炭坑・ドルシックナー</text>
+        <text contribution="{14B295A3-7EC2-4265-842F-650B3F089A6A}-3" field="group" source="Coal Mine - Belt Conveyor 1">炭坑・ベルトコンベアー1</text>
+        <text contribution="{14B295A3-7EC2-4265-842F-650B3F089A6A}-4" field="group" source="Coal Mine - Belt Conveyor 2">炭坑・ベルトコンベアー2</text>
+        <text contribution="{14B295A3-7EC2-4265-842F-650B3F089A6A}-5" field="group" source="Coal Mine - Warehouses &amp; Facilities">炭坑・倉庫諸施設</text>
       </locale>
     </localizations>
   </plug-in>

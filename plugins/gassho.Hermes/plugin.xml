@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>合掌造り</title>
+		<title>Gassho-zukuri Houses</title>
 		<author>Hermes</author>
 		<homepage>nothing</homepage>
 		<contribution type="picture" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E905}">
@@ -39,8 +39,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E908}">
-			<group>合掌造り</group>
-			<design>切妻造</design>
+			<group>Gassho-zukuri House</group>
+			<design>Gable roof</design>
 			<price>500000</price>
 			<size>1,1</size>
 			<structure>
@@ -60,8 +60,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E918}">
-			<group>合掌造り</group>
-			<design>入母屋造</design>
+			<group>Gassho-zukuri House</group>
+			<design>Hip-and-gable roof</design>
 			<price>500000</price>
 			<size>1,1</size>
 			<structure>
@@ -81,8 +81,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E928}">
-			<group>合掌造り</group>
-			<design>寄棟造</design>
+			<group>Gassho-zukuri House</group>
+			<design>Hip roof</design>
 			<price>500000</price>
 			<size>1,1</size>
 			<structure>
@@ -102,8 +102,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E938}">
-			<group>合掌造り</group>
-			<design>土蔵</design>
+			<group>Gassho-zukuri House</group>
+			<design>Earthen storehouse</design>
 			<price>500000</price>
 			<size>1,1</size>
 			<structure>
@@ -124,8 +124,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E948}">
-			<group>合掌造り</group>
-			<design>水車小屋</design>
+			<group>Gassho-zukuri House</group>
+			<design>Watermill</design>
 			<price>500000</price>
 			<size>1,1</size>
 			<structure>
@@ -146,8 +146,8 @@
 			<category byid="0101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E958}">
-			<group>合掌造り</group>
-			<design>道祖神</design>
+			<group>Gassho-zukuri House</group>
+			<design>Dosojin (roadside deity)</design>
 			<price>500000</price>
 			<size>1,1</size>
 			<structure>
@@ -167,4 +167,21 @@
 			</sprite>
 			<category byid="0101" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Gassho-zukuri Houses">合掌造り</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E908}" field="group" source="Gassho-zukuri House">合掌造り</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E908}" field="design" source="Gable roof">切妻造</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E918}" field="group" source="Gassho-zukuri House">合掌造り</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E918}" field="design" source="Hip-and-gable roof">入母屋造</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E928}" field="group" source="Gassho-zukuri House">合掌造り</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E928}" field="design" source="Hip roof">寄棟造</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E938}" field="group" source="Gassho-zukuri House">合掌造り</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E938}" field="design" source="Earthen storehouse">土蔵</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E948}" field="group" source="Gassho-zukuri House">合掌造り</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E948}" field="design" source="Watermill">水車小屋</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E958}" field="group" source="Gassho-zukuri House">合掌造り</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E958}" field="design" source="Dosojin (roadside deity)">道祖神</text>
+			</locale>
+		</localizations>
 	</plug-in>

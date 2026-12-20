@@ -29,10 +29,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-2000-011-5367E9746B40}">
       <company>Osaka Monorail</company>
       <type>2000 series</type>
-      <name>一次車</name>
+      <name>First Batch</name>
       <author>Riorio</author>
-      <description>2001年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。11～16編成まではアルミ車体にブルーの帯、前面にアザレアパープルの塗装がされている。
-現在は4両固定編成で運転されている2000系だが、将来的には6両編成も可能となっている。</description>
+      <description>Monorail trains built from 2001 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. Sets 11-16 feature an aluminum body with blue stripes and an azalea purple front livery.
+Although the 2000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -63,10 +63,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-2000-017-8A68E620E3D3}">
       <company>Osaka Monorail</company>
       <type>2000 series</type>
-      <name>二次車</name>
+      <name>Second Batch</name>
       <author>Riorio</author>
-      <description>2001年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。17編成のみ、アルミ車体にブルーの帯、前面にイエローの塗装がされている。
-現在は4両固定編成で運転されている2000系だが、将来的には6両編成も可能となっている。</description>
+      <description>Monorail trains built from 2001 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. Set 17 alone features an aluminum body with blue stripes and a yellow front livery.
+Although the 2000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -103,10 +103,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-1000-001-5A18DDCECF08}">
       <company>Osaka Monorail</company>
       <type>1000 series</type>
-      <name>一次車</name>
+      <name>First Batch</name>
       <author>Riorio</author>
-      <description>1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。01～06編成まではアルミ車体にブルーの帯3本の塗装がされていた。
-現在は4両固定編成で運転されている1000系だが、将来的には6両編成も可能となっている。</description>
+      <description>Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. Sets 01-06 wore a livery of three blue stripes on an aluminum body.
+Although the 1000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -181,10 +181,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-1000-004-E05B993F1557}">
       <company>Osaka Monorail</company>
       <type>1000 series</type>
-      <name>イオン号</name>
+      <name>AEON Train</name>
       <author>Riorio</author>
-      <description>1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、04編成はイオンの広告車となっている。
-4両固定編成。</description>
+      <description>Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 04 carries an AEON advertising wrap.
+Fixed 4-car formation.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -242,10 +242,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-1000-006-B30E537BE764}">
       <company>Osaka Monorail</company>
       <type>1000 series</type>
-      <name>全農号</name>
+      <name>ZEN-NOH Train</name>
       <author>Riorio</author>
-      <description>1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、06編成は全農の広告車となっている。
-4両固定編成。</description>
+      <description>Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 06 carries a ZEN-NOH advertising wrap.
+Fixed 4-car formation.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -290,10 +290,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-1000-031-C37E1A011BF0}">
       <company>Osaka Monorail</company>
       <type>1000 series</type>
-      <name>住宅センター号</name>
+      <name>Housing Center Train</name>
       <author>Riorio</author>
-      <description>1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、31編成は大阪住宅センターの広告車となっている。
-4両固定編成。</description>
+      <description>Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 31 carries an Osaka Housing Center advertising wrap.
+Fixed 4-car formation.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -333,10 +333,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-1000-032-ED1D3687D346}">
       <company>Osaka Monorail</company>
       <type>1000 series</type>
-      <name>オール電化号</name>
+      <name>All-Electric Train</name>
       <author>Riorio</author>
-      <description>1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、32編成はオール電化の広告車となっている。
-現在は4両固定編成で運転されている1000系だが、将来的には6両編成も可能となっている。</description>
+      <description>Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 32 carries an All-Electric advertising wrap.
+Although the 1000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -378,10 +378,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-1000-021-9C0CD2D51F62}">
       <company>Osaka Monorail</company>
       <type>1000 series</type>
-      <name>りそな号</name>
+      <name>Resona Train</name>
       <author>Riorio</author>
-      <description>1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、21編成はりそな銀行の広告車となっている。
-4両固定編成。</description>
+      <description>Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 21 carries a Resona Bank advertising wrap.
+Fixed 4-car formation.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -421,10 +421,10 @@
     <contribution type="train" id="{riorio-train-osakakosokumonorail-1000-023-7DEE6FB25A5B}">
       <company>Osaka Monorail</company>
       <type>1000 series</type>
-      <name>チキンラーメン号</name>
+      <name>Chicken Ramen Train</name>
       <author>Riorio</author>
-      <description>1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、23編成はチキンラーメンの広告車となっている。
-現在は4両固定編成で運転されている1000系だが、将来的には6両編成も可能となっている。</description>
+      <description>Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 23 carries a Chicken Ramen advertising wrap.
+Although the 1000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -466,6 +466,33 @@
         <text contribution="{riorio-train-osakakosokumonorail-1000-023-7DEE6FB25A5B}" field="company" source="Osaka Monorail">大阪高速鉄道</text>
         <text contribution="{riorio-train-osakakosokumonorail-1000-023-7DEE6FB25A5B}" field="type" source="1000 series">1000系</text>
         <text contribution="{riorio-train-osakakosokumonorail-1000-023-7DEE6FB25A5B}" field="author" source="Riorio">りおりお</text>
+        <text contribution="{riorio-train-osakakosokumonorail-2000-011-5367E9746B40}" field="name" source="First Batch">一次車</text>
+        <text contribution="{riorio-train-osakakosokumonorail-2000-011-5367E9746B40}" field="description" source="Monorail trains built from 2001 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. Sets 11-16 feature an aluminum body with blue stripes and an azalea purple front livery.&#10;Although the 2000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.">2001年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。11～16編成まではアルミ車体にブルーの帯、前面にアザレアパープルの塗装がされている。
+現在は4両固定編成で運転されている2000系だが、将来的には6両編成も可能となっている。</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-001-5A18DDCECF08}" field="name" source="First Batch">一次車</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-001-5A18DDCECF08}" field="description" source="Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. Sets 01-06 wore a livery of three blue stripes on an aluminum body.&#10;Although the 1000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.">1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。01～06編成まではアルミ車体にブルーの帯3本の塗装がされていた。
+現在は4両固定編成で運転されている1000系だが、将来的には6両編成も可能となっている。</text>
+        <text contribution="{riorio-train-osakakosokumonorail-2000-017-8A68E620E3D3}" field="name" source="Second Batch">二次車</text>
+        <text contribution="{riorio-train-osakakosokumonorail-2000-017-8A68E620E3D3}" field="description" source="Monorail trains built from 2001 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. Set 17 alone features an aluminum body with blue stripes and a yellow front livery.&#10;Although the 2000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.">2001年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。17編成のみ、アルミ車体にブルーの帯、前面にイエローの塗装がされている。
+現在は4両固定編成で運転されている2000系だが、将来的には6両編成も可能となっている。</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-004-E05B993F1557}" field="name" source="AEON Train">イオン号</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-004-E05B993F1557}" field="description" source="Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 04 carries an AEON advertising wrap.&#10;Fixed 4-car formation.">1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、04編成はイオンの広告車となっている。
+4両固定編成。</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-006-B30E537BE764}" field="name" source="ZEN-NOH Train">全農号</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-006-B30E537BE764}" field="description" source="Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 06 carries a ZEN-NOH advertising wrap.&#10;Fixed 4-car formation.">1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、06編成は全農の広告車となっている。
+4両固定編成。</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-031-C37E1A011BF0}" field="name" source="Housing Center Train">住宅センター号</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-031-C37E1A011BF0}" field="description" source="Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 31 carries an Osaka Housing Center advertising wrap.&#10;Fixed 4-car formation.">1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、31編成は大阪住宅センターの広告車となっている。
+4両固定編成。</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-032-ED1D3687D346}" field="name" source="All-Electric Train">オール電化号</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-032-ED1D3687D346}" field="description" source="Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 32 carries an All-Electric advertising wrap.&#10;Although the 1000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.">1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、32編成はオール電化の広告車となっている。
+現在は4両固定編成で運転されている1000系だが、将来的には6両編成も可能となっている。</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-021-9C0CD2D51F62}" field="name" source="Resona Train">りそな号</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-021-9C0CD2D51F62}" field="description" source="Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 21 carries a Resona Bank advertising wrap.&#10;Fixed 4-car formation.">1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、21編成はりそな銀行の広告車となっている。
+4両固定編成。</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-023-7DEE6FB25A5B}" field="name" source="Chicken Ramen Train">チキンラーメン号</text>
+        <text contribution="{riorio-train-osakakosokumonorail-1000-023-7DEE6FB25A5B}" field="description" source="Monorail trains built from 1989 for Osaka Rapid Transit, operator of the world's longest monorail network by total length. The Osaka Monorail 1000 series is also known for having many trains with full-body wrap advertisements, and set 23 carries a Chicken Ramen advertising wrap.&#10;Although the 1000 series currently operates in fixed 4-car formations, expansion to 6-car formations is possible in the future.">1989年から製造された大阪高速鉄道のモノレール車両。大阪高速鉄道は総延長世界一のモノレール事業者である。大阪モノレール1000系は全面ラッピング広告されている車両が多いのも特徴で、23編成はチキンラーメンの広告車となっている。
+現在は4両固定編成で運転されている1000系だが、将来的には6両編成も可能となっている。</text>
       </locale>
     </localizations>
   </plug-in>

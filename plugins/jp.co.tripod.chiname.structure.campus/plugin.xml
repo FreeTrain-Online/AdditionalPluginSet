@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>学園</title>
+		<title>Campus</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{EDF3F851-F504-4D5D-C477-47E2B7598499}">
@@ -21,7 +21,7 @@
 		</contribution>
 		<!-- white -->
 		<contribution type="GenericStructure" id="{6DB9A7A9-EC5C-4501-C477-F7D99D54D45C}-00">
-			<group>校舎風建築</group>
+			<group>School building</group>
 			<price>120000000</price>
 			<structure>
 				<category byid="7002" />
@@ -54,7 +54,7 @@
 			<category byid="7002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DB9A7A9-EC5C-4501-C477-F7D99D54D45C}-04">
-			<group>校舎風建築</group>
+			<group>School building</group>
 			<price>120000000</price>
 			<structure>
 				<category byid="7002" />
@@ -87,7 +87,7 @@
 			<category byid="7002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DB9A7A9-EC5C-4501-C477-F7D99D54D45C}-08">
-			<group>校舎風建築</group>
+			<group>School building</group>
 			<price>120000000</price>
 			<structure>
 				<category byid="7002" />
@@ -120,7 +120,7 @@
 			<category byid="7002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DB9A7A9-EC5C-4501-C477-F7D99D54D45C}-12">
-			<group>校舎風建築</group>
+			<group>School building</group>
 			<price>120000000</price>
 			<structure>
 				<category byid="7002" />
@@ -153,8 +153,8 @@
 			<category byid="7002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E69A12C2-1599-420D-C477-4E2DE896A251}-20">
-			<group>校舎風建築</group>
-			<design>汚れあり</design>
+			<group>School building</group>
+			<design>Aged</design>
 			<price>120000000</price>
 			<structure>
 				<category byid="7002" />
@@ -187,8 +187,8 @@
 			<category byid="7002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E69A12C2-1599-420D-C477-4E2DE896A251}-21">
-			<group>校舎風建築</group>
-			<design>汚れあり</design>
+			<group>School building</group>
+			<design>Aged</design>
 			<price>120000000</price>
 			<structure>
 				<category byid="7002" />
@@ -221,8 +221,8 @@
 			<category byid="7002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E69A12C2-1599-420D-C477-4E2DE896A251}-28">
-			<group>校舎風建築</group>
-			<design>汚れあり</design>
+			<group>School building</group>
+			<design>Aged</design>
 			<price>120000000</price>
 			<structure>
 				<category byid="7002" />
@@ -255,8 +255,8 @@
 			<category byid="7002" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E69A12C2-1599-420D-C477-4E2DE896A251}-29">
-			<group>校舎風建築</group>
-			<design>汚れあり</design>
+			<group>School building</group>
+			<design>Aged</design>
 			<price>120000000</price>
 			<structure>
 				<category byid="7002" />
@@ -291,6 +291,19 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Campus">学園</text>
+				<text contribution="{6DB9A7A9-EC5C-4501-C477-F7D99D54D45C}-00" field="group" source="School building">校舎風建築</text>
+				<text contribution="{6DB9A7A9-EC5C-4501-C477-F7D99D54D45C}-04" field="group" source="School building">校舎風建築</text>
+				<text contribution="{6DB9A7A9-EC5C-4501-C477-F7D99D54D45C}-08" field="group" source="School building">校舎風建築</text>
+				<text contribution="{6DB9A7A9-EC5C-4501-C477-F7D99D54D45C}-12" field="group" source="School building">校舎風建築</text>
+				<text contribution="{E69A12C2-1599-420D-C477-4E2DE896A251}-20" field="group" source="School building">校舎風建築</text>
+				<text contribution="{E69A12C2-1599-420D-C477-4E2DE896A251}-20" field="design" source="Aged">汚れあり</text>
+				<text contribution="{E69A12C2-1599-420D-C477-4E2DE896A251}-21" field="group" source="School building">校舎風建築</text>
+				<text contribution="{E69A12C2-1599-420D-C477-4E2DE896A251}-21" field="design" source="Aged">汚れあり</text>
+				<text contribution="{E69A12C2-1599-420D-C477-4E2DE896A251}-28" field="group" source="School building">校舎風建築</text>
+				<text contribution="{E69A12C2-1599-420D-C477-4E2DE896A251}-28" field="design" source="Aged">汚れあり</text>
+				<text contribution="{E69A12C2-1599-420D-C477-4E2DE896A251}-29" field="group" source="School building">校舎風建築</text>
+				<text contribution="{E69A12C2-1599-420D-C477-4E2DE896A251}-29" field="design" source="Aged">汚れあり</text>
 			</locale>
 		</localizations>
 	</plug-in>

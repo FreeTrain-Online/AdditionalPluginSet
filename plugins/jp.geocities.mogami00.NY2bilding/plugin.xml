@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>NY風高層分譲マンション2</title>
+    <title>NY-Style High-Rise Condominium 2</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{1A457D7C-E7EB-47F6-843B-6ECCE3FEEE23}">
       <picture src="NY2bilding.png" />
     </contribution>
     <contribution type="commercial" id="{39A2426B-3B43-4B0F-9BFD-F6850EE9476A}">
-      <group>NY風高層分譲マンション2</group>
+      <group>NY-Style High-Rise Condominium 2</group>
       <price>6000</price>
       <size>2,2</size>
       <structure>
@@ -22,11 +22,13 @@
         <picture ref="{1A457D7C-E7EB-47F6-843B-6ECCE3FEEE23}" />
       </sprite>
 　<computerCannotBuild />
-      <category byid="00" />
+      <category byid="010401" />
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="NY-Style High-Rise Condominium 2">NY風高層分譲マンション2</text>
+        <text contribution="{39A2426B-3B43-4B0F-9BFD-F6850EE9476A}" field="group" source="NY-Style High-Rise Condominium 2">NY風高層分譲マンション2</text>
       </locale>
     </localizations>
   </plug-in>

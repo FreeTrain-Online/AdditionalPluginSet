@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>北九州モノレールせっと</title>
+    <title>Kitakyushu Monorail Set</title>
     <author>Riorio</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
     <!-- 北九州高速鉄道1000系青 先頭車グラフィック-->
@@ -37,10 +37,10 @@
     <contribution type="train" id="{riorio-train-kitakyushumonorail-1000-blue-11CA747B62F9}">
       <company>Kitakyushu Monorail</company>
       <type>1000 series</type>
-      <name>青</name>
+      <name>Blue</name>
       <author>Riorio</author>
-      <description>1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだった。
-現在は4両固定編成で運転されている。</description>
+      <description>Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe.
+They currently operate in fixed 4-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -91,10 +91,10 @@
     <contribution type="train" id="{riorio-train-kitakyushumonorail-1000-green-11CA747B62F9}">
       <company>Kitakyushu Monorail</company>
       <type>1000 series</type>
-      <name>緑</name>
+      <name>Green</name>
       <author>Riorio</author>
-      <description>1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
-現在は4両固定編成で運転されている。</description>
+      <description>Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.
+They currently operate in fixed 4-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -145,10 +145,10 @@
     <contribution type="train" id="{riorio-train-kitakyushumonorail-1000-orange-11CA747B62F9}">
       <company>Kitakyushu Monorail</company>
       <type>1000 series</type>
-      <name>オレンジ</name>
+      <name>Orange</name>
       <author>Riorio</author>
-      <description>1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
-現在は4両固定編成で運転されている。</description>
+      <description>Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.
+They currently operate in fixed 4-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -199,10 +199,10 @@
     <contribution type="train" id="{riorio-train-kitakyushumonorail-1000-purple-11CA747B62F9}">
       <company>Kitakyushu Monorail</company>
       <type>1000 series</type>
-      <name>紫</name>
+      <name>Purple</name>
       <author>Riorio</author>
-      <description>1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
-現在は4両固定編成で運転されている。</description>
+      <description>Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.
+They currently operate in fixed 4-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -253,10 +253,10 @@
     <contribution type="train" id="{riorio-train-kitakyushumonorail-1000-red-11CA747B62F9}">
       <company>Kitakyushu Monorail</company>
       <type>1000 series</type>
-      <name>赤</name>
+      <name>Red</name>
       <author>Riorio</author>
-      <description>1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
-現在は4両固定編成で運転されている。</description>
+      <description>Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.
+They currently operate in fixed 4-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -307,10 +307,10 @@
     <contribution type="train" id="{riorio-train-kitakyushumonorail-1000-sky-11CA747B62F9}">
       <company>Kitakyushu Monorail</company>
       <type>1000 series</type>
-      <name>水色</name>
+      <name>Light Blue</name>
       <author>Riorio</author>
-      <description>1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
-現在は4両固定編成で運転されている。</description>
+      <description>Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.
+They currently operate in fixed 4-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -361,10 +361,10 @@
     <contribution type="train" id="{riorio-train-kitakyushumonorail-1000-yellow-11CA747B62F9}">
       <company>Kitakyushu Monorail</company>
       <type>1000 series</type>
-      <name>黄</name>
+      <name>Yellow</name>
       <author>Riorio</author>
-      <description>1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
-現在は4両固定編成で運転されている。</description>
+      <description>Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.
+They currently operate in fixed 4-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -399,6 +399,28 @@
         <text contribution="{riorio-train-kitakyushumonorail-1000-yellow-11CA747B62F9}" field="company" source="Kitakyushu Monorail">北九州高速鉄道</text>
         <text contribution="{riorio-train-kitakyushumonorail-1000-yellow-11CA747B62F9}" field="type" source="1000 series">1000系</text>
         <text contribution="{riorio-train-kitakyushumonorail-1000-yellow-11CA747B62F9}" field="author" source="Riorio">りおりお</text>
+        <text field="title" source="Kitakyushu Monorail Set">北九州モノレールせっと</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-blue-11CA747B62F9}" field="name" source="Blue">青</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-blue-11CA747B62F9}" field="description" source="Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe.&#10;They currently operate in fixed 4-car formations.">1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだった。
+現在は4両固定編成で運転されている。</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-green-11CA747B62F9}" field="name" source="Green">緑</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-green-11CA747B62F9}" field="description" source="Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.&#10;They currently operate in fixed 4-car formations.">1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
+現在は4両固定編成で運転されている。</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-orange-11CA747B62F9}" field="description" source="Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.&#10;They currently operate in fixed 4-car formations.">1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
+現在は4両固定編成で運転されている。</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-orange-11CA747B62F9}" field="name" source="Orange">オレンジ</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-purple-11CA747B62F9}" field="description" source="Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.&#10;They currently operate in fixed 4-car formations.">1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
+現在は4両固定編成で運転されている。</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-purple-11CA747B62F9}" field="name" source="Purple">紫</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-red-11CA747B62F9}" field="description" source="Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.&#10;They currently operate in fixed 4-car formations.">1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
+現在は4両固定編成で運転されている。</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-red-11CA747B62F9}" field="name" source="Red">赤</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-sky-11CA747B62F9}" field="description" source="Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.&#10;They currently operate in fixed 4-car formations.">1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
+現在は4両固定編成で運転されている。</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-sky-11CA747B62F9}" field="name" source="Light Blue">水色</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-yellow-11CA747B62F9}" field="description" source="Monorail trains built for the Kitakyushu Urban Monorail starting in 1985. When the line first opened, all trainsets wore a single livery of cream bodies with a blue stripe, though color variations were introduced later.&#10;They currently operate in fixed 4-car formations.">1985年から製造された北九州高速鉄道のモノレール車両。開業当初は全編成がクリームの車体にブルー帯の塗装一種類のみだったが、後にカラーバリエーションが作られた。
+現在は4両固定編成で運転されている。</text>
+        <text contribution="{riorio-train-kitakyushumonorail-1000-yellow-11CA747B62F9}" field="name" source="Yellow">黄</text>
       </locale>
     </localizations>
   </plug-in>

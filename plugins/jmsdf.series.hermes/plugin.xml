@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>海上自衛隊艦艇</title>
-    <author>Hermes(Shirakawa-gō no Hito)</author>
+    <title>JMSDF Naval Vessels</title>
+    <author>Hermes(Shirakawago no Hito)</author>
     <homepage>nothing</homepage>
     <!--  画像定義  -->
     <contribution type="picture" id="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E905}">
@@ -16,8 +16,8 @@
     <!--  プラグイン定義  -->
     <!--  あたご型護衛艦  -->
     <contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E900}-01">
-      <group>海上自衛隊艦艇</group>
-      <design>ひゅうが型護衛艦</design>
+      <group>JMSDF Naval Vessels</group>
+      <design>Hyuga-class destroyer</design>
       <price>1500</price>
       <size>6,2</size>
       <structure>
@@ -45,8 +45,8 @@
     </contribution>
     <!--  ひゅうが型護衛艦  -->
     <contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E910}-01">
-      <group>海上自衛隊艦艇</group>
-      <design>あたご型護衛艦</design>
+      <group>JMSDF Naval Vessels</group>
+      <design>Atago-class destroyer</design>
       <price>1500</price>
       <size>6,2</size>
       <structure>
@@ -74,8 +74,8 @@
     </contribution>
     <!--  はやぶさ型ミサイル艇  -->
     <contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E920}-01">
-      <group>海上自衛隊艦艇</group>
-      <design>はやぶさ型ミサイル艇</design>
+      <group>JMSDF Naval Vessels</group>
+      <design>Hayabusa-class missile boat</design>
       <price>250</price>
       <size>2,2</size>
       <structure>
@@ -103,7 +103,14 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="author" source="Hermes(Shirakawa-gō no Hito)">Hermes(白川郷の人)</text>
+        <text field="author" source="Hermes(Shirakawago no Hito)">Hermes(白川郷の人)</text>
+        <text field="title" source="JMSDF Naval Vessels">海上自衛隊艦艇</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E900}-01" field="group" source="JMSDF Naval Vessels">海上自衛隊艦艇</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E900}-01" field="design" source="Hyuga-class destroyer">ひゅうが型護衛艦</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E910}-01" field="group" source="JMSDF Naval Vessels">海上自衛隊艦艇</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E910}-01" field="design" source="Atago-class destroyer">あたご型護衛艦</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E920}-01" field="group" source="JMSDF Naval Vessels">海上自衛隊艦艇</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-JMSDFBD1E920}-01" field="design" source="Hayabusa-class missile boat">はやぶさ型ミサイル艇</text>
       </locale>
     </localizations>
   </plug-in>

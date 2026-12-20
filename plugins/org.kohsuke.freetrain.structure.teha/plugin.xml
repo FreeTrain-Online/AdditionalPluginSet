@@ -1,60 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Building Set</title>
+		<title>Building set</title>
 		<author>Teha</author>
 		<homepage>http://www.cwo.zaq.ne.jp/pant012/freetrain/</homepage>
 		<contribution type="commercial" id="{B7330314-2AB8-48CB-842A-083088D1E239}">
-			<group>カーフェリー(近海用)</group>
+			<group>Car ferry (coastwise)</group>
 			<price>500000000</price>
 			<size>2,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="22">
 				<picture src="ferry1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{275F3C07-94DC-4D79-B356-D53A4BBD514B}">
-			<group>カーフェリー(近海用)</group>
+			<group>Car Ferry (Coastal)</group>
 			<price>500000000</price>
 			<size>1,2</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="14">
 				<picture src="ferry1r.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{E1346B3F-4B69-4831-9433-5B82F3C83324}">
-			<name>貨物船</name>
+			<name>Cargo boat</name>
 			<price>500000000</price>
 			<size>4,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="38">
 				<picture src="kamotsu1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{B14C68C1-22CC-4BD1-B5B9-0429106E1B01}">
-			<group>宇高連絡線</group>
+			<group>Uko Ferry</group>
 			<price>500000000</price>
 			<size>4,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="38">
 				<picture src="renraku.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{825023F3-C5FA-4E68-9EFC-DB03005A0424}">
-			<group>宇高連絡線</group>
+			<group>Uko Ferry</group>
 			<price>500000000</price>
 			<size>4,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="39">
 				<picture src="renrakur.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{13C1C973-27E8-40B3-AE37-139F39D68B89}">
-			<name>アパート</name>
+			<name>Rental Apartment</name>
 			<price>500000000</price>
 			<size>1,2</size>
 			<height>1</height>
@@ -65,7 +65,7 @@
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>50</base>
 			</population>
-			<category byid="00" />
+			<category byid="010201" />
 		</contribution>
 		<contribution type="commercial" id="{DFE65244-99FE-48B4-A8A7-C3AE17178798}">
 			<group>Factory</group>
@@ -88,17 +88,17 @@
 			<category byid="21" />
 		</contribution>
 		<contribution type="commercial" id="{E24C700F-40D3-4397-B4B3-6C9C98ECA774}">
-			<name>梅田スカイビル</name>
+			<name>Umeda Sky Building</name>
 			<price>500000000</price>
 			<size>5,5</size>
 			<height>10</height>
 			<sprite origin="0,0" offset="184">
 				<picture src="sinumeda.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="5980" />
 		</contribution>
 		<contribution type="commercial" id="{619F301B-EB53-4FA9-8B69-6A80E9C3DD42}">
-			<name>大阪タワー</name>
+			<name>Osaka Tower</name>
 			<price>500000000</price>
 			<size>1,1</size>
 			<height>5</height>
@@ -107,10 +107,10 @@
 					<override when="night" src="osakatower_n.png" />
 				</picture>
 			</sprite>
-			<category byid="00" />
+			<category byid="5980" />
 		</contribution>
 		<contribution type="commercial" id="{5FF50C0C-BECF-4AFD-AA82-EEBE3D609BA8}">
-			<name>学校</name>
+			<name>School</name>
 			<price>500000000</price>
 			<size>5,3</size>
 			<height>1</height>
@@ -121,130 +121,130 @@
 				<class name="freetrain.contributions.population.SchoolPopulation" />
 				<base>200</base>
 			</population>
-			<category byid="00" />
+			<category byid="700201" />
 		</contribution>
 		<contribution type="commercial" id="{F5B4222A-3EA0-4F98-BECD-1F32B5E64932}">
-			<name>シャア専用ザク</name>
+			<name>Char's ZAKU</name>
 			<price>500000000</price>
 			<size>2,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="32">
 				<picture src="zaku.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="99" />
 		</contribution>
 		<contribution type="commercial" id="{2EAF3250-AA84-4B86-9F79-02D2A3DD931E}">
-			<name>ショッピングセンター</name>
+			<name>Shopping Center</name>
 			<price>500000000</price>
 			<size>3,4</size>
 			<height>2</height>
 			<sprite origin="0,0" offset="50">
 				<picture src="supermarket.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="1050" />
 		</contribution>
 		<contribution type="commercial" id="{1A87615B-4B76-443F-8417-728D6BF0361A}">
-			<name>ダム湖</name>
+			<name>Lake with dam</name>
 			<price>500000000</price>
 			<size>1,1</size>
 			<height>2</height>
 			<sprite origin="0,0" offset="30">
 				<picture src="water3.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="commercial" id="{7D039D58-B250-4A93-AE83-DD81BA77B757}">
-			<name>水(レベル3)</name>
+			<name>Water (level 3)</name>
 			<price>500000000</price>
 			<size>1,1</size>
 			<height>3</height>
 			<sprite origin="0,0" offset="48">
 				<picture src="water3r.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="commercial" id="{CC6A8B66-BE28-4863-B5E5-18F238938B00}">
-			<name>滝</name>
+			<name>Waterfall</name>
 			<price>500000000</price>
 			<size>2,1</size>
 			<height>3</height>
 			<sprite origin="0,0" offset="56">
 				<picture src="taki.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="commercial" id="{7225141D-052F-4642-A084-8583DFE3484F}">
-			<name>ダム</name>
+			<name>Dam</name>
 			<price>500000000</price>
 			<size>2,3</size>
 			<height>2</height>
 			<sprite origin="0,0" offset="39">
 				<picture src="dam1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8210" />
 		</contribution>
 		<contribution type="commercial" id="{FBDDC8DC-8E9D-422B-AD97-B7E9157D3D62}">
-			<name>魔城ガッデム</name>
+			<name>Devil Castle Goddamn</name>
 			<price>500000000</price>
 			<size>2,2</size>
 			<height>2</height>
 			<sprite origin="0,0" offset="40">
 				<picture src="gaddem.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="99" />
 		</contribution>
 		<contribution type="commercial" id="{6323EA1B-3D1E-4E7D-BEB9-1D6E6ED2E1A1}">
-			<name>運命の塔</name>
+			<name>Tower of Destiny</name>
 			<price>500000000</price>
 			<size>1,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="6">
 				<picture src="pyramid.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="99" />
 		</contribution>
 		<contribution type="commercial" id="{A9823026-15C6-4836-905D-9DFE38E119A1}">
-			<name>工作船</name>
+			<name>Spy Ship</name>
 			<price>500000000</price>
 			<size>2,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="12">
 				<picture src="kousakusen.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{F752307B-C840-4162-9307-316389B29CF8}">
-			<name>巡視船</name>
+			<name>Patrol boat</name>
 			<price>500000000</price>
 			<size>3,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="18">
 				<picture src="jyunsi1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{189F360B-CC55-4ACA-B406-1DD689F9D2E6}">
-			<name>フェリーターミナル</name>
+			<name>Ferry terminal</name>
 			<price>500000000</price>
 			<size>3,2</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="15">
 				<picture src="ferryterminal1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280120" />
 		</contribution>
 		<contribution type="picture" id="{4C272624-9CE6-4210-BB72-58B2D4046E15}">
 			<picture src="ganpeki.png" />
 		</contribution>
 		<contribution type="commercial" id="{947753DE-3568-440D-9D66-02D405001C32}-0">
-			<group>Quays</group>
+			<group>Wharf</group>
 			<price>500000000</price>
 			<size>1,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="0">
 				<picture ref="{4C272624-9CE6-4210-BB72-58B2D4046E15}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2801" />
 		</contribution>
 		<contribution type="commercial" id="{947753DE-3568-440D-9D66-02D405001C32}-1">
 			<group>Quays</group>
@@ -254,7 +254,7 @@
 			<sprite origin="32,0" offset="0">
 				<picture ref="{4C272624-9CE6-4210-BB72-58B2D4046E15}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2801" />
 		</contribution>
 		<contribution type="commercial" id="{947753DE-3568-440D-9D66-02D405001C32}-2">
 			<group>Quays</group>
@@ -264,7 +264,7 @@
 			<sprite origin="64,0" offset="0">
 				<picture ref="{4C272624-9CE6-4210-BB72-58B2D4046E15}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2801" />
 		</contribution>
 		<contribution type="commercial" id="{947753DE-3568-440D-9D66-02D405001C32}-3">
 			<group>Quays</group>
@@ -274,7 +274,7 @@
 			<sprite origin="96,0" offset="0">
 				<picture ref="{4C272624-9CE6-4210-BB72-58B2D4046E15}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2801" />
 		</contribution>
 		<contribution type="commercial" id="{947753DE-3568-440D-9D66-02D405001C32}-4">
 			<group>Quays</group>
@@ -284,89 +284,116 @@
 			<sprite origin="128,0" offset="0">
 				<picture ref="{4C272624-9CE6-4210-BB72-58B2D4046E15}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="2801" />
 		</contribution>
 		<contribution type="commercial" id="{53134BEE-9DE4-4660-9966-01764EC731D0}">
-			<name>さんふらわあ</name>
+			<name>Ferry Sun Flower</name>
 			<price>500000000</price>
 			<size>1,5</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="-1">
 				<picture src="sunflower1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{61CD8A5D-6A2D-4EC6-A1AA-99319C83EC2E}">
-			<name>カーフェリー(遠洋)</name>
+			<name>Car ferry (ocean)</name>
 			<price>500000000</price>
 			<size>1,5</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="1">
 				<picture src="ferry2.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="commercial" id="{C4A9FCAA-2754-409B-ABE3-573EF5DE92E6}">
-			<name>水(レベル1)</name>
+			<name>Water (level 1)</name>
 			<price>500000000</price>
 			<size>1,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="0">
 				<picture src="water1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="commercial" id="{DFBD51DE-E6D1-4CE0-BD2F-5C0E1CBC61FE}">
-			<name>静岡放送東京支社</name>
+			<name>Shizuoka Broadcasting Tokyo Branch</name>
 			<price>500000000</price>
 			<size>2,1</size>
 			<height>4</height>
 			<sprite origin="0,0" offset="72">
 				<picture src="sizuoka1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="1190" />
 		</contribution>
 		<contribution type="commercial" id="{F34E2C0D-9ECE-4590-A25A-3203BA9184C8}">
-			<name>中銀カプセルタワービル</name>
+			<name>Nakagin Capsule Tower</name>
 			<price>500000000</price>
 			<size>1,2</size>
 			<height>3</height>
 			<sprite origin="0,0" offset="40">
 				<picture src="nakagin1.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="010401" />
 		</contribution>
 		<contribution type="commercial" id="{5C13B5F3-7CDF-44A4-9C59-3D359E4DB6FE}">
-			<name>ソニータワー</name>
+			<name>Sony Tower</name>
 			<price>500000000</price>
 			<size>1,2</size>
 			<height>4</height>
 			<sprite origin="0,0" offset="62">
 				<picture src="sonytower.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="1102" />
 		</contribution>
 		<contribution type="commercial" id="{54A932D2-12BE-44BF-8E63-B517E93354F8}">
-			<name>アクティ大阪</name>
+			<name>Acty Osaka Building</name>
 			<price>500000000</price>
 			<size>4,2</size>
 			<height>8</height>
 			<sprite origin="0,0" offset="136">
 				<picture src="actyosaka.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="1101" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Building Set">建物セット</text>
+				<text field="title" source="Building set">建物セット</text>
 				<text field="author" source="Teha">ては</text>
 				<text contribution="{DFE65244-99FE-48B4-A8A7-C3AE17178798}" field="group" source="Factory">工場</text>
 				<text contribution="{2679B42F-D747-488A-B327-6CF0CD2577DC}" field="group" source="Factory">工場</text>
-				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-0" field="group" source="Quays">岸壁</text>
+				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-0" field="group" source="Wharf">岸壁</text>
 				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-1" field="group" source="Quays">岸壁</text>
 				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-2" field="group" source="Quays">岸壁</text>
 				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-3" field="group" source="Quays">岸壁</text>
 				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-4" field="group" source="Quays">岸壁</text>
+				<text contribution="{B7330314-2AB8-48CB-842A-083088D1E239}" field="group" source="Car ferry (coastwise)">カーフェリー(近海用)</text>
+				<text contribution="{275F3C07-94DC-4D79-B356-D53A4BBD514B}" field="group" source="Car Ferry (Coastal)">カーフェリー(近海用)</text>
+				<text contribution="{E1346B3F-4B69-4831-9433-5B82F3C83324}" field="name" source="Cargo boat">貨物船</text>
+				<text contribution="{B14C68C1-22CC-4BD1-B5B9-0429106E1B01}" field="group" source="Uko Ferry">宇高連絡線</text>
+				<text contribution="{825023F3-C5FA-4E68-9EFC-DB03005A0424}" field="group" source="Uko Ferry">宇高連絡線</text>
+				<text contribution="{13C1C973-27E8-40B3-AE37-139F39D68B89}" field="name" source="Rental Apartment">アパート</text>
+				<text contribution="{E24C700F-40D3-4397-B4B3-6C9C98ECA774}" field="name" source="Umeda Sky Building">梅田スカイビル</text>
+				<text contribution="{619F301B-EB53-4FA9-8B69-6A80E9C3DD42}" field="name" source="Osaka Tower">大阪タワー</text>
+				<text contribution="{5FF50C0C-BECF-4AFD-AA82-EEBE3D609BA8}" field="name" source="School">学校</text>
+				<text contribution="{F5B4222A-3EA0-4F98-BECD-1F32B5E64932}" field="name" source="Char's ZAKU">シャア専用ザク</text>
+				<text contribution="{2EAF3250-AA84-4B86-9F79-02D2A3DD931E}" field="name" source="Shopping Center">ショッピングセンター</text>
+				<text contribution="{1A87615B-4B76-443F-8417-728D6BF0361A}" field="name" source="Lake with dam">ダム湖</text>
+				<text contribution="{7D039D58-B250-4A93-AE83-DD81BA77B757}" field="name" source="Water (level 3)">水(レベル3)</text>
+				<text contribution="{CC6A8B66-BE28-4863-B5E5-18F238938B00}" field="name" source="Waterfall">滝</text>
+				<text contribution="{7225141D-052F-4642-A084-8583DFE3484F}" field="name" source="Dam">ダム</text>
+				<text contribution="{FBDDC8DC-8E9D-422B-AD97-B7E9157D3D62}" field="name" source="Devil Castle Goddamn">魔城ガッデム</text>
+				<text contribution="{6323EA1B-3D1E-4E7D-BEB9-1D6E6ED2E1A1}" field="name" source="Tower of Destiny">運命の塔</text>
+				<text contribution="{A9823026-15C6-4836-905D-9DFE38E119A1}" field="name" source="Spy Ship">工作船</text>
+				<text contribution="{F752307B-C840-4162-9307-316389B29CF8}" field="name" source="Patrol boat">巡視船</text>
+				<text contribution="{189F360B-CC55-4ACA-B406-1DD689F9D2E6}" field="name" source="Ferry terminal">フェリーターミナル</text>
+				<text contribution="{53134BEE-9DE4-4660-9966-01764EC731D0}" field="name" source="Ferry Sun Flower">さんふらわあ</text>
+				<text contribution="{61CD8A5D-6A2D-4EC6-A1AA-99319C83EC2E}" field="name" source="Car ferry (ocean)">カーフェリー(遠洋)</text>
+				<text contribution="{C4A9FCAA-2754-409B-ABE3-573EF5DE92E6}" field="name" source="Water (level 1)">水(レベル1)</text>
+				<text contribution="{DFBD51DE-E6D1-4CE0-BD2F-5C0E1CBC61FE}" field="name" source="Shizuoka Broadcasting Tokyo Branch">静岡放送東京支社</text>
+				<text contribution="{F34E2C0D-9ECE-4590-A25A-3203BA9184C8}" field="name" source="Nakagin Capsule Tower">中銀カプセルタワービル</text>
+				<text contribution="{5C13B5F3-7CDF-44A4-9C59-3D359E4DB6FE}" field="name" source="Sony Tower">ソニータワー</text>
+				<text contribution="{54A932D2-12BE-44BF-8E63-B517E93354F8}" field="name" source="Acty Osaka Building">アクティ大阪</text>
 			</locale>
 		</localizations>
 	</plug-in>

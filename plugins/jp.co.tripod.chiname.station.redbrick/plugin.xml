@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Red-brick station building</title>
+		<title>Red-brick station</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<!--<depend on="org.kohsuke.freetrain.rail.electricPole"/>-->
@@ -15,7 +15,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-0">
-			<group>Red-brick station building A</group>
+			<group>Red-brick station A</group>
 			<size>1,1</size>
 			<price>70000000</price>
 			<height>1</height>
@@ -26,7 +26,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-1">
-			<group>Red-brick station building A</group>
+			<group>Red-brick station A</group>
 			<size>1,1</size>
 			<price>70000000</price>
 			<height>1</height>
@@ -37,7 +37,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-2">
-			<group>Red-brick station building A</group>
+			<group>Red-brick station A</group>
 			<size>1,1</size>
 			<price>70000000</price>
 			<height>1</height>
@@ -48,7 +48,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-3">
-			<group>Red-brick station building A</group>
+			<group>Red-brick station A</group>
 			<size>1,1</size>
 			<price>70000000</price>
 			<height>1</height>
@@ -59,7 +59,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-4">
-			<group>Red-brick station building A</group>
+			<group>Red-brick station A</group>
 			<size>1,1</size>
 			<price>70000000</price>
 			<height>1</height>
@@ -70,7 +70,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-5">
-			<group>Red-brick station building B</group>
+			<group>Red-brick station B</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -81,7 +81,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-6">
-			<group>Red-brick station building B</group>
+			<group>Red-brick station B</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -92,7 +92,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-7">
-			<group>Red-brick station building B</group>
+			<group>Red-brick station B</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -103,7 +103,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A3A3BD91-FD9E-494D-C477-B886E452A437}-8">
-			<group>Red-brick station building B</group>
+			<group>Red-brick station B</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -115,17 +115,17 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Red-brick station building">赤煉瓦の駅舎</text>
+				<text field="title" source="Red-brick station">赤煉瓦の駅舎</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-0" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-1" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-2" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-3" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-4" field="group" source="Red-brick station building A">赤煉瓦の駅舎A</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-5" field="group" source="Red-brick station building B">赤煉瓦の駅舎B</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-6" field="group" source="Red-brick station building B">赤煉瓦の駅舎B</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-7" field="group" source="Red-brick station building B">赤煉瓦の駅舎B</text>
-				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-8" field="group" source="Red-brick station building B">赤煉瓦の駅舎B</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-0" field="group" source="Red-brick station A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-1" field="group" source="Red-brick station A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-2" field="group" source="Red-brick station A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-3" field="group" source="Red-brick station A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-4" field="group" source="Red-brick station A">赤煉瓦の駅舎A</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-5" field="group" source="Red-brick station B">赤煉瓦の駅舎B</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-6" field="group" source="Red-brick station B">赤煉瓦の駅舎B</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-7" field="group" source="Red-brick station B">赤煉瓦の駅舎B</text>
+				<text contribution="{A3A3BD91-FD9E-494D-C477-B886E452A437}-8" field="group" source="Red-brick station B">赤煉瓦の駅舎B</text>
 			</locale>
 		</localizations>
 	</plug-in>

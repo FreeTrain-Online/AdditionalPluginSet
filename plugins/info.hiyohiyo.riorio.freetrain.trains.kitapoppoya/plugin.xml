@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>203系・207系900・209系1000・E231系東海道・営団01,02</title>
+    <title>203, 207-900, 209-1000, E231 (Tokaido) &amp; Eidan 01/02 Series</title>
     <author>Riorio ← Kita no Kisha-yaoriginal artwork</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
     <!-- 203系 先頭車-->
@@ -30,10 +30,10 @@
     <contribution type="train" id="{riorio-kitapoppoya-203jobanchiyoda-8080-BCF7E8DC11FF}">
       <company>JR East</company>
       <type>203 series</type>
-      <name>常磐緩行線・千代田線直通</name>
+      <name>Joban Local &amp; Chiyoda Line Through Service</name>
       <author>Riorio</author>
-      <description>常磐緩行線から千代田線に直通乗り入れする車両として、それまで使用されていた103系1000番台を置き換えるため1982年から国鉄が製造した通勤型電車。軽量アルミ車体に回生ブレーキ付チョッパ制御を採用し、省エネ・低発熱を実現すると共に冷房も搭載された。
-JR化後もこの線の主力として使用されてきたが、E233系2000番台の増備によって廃車が始まっている。</description>
+      <description>Commuter EMU built by JNR starting in 1982 to replace the 103 series 1000 subseries on through services between the Joban Local Line and the Chiyoda Line. Featuring a lightweight aluminum body, chopper control with regenerative braking for energy savings and lower heat output, and air conditioning.
+It remained the mainstay of the line after JNR's privatization, though retirement has begun as E233 series 2000 subseries trains enter service.</description>
       <fare>400</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -72,11 +72,11 @@ JR化後もこの線の主力として使用されてきたが、E233系2000番�
     <contribution type="train" id="{riorio-kitapoppoya-207-900jobanchiyoda-D8638258151F}">
       <company>JR East</company>
       <type>207-900 series</type>
-      <name>常磐緩行線・千代田線直通</name>
+      <name>Joban Local &amp; Chiyoda Line Through Service</name>
       <author>Riorio</author>
-      <description>常磐緩行線から千代田線に直通乗り入れする車両として、1986年に1編成だけ国鉄が製造した通勤型電車。205系に準じた軽量ステンレス車体とし、国鉄で初めてVVVF制御が採用された。当時はVVVF制御器が非常に高価だったこと、常磐緩行線や他の線区でこの形式の新製が必要とされていなかったことから、その後の増備が行われなかった。
-同じ207系を名乗ってはいるが、JR西日本が使用している207系0番台・1000番台とはまったくの別形式である。
-JR化後も引き続き使用されてきたが、E233系2000番台の増備によって廃車されることが決まっている。</description>
+      <description>Commuter EMU of which JNR built only a single formation in 1986 for through service between the Joban Local Line and the Chiyoda Line. It uses a lightweight stainless-steel body based on the 205 series and was the first JNR train to adopt VVVF control. Because VVVF controllers were extremely expensive at the time and no additional new builds of this type were needed on the Joban Local Line or other lines, no further formations were produced.
+Although it shares the 207 series designation, it is a completely different type from JR West's 207 series 0 and 1000 subseries.
+It continued in service after JNR's privatization, but is slated for retirement as E233 series 2000 subseries trains enter service.</description>
       <fare>400</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -115,11 +115,10 @@ JR化後も引き続き使用されてきたが、E233系2000番台の増備に�
     <contribution type="train" id="{riorio-kitapoppoya-209-1000jobanchiyoda-4981CB7BB03B}">
       <company>JR East</company>
       <type>209 series</type>
-      <name>1000番台 常磐緩行線・千代田線直通</name>
+      <name>1000 Subseries (Joban Local &amp; Chiyoda Line Through Service)</name>
       <author>Riorio</author>
-      <description>常磐緩行線から千代田線に直通乗り入れする車両の必要本数が増加したため、1999年にJR東日本が2編成製造した通勤型電車。中央総武緩行線から東西線に直通する500番台に準じた設計となっている。
-その後の増備は行われず、2008年から開始の老朽化した203系等を置き換えるのは、E233系の増備でまかなわれることとなった。
-</description>
+      <description>Commuter EMU of which JR East built two formations in 1999 to meet increased fleet demand for Joban Local and Chiyoda Line through service. Its design is based on the 500 subseries used on Chuo-Sobu Local and Tozai Line through services.
+No further units were built, and the replacement of aging 203 series and other trains starting in 2008 is being covered by new E233 series trains.</description>
       <fare>400</fare>
       <price>25000000</price>
       <amenity>100</amenity>
@@ -158,9 +157,9 @@ JR化後も引き続き使用されてきたが、E233系2000番台の増備に�
     <contribution type="train" id="{riorio-kitapoppoya-tokyometro01-ginzaline-0D7CF234710C}">
       <company>Teito Rapid Transit Authority</company>
       <type>01 series</type>
-      <name>銀座線　　</name>
+      <name>Ginza Line</name>
       <author>Riorio</author>
-      <description>老朽化した銀座線の車両を置き換えるため、帝都高速度交通営団が1984年から製造した地下鉄用通勤型電車。アルミ車体で、制御器は製造年度によりチョッパ制御とVVVF制御とがある。パンタグラフではなく、第三軌条から集電する方式である。</description>
+      <description>Subway commuter EMU built by the Teito Rapid Transit Authority starting in 1984 to replace aging Ginza Line rolling stock. It has an aluminum body, uses either chopper control or VVVF control depending on build year, and collects power via a third rail rather than pantographs.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -199,9 +198,9 @@ JR化後も引き続き使用されてきたが、E233系2000番台の増備に�
     <contribution type="train" id="{riorio-kitapoppoya-tokyometro02-marunouchiline-9092A2B5D6FC}">
       <company>Teito Rapid Transit Authority</company>
       <type>02 series</type>
-      <name>丸ノ内線　　</name>
+      <name>Marunouchi Line</name>
       <author>Riorio</author>
-      <description>老朽化した丸ノ内線の車両を置き換えるため、帝都高速度交通営団が1988年から製造した地下鉄用通勤型電車。アルミ車体で、制御器は製造年度によりチョッパ制御とVVVF制御とがある。パンタグラフではなく、第三軌条から集電する方式である。</description>
+      <description>Subway commuter EMU built by the Teito Rapid Transit Authority starting in 1988 to replace aging Marunouchi Line rolling stock. It has an aluminum body, uses either chopper control or VVVF control depending on build year, and collects power via a third rail rather than pantographs.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -279,9 +278,9 @@ JR化後も引き続き使用されてきたが、E233系2000番台の増備に�
     <contribution type="train" id="{riorio-kitapoppoya-jre231-tokaidoddts-349DE7270A56}">
       <company>JR East</company>
       <type>E231 series</type>
-      <name>2階建グリーン車入り・東海道線等</name>
+      <name>With Double-Decker Green Cars (Tokaido Line, etc.)</name>
       <author>Riorio</author>
-      <description>2000年から宇都宮線向けに製造が開始されたE231系1000番台近郊タイプだったが、湘南新宿ラインへのグリーン車連結及び同番台新造により東海道線113系の置き換えを行うため、2004年から2階建てグリーン車が増備され、10両基本編成中に2両が連結されることとなった。また2006年からは、上野発着の宇都宮線・高崎線でもグリーン車が連結されることとなった。</description>
+      <description>The E231 series 1000 subseries suburban type entered production in 2000 for the Utsunomiya Line. Starting in 2004, double-decker Green Cars were added—two cars per 10-car base formation—to introduce Green Cars on the Shonan-Shinjuku Line and replace 113 series trains on the Tokaido Line with newly built 1000 subseries sets. From 2006, Green Cars were also added to Utsunomiya and Takasaki Line trains operating to and from Ueno.</description>
       <fare>550</fare>
       <price>38500000</price>
       <amenity>110</amenity>
@@ -364,9 +363,9 @@ JR化後も引き続き使用されてきたが、E233系2000番台の増備に�
     <contribution type="train" id="{riorio-kitapoppoya-jre531-jobanddts-105FA5926D74}">
       <company>JR East</company>
       <type>E531 series</type>
-      <name>2階建グリーン車入り</name>
+      <name>With Double-Decker Green Cars</name>
       <author>Riorio</author>
-      <description>老朽化した415系を置き換えスピードアップするため、2005年から常磐線向けに製造が開始された交直流近郊型電車がE531系。最高速度130km/h。2007年からは10両基本編成に2両の2階建てグリーン車が連結されることとなった。</description>
+      <description>The E531 series is a dual-voltage (AC/DC) suburban EMU built for the Joban Line starting in 2005 to replace aging 415 series trains and increase speeds, with a top speed of 130 km/h. From 2007, two double-decker Green Cars were coupled into each 10-car base formation.</description>
       <fare>550</fare>
       <price>40000000</price>
       <amenity>110</amenity>
@@ -415,6 +414,25 @@ JR化後も引き続き使用されてきたが、E233系2000番台の増備に�
         <text contribution="{riorio-kitapoppoya-jre531-jobanddts-105FA5926D74}" field="company" source="JR East">JR東日本</text>
         <text contribution="{riorio-kitapoppoya-jre531-jobanddts-105FA5926D74}" field="type" source="E531 series">E531系</text>
         <text contribution="{riorio-kitapoppoya-jre531-jobanddts-105FA5926D74}" field="author" source="Riorio">りおりお</text>
+        <text field="title" source="203, 207-900, 209-1000, E231 (Tokaido) &amp; Eidan 01/02 Series">203系・207系900・209系1000・E231系東海道・営団01,02</text>
+        <text contribution="{riorio-kitapoppoya-203jobanchiyoda-8080-BCF7E8DC11FF}" field="name" source="Joban Local &amp; Chiyoda Line Through Service">常磐緩行線・千代田線直通</text>
+        <text contribution="{riorio-kitapoppoya-203jobanchiyoda-8080-BCF7E8DC11FF}" field="description" source="Commuter EMU built by JNR starting in 1982 to replace the 103 series 1000 subseries on through services between the Joban Local Line and the Chiyoda Line. Featuring a lightweight aluminum body, chopper control with regenerative braking for energy savings and lower heat output, and air conditioning.&#10;It remained the mainstay of the line after JNR's privatization, though retirement has begun as E233 series 2000 subseries trains enter service.">常磐緩行線から千代田線に直通乗り入れする車両として、それまで使用されていた103系1000番台を置き換えるため1982年から国鉄が製造した通勤型電車。軽量アルミ車体に回生ブレーキ付チョッパ制御を採用し、省エネ・低発熱を実現すると共に冷房も搭載された。
+JR化後もこの線の主力として使用されてきたが、E233系2000番台の増備によって廃車が始まっている。</text>
+        <text contribution="{riorio-kitapoppoya-207-900jobanchiyoda-D8638258151F}" field="name" source="Joban Local &amp; Chiyoda Line Through Service">常磐緩行線・千代田線直通</text>
+        <text contribution="{riorio-kitapoppoya-207-900jobanchiyoda-D8638258151F}" field="description" source="Commuter EMU of which JNR built only a single formation in 1986 for through service between the Joban Local Line and the Chiyoda Line. It uses a lightweight stainless-steel body based on the 205 series and was the first JNR train to adopt VVVF control. Because VVVF controllers were extremely expensive at the time and no additional new builds of this type were needed on the Joban Local Line or other lines, no further formations were produced.&#10;Although it shares the 207 series designation, it is a completely different type from JR West's 207 series 0 and 1000 subseries.&#10;It continued in service after JNR's privatization, but is slated for retirement as E233 series 2000 subseries trains enter service.">常磐緩行線から千代田線に直通乗り入れする車両として、1986年に1編成だけ国鉄が製造した通勤型電車。205系に準じた軽量ステンレス車体とし、国鉄で初めてVVVF制御が採用された。当時はVVVF制御器が非常に高価だったこと、常磐緩行線や他の線区でこの形式の新製が必要とされていなかったことから、その後の増備が行われなかった。
+同じ207系を名乗ってはいるが、JR西日本が使用している207系0番台・1000番台とはまったくの別形式である。
+JR化後も引き続き使用されてきたが、E233系2000番台の増備によって廃車されることが決まっている。</text>
+        <text contribution="{riorio-kitapoppoya-209-1000jobanchiyoda-4981CB7BB03B}" field="name" source="1000 Subseries (Joban Local &amp; Chiyoda Line Through Service)">1000番台 常磐緩行線・千代田線直通</text>
+        <text contribution="{riorio-kitapoppoya-209-1000jobanchiyoda-4981CB7BB03B}" field="description" source="Commuter EMU of which JR East built two formations in 1999 to meet increased fleet demand for Joban Local and Chiyoda Line through service. Its design is based on the 500 subseries used on Chuo-Sobu Local and Tozai Line through services.&#10;No further units were built, and the replacement of aging 203 series and other trains starting in 2008 is being covered by new E233 series trains.">常磐緩行線から千代田線に直通乗り入れする車両の必要本数が増加したため、1999年にJR東日本が2編成製造した通勤型電車。中央総武緩行線から東西線に直通する500番台に準じた設計となっている。
+その後の増備は行われず、2008年から開始の老朽化した203系等を置き換えるのは、E233系の増備でまかなわれることとなった。</text>
+        <text contribution="{riorio-kitapoppoya-tokyometro01-ginzaline-0D7CF234710C}" field="name" source="Ginza Line">銀座線</text>
+        <text contribution="{riorio-kitapoppoya-tokyometro01-ginzaline-0D7CF234710C}" field="description" source="Subway commuter EMU built by the Teito Rapid Transit Authority starting in 1984 to replace aging Ginza Line rolling stock. It has an aluminum body, uses either chopper control or VVVF control depending on build year, and collects power via a third rail rather than pantographs.">老朽化した銀座線の車両を置き換えるため、帝都高速度交通営団が1984年から製造した地下鉄用通勤型電車。アルミ車体で、制御器は製造年度によりチョッパ制御とVVVF制御とがある。パンタグラフではなく、第三軌条から集電する方式である。</text>
+        <text contribution="{riorio-kitapoppoya-tokyometro02-marunouchiline-9092A2B5D6FC}" field="name" source="Marunouchi Line">丸ノ内線</text>
+        <text contribution="{riorio-kitapoppoya-tokyometro02-marunouchiline-9092A2B5D6FC}" field="description" source="Subway commuter EMU built by the Teito Rapid Transit Authority starting in 1988 to replace aging Marunouchi Line rolling stock. It has an aluminum body, uses either chopper control or VVVF control depending on build year, and collects power via a third rail rather than pantographs.">老朽化した丸ノ内線の車両を置き換えるため、帝都高速度交通営団が1988年から製造した地下鉄用通勤型電車。アルミ車体で、制御器は製造年度によりチョッパ制御とVVVF制御とがある。パンタグラフではなく、第三軌条から集電する方式である。</text>
+        <text contribution="{riorio-kitapoppoya-jre231-tokaidoddts-349DE7270A56}" field="name" source="With Double-Decker Green Cars (Tokaido Line, etc.)">2階建グリーン車入り・東海道線等</text>
+        <text contribution="{riorio-kitapoppoya-jre231-tokaidoddts-349DE7270A56}" field="description" source="The E231 series 1000 subseries suburban type entered production in 2000 for the Utsunomiya Line. Starting in 2004, double-decker Green Cars were added—two cars per 10-car base formation—to introduce Green Cars on the Shonan-Shinjuku Line and replace 113 series trains on the Tokaido Line with newly built 1000 subseries sets. From 2006, Green Cars were also added to Utsunomiya and Takasaki Line trains operating to and from Ueno.">2000年から宇都宮線向けに製造が開始されたE231系1000番台近郊タイプだったが、湘南新宿ラインへのグリーン車連結及び同番台新造により東海道線113系の置き換えを行うため、2004年から2階建てグリーン車が増備され、10両基本編成中に2両が連結されることとなった。また2006年からは、上野発着の宇都宮線・高崎線でもグリーン車が連結されることとなった。</text>
+        <text contribution="{riorio-kitapoppoya-jre531-jobanddts-105FA5926D74}" field="name" source="With Double-Decker Green Cars">2階建グリーン車入り</text>
+        <text contribution="{riorio-kitapoppoya-jre531-jobanddts-105FA5926D74}" field="description" source="The E531 series is a dual-voltage (AC/DC) suburban EMU built for the Joban Line starting in 2005 to replace aging 415 series trains and increase speeds, with a top speed of 130 km/h. From 2007, two double-decker Green Cars were coupled into each 10-car base formation.">老朽化した415系を置き換えスピードアップするため、2005年から常磐線向けに製造が開始された交直流近郊型電車がE531系。最高速度130km/h。2007年からは10両基本編成に2両の2階建てグリーン車が連結されることとなった。</text>
       </locale>
     </localizations>
   </plug-in>

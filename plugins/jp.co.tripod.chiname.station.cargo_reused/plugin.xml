@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>貨車改造駅舎</title>
+		<title>Boxcar recycled station</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{1F2DD8BC-F9C7-4AD0-C477-89777F7B02F1}">
@@ -14,7 +14,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-a0">
-			<group>貨車改造駅舎(空色:A)</group>
+			<group>Boxcar recycled station (sky blue, A)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -29,7 +29,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-a1">
-			<group>貨車改造駅舎(空色:A)</group>
+			<group>Boxcar recycled station (sky blue, A)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -44,7 +44,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-a2">
-			<group>貨車改造駅舎(空色:A)</group>
+			<group>Boxcar recycled station (sky blue, A)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -59,7 +59,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-a3">
-			<group>貨車改造駅舎(空色:A)</group>
+			<group>Boxcar recycled station (sky blue, A)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -74,7 +74,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-a4">
-			<group>貨車改造駅舎(二色:A)</group>
+			<group>Boxcar recycled station (two-tone, A)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -89,7 +89,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-a5">
-			<group>貨車改造駅舎(二色:A)</group>
+			<group>Boxcar recycled station (two-tone, A)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -104,7 +104,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-a6">
-			<group>貨車改造駅舎(二色:A)</group>
+			<group>Boxcar recycled station (two-tone, A)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -119,7 +119,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-a7">
-			<group>貨車改造駅舎(二色:A)</group>
+			<group>Boxcar recycled station (two-tone, A)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -134,7 +134,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-b0">
-			<group>貨車改造駅舎(赤線:B)</group>
+			<group>Boxcar recycled station (red-line, B)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -145,7 +145,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-b1">
-			<group>貨車改造駅舎(赤線:B)</group>
+			<group>Boxcar recycled station (red-line, B)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -156,7 +156,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-b2">
-			<group>貨車改造駅舎(赤線:B)</group>
+			<group>Boxcar recycled station (red-line, B)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -167,7 +167,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-b3">
-			<group>貨車改造駅舎(赤線:B)</group>
+			<group>Boxcar recycled station (red-line, B)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -178,7 +178,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-b4">
-			<group>貨車改造駅舎(青線:B)</group>
+			<group>Boxcar recycled station (blue-line, B)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -231,7 +231,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-b5">
-			<group>貨車改造駅舎(青線:B)</group>
+			<group>Boxcar recycled station (blue-line, B)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -284,7 +284,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-b6">
-			<group>貨車改造駅舎(青線:B)</group>
+			<group>Boxcar recycled station (blue-line, B)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -337,7 +337,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-b7">
-			<group>貨車改造駅舎(青線:B)</group>
+			<group>Boxcar recycled station (blue-line, B)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -401,7 +401,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-c0">
-			<group>貨車改造駅舎(橙線:C)</group>
+			<group>Boxcar recycled station (orange-line, C)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -416,7 +416,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-c1">
-			<group>貨車改造駅舎(橙線:C)</group>
+			<group>Boxcar recycled station (orange-line, C)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -431,7 +431,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-c2">
-			<group>貨車改造駅舎(橙線:C)</group>
+			<group>Boxcar recycled station (orange-line, C)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -446,7 +446,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-c3">
-			<group>貨車改造駅舎(橙線:C)</group>
+			<group>Boxcar recycled station (orange-line, C)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -461,7 +461,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-c4">
-			<group>貨車改造駅舎(水色線:C)</group>
+			<group>Boxcar recycled station (cyan-line, C)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -476,7 +476,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-c5">
-			<group>貨車改造駅舎(水色線:C)</group>
+			<group>Boxcar recycled station (cyan-line, C)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -491,7 +491,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-c6">
-			<group>貨車改造駅舎(水色線:C)</group>
+			<group>Boxcar recycled station (cyan-line, C)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -506,7 +506,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-c7">
-			<group>貨車改造駅舎(水色線:C)</group>
+			<group>Boxcar recycled station (cyan-line, C)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -521,7 +521,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-d0">
-			<group>貨車改造駅舎(緑線:D)</group>
+			<group>Boxcar recycled station (green-line, D)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -536,7 +536,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-d1">
-			<group>貨車改造駅舎(緑線:D)</group>
+			<group>Boxcar recycled station (green-line, D)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -551,7 +551,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-d2">
-			<group>貨車改造駅舎(緑線:D)</group>
+			<group>Boxcar recycled station (green-line, D)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -566,7 +566,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-d3">
-			<group>貨車改造駅舎(緑線:D)</group>
+			<group>Boxcar recycled station (green-line, D)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -581,7 +581,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-d4">
-			<group>貨車改造駅舎(無地:D)</group>
+			<group>Boxcar recycled station (no-line, D)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -596,7 +596,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-d5">
-			<group>貨車改造駅舎(無地:D)</group>
+			<group>Boxcar recycled station (no-line, D)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -611,7 +611,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-d6">
-			<group>貨車改造駅舎(無地:D)</group>
+			<group>Boxcar recycled station (no-line, D)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -626,7 +626,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{66C569DC-6022-45D3-C477-595155F5AD3C}-d7">
-			<group>貨車改造駅舎(無地:D)</group>
+			<group>Boxcar recycled station (no-line, D)</group>
 			<price>150000</price>
 			<height>1</height>
 			<operationCost>10000</operationCost>
@@ -643,6 +643,39 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Boxcar recycled station">貨車改造駅舎</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-a0" field="group" source="Boxcar recycled station (sky blue, A)">貨車改造駅舎(空色:A)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-a1" field="group" source="Boxcar recycled station (sky blue, A)">貨車改造駅舎(空色:A)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-a2" field="group" source="Boxcar recycled station (sky blue, A)">貨車改造駅舎(空色:A)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-a3" field="group" source="Boxcar recycled station (sky blue, A)">貨車改造駅舎(空色:A)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-a4" field="group" source="Boxcar recycled station (two-tone, A)">貨車改造駅舎(二色:A)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-a5" field="group" source="Boxcar recycled station (two-tone, A)">貨車改造駅舎(二色:A)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-a6" field="group" source="Boxcar recycled station (two-tone, A)">貨車改造駅舎(二色:A)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-a7" field="group" source="Boxcar recycled station (two-tone, A)">貨車改造駅舎(二色:A)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-b0" field="group" source="Boxcar recycled station (red-line, B)">貨車改造駅舎(赤線:B)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-b1" field="group" source="Boxcar recycled station (red-line, B)">貨車改造駅舎(赤線:B)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-b2" field="group" source="Boxcar recycled station (red-line, B)">貨車改造駅舎(赤線:B)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-b3" field="group" source="Boxcar recycled station (red-line, B)">貨車改造駅舎(赤線:B)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-b4" field="group" source="Boxcar recycled station (blue-line, B)">貨車改造駅舎(青線:B)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-b5" field="group" source="Boxcar recycled station (blue-line, B)">貨車改造駅舎(青線:B)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-b6" field="group" source="Boxcar recycled station (blue-line, B)">貨車改造駅舎(青線:B)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-b7" field="group" source="Boxcar recycled station (blue-line, B)">貨車改造駅舎(青線:B)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-c0" field="group" source="Boxcar recycled station (orange-line, C)">貨車改造駅舎(橙線:C)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-c1" field="group" source="Boxcar recycled station (orange-line, C)">貨車改造駅舎(橙線:C)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-c2" field="group" source="Boxcar recycled station (orange-line, C)">貨車改造駅舎(橙線:C)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-c3" field="group" source="Boxcar recycled station (orange-line, C)">貨車改造駅舎(橙線:C)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-c4" field="group" source="Boxcar recycled station (cyan-line, C)">貨車改造駅舎(水色線:C)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-c5" field="group" source="Boxcar recycled station (cyan-line, C)">貨車改造駅舎(水色線:C)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-c6" field="group" source="Boxcar recycled station (cyan-line, C)">貨車改造駅舎(水色線:C)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-c7" field="group" source="Boxcar recycled station (cyan-line, C)">貨車改造駅舎(水色線:C)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-d0" field="group" source="Boxcar recycled station (green-line, D)">貨車改造駅舎(緑線:D)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-d1" field="group" source="Boxcar recycled station (green-line, D)">貨車改造駅舎(緑線:D)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-d2" field="group" source="Boxcar recycled station (green-line, D)">貨車改造駅舎(緑線:D)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-d3" field="group" source="Boxcar recycled station (green-line, D)">貨車改造駅舎(緑線:D)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-d4" field="group" source="Boxcar recycled station (no-line, D)">貨車改造駅舎(無地:D)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-d5" field="group" source="Boxcar recycled station (no-line, D)">貨車改造駅舎(無地:D)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-d6" field="group" source="Boxcar recycled station (no-line, D)">貨車改造駅舎(無地:D)</text>
+				<text contribution="{66C569DC-6022-45D3-C477-595155F5AD3C}-d7" field="group" source="Boxcar recycled station (no-line, D)">貨車改造駅舎(無地:D)</text>
 			</locale>
 		</localizations>
 	</plug-in>

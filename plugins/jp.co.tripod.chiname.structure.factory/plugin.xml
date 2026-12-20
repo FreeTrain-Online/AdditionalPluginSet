@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>工場</title>
+		<title>Factories</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{C96F811A-5CB9-48E6-C477-1D7EEA9C5681}">
@@ -12,8 +12,8 @@
 		</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-00">
-			<group>工場屋舎</group>
-			<design>山型屋根(新)</design>
+			<group>Factory building</group>
+			<design>Gable roof (new)</design>
 			<price>100000000</price>
 			<structure>
 				<category byid="2101" />
@@ -43,8 +43,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-01">
-			<group>工場屋舎</group>
-			<design>山型屋根(新)</design>
+			<group>Factory building</group>
+			<design>Gable roof (new)</design>
 			<price>100000000</price>
 			<structure>
 				<category byid="2101" />
@@ -74,8 +74,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-02">
-			<group>工場屋舎</group>
-			<design>山型屋根(新)</design>
+			<group>Factory building</group>
+			<design>Gable roof (new)</design>
 			<price>100000000</price>
 			<structure>
 				<category byid="2101" />
@@ -105,8 +105,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-00">
-			<group>工場屋舎</group>
-			<design>山型屋根(古)</design>
+			<group>Factory building</group>
+			<design>Gable roof (old)</design>
 			<price>80000000</price>
 			<structure>
 				<category byid="2101" />
@@ -133,8 +133,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-01">
-			<group>工場屋舎</group>
-			<design>山型屋根(古)</design>
+			<group>Factory building</group>
+			<design>Gable roof (old)</design>
 			<price>80000000</price>
 			<structure>
 				<category byid="2101" />
@@ -161,8 +161,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-02">
-			<group>工場屋舎</group>
-			<design>山型屋根(古)</design>
+			<group>Factory building</group>
+			<design>Gable roof (old)</design>
 			<price>80000000</price>
 			<structure>
 				<category byid="2101" />
@@ -191,6 +191,19 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Factories">工場</text>
+				<text contribution="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-00" field="group" source="Factory building">工場屋舎</text>
+				<text contribution="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-00" field="design" source="Gable roof (new)">山型屋根(新)</text>
+				<text contribution="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-01" field="group" source="Factory building">工場屋舎</text>
+				<text contribution="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-01" field="design" source="Gable roof (new)">山型屋根(新)</text>
+				<text contribution="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-02" field="group" source="Factory building">工場屋舎</text>
+				<text contribution="{2A14C189-6FDF-49AB-C477-05E02E9BA3C7}-02" field="design" source="Gable roof (new)">山型屋根(新)</text>
+				<text contribution="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-00" field="group" source="Factory building">工場屋舎</text>
+				<text contribution="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-00" field="design" source="Gable roof (old)">山型屋根(古)</text>
+				<text contribution="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-01" field="group" source="Factory building">工場屋舎</text>
+				<text contribution="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-01" field="design" source="Gable roof (old)">山型屋根(古)</text>
+				<text contribution="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-02" field="group" source="Factory building">工場屋舎</text>
+				<text contribution="{C33F60C4-A1C6-4813-C477-4AE8D3B442D2}-02" field="design" source="Gable roof (old)">山型屋根(古)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -14,12 +14,10 @@
 		</contribution>
 		<contribution type="train" id="{2F672A7D-537E-4f71-ACD1-EEC76D6CAEC0}">
 			<company>Odakyu Electric Railway</company>
-			<type>通勤車タイプ</type>
+			<type>Commuter Type</type>
 			<name />
 			<author>Mumei no Hito</author>
-			<description>
-小田急電鉄の通勤車タイプ。
-		</description>
+			<description>Odakyu Electric Railway commuter train type.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -53,14 +51,10 @@
 		</contribution>
 		<contribution type="train" id="{5BA3B71C-4DFD-4b48-839D-BE68CCFA9C09}">
 			<company>Odakyu Electric Railway</company>
-			<type>10000 series</type>
+			<type>10000 Series</type>
 			<name>HiSE</name>
 			<author>477</author>
-			<description>
-小田急開業６０周年の昭和62年運行開始。小田急最後の展望席付き車輌。
-フルハイデッカーの客室からワイドなパノラマを楽しむことができます。
-昭和63年ブルーリボン賞受賞。
-		</description>
+			<description>Entered service in 1987 to commemorate Odakyu's 60th anniversary. Odakyu's final train with observation seating. Passengers can enjoy wide panoramic views from its full high-decker cabins. Winner of the 1988 Blue Ribbon Award.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<amenity>130</amenity>
@@ -77,8 +71,13 @@
 				<text contribution="{2F672A7D-537E-4f71-ACD1-EEC76D6CAEC0}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
 				<text contribution="{2F672A7D-537E-4f71-ACD1-EEC76D6CAEC0}" field="author" source="Mumei no Hito">無名の人さん</text>
 				<text contribution="{5BA3B71C-4DFD-4b48-839D-BE68CCFA9C09}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
-				<text contribution="{5BA3B71C-4DFD-4b48-839D-BE68CCFA9C09}" field="type" source="10000 series">10000系</text>
+				<text contribution="{5BA3B71C-4DFD-4b48-839D-BE68CCFA9C09}" field="type" source="10000 Series">10000系</text>
 				<text contribution="{5BA3B71C-4DFD-4b48-839D-BE68CCFA9C09}" field="author" source="477">477さん</text>
+				<text contribution="{2F672A7D-537E-4f71-ACD1-EEC76D6CAEC0}" field="description" source="Odakyu Electric Railway commuter train type.">小田急電鉄の通勤車タイプ。</text>
+				<text contribution="{2F672A7D-537E-4f71-ACD1-EEC76D6CAEC0}" field="type" source="Commuter Type">通勤車タイプ</text>
+				<text contribution="{5BA3B71C-4DFD-4b48-839D-BE68CCFA9C09}" field="description" source="Entered service in 1987 to commemorate Odakyu's 60th anniversary. Odakyu's final train with observation seating. Passengers can enjoy wide panoramic views from its full high-decker cabins. Winner of the 1988 Blue Ribbon Award.">小田急開業６０周年の昭和62年運行開始。小田急最後の展望席付き車輌。
+フルハイデッカーの客室からワイドなパノラマを楽しむことができます。
+昭和63年ブルーリボン賞受賞。</text>
 			</locale>
 		</localizations>
 	</plug-in>

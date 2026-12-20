@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>可変マンション</title>
+    <title>Modular Condominium</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{mogami-buildingi-building-1kakeru1-mansyon-picture-5768848195AD}">
       <picture src="mansyon1-1.png" />
     </contribution>
     <contribution type="GenericStructure" id="{mogami-building-1kakeru1-mansyon-B4CDC93FC6C5}">
-      <group>可変マンション</group>
+      <group>Modular Condominium</group>
       <structure>
         <category byid="010401" />
       </structure>
@@ -35,6 +35,8 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Modular Condominium">可変マンション</text>
+        <text contribution="{mogami-building-1kakeru1-mansyon-B4CDC93FC6C5}" field="group" source="Modular Condominium">可変マンション</text>
       </locale>
     </localizations>
   </plug-in>

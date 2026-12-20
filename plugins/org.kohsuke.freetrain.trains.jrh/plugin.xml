@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>JR北海道 車両キット</title>
-		<author>名無しさん＠北海道さん</author>
+		<title>JR Hokkaido Train Kit</title>
+		<author>Nanashi-san@Hokkaido</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- JR北海道 711系 -->
 		<contribution type="trainCar" id="{63503270-F912-429C-BDB3-23E026BED21E}">
@@ -12,12 +12,10 @@
 		</contribution>
 		<contribution type="train" id="{734ED621-D6D6-4F11-8485-12F057F387F0}">
 			<company>JR Hokkaido</company>
-			<type>711 series</type>
+			<type>711 Series</type>
 			<name />
-			<author>名無しさん＠北海道さん</author>
-			<description>
-在来線初の交流専用車。3両で1ユニットを組み、普通列車や快速で運転されている。中には3扉化改造やロングシート化などが図られている車両もある。
-		</description>
+			<author>Nanashi-san@Hokkaido</author>
+			<description>The first AC-only electric train for conventional lines. Formed in 3-car units and operated on Local and Rapid services. Some cars have been modified with three doors per side or longitudinal seating.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -36,12 +34,10 @@
 		</contribution>
 		<contribution type="train" id="{A7AC0005-8FCA-4e60-907C-2EF681CAC9AE}">
 			<company>JR Hokkaido</company>
-			<type>721 series</type>
+			<type>721 Series</type>
 			<name />
-			<author>名無しさん＠北海道さん</author>
-			<description>
-輸送近代化などのため昭和63年に登場。空港アクセス列車にも使用されるため、大きな荷物を持った乗客に対応できるようになっている。
-		</description>
+			<author>Nanashi-san@Hokkaido</author>
+			<description>Introduced in 1988 to modernize regional transport. Also used for airport access services, with accommodations for passengers carrying large luggage.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -60,12 +56,10 @@
 		</contribution>
 		<contribution type="train" id="{61B9A951-B0B2-4190-B35F-CA83E5B9DC0A}">
 			<company>JR Hokkaido</company>
-			<type>KiHa 40 series</type>
-			<name>日高線色</name>
-			<author>名無しさん＠北海道さん</author>
-			<description>
-北海道の日高線(苫小牧-様似)を走っている列車です。
-		</description>
+			<type>KiHa 40 Series</type>
+			<name>Hidaka Line Colors</name>
+			<author>Nanashi-san@Hokkaido</author>
+			<description>Train operating on Hokkaido's Hidaka Line (Tomakomai - Samani).</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -84,12 +78,10 @@
 		</contribution>
 		<contribution type="train" id="{09503B8F-57FE-44a5-B82A-5109F3044D8D}">
 			<company>JR Hokkaido</company>
-			<type>KiHa 40 series</type>
-			<name>北海道色</name>
-			<author>名無しさん＠北海道さん</author>
-			<description>
-北海道各地を走る列車です。
-		</description>
+			<type>KiHa 40 Series</type>
+			<name>Hokkaido Colors</name>
+			<author>Nanashi-san@Hokkaido</author>
+			<description>Train operating across Hokkaido.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -124,12 +116,10 @@
 		</contribution>
 		<contribution type="train" id="{F74FCD8F-F9D7-4a78-8D09-97A8D6FF05A7}">
 			<company>JR Hokkaido</company>
-			<type>KiHa 281 series</type>
-			<name>スーパー北斗</name>
-			<author>名無しさん＠北海道さん</author>
-			<description>
-札幌-函館間を結ぶ振り子式特急。最高速度130km/h。
-		</description>
+			<type>KiHa 281 Series</type>
+			<name>Super Hokuto</name>
+			<author>Nanashi-san@Hokkaido</author>
+			<description>Tilting limited express connecting Sapporo and Hakodate. Maximum speed: 130 km/h.</description>
 			<fare>800</fare>
 			<price>58000000</price>
 			<amenity>120</amenity>
@@ -144,15 +134,30 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{734ED621-D6D6-4F11-8485-12F057F387F0}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{734ED621-D6D6-4F11-8485-12F057F387F0}" field="type" source="711 series">711系</text>
+				<text contribution="{734ED621-D6D6-4F11-8485-12F057F387F0}" field="type" source="711 Series">711系</text>
 				<text contribution="{A7AC0005-8FCA-4e60-907C-2EF681CAC9AE}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{A7AC0005-8FCA-4e60-907C-2EF681CAC9AE}" field="type" source="721 series">721系</text>
+				<text contribution="{A7AC0005-8FCA-4e60-907C-2EF681CAC9AE}" field="type" source="721 Series">721系</text>
 				<text contribution="{61B9A951-B0B2-4190-B35F-CA83E5B9DC0A}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{61B9A951-B0B2-4190-B35F-CA83E5B9DC0A}" field="type" source="KiHa 40 series">キハ40系</text>
+				<text contribution="{61B9A951-B0B2-4190-B35F-CA83E5B9DC0A}" field="type" source="KiHa 40 Series">キハ40系</text>
 				<text contribution="{09503B8F-57FE-44a5-B82A-5109F3044D8D}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{09503B8F-57FE-44a5-B82A-5109F3044D8D}" field="type" source="KiHa 40 series">キハ40系</text>
+				<text contribution="{09503B8F-57FE-44a5-B82A-5109F3044D8D}" field="type" source="KiHa 40 Series">キハ40系</text>
 				<text contribution="{F74FCD8F-F9D7-4a78-8D09-97A8D6FF05A7}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{F74FCD8F-F9D7-4a78-8D09-97A8D6FF05A7}" field="type" source="KiHa 281 series">キハ281系</text>
+				<text contribution="{F74FCD8F-F9D7-4a78-8D09-97A8D6FF05A7}" field="type" source="KiHa 281 Series">キハ281系</text>
+				<text field="title" source="JR Hokkaido Train Kit">JR北海道 車両キット</text>
+				<text field="author" source="Nanashi-san@Hokkaido">名無しさん＠北海道さん</text>
+				<text contribution="{734ED621-D6D6-4F11-8485-12F057F387F0}" field="description" source="The first AC-only electric train for conventional lines. Formed in 3-car units and operated on Local and Rapid services. Some cars have been modified with three doors per side or longitudinal seating.">在来線初の交流専用車。3両で1ユニットを組み、普通列車や快速で運転されている。中には3扉化改造やロングシート化などが図られている車両もある。</text>
+				<text contribution="{734ED621-D6D6-4F11-8485-12F057F387F0}" field="author" source="Nanashi-san@Hokkaido">名無しさん＠北海道さん</text>
+				<text contribution="{A7AC0005-8FCA-4e60-907C-2EF681CAC9AE}" field="author" source="Nanashi-san@Hokkaido">名無しさん＠北海道さん</text>
+				<text contribution="{A7AC0005-8FCA-4e60-907C-2EF681CAC9AE}" field="description" source="Introduced in 1988 to modernize regional transport. Also used for airport access services, with accommodations for passengers carrying large luggage.">輸送近代化などのため昭和63年に登場。空港アクセス列車にも使用されるため、大きな荷物を持った乗客に対応できるようになっている。</text>
+				<text contribution="{61B9A951-B0B2-4190-B35F-CA83E5B9DC0A}" field="author" source="Nanashi-san@Hokkaido">名無しさん＠北海道さん</text>
+				<text contribution="{61B9A951-B0B2-4190-B35F-CA83E5B9DC0A}" field="name" source="Hidaka Line Colors">日高線色</text>
+				<text contribution="{61B9A951-B0B2-4190-B35F-CA83E5B9DC0A}" field="description" source="Train operating on Hokkaido's Hidaka Line (Tomakomai - Samani).">北海道の日高線(苫小牧-様似)を走っている列車です。</text>
+				<text contribution="{09503B8F-57FE-44a5-B82A-5109F3044D8D}" field="author" source="Nanashi-san@Hokkaido">名無しさん＠北海道さん</text>
+				<text contribution="{09503B8F-57FE-44a5-B82A-5109F3044D8D}" field="name" source="Hokkaido Colors">北海道色</text>
+				<text contribution="{09503B8F-57FE-44a5-B82A-5109F3044D8D}" field="description" source="Train operating across Hokkaido.">北海道各地を走る列車です。</text>
+				<text contribution="{F74FCD8F-F9D7-4a78-8D09-97A8D6FF05A7}" field="author" source="Nanashi-san@Hokkaido">名無しさん＠北海道さん</text>
+				<text contribution="{F74FCD8F-F9D7-4a78-8D09-97A8D6FF05A7}" field="name" source="Super Hokuto">スーパー北斗</text>
+				<text contribution="{F74FCD8F-F9D7-4a78-8D09-97A8D6FF05A7}" field="description" source="Tilting limited express connecting Sapporo and Hakodate. Maximum speed: 130 km/h.">札幌-函館間を結ぶ振り子式特急。最高速度130km/h。</text>
 			</locale>
 		</localizations>
 	</plug-in>

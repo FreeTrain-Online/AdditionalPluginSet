@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>近鉄 車両キット</title>
+		<title>Kintetsu Train Kit</title>
 		<author>Unknown</author>
 		<homepage />
 		<!-- 近鉄 12200系 新スナックカー -->
@@ -11,13 +11,11 @@
 			<seatedcapacity>99</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{0F9CA3B7-1674-48b0-9E8F-5AB781CA5590}">
-			<company>Kintetsu Railway</company>
-			<type>12200 series</type>
-			<name>新スナックカー</name>
-			<author>名無しさんの野望さん</author>
-			<description>
-新幹線登場後乗客が減った名阪間の利用を増やすため車内にスナックコーナーという簡易ビュッフェを設置した車両。しかし経費増大などの理由でこのスナックコーナーは廃止、一般座席に改装し現在も運転されている。
-		</description>
+			<company>Kintetsu Corporation</company>
+			<type>12200 Series</type>
+			<name>New Snack Car</name>
+			<author>Nanashi-san no Yabo</author>
+			<description>Built with an onboard snack corner (a compact buffet) to boost Nagoya-Osaka ridership after the opening of the Shinkansen. Due to rising costs and other factors, the snack corners were later removed and converted to regular seating, and the trains remain in service today.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -51,13 +49,11 @@
 			<base carRef="{2BE05AC0-1ABD-4437-AE45-C7630C136952}-h" />
 		</contribution>
 		<contribution type="train" id="{2BE05AC0-1ABD-4437-AE45-C7630C136952}">
-			<company>Kintetsu Railway</company>
-			<type>3200 series</type>
+			<company>Kintetsu Corporation</company>
+			<type>3200 Series</type>
 			<name />
 			<author>ima</author>
-			<description>
-京都線内で京都市交通局烏丸線と相互直通運転するため製作された車両。この車両は多数の部分が今の通勤車両に受け継がれ、今のVVVF車の原点とも言える車両。登場時は4両編成だったが相互直通開始前に6両固定編成となった。
-		</description>
+			<description>Built for reciprocal through operation between the Kyoto Line and the Kyoto Municipal Transportation Bureau's Karasuma Line. Many of its design features were carried over to later commuter trains, making it the forerunner of modern VVVF trains. Originally introduced in 4-car formations, they were converted to fixed 6-car formations prior to the start of through service.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -92,13 +88,11 @@
 			<base carRef="{04CFD232-9837-40d7-B5F8-465C081D688F}-h" />
 		</contribution>
 		<contribution type="train" id="{04CFD232-9837-40d7-B5F8-465C081D688F}">
-			<company>Kintetsu Railway</company>
-			<type>1020系、6400系など</type>
+			<company>Kintetsu Corporation</company>
+			<type>1020 Series, 6400 Series, etc.</type>
 			<name />
 			<author>Hima</author>
-			<description>
-近鉄のほぼ全線で見られる。全線共通車体に見えても鋼製であったり裾を絞ってなかったり、果ては同じ形で系式が違うことも多々あり、ここでは○○系と一概に言えない。2～4,6両編成が存在する。これで再現可能な形式は1420,1220,1230,1020,1430,1620,6400,6620,1400,1200,2050,8810,9000,9200,6600系。
-		</description>
+			<description>Seen across nearly the entire Kintetsu network. Although they appear to share a standard body across all lines, some have steel bodies or lack tapered lower sides, and identically shaped trains often belong to different series, so they cannot be labeled as a single series here. Operates in 2- to 4-car and 6-car formations. Series that can be represented with this model: 1420, 1220, 1230, 1020, 1430, 1620, 6400, 6620, 1400, 1200, 2050, 8810, 9000, 9200, and 6600 series.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -133,13 +127,11 @@
 			<base carRef="{79F5A6B4-89E3-42ec-A9D0-072511836B55}-h" />
 		</contribution>
 		<contribution type="train" id="{79F5A6B4-89E3-42ec-A9D0-072511836B55}">
-			<company>Kintetsu Railway</company>
-			<type>鋼製通勤電車</type>
+			<company>Kintetsu Corporation</company>
+			<type>Steel Commuter Electric Train</type>
 			<name />
 			<author>Hima</author>
-			<description>
-近鉄の鋼製車両。やや四角い前面が特徴である。全線で見られる顔(裾絞りの有無を含め)で、非常に沢山形式が存在する。2両、3両、4両編成。クーラーの種類等に若干違いがあるが再現可能系式は2410,2800,2400,2610,1481,2430,2600,2050,1000,2000,1810,2680,1010,2470,1480,8600,8400,8000,8800,900,6200,6020,6000,860系。
-		</description>
+			<description>Kintetsu steel-bodied trains characterized by a somewhat boxy front face. This front design (with or without tapered lower sides) appears across the entire network in numerous series. Operates in 2-, 3-, and 4-car formations. Despite minor differences such as air-conditioner units, the series that can be represented are: 2410, 2800, 2400, 2610, 1481, 2430, 2600, 2050, 1000, 2000, 1810, 2680, 1010, 2470, 1480, 8600, 8400, 8000, 8800, 900, 6200, 6020, 6000, and 860 series.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -174,13 +166,11 @@
 			<base carRef="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}-h" />
 		</contribution>
 		<contribution type="train" id="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}">
-			<company>Kintetsu Railway</company>
-			<type>23000 series</type>
-			<name>伊勢志摩ライナー</name>
+			<company>Kintetsu Corporation</company>
+			<type>23000 Series</type>
+			<name>Ise Shima Liner</name>
 			<author>Hima</author>
-			<description>
-近鉄が製作した私鉄初の130km/h運転車両。観光特急としての性格が強く、座席は華やかでカラーリングも黄色に白とかなり明るい。運転室仕切りはガラスとなっていて前面展望を楽しめる。6両固定編成。
-		</description>
+			<description>The first private-railway train capable of 130 km/h operation, built by Kintetsu. Strongly geared toward sightseeing Limited Express service, it features vibrant seating and a bright yellow-and-white livery. A glass cab partition allows passengers to enjoy front-view sightseeing. Fixed 6-car formation.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<triprange>long</triprange>
@@ -216,9 +206,9 @@
 			<base carRef="{A02260C4-A40D-4d13-9C4C-AA1F5E7EC535}-h" />
 		</contribution>
 		<contribution type="train" id="{A02260C4-A40D-4d13-9C4C-AA1F5E7EC535}">
-			<company>Kintetsu Railway</company>
-			<type>30000 series</type>
-			<name>ビスタEX</name>
+			<company>Kintetsu Corporation</company>
+			<type>30000 Series</type>
+			<name>Vista EX</name>
 			<author>Hima</author>
 			<description>
 
@@ -263,13 +253,11 @@
 			<base carRef="{71DCD39C-9534-49d8-B055-AC8D561D20A7}-h" />
 		</contribution>
 		<contribution type="train" id="{71DCD39C-9534-49d8-B055-AC8D561D20A7}">
-			<company>Kintetsu Railway</company>
-			<type>3220 series</type>
-			<name>シリーズ21</name>
+			<company>Kintetsu Corporation</company>
+			<type>3220 Series</type>
+			<name>Series 21</name>
 			<author>Hima</author>
-			<description>
-近鉄の次世代通勤型車両、シリーズ21の先行投入車。京都市営地下鉄に乗り入れることができ、3200系と共通運用されている。
-		</description>
+			<description>The initial production model of Series 21, Kintetsu's next-generation commuter train. Capable of through service onto the Kyoto Municipal Subway and operated interchangeably with the 3200 series.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -304,13 +292,11 @@
 			<base carRef="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}-h" />
 		</contribution>
 		<contribution type="train" id="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}">
-			<company>Kintetsu Railway</company>
-			<type>9020 series</type>
-			<name>シリーズ21</name>
+			<company>Kintetsu Corporation</company>
+			<type>9020 Series</type>
+			<name>Series 21</name>
 			<author>Hima</author>
-			<description>
-近鉄の次世代通勤型車両。9020系は2両編成で、2+2の4両や付属編成として使用されるが、たまに3編成つないで6両ということも。
-		</description>
+			<description>Kintetsu's next-generation commuter train. The 9020 series comes in 2-car formations and is used in 2+2 4-car sets or as auxiliary formations, occasionally coupling three sets together into 6-car trains.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -352,13 +338,11 @@
 			<base carRef="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}-h" />
 		</contribution>
 		<contribution type="train" id="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}">
-			<company>Kintetsu Railway</company>
-			<type>9820/5820 series</type>
-			<name>シリーズ21</name>
+			<company>Kintetsu Corporation</company>
+			<type>9820/5820 Series</type>
+			<name>Series 21</name>
 			<author>Hima</author>
-			<description>
-近鉄の次世代通勤型車両。9820系と5820系はともに6両編成で、奈良・京都線の主力になっている。9820系はロングシート、5820系はL/Cカーである。
-		</description>
+			<description>Kintetsu's next-generation commuter train. Both the 9820 and 5820 series operate in 6-car formations and serve as the mainstay of the Nara and Kyoto Lines. The 9820 series features longitudinal seating, while the 5820 series is an L/C Car (convertible longitudinal/transverse seating).</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -399,13 +383,11 @@
 			<base carRef="{8D7AE30D-D12E-4208-A2DE-216CA85ECDF5}-h" />
 		</contribution>
 		<contribution type="train" id="{8D7AE30D-D12E-4208-A2DE-216CA85ECDF5}">
-			<company>Kintetsu Railway</company>
-			<type>3000 series</type>
+			<company>Kintetsu Corporation</company>
+			<type>3000 Series</type>
 			<name />
 			<author>Hima</author>
-			<description>
-近鉄に4両1編成だけ存在する、チョッパ制御試験のため1979年に製作された車両。3+1両で登場したが、1991年にMc車をM車化し4両固定編成化された。
-		</description>
+			<description>A unique single 4-car trainset on Kintetsu, built in 1979 to test chopper control. Originally introduced in a 3+1-car formation, its Mc car was converted to an M car in 1991 to form a fixed 4-car formation.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -418,33 +400,52 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{0F9CA3B7-1674-48b0-9E8F-5AB781CA5590}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{0F9CA3B7-1674-48b0-9E8F-5AB781CA5590}" field="type" source="12200 series">12200系</text>
-				<text contribution="{2BE05AC0-1ABD-4437-AE45-C7630C136952}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{2BE05AC0-1ABD-4437-AE45-C7630C136952}" field="type" source="3200 series">3200系</text>
+				<text contribution="{0F9CA3B7-1674-48b0-9E8F-5AB781CA5590}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{0F9CA3B7-1674-48b0-9E8F-5AB781CA5590}" field="type" source="12200 Series">12200系</text>
+				<text contribution="{2BE05AC0-1ABD-4437-AE45-C7630C136952}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{2BE05AC0-1ABD-4437-AE45-C7630C136952}" field="type" source="3200 Series">3200系</text>
 				<text contribution="{2BE05AC0-1ABD-4437-AE45-C7630C136952}" field="author" source="ima">imaさん</text>
-				<text contribution="{04CFD232-9837-40d7-B5F8-465C081D688F}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
+				<text contribution="{04CFD232-9837-40d7-B5F8-465C081D688F}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
 				<text contribution="{04CFD232-9837-40d7-B5F8-465C081D688F}" field="author" source="Hima">暇</text>
-				<text contribution="{79F5A6B4-89E3-42ec-A9D0-072511836B55}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
+				<text contribution="{79F5A6B4-89E3-42ec-A9D0-072511836B55}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
 				<text contribution="{79F5A6B4-89E3-42ec-A9D0-072511836B55}" field="author" source="Hima">暇</text>
-				<text contribution="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}" field="type" source="23000 series">23000系</text>
+				<text contribution="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}" field="type" source="23000 Series">23000系</text>
 				<text contribution="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}" field="author" source="Hima">暇</text>
-				<text contribution="{A02260C4-A40D-4d13-9C4C-AA1F5E7EC535}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{A02260C4-A40D-4d13-9C4C-AA1F5E7EC535}" field="type" source="30000 series">30000系</text>
+				<text contribution="{A02260C4-A40D-4d13-9C4C-AA1F5E7EC535}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{A02260C4-A40D-4d13-9C4C-AA1F5E7EC535}" field="type" source="30000 Series">30000系</text>
 				<text contribution="{A02260C4-A40D-4d13-9C4C-AA1F5E7EC535}" field="author" source="Hima">暇</text>
-				<text contribution="{71DCD39C-9534-49d8-B055-AC8D561D20A7}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{71DCD39C-9534-49d8-B055-AC8D561D20A7}" field="type" source="3220 series">3220系</text>
+				<text contribution="{71DCD39C-9534-49d8-B055-AC8D561D20A7}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{71DCD39C-9534-49d8-B055-AC8D561D20A7}" field="type" source="3220 Series">3220系</text>
 				<text contribution="{71DCD39C-9534-49d8-B055-AC8D561D20A7}" field="author" source="Hima">暇</text>
-				<text contribution="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}" field="type" source="9020 series">9020系</text>
+				<text contribution="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}" field="type" source="9020 Series">9020系</text>
 				<text contribution="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}" field="author" source="Hima">暇</text>
-				<text contribution="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}" field="type" source="9820/5820 series">9820/5820系</text>
+				<text contribution="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}" field="type" source="9820/5820 Series">9820/5820系</text>
 				<text contribution="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}" field="author" source="Hima">暇</text>
-				<text contribution="{8D7AE30D-D12E-4208-A2DE-216CA85ECDF5}" field="company" source="Kintetsu Railway">近畿日本鉄道</text>
-				<text contribution="{8D7AE30D-D12E-4208-A2DE-216CA85ECDF5}" field="type" source="3000 series">3000系</text>
+				<text contribution="{8D7AE30D-D12E-4208-A2DE-216CA85ECDF5}" field="company" source="Kintetsu Corporation">近畿日本鉄道</text>
+				<text contribution="{8D7AE30D-D12E-4208-A2DE-216CA85ECDF5}" field="type" source="3000 Series">3000系</text>
 				<text contribution="{8D7AE30D-D12E-4208-A2DE-216CA85ECDF5}" field="author" source="Hima">暇</text>
+				<text field="title" source="Kintetsu Train Kit">近鉄 車両キット</text>
+				<text contribution="{0F9CA3B7-1674-48b0-9E8F-5AB781CA5590}" field="name" source="New Snack Car">新スナックカー</text>
+				<text contribution="{0F9CA3B7-1674-48b0-9E8F-5AB781CA5590}" field="description" source="Built with an onboard snack corner (a compact buffet) to boost Nagoya-Osaka ridership after the opening of the Shinkansen. Due to rising costs and other factors, the snack corners were later removed and converted to regular seating, and the trains remain in service today.">新幹線登場後乗客が減った名阪間の利用を増やすため車内にスナックコーナーという簡易ビュッフェを設置した車両。しかし経費増大などの理由でこのスナックコーナーは廃止、一般座席に改装し現在も運転されている。</text>
+				<text contribution="{0F9CA3B7-1674-48b0-9E8F-5AB781CA5590}" field="author" source="Nanashi-san no Yabo">名無しさんの野望さん</text>
+				<text contribution="{2BE05AC0-1ABD-4437-AE45-C7630C136952}" field="description" source="Built for reciprocal through operation between the Kyoto Line and the Kyoto Municipal Transportation Bureau's Karasuma Line. Many of its design features were carried over to later commuter trains, making it the forerunner of modern VVVF trains. Originally introduced in 4-car formations, they were converted to fixed 6-car formations prior to the start of through service.">京都線内で京都市交通局烏丸線と相互直通運転するため製作された車両。この車両は多数の部分が今の通勤車両に受け継がれ、今のVVVF車の原点とも言える車両。登場時は4両編成だったが相互直通開始前に6両固定編成となった。</text>
+				<text contribution="{04CFD232-9837-40d7-B5F8-465C081D688F}" field="description" source="Seen across nearly the entire Kintetsu network. Although they appear to share a standard body across all lines, some have steel bodies or lack tapered lower sides, and identically shaped trains often belong to different series, so they cannot be labeled as a single series here. Operates in 2- to 4-car and 6-car formations. Series that can be represented with this model: 1420, 1220, 1230, 1020, 1430, 1620, 6400, 6620, 1400, 1200, 2050, 8810, 9000, 9200, and 6600 series.">近鉄のほぼ全線で見られる。全線共通車体に見えても鋼製であったり裾を絞ってなかったり、果ては同じ形で系式が違うことも多々あり、ここでは○○系と一概に言えない。2～4,6両編成が存在する。これで再現可能な形式は1420,1220,1230,1020,1430,1620,6400,6620,1400,1200,2050,8810,9000,9200,6600系。</text>
+				<text contribution="{04CFD232-9837-40d7-B5F8-465C081D688F}" field="type" source="1020 Series, 6400 Series, etc.">1020系、6400系など</text>
+				<text contribution="{79F5A6B4-89E3-42ec-A9D0-072511836B55}" field="description" source="Kintetsu steel-bodied trains characterized by a somewhat boxy front face. This front design (with or without tapered lower sides) appears across the entire network in numerous series. Operates in 2-, 3-, and 4-car formations. Despite minor differences such as air-conditioner units, the series that can be represented are: 2410, 2800, 2400, 2610, 1481, 2430, 2600, 2050, 1000, 2000, 1810, 2680, 1010, 2470, 1480, 8600, 8400, 8000, 8800, 900, 6200, 6020, 6000, and 860 series.">近鉄の鋼製車両。やや四角い前面が特徴である。全線で見られる顔(裾絞りの有無を含め)で、非常に沢山形式が存在する。2両、3両、4両編成。クーラーの種類等に若干違いがあるが再現可能系式は2410,2800,2400,2610,1481,2430,2600,2050,1000,2000,1810,2680,1010,2470,1480,8600,8400,8000,8800,900,6200,6020,6000,860系。</text>
+				<text contribution="{79F5A6B4-89E3-42ec-A9D0-072511836B55}" field="type" source="Steel Commuter Electric Train">鋼製通勤電車</text>
+				<text contribution="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}" field="name" source="Ise Shima Liner">伊勢志摩ライナー</text>
+				<text contribution="{9F65AF1F-FCB7-48a1-83FC-3A2BD7F057D5}" field="description" source="The first private-railway train capable of 130 km/h operation, built by Kintetsu. Strongly geared toward sightseeing Limited Express service, it features vibrant seating and a bright yellow-and-white livery. A glass cab partition allows passengers to enjoy front-view sightseeing. Fixed 6-car formation.">近鉄が製作した私鉄初の130km/h運転車両。観光特急としての性格が強く、座席は華やかでカラーリングも黄色に白とかなり明るい。運転室仕切りはガラスとなっていて前面展望を楽しめる。6両固定編成。</text>
+				<text contribution="{A02260C4-A40D-4d13-9C4C-AA1F5E7EC535}" field="name" source="Vista EX">ビスタEX</text>
+				<text contribution="{71DCD39C-9534-49d8-B055-AC8D561D20A7}" field="name" source="Series 21">シリーズ21</text>
+				<text contribution="{71DCD39C-9534-49d8-B055-AC8D561D20A7}" field="description" source="The initial production model of Series 21, Kintetsu's next-generation commuter train. Capable of through service onto the Kyoto Municipal Subway and operated interchangeably with the 3200 series.">近鉄の次世代通勤型車両、シリーズ21の先行投入車。京都市営地下鉄に乗り入れることができ、3200系と共通運用されている。</text>
+				<text contribution="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}" field="name" source="Series 21">シリーズ21</text>
+				<text contribution="{7CFEDA31-6B73-4e40-BA03-4B1DFB7BFCAB}" field="description" source="Kintetsu's next-generation commuter train. The 9020 series comes in 2-car formations and is used in 2+2 4-car sets or as auxiliary formations, occasionally coupling three sets together into 6-car trains.">近鉄の次世代通勤型車両。9020系は2両編成で、2+2の4両や付属編成として使用されるが、たまに3編成つないで6両ということも。</text>
+				<text contribution="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}" field="name" source="Series 21">シリーズ21</text>
+				<text contribution="{FBBCA305-EB52-4b8e-87F4-03FF8F84A98A}" field="description" source="Kintetsu's next-generation commuter train. Both the 9820 and 5820 series operate in 6-car formations and serve as the mainstay of the Nara and Kyoto Lines. The 9820 series features longitudinal seating, while the 5820 series is an L/C Car (convertible longitudinal/transverse seating).">近鉄の次世代通勤型車両。9820系と5820系はともに6両編成で、奈良・京都線の主力になっている。9820系はロングシート、5820系はL/Cカーである。</text>
+				<text contribution="{8D7AE30D-D12E-4208-A2DE-216CA85ECDF5}" field="description" source="A unique single 4-car trainset on Kintetsu, built in 1979 to test chopper control. Originally introduced in a 3+1-car formation, its Mc car was converted to an M car in 1991 to form a fixed 4-car formation.">近鉄に4両1編成だけ存在する、チョッパ制御試験のため1979年に製作された車両。3+1両で登場したが、1991年にMc車をM車化し4両固定編成化された。</text>
 			</locale>
 		</localizations>
 	</plug-in>

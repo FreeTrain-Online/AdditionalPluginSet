@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Nagoya Railroad</title>
-		<author>Namō</author>
+		<author>Namo</author>
 		<homepage>http://www.medias.co.jp/~bell8528/freetrain/</homepage>
 		<!-- 1600系先頭 -->
 		<contribution type="trainCar" id="{A0867E85-A539-4C26-BF3A-1C956A7ECB86-1}">
@@ -28,14 +28,14 @@
 		</contribution>
 		<contribution type="train" id="{A0867E85-A539-4C26-BF3A-1C956A7ECB86}">
 			<company>Nagoya Railroad</company>
-			<type>1600 series</type>
-			<name>パノラマSUPER</name>
+			<type>1600 Series</type>
+			<name>Panorama Super</name>
 			<speed>fast</speed>
-			<author>Namō</author>
-			<description>平成11年デビューした全車特別車の特急車両。
-車体は将来の速度向上に対応できるように、最高速度130km/hで運転できる性能を有し、曲線通過速度も向上できるよう当社初の空気ばねによる車体傾斜制御装置を導入している。
-また先頭部に自動幌連結装置を設置したことにより、通常3両の組成を連結して6両運転する場合でも車両間の自由な行き来が可能となった。
-車内は移動制約者の方にもご利用できる車イス対応の洋式便座トイレと座席を中間車に設けているのに加え、環境面でも省エネ型VVVF車両で、冷房装置の冷媒に代替フロンR407Cを使用するという、人にも地球にもやさしい特急車両である。</description>
+			<author>Namo</author>
+			<description>An all-First-Class Limited Express train that debuted in 1999.
+Designed to accommodate future speed increases, it is capable of running at a top speed of 130 km/h and introduces Meitetsu's first pneumatic-spring body tilting system to improve curve speeds.
+Automatic gangway couplers at the front ends allow passengers to walk freely between cars even when two standard 3-car formations are coupled for 6-car operation.
+Inside, the intermediate car features wheelchair-accessible seating and a Western-style restroom for passengers with reduced mobility. Environmentally friendly as well, it uses energy-saving VVVF control and R407C non-CFC refrigerant in its air conditioning, making it a Limited Express train kind to both people and the planet.</description>
 			<fare>750</fare>
 			<price>52500000</price>
 			<triprange>long</triprange>
@@ -60,17 +60,17 @@
 		</contribution>
 		<contribution type="train" id="{F346CBE8-313C-407E-9E80-92C7C2FC8E21}">
 			<company>Nagoya Railroad</company>
-			<type>KiHa 30 series</type>
+			<type>KiHa 30 Series</type>
 			<name />
 			<fare>400</fare>
 			<price>25000000</price>
 			<amenity>100</amenity>
 			<triprange>middle</triprange>
 			<speed>slow</speed>
-			<author>Namō</author>
-			<description>老朽化した初代LE-Carキハ10形の置換え用として、平成7年に増備された。
-キハ20形よりも車体をさらに大型化し、片側3扉の引き戸を採用、キハ20形同様一部の座席を収納式とするなど、ラッシュ対策を強化している。
-現在は、おもに三河線（猿投～西中金）のワンマン車で活躍中。</description>
+			<author>Namo</author>
+			<description>Built in 1995 to replace the aging first-generation LE-Car KiHa 10 railbuses.
+Featuring a larger body than the KiHa 20, three sliding doors per side, and retractable seats like the KiHa 20, it was designed with enhanced rush-hour capacity.
+It currently serves primarily in driver-only operation on the Mikawa Line (Sanage–Nishi-Nakagane).</description>
 			<composition>
 				<body carRef="{F346CBE8-313C-407E-9E80-92C7C2FC8E21-1}" />
 			</composition>
@@ -100,18 +100,18 @@
 		</contribution>
 		<contribution type="train" id="{FCD1F8A9-A797-4B4A-90F8-ABA865294302}">
 			<company>Nagoya Railroad</company>
-			<type>3500 series</type>
-			<name>通勤型 ECB CAr</name>
+			<type>3500 Series</type>
+			<name>Commuter ECB Car</name>
 			<speed>medium</speed>
-			<author>Namō</author>
+			<author>Namo</author>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
-			<description>通勤型6000系列車両（6000・6500・6800系）の後継車として平成５年に登場。
-VVVFインバータ制御・電気指令式ブレーキ・ワンハンドルマスコンの採用など、さまざまな新機軸が盛り込まれている。2M2T組成。
-車体は6500系後期車に準じているが、前面スカートや前照灯上の「ECB」のロゴなどで区別できる。
-片側3扉・オールロングシートの通勤型車両ながら、最高120km/hで走行でき、車内案内表示器も備えている。
-平成9年からは、この3500系をベースに客室の天井や窓、乗降扉などを高くした4両組成の3700系と、2両組成の3100系に継承された。</description>
+			<description>Introduced in 1993 as the successor to the 6000-family commuter EMUs (6000, 6500, and 6800 series).
+It incorporates numerous innovations such as VVVF inverter control, electric command brakes, and a single-handle master controller, in a 2M2T formation.
+While its body is based on the later 6500 series cars, it can be distinguished by its front skirt and the "ECB" logo above the headlights.
+Despite being an all-longitudinal-seat commuter train with three doors per side, it can run at up to 120 km/h and is equipped with interior passenger information displays.
+From 1997, it was succeeded by the 4-car 3700 series and 2-car 3100 series, based on the 3500 series with higher ceilings, windows, and passenger doors.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="前" ref="{FCD1F8A9-A797-4B4A-90F8-ABA865294302-1}" />
@@ -146,19 +146,19 @@ VVVFインバータ制御・電気指令式ブレーキ・ワンハンドルマ�
 		</contribution>
 		<contribution type="train" id="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02}">
 			<company>Nagoya Railroad</company>
-			<type>KiHa 8500 series</type>
-			<name>北アルプス</name>
+			<type>KiHa 8500 Series</type>
+			<name>Northern Alps</name>
 			<speed>fast</speed>
-			<author>Namō</author>
+			<author>Namo</author>
 			<fare>750</fare>
 			<price>52500000</price>
 			<triprange>long</triprange>
 			<amenity>120</amenity>
 			<author />
-			<description>キハ8500系はJR高山線直通の特急「北アルプス」で活躍していたキハ8000系の置き換えのために 1991(平成3)年に登場しました。
-足回りはJR東海のキハ85系と同一とし、車体の塗色や角の丸い側窓などに名鉄色を出しています。
-残念ながら2001年9月30日をもって「北アルプス」号は廃止された。
-2001年12月23～24日に渡って会津鉄道へ甲種回送され、2002年3月23日から「AIZUマウントエクスプレス」として活躍を開始している。</description>
+			<description>The KiHa 8500 series debuted in 1991 to replace the KiHa 8000 series operating on the Limited Express "Kita Alps" through service onto the JR Takayama Line.
+It shares the same underfloor equipment as JR Central's KiHa 85 series, while expressing Meitetsu's identity through its livery and rounded-corner side windows.
+Unfortunately, the "Kita Alps" service was discontinued on September 30, 2001.
+The trains were transferred by rail to Aizu Railway on December 23–24, 2001, and began operating as the "AIZU Mount Express" on March 23, 2002.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="前" ref="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02-1}" />
@@ -195,19 +195,19 @@ VVVFインバータ制御・電気指令式ブレーキ・ワンハンドルマ�
 		</contribution>
 		<contribution type="train" id="{21D61F4D-5671-4D8E-BB12-66327837F2D6}">
 			<company>Nagoya Railroad</company>
-			<type>6500 series</type>
-			<name>通勤型</name>
+			<type>6500 Series</type>
+			<name>Commuter</name>
 			<speed>medium</speed>
-			<author>Namō</author>
+			<author>Namo</author>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>105</amenity>
-			<description>6000系の発展型として界磁チョッパ・回生ブレーキを採用した省エネルギー車両として昭和59年にデビュー。2M2T組成。
-正面を非貫通型としてスタイルを一新したほか、扉の位置を先頭車と中間車を同一にして整列乗車に対応した。
-片側3扉のセミクロスシート車であるが、6000系のシートよりも大型化し居住性の向上を図った。
-平成元年の増備車からは前面を大型曲面ガラスに、側面を連続窓に変更するなど、大幅にモデルチェンジを行った。
-また、最終増備の2編成はラッシュ時の混雑緩和を考慮してオールロングシート車で登場した。
-さらに、セミクロスシート車については順次ロングシート化が予定されている。</description>
+			<description>Debuted in 1984 as an evolution of the 6000 series, featuring energy-saving field chopper control and regenerative braking in a 2M2T formation.
+It introduced a refreshed non-gangway front design and aligned door positions across end and intermediate cars for orderly boarding.
+Equipped with three doors per side and semi-transverse seating, its seats were enlarged compared to the 6000 series for improved comfort.
+Additional batches built from 1989 underwent a major redesign with large curved front glass and continuous side windows.
+The final two formations were delivered with all-longitudinal seating to ease rush-hour crowding.
+Moreover, the semi-transverse cars are scheduled to be progressively converted to longitudinal seating.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="前" ref="{21D61F4D-5671-4D8E-BB12-66327837F2D6-1}" />
@@ -242,19 +242,19 @@ VVVFインバータ制御・電気指令式ブレーキ・ワンハンドルマ�
 		</contribution>
 		<contribution type="train" id="{BF9616B6-B721-41C4-9011-D539211CF02D}">
 			<company>Nagoya Railroad</company>
-			<type>5700 series</type>
-			<name>急行</name>
+			<type>5700 Series</type>
+			<name>Express</name>
 			<speed>fast</speed>
-			<author>Namō</author>
+			<author>Namo</author>
 			<triprange>middle</triprange>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
-			<description>5700系は昭和61年、本線系の高速・急行用車両としてデビュー。
-車掌台側のガラスを大型のものにして「パノラマカー」以来の伝統である前面展望を確保している。
-片側2扉の転換クロスシート車でありながら1400mmの両開き扉を採用、出入口付近のスペースを広くしてラッシュ対策を考慮しているほか、扉付近に折りたたみの補助イスを設け、閑散時の着席率向上をはかっている。3M3Tまたは2M2T組成。 
-5系は5700系と同じ車体と、廃車となった初期のカルダン車5000・5200系の足まわりを組み合わせた車両として登場。
-制御装置は私鉄では初めての界磁添加励磁制御で、回生ブレーキ付。全M組成。順次新型台車に取り替え中。</description>
+			<description>The 5700 series debuted in 1986 for high-speed and Express services on the main line network.
+Its enlarged window on the conductor's side preserves the front-view tradition established by the "Panorama Car."
+Although it is a 2-door-per-side train with reversible transverse seats, it uses 1,400 mm double-leaf doors and wide vestibule areas for rush-hour crowds, plus folding auxiliary seats near the doors to boost seating capacity during off-peak hours. Built in 3M3T or 2M2T formations.
+The 5300 series was introduced combining the 5700 series body with the running gear of retired early Cardan-drive 5000 and 5200 series cars.
+It features the first separately excited field control system on a private railway, with regenerative braking in an all-motor formation, and is progressively receiving new bogies.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="前" ref="{BF9616B6-B721-41C4-9011-D539211CF02D-1}" />
@@ -290,16 +290,16 @@ VVVFインバータ制御・電気指令式ブレーキ・ワンハンドルマ�
 		</contribution>
 		<contribution type="train" id="{A0867E85-A539-4C26-BF3A-1C956A7ECB22}">
 			<company>Nagoya Railroad</company>
-			<type>2000 series</type>
-			<name>ミュースカイ</name>
+			<type>2000 Series</type>
+			<name>μSKY</name>
 			<speed>fast</speed>
-			<author>Namō</author>
+			<author>Namo</author>
 			<fare>750</fare>
 			<triprange>long</triprange>
 			<price>53000000</price>
 			<amenity>120</amenity>
-			<description>最高運転速度120km/h、中部国際空港－名古屋を28分台で結ぶ。
-最新技術で極上の座り心地を実現。また、各車に荷物置き場を配置するほか、座席にバリアフリー対応グリップを取り付けるなど、すべてにグローバルな設計。</description>
+			<description>With a maximum operating speed of 120 km/h, it connects Chubu Centrair International Airport and Nagoya in about 28 minutes.
+It uses the latest technology for supreme seating comfort and adopts a global-standard design throughout, including luggage racks in every car and barrier-free grab handles on the seats.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="前" ref="{A0867E85-A539-4C26-BF3A-1C956A7ECB22-1}" />
@@ -315,28 +315,63 @@ VVVFインバータ制御・電気指令式ブレーキ・ワンハンドルマ�
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Nagoya Railroad">名古屋鉄道</text>
-				<text field="author" source="Namō">なもー</text>
+				<text field="author" source="Namo">なもー</text>
 				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB86}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB86}" field="type" source="1600 series">1600系</text>
-				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB86}" field="author" source="Namō">なもー</text>
+				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB86}" field="type" source="1600 Series">1600系</text>
+				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB86}" field="author" source="Namo">なもー</text>
 				<text contribution="{F346CBE8-313C-407E-9E80-92C7C2FC8E21}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{F346CBE8-313C-407E-9E80-92C7C2FC8E21}" field="type" source="KiHa 30 series">キハ30系</text>
-				<text contribution="{F346CBE8-313C-407E-9E80-92C7C2FC8E21}" field="author" source="Namō">なもー</text>
+				<text contribution="{F346CBE8-313C-407E-9E80-92C7C2FC8E21}" field="type" source="KiHa 30 Series">キハ30系</text>
+				<text contribution="{F346CBE8-313C-407E-9E80-92C7C2FC8E21}" field="author" source="Namo">なもー</text>
 				<text contribution="{FCD1F8A9-A797-4B4A-90F8-ABA865294302}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{FCD1F8A9-A797-4B4A-90F8-ABA865294302}" field="type" source="3500 series">3500系</text>
-				<text contribution="{FCD1F8A9-A797-4B4A-90F8-ABA865294302}" field="author" source="Namō">なもー</text>
+				<text contribution="{FCD1F8A9-A797-4B4A-90F8-ABA865294302}" field="type" source="3500 Series">3500系</text>
+				<text contribution="{FCD1F8A9-A797-4B4A-90F8-ABA865294302}" field="author" source="Namo">なもー</text>
 				<text contribution="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02}" field="type" source="KiHa 8500 series">キハ8500系</text>
-				<text contribution="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02}" field="author" source="Namō">なもー</text>
+				<text contribution="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02}" field="type" source="KiHa 8500 Series">キハ8500系</text>
+				<text contribution="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02}" field="author" source="Namo">なもー</text>
 				<text contribution="{21D61F4D-5671-4D8E-BB12-66327837F2D6}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{21D61F4D-5671-4D8E-BB12-66327837F2D6}" field="type" source="6500 series">6500系</text>
-				<text contribution="{21D61F4D-5671-4D8E-BB12-66327837F2D6}" field="author" source="Namō">なもー</text>
+				<text contribution="{21D61F4D-5671-4D8E-BB12-66327837F2D6}" field="type" source="6500 Series">6500系</text>
+				<text contribution="{21D61F4D-5671-4D8E-BB12-66327837F2D6}" field="author" source="Namo">なもー</text>
 				<text contribution="{BF9616B6-B721-41C4-9011-D539211CF02D}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{BF9616B6-B721-41C4-9011-D539211CF02D}" field="type" source="5700 series">5700系</text>
-				<text contribution="{BF9616B6-B721-41C4-9011-D539211CF02D}" field="author" source="Namō">なもー</text>
+				<text contribution="{BF9616B6-B721-41C4-9011-D539211CF02D}" field="type" source="5700 Series">5700系</text>
+				<text contribution="{BF9616B6-B721-41C4-9011-D539211CF02D}" field="author" source="Namo">なもー</text>
 				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB22}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
-				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB22}" field="type" source="2000 series">2000系</text>
-				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB22}" field="author" source="Namō">なもー</text>
+				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB22}" field="type" source="2000 Series">2000系</text>
+				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB22}" field="author" source="Namo">なもー</text>
+				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB86}" field="name" source="Panorama Super">パノラマSUPER</text>
+				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB86}" field="description" source="An all-First-Class Limited Express train that debuted in 1999.&#10;Designed to accommodate future speed increases, it is capable of running at a top speed of 130 km/h and introduces Meitetsu's first pneumatic-spring body tilting system to improve curve speeds.&#10;Automatic gangway couplers at the front ends allow passengers to walk freely between cars even when two standard 3-car formations are coupled for 6-car operation.&#10;Inside, the intermediate car features wheelchair-accessible seating and a Western-style restroom for passengers with reduced mobility. Environmentally friendly as well, it uses energy-saving VVVF control and R407C non-CFC refrigerant in its air conditioning, making it a Limited Express train kind to both people and the planet.">平成11年デビューした全車特別車の特急車両。
+車体は将来の速度向上に対応できるように、最高速度130km/hで運転できる性能を有し、曲線通過速度も向上できるよう当社初の空気ばねによる車体傾斜制御装置を導入している。
+また先頭部に自動幌連結装置を設置したことにより、通常3両の組成を連結して6両運転する場合でも車両間の自由な行き来が可能となった。
+車内は移動制約者の方にもご利用できる車イス対応の洋式便座トイレと座席を中間車に設けているのに加え、環境面でも省エネ型VVVF車両で、冷房装置の冷媒に代替フロンR407Cを使用するという、人にも地球にもやさしい特急車両である。</text>
+				<text contribution="{F346CBE8-313C-407E-9E80-92C7C2FC8E21}" field="description" source="Built in 1995 to replace the aging first-generation LE-Car KiHa 10 railbuses.&#10;Featuring a larger body than the KiHa 20, three sliding doors per side, and retractable seats like the KiHa 20, it was designed with enhanced rush-hour capacity.&#10;It currently serves primarily in driver-only operation on the Mikawa Line (Sanage–Nishi-Nakagane).">老朽化した初代LE-Carキハ10形の置換え用として、平成7年に増備された。
+キハ20形よりも車体をさらに大型化し、片側3扉の引き戸を採用、キハ20形同様一部の座席を収納式とするなど、ラッシュ対策を強化している。
+現在は、おもに三河線（猿投～西中金）のワンマン車で活躍中。</text>
+				<text contribution="{FCD1F8A9-A797-4B4A-90F8-ABA865294302}" field="name" source="Commuter ECB Car">通勤型 ECB CAr</text>
+				<text contribution="{FCD1F8A9-A797-4B4A-90F8-ABA865294302}" field="description" source='Introduced in 1993 as the successor to the 6000-family commuter EMUs (6000, 6500, and 6800 series).&#10;It incorporates numerous innovations such as VVVF inverter control, electric command brakes, and a single-handle master controller, in a 2M2T formation.&#10;While its body is based on the later 6500 series cars, it can be distinguished by its front skirt and the "ECB" logo above the headlights.&#10;Despite being an all-longitudinal-seat commuter train with three doors per side, it can run at up to 120 km/h and is equipped with interior passenger information displays.&#10;From 1997, it was succeeded by the 4-car 3700 series and 2-car 3100 series, based on the 3500 series with higher ceilings, windows, and passenger doors.'>通勤型6000系列車両（6000・6500・6800系）の後継車として平成５年に登場。
+VVVFインバータ制御・電気指令式ブレーキ・ワンハンドルマスコンの採用など、さまざまな新機軸が盛り込まれている。2M2T組成。
+車体は6500系後期車に準じているが、前面スカートや前照灯上の「ECB」のロゴなどで区別できる。
+片側3扉・オールロングシートの通勤型車両ながら、最高120km/hで走行でき、車内案内表示器も備えている。
+平成9年からは、この3500系をベースに客室の天井や窓、乗降扉などを高くした4両組成の3700系と、2両組成の3100系に継承された。</text>
+				<text contribution="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02}" field="name" source="Northern Alps">北アルプス</text>
+				<text contribution="{AAC51152-3B8F-40D5-BAA9-DD569FD29F02}" field="description" source="The KiHa 8500 series debuted in 1991 to replace the KiHa 8000 series operating on the Limited Express &quot;Kita Alps&quot; through service onto the JR Takayama Line.&#10;It shares the same underfloor equipment as JR Central's KiHa 85 series, while expressing Meitetsu's identity through its livery and rounded-corner side windows.&#10;Unfortunately, the &quot;Kita Alps&quot; service was discontinued on September 30, 2001.&#10;The trains were transferred by rail to Aizu Railway on December 23–24, 2001, and began operating as the &quot;AIZU Mount Express&quot; on March 23, 2002.">キハ8500系はJR高山線直通の特急「北アルプス」で活躍していたキハ8000系の置き換えのために 1991(平成3)年に登場しました。
+足回りはJR東海のキハ85系と同一とし、車体の塗色や角の丸い側窓などに名鉄色を出しています。
+残念ながら2001年9月30日をもって「北アルプス」号は廃止された。
+2001年12月23～24日に渡って会津鉄道へ甲種回送され、2002年3月23日から「AIZUマウントエクスプレス」として活躍を開始している。</text>
+				<text contribution="{21D61F4D-5671-4D8E-BB12-66327837F2D6}" field="name" source="Commuter">通勤型</text>
+				<text contribution="{21D61F4D-5671-4D8E-BB12-66327837F2D6}" field="description" source="Debuted in 1984 as an evolution of the 6000 series, featuring energy-saving field chopper control and regenerative braking in a 2M2T formation.&#10;It introduced a refreshed non-gangway front design and aligned door positions across end and intermediate cars for orderly boarding.&#10;Equipped with three doors per side and semi-transverse seating, its seats were enlarged compared to the 6000 series for improved comfort.&#10;Additional batches built from 1989 underwent a major redesign with large curved front glass and continuous side windows.&#10;The final two formations were delivered with all-longitudinal seating to ease rush-hour crowding.&#10;Moreover, the semi-transverse cars are scheduled to be progressively converted to longitudinal seating.">6000系の発展型として界磁チョッパ・回生ブレーキを採用した省エネルギー車両として昭和59年にデビュー。2M2T組成。
+正面を非貫通型としてスタイルを一新したほか、扉の位置を先頭車と中間車を同一にして整列乗車に対応した。
+片側3扉のセミクロスシート車であるが、6000系のシートよりも大型化し居住性の向上を図った。
+平成元年の増備車からは前面を大型曲面ガラスに、側面を連続窓に変更するなど、大幅にモデルチェンジを行った。
+また、最終増備の2編成はラッシュ時の混雑緩和を考慮してオールロングシート車で登場した。
+さらに、セミクロスシート車については順次ロングシート化が予定されている。</text>
+				<text contribution="{BF9616B6-B721-41C4-9011-D539211CF02D}" field="name" source="Express">急行</text>
+				<text contribution="{BF9616B6-B721-41C4-9011-D539211CF02D}" field="description" source="The 5700 series debuted in 1986 for high-speed and Express services on the main line network.&#10;Its enlarged window on the conductor's side preserves the front-view tradition established by the &quot;Panorama Car.&quot;&#10;Although it is a 2-door-per-side train with reversible transverse seats, it uses 1,400 mm double-leaf doors and wide vestibule areas for rush-hour crowds, plus folding auxiliary seats near the doors to boost seating capacity during off-peak hours. Built in 3M3T or 2M2T formations.&#10;The 5300 series was introduced combining the 5700 series body with the running gear of retired early Cardan-drive 5000 and 5200 series cars.&#10;It features the first separately excited field control system on a private railway, with regenerative braking in an all-motor formation, and is progressively receiving new bogies.">5700系は昭和61年、本線系の高速・急行用車両としてデビュー。
+車掌台側のガラスを大型のものにして「パノラマカー」以来の伝統である前面展望を確保している。
+片側2扉の転換クロスシート車でありながら1400mmの両開き扉を採用、出入口付近のスペースを広くしてラッシュ対策を考慮しているほか、扉付近に折りたたみの補助イスを設け、閑散時の着席率向上をはかっている。3M3Tまたは2M2T組成。 
+5系は5700系と同じ車体と、廃車となった初期のカルダン車5000・5200系の足まわりを組み合わせた車両として登場。
+制御装置は私鉄では初めての界磁添加励磁制御で、回生ブレーキ付。全M組成。順次新型台車に取り替え中。</text>
+				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB22}" field="name" source="μSKY">ミュースカイ</text>
+				<text contribution="{A0867E85-A539-4C26-BF3A-1C956A7ECB22}" field="description" source="With a maximum operating speed of 120 km/h, it connects Chubu Centrair International Airport and Nagoya in about 28 minutes.&#10;It uses the latest technology for supreme seating comfort and adopts a global-standard design throughout, including luggage racks in every car and barrier-free grab handles on the seats.">最高運転速度120km/h、中部国際空港－名古屋を28分台で結ぶ。
+最新技術で極上の座り心地を実現。また、各車に荷物置き場を配置するほか、座席にバリアフリー対応グリップを取り付けるなど、すべてにグローバルな設計。</text>
 			</locale>
 		</localizations>
 	</plug-in>

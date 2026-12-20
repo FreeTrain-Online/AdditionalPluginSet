@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki002-001}">
-			<group>高架駅舎01(本体)</group>
+			<group>Elevated Station Building 01 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -20,7 +20,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki002-002}">
-			<group>高架駅舎01(本体)</group>
+			<group>Elevated Station Building 01 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -31,7 +31,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki002-003}">
-			<group>高架駅舎01(本体)</group>
+			<group>Elevated Station Building 01 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -42,7 +42,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki002-004}">
-			<group>高架駅舎01(本体)</group>
+			<group>Elevated Station Building 01 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -58,7 +58,7 @@
 			</picture>
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki002-005}">
-			<group>高架駅舎01(本体)</group>
+			<group>Elevated Station Building 01 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -69,7 +69,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki002-006}">
-			<group>高架駅舎01(本体)</group>
+			<group>Elevated Station Building 01 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -80,7 +80,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki002-007}">
-			<group>高架駅舎01(本体)</group>
+			<group>Elevated Station Building 01 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -91,7 +91,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{474B8BFD-rk001-eki002-008}">
-			<group>高架駅舎01(本体)</group>
+			<group>Elevated Station Building 01 (Main)</group>
 			<price>2000000</price>
 			<height>1</height>
 			<operationCost>10</operationCost>
@@ -107,7 +107,7 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-001}">
-			<name>高架駅舎屋根1</name>
+			<name>Elevated Station Building Roof 1</name>
 			<sprite>
 				<picture ref="{474B8BFD-rk001-eki002-cg-ya-001}" />
 			</sprite>
@@ -119,7 +119,7 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-002}">
-			<name>高架駅舎屋根2</name>
+			<name>Elevated Station Building Roof 2</name>
 			<sprite>
 				<picture ref="{474B8BFD-rk001-eki002-cg-ya-002}" />
 			</sprite>
@@ -131,7 +131,7 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-003}">
-			<name>高架駅舎屋根3</name>
+			<name>Elevated Station Building Roof 3</name>
 			<sprite>
 				<picture ref="{474B8BFD-rk001-eki002-cg-ya-003}" />
 			</sprite>
@@ -143,7 +143,7 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-004}">
-			<name>高架駅舎屋根4</name>
+			<name>Elevated Station Building Roof 4</name>
 			<sprite>
 				<picture ref="{474B8BFD-rk001-eki002-cg-ya-004}" />
 			</sprite>
@@ -155,7 +155,7 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-005}">
-			<name>高架駅舎屋根5</name>
+			<name>Elevated Station Building Roof 5</name>
 			<sprite>
 				<picture ref="{474B8BFD-rk001-eki002-cg-ya-005}" />
 			</sprite>
@@ -167,7 +167,7 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-006}">
-			<name>高架駅舎屋根6</name>
+			<name>Elevated Station Building Roof 6</name>
 			<sprite>
 				<picture ref="{474B8BFD-rk001-eki002-cg-ya-006}" />
 			</sprite>
@@ -179,7 +179,7 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-007}">
-			<name>高架駅舎屋根7</name>
+			<name>Elevated Station Building Roof 7</name>
 			<sprite>
 				<picture ref="{474B8BFD-rk001-eki002-cg-ya-007}" />
 			</sprite>
@@ -191,21 +191,21 @@
 			</picture>
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-008}">
-			<name>高架駅舎屋根8</name>
+			<name>Elevated Station Building Roof 8</name>
 			<sprite>
 				<picture ref="{474B8BFD-rk001-eki002-cg-ya-008}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-009}">
-			<name>高架駅舎屋根A</name>
+			<name>Elevated Station Building Roof A</name>
 			<sprite>
 				<picture src="kouka-e-ya-009a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{474B8BFD-rk001-eki002-yane-010}">
-			<name>高架駅舎屋根B</name>
+			<name>Elevated Station Building Roof B</name>
 			<sprite>
 				<picture src="kouka-e-ya-010a.png" />
 			</sprite>
@@ -215,6 +215,24 @@
 			<locale lang="ja">
 				<text field="title" source="Station Buildings">駅舎プラグイン</text>
 				<text field="author" source="Hanabishi">花菱</text>
+				<text contribution="{474B8BFD-rk001-eki002-001}" field="group" source="Elevated Station Building 01 (Main)">高架駅舎01(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki002-002}" field="group" source="Elevated Station Building 01 (Main)">高架駅舎01(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki002-003}" field="group" source="Elevated Station Building 01 (Main)">高架駅舎01(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki002-004}" field="group" source="Elevated Station Building 01 (Main)">高架駅舎01(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki002-005}" field="group" source="Elevated Station Building 01 (Main)">高架駅舎01(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki002-006}" field="group" source="Elevated Station Building 01 (Main)">高架駅舎01(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki002-007}" field="group" source="Elevated Station Building 01 (Main)">高架駅舎01(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki002-008}" field="group" source="Elevated Station Building 01 (Main)">高架駅舎01(本体)</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-001}" field="name" source="Elevated Station Building Roof 1">高架駅舎屋根1</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-002}" field="name" source="Elevated Station Building Roof 2">高架駅舎屋根2</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-003}" field="name" source="Elevated Station Building Roof 3">高架駅舎屋根3</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-004}" field="name" source="Elevated Station Building Roof 4">高架駅舎屋根4</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-005}" field="name" source="Elevated Station Building Roof 5">高架駅舎屋根5</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-006}" field="name" source="Elevated Station Building Roof 6">高架駅舎屋根6</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-007}" field="name" source="Elevated Station Building Roof 7">高架駅舎屋根7</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-008}" field="name" source="Elevated Station Building Roof 8">高架駅舎屋根8</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-009}" field="name" source="Elevated Station Building Roof A">高架駅舎屋根A</text>
+				<text contribution="{474B8BFD-rk001-eki002-yane-010}" field="name" source="Elevated Station Building Roof B">高架駅舎屋根B</text>
 			</locale>
 		</localizations>
 	</plug-in>

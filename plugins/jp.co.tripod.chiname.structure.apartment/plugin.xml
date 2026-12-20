@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>アパート</title>
+		<title>Apartments</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{51C14811-A4AD-4251-C477-EA063A504AAD}">
@@ -25,8 +25,8 @@
 		</contribution>
 		<!-- white -->
 		<contribution type="GenericStructure" id="{0916B378-8A3F-4DD3-C477-568137E44244}-00">
-			<group>低層アパート</group>
-			<design>非常階段付き</design>
+			<group>Low height apartment</group>
+			<design>With emergency staircase</design>
 			<structure>
 				<category byid="0103" />
 			</structure>
@@ -59,8 +59,8 @@
 			<category byid="0103" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0916B378-8A3F-4DD3-C477-568137E44244}-04">
-			<group>低層アパート</group>
-			<design>非常階段付き</design>
+			<group>Low height apartment</group>
+			<design>With emergency staircase</design>
 			<structure>
 				<category byid="0103" />
 			</structure>
@@ -93,7 +93,7 @@
 			<category byid="0103" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0916B378-8A3F-4DD3-C477-568137E44244}-08">
-			<group>低層アパート</group>
+			<group>Low height apartment</group>
 			<structure>
 				<category byid="0103" />
 			</structure>
@@ -126,7 +126,7 @@
 			<category byid="0103" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0916B378-8A3F-4DD3-C477-568137E44244}-12">
-			<group>低層アパート</group>
+			<group>Low height apartment</group>
 			<structure>
 				<category byid="0103" />
 			</structure>
@@ -159,8 +159,8 @@
 			<category byid="0103" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0916B378-8A3F-4DD3-C477-568137E44244}-20">
-			<group>60年代アパート</group>
-			<design>非常階段付き</design>
+			<group>1960s apartment</group>
+			<design>With emergency staircase</design>
 			<structure>
 				<category byid="0103" />
 			</structure>
@@ -193,8 +193,8 @@
 			<category byid="0103" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0916B378-8A3F-4DD3-C477-568137E44244}-24">
-			<group>60年代アパート</group>
-			<design>非常階段付き</design>
+			<group>1960s apartment</group>
+			<design>With emergency staircase</design>
 			<structure>
 				<category byid="0103" />
 			</structure>
@@ -227,7 +227,7 @@
 			<category byid="0103" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0916B378-8A3F-4DD3-C477-568137E44244}-28">
-			<group>60年代アパート</group>
+			<group>1960s apartment</group>
 			<structure>
 				<category byid="0103" />
 			</structure>
@@ -260,7 +260,7 @@
 			<category byid="0103" />
 		</contribution>
 		<contribution type="GenericStructure" id="{0916B378-8A3F-4DD3-C477-568137E44244}-32">
-			<group>60年代アパート</group>
+			<group>1960s apartment</group>
 			<structure>
 				<category byid="0103" />
 			</structure>
@@ -295,6 +295,19 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Apartments">アパート</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-00" field="group" source="Low height apartment">低層アパート</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-00" field="design" source="With emergency staircase">非常階段付き</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-04" field="group" source="Low height apartment">低層アパート</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-04" field="design" source="With emergency staircase">非常階段付き</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-08" field="group" source="Low height apartment">低層アパート</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-12" field="group" source="Low height apartment">低層アパート</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-20" field="group" source="1960s apartment">60年代アパート</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-20" field="design" source="With emergency staircase">非常階段付き</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-24" field="group" source="1960s apartment">60年代アパート</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-24" field="design" source="With emergency staircase">非常階段付き</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-28" field="group" source="1960s apartment">60年代アパート</text>
+				<text contribution="{0916B378-8A3F-4DD3-C477-568137E44244}-32" field="group" source="1960s apartment">60年代アパート</text>
 			</locale>
 		</localizations>
 	</plug-in>

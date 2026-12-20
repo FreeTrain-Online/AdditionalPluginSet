@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>工場その２</title>
+		<title>Factories 2</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{25229E91-5548-468B-C477-3D2DC45327B5}">
@@ -13,8 +13,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-00">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>扉ありＡ</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Door A</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -50,8 +50,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-01">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>扉ありＢ</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Door B</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -87,8 +87,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-02">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>換気口つき</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Ventilators on roof</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -124,8 +124,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-03">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>手前側面</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Near side</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -161,8 +161,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-04">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>手前側面扉付き</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Near side with door</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -198,8 +198,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-05">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>奥側面</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Far side</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -235,8 +235,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-06">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>背面</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Rear</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -272,8 +272,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-07">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>かど</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Corner</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -309,8 +309,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-08">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>かど</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Corner</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -346,8 +346,8 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-09">
-			<group>工場屋舎(鋸屋根)</group>
-			<design>搬(入/出)口</design>
+			<group>Factory building (sawtooth roof)</group>
+			<design>Delivery entrance</design>
 			<price>50000000</price>
 			<structure>
 				<category byid="2101" />
@@ -385,6 +385,27 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Factories 2">工場その２</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-00" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-00" field="design" source="Door A">扉ありＡ</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-01" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-01" field="design" source="Door B">扉ありＢ</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-02" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-02" field="design" source="Ventilators on roof">換気口つき</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-03" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-03" field="design" source="Near side">手前側面</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-04" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-04" field="design" source="Near side with door">手前側面扉付き</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-05" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-05" field="design" source="Far side">奥側面</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-06" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-06" field="design" source="Rear">背面</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-07" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-07" field="design" source="Corner">かど</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-08" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-08" field="design" source="Corner">かど</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-09" field="group" source="Factory building (sawtooth roof)">工場屋舎(鋸屋根)</text>
+				<text contribution="{6DC0B940-3DD3-45DF-A67C-2A633C466036}-09" field="design" source="Delivery entrance">搬(入/出)口</text>
 			</locale>
 		</localizations>
 	</plug-in>

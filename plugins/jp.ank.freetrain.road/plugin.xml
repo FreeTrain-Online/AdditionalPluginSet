@@ -1,28 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Ballast</title>
-		<author>あむ～ん如月</author>
+		<author>Amun Kisaragi</author>
 		<homepage>http://www5d.biglobe.ne.jp/~misumaru/</homepage>
 		<!-- スペシャルサンクス 綾瀬様 (ドット絵のオリジナルデータ) -->
 		<contribution type="road" id="{FreeTrain-Amoon-Kisaragi-RoadImg-Siba3}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>バラスト(灰)</name>
-			<description>バラスト(灰)</description>
+			<name>Ballast (Gray)</name>
+			<description>Ballast (gray)</description>
 			<picture src="road_siba3.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{FreeTrain-Amoon-Kisaragi-RoadImg-Siba2}">
 			<class name="freetrain.contributions.road.A3RoadContribution" />
 			<style name="railballast" />
-			<name>バラスト(茶)</name>
-			<description>バラスト(茶)</description>
+			<name>Ballast (Brown)</name>
+			<description>Ballast (brown)</description>
 			<picture src="road_siba2.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Ballast">バラスト</text>
+				<text field="author" source="Amun Kisaragi">あむ～ん如月</text>
+				<text contribution="{FreeTrain-Amoon-Kisaragi-RoadImg-Siba3}" field="name" source="Ballast (Gray)">バラスト(灰)</text>
+				<text contribution="{FreeTrain-Amoon-Kisaragi-RoadImg-Siba3}" field="description" source="Ballast (gray)">バラスト(灰)</text>
+				<text contribution="{FreeTrain-Amoon-Kisaragi-RoadImg-Siba2}" field="name" source="Ballast (Brown)">バラスト(茶)</text>
+				<text contribution="{FreeTrain-Amoon-Kisaragi-RoadImg-Siba2}" field="description" source="Ballast (brown)">バラスト(茶)</text>
 			</locale>
 		</localizations>
 	</plug-in>

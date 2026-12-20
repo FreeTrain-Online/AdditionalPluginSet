@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>E721系パック</title>
+    <title>E721 Series Pack</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- E721系先頭車 -->
@@ -48,9 +48,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC-B-E721}">
       <company>JR East</company>
       <type>E721 series</type>
-      <name>東北本線･常磐線など</name>
+      <name>Tohoku Main Line, Joban Line, etc.</name>
       <author>Kita no Kisha-ya</author>
-      <description>旧式化した仙台地区の急行型車両置き換えのため製造された車両。</description>
+      <description>Built to replace aging express-type rolling stock in the Sendai area.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>110</amenity>
@@ -69,9 +69,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC-B-E721500}">
       <company>JR East</company>
       <type>E721-500 series</type>
-      <name>仙台空港線</name>
+      <name>Sendai Airport Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>仙台空港線の開業に合わせて製造された車両。0番台に比べ空港アクセス鉄道としてのさまざまな改良が施されている。</description>
+      <description>Built for the opening of the Sendai Airport Line. Compared to the 0 subseries, it features various improvements tailored for airport access service.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>110</amenity>
@@ -88,11 +88,11 @@
       </config>
     </contribution>
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC-B-SAT721}">
-      <company>仙台空港鉄道</company>
+      <company>Sendai Airport Transit</company>
       <type>SAT721 series</type>
-      <name>仙台空港線</name>
+      <name>Sendai Airport Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>仙台空港線の開業に合わせて製造された車両。塗装以外はJRのE721系500番台とほぼ同仕様である。</description>
+      <description>Built for the opening of the Sendai Airport Line. Aside from its livery, it has virtually the same specifications as JR's E721 series 500 subseries.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>110</amenity>
@@ -119,6 +119,14 @@
         <text contribution="{669D5BDE-23F1-43BD-AC-B-E721500}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
         <text contribution="{669D5BDE-23F1-43BD-AC-B-SAT721}" field="type" source="SAT721 series">SAT721系</text>
         <text contribution="{669D5BDE-23F1-43BD-AC-B-SAT721}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="E721 Series Pack">E721系パック</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-E721}" field="name" source="Tohoku Main Line, Joban Line, etc.">東北本線･常磐線など</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-E721}" field="description" source="Built to replace aging express-type rolling stock in the Sendai area.">旧式化した仙台地区の急行型車両置き換えのため製造された車両。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-E721500}" field="name" source="Sendai Airport Line">仙台空港線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-E721500}" field="description" source="Built for the opening of the Sendai Airport Line. Compared to the 0 subseries, it features various improvements tailored for airport access service.">仙台空港線の開業に合わせて製造された車両。0番台に比べ空港アクセス鉄道としてのさまざまな改良が施されている。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-SAT721}" field="name" source="Sendai Airport Line">仙台空港線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-SAT721}" field="description" source="Built for the opening of the Sendai Airport Line. Aside from its livery, it has virtually the same specifications as JR's E721 series 500 subseries.">仙台空港線の開業に合わせて製造された車両。塗装以外はJRのE721系500番台とほぼ同仕様である。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-SAT721}" field="company" source="Sendai Airport Transit">仙台空港鉄道</text>
       </locale>
     </localizations>
   </plug-in>

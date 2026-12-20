@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Railway Facilities</title>
+		<title>Railroad facilities</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RailStructureImg-AmarubeBridge}">
 			<picture src="amarube.png" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-AmarubeBridge-1}">
-			<group>餘部鉄橋</group>
+			<group>Amarube iron bridge</group>
 			<price>10000000</price>
 			<size>3,1</size>
 			<height>5</height>
@@ -18,7 +18,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-AmarubeBridge-2}">
-			<group>餘部鉄橋</group>
+			<group>Amarube iron bridge</group>
 			<price>10000000</price>
 			<size>1,3</size>
 			<height>5</height>
@@ -30,8 +30,10 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Railway Facilities">鉄道施設プラグイン</text>
+				<text field="title" source="Railroad facilities">鉄道施設プラグイン</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-AmarubeBridge-1}" field="group" source="Amarube iron bridge">餘部鉄橋</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-AmarubeBridge-2}" field="group" source="Amarube iron bridge">餘部鉄橋</text>
 			</locale>
 		</localizations>
 	</plug-in>

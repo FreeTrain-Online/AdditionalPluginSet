@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>新幹線セット</title>
+    <title>Shinkansen Set</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- N700系先頭車 -->
@@ -106,7 +106,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-N700CE}">
       <company>JR Central</company>
       <type>N700 series</type>
-      <name>のぞみ</name>
+      <name>Nozomi</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>5600000</price>
@@ -123,7 +123,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-N700WE}">
       <company>JR West</company>
       <type>N700 series</type>
-      <name>のぞみ</name>
+      <name>Nozomi</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>56000000</price>
@@ -140,7 +140,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-N700WS}">
       <company>JR West</company>
       <type>N700-7000 series</type>
-      <name>さくら･みずほ</name>
+      <name>Sakura / Mizuho</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>54000000</price>
@@ -157,7 +157,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-N700KS}">
       <company>JR Kyushu</company>
       <type>N700-7000 series</type>
-      <name>さくら･みずほ</name>
+      <name>Sakura / Mizuho</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>54000000</price>
@@ -174,7 +174,7 @@
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-E5}">
       <company>JR East</company>
       <type>E5 series</type>
-      <name>はやぶさ</name>
+      <name>Hayabusa</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <price>60000000</price>
@@ -207,8 +207,8 @@
     </contribution>
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-E5E6}">
       <company>JR East</company>
-      <type>E5系+E6系</type>
-      <name>はやぶさ+こまち</name>
+      <type>E5 series + E6 series</type>
+      <name>Hayabusa + Komachi</name>
       <author>Kita no Kisha-ya</author>
       <description />
       <fare>1200</fare>
@@ -252,6 +252,14 @@
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-E6}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-E5E6}" field="company" source="JR East">JR東日本</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B-E5E6}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Shinkansen Set">新幹線セット</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-N700CE}" field="name" source="Nozomi">のぞみ</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-N700WE}" field="name" source="Nozomi">のぞみ</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-N700WS}" field="name" source="Sakura / Mizuho">さくら･みずほ</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-N700KS}" field="name" source="Sakura / Mizuho">さくら･みずほ</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-E5}" field="name" source="Hayabusa">はやぶさ</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E5E6}" field="name" source="Hayabusa + Komachi">はやぶさ+こまち</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-E5E6}" field="type" source="E5 series + E6 series">E5系+E6系</text>
       </locale>
     </localizations>
   </plug-in>

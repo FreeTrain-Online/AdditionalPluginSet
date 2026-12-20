@@ -7,7 +7,7 @@
       <picture src="image01.png" />
     </contribution>
     <contribution type="commercial" id="{1EBA4A26-C35D-4209-9C71-AA9B1237C14C}">
-      <group>テクノガーデンビル</group>
+      <group>Techno Garden Building</group>
       <price>1000000000</price>
       <size>2,4</size>
       <height>10</height>
@@ -18,10 +18,10 @@
         <class name="freetrain.contributions.population.OfficePopulation" />
         <base>2200</base>
       </population>
-      <category byid="00" />
+      <category byid="1101" />
     </contribution>
     <contribution type="commercial" id="{1EBA4A26-C35D-4209-9C71-AA9B1237C14A}">
-      <group>テクノガーデンビル</group>
+      <group>Techno Garden Building</group>
       <price>10000000000</price>
       <size>4,2</size>
       <height>10</height>
@@ -33,12 +33,14 @@
         <base>2200</base>
       </population>
       <computerCannotBuild />
-      <category byid="00" />
+      <category byid="1101" />
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="title" source="Buildings">建物プラグイン</text>
         <text field="author" source="Shibayama Oyakata">柴山親方</text>
+        <text contribution="{1EBA4A26-C35D-4209-9C71-AA9B1237C14C}" field="group" source="Techno Garden Building">テクノガーデンビル</text>
+        <text contribution="{1EBA4A26-C35D-4209-9C71-AA9B1237C14A}" field="group" source="Techno Garden Building">テクノガーデンビル</text>
       </locale>
     </localizations>
   </plug-in>

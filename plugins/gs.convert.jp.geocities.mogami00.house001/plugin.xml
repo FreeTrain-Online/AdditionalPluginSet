@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>建物総合コンバート　モガミ</title>
+    <title>Generic Structure Conversion: Mogami</title>
     <author>Riorio</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
     <depend on="jp.geocities.mogami00.house001" />
@@ -169,6 +169,7 @@
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-5gs" field="group" source="Detached house">一戸建て</text>
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-6gs" field="group" source="Detached house">一戸建て</text>
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-7gs" field="group" source="Detached house">一戸建て</text>
+        <text field="title" source="Generic Structure Conversion: Mogami">建物総合コンバート　モガミ</text>
       </locale>
     </localizations>
   </plug-in>

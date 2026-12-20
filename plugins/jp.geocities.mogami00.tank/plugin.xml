@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>戦車</title>
+    <title>Tank</title>
     <author>Mogami</author>
     <homepage>http://www.geocities.jp/mogami00/Kamikazekensetu.html</homepage>
     <contribution type="picture" id="{7A1D7E15-8345-43EB-8D31-F9D26ECCBFBB}">
       <picture src="tank.png" />
     </contribution>
     <contribution type="commercial" id="{FE61055B-ACE7-4E6D-B10F-C73DDA698A2B}">
-      <group>戦車</group>
+      <group>Tank</group>
       <price>10000000</price>
       <size>1,1</size>
       <structure>
@@ -21,11 +21,13 @@
       <sprite origin="0,0" offset="5">
         <picture ref="{7A1D7E15-8345-43EB-8D31-F9D26ECCBFBB}" />
       </sprite>
-      <category byid="00" />
+      <category byid="9910" />
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Mogami">モガミ</text>
+        <text field="title" source="Tank">戦車</text>
+        <text contribution="{FE61055B-ACE7-4E6D-B10F-C73DDA698A2B}" field="group" source="Tank">戦車</text>
       </locale>
     </localizations>
   </plug-in>

@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-tutaya008-001}">
-			<name>音楽ホール</name>
+			<name>Concert Hall</name>
 			<price>36000000</price>
 			<size>3,2</size>
 			<height>2</height>
@@ -17,7 +17,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>200</base>
 			</population>
-			<design>音楽ホール</design>
+			<design>Concert hall</design>
 			<structure>
 				<category byid="5035" />
 			</structure>
@@ -33,6 +33,8 @@
 			<locale lang="ja">
 				<text field="title" source="Building Set">建物セット</text>
 				<text field="author" source="Rekka">烈火</text>
+				<text contribution="{rk-tateya-tutaya008-001}" field="name" source="Concert Hall">音楽ホール</text>
+				<text contribution="{rk-tateya-tutaya008-001}" field="design" source="Concert hall">音楽ホール</text>
 			</locale>
 		</localizations>
 	</plug-in>

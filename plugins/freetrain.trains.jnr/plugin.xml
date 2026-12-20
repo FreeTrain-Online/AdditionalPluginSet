@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>国電プラグイン</title>
+		<title>JNR Electric Trains Plugin</title>
 		<author>--</author>
 		<homepage>--</homepage>
 		<!-- 80系湘南型電車 大糸色-->
@@ -70,15 +70,11 @@
 			<seatedcapacity>89</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{8B8C5CB2-T80-43a5-ooito-4528788BF74E}">
-			<company>Former Japanese National Railways</company>
-			<type>80系電車</type>
-			<name>80系大糸線色</name>
+			<company>Japanese National Railways</company>
+			<type>80 Series Electric Train</type>
+			<name>80 Series Oito Line Colors</name>
 			<author>--</author>
-			<description>
-			80系の大糸線で使われていたスカイブルーの塗装です。
-			実際は大糸線の80系はクモユニ810003のみの在籍で、旧型電車と共に運行されていました。
-			
-		</description>
+			<description>80 Series painted in Oito Line colors. The Oito Line 80 Series was in fact only registered in KuMoYuNi 81003 and used together with older electric trains.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -96,12 +92,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{8B8C5CB2-T80-43a5-kansai-4528788BF74E}">
-			<company>Former Japanese National Railways</company>
-			<type>80系電車</type>
-			<name>マーブル色</name>
+			<company>Japanese National Railways</company>
+			<type>80 Series Electric Train</type>
+			<name>Marble Color</name>
 			<author>--</author>
-			<description>関西地方の80系はクリーム色とぶどう色に塗られて活躍しました。
-		</description>
+			<description>80 Series in the Kansai region was painted in ivory and dark purple.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -121,12 +116,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{8B8C5CB2-T80-43a5-kansaiEX-4528788BF74E}">
-			<company>Former Japanese National Railways</company>
-			<type>80系電車</type>
-			<name>関西急電</name>
+			<company>Japanese National Railways</company>
+			<type>80 Series Electric Train</type>
+			<name>Kansai Express</name>
 			<author>--</author>
-			<description>関西地方で急マークのヘッドマークをつけて快速として走行してました。
-		</description>
+			<description>Operated as a Rapid service in the Kansai region, displaying the "Kyu" (Express) headmark.</description>
 			<fare>500</fare>
 			<triprange>middle</triprange>
 			<price>35000000</price>
@@ -183,15 +177,11 @@
 			<base carRef="{67705E9E-T62-49b2-duralumin-FE45DAC33699}-T" />
 		</contribution>
 		<contribution type="train" id="{67705E9E-4ED1-T63-duralumin-FE45DAC33699}">
-			<company>Former Japanese National Railways</company>
-			<type>62/63 series</type>
-			<name>900番台ジュラ電</name>
+			<company>Japanese National Railways</company>
+			<type>62/63 Series</type>
+			<name>900 Subseries "Dura-den"</name>
 			<author>――</author>
-			<description>
-			63形900番台はジュラルミンで車体を作られ、
-			通称ジュラ電といわれましたが無塗装ため腐食が激しく
-			一般車両のように塗装され、最終的には鋼体車体に改造されました。
-		</description>
+			<description>The 63 series 900 subseries was built with duralumin bodies and nicknamed "Dura-den." Left unpainted, severe corrosion forced them to be painted like standard cars and eventually rebuilt with steel bodies.</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -259,14 +249,11 @@
 			<base carRef="{67705E9E-T62-49b2-budou-FE45DAC33699}-T" />
 		</contribution>
 		<contribution type="train" id="{67705E9E-4ED1-T63-budou-FE45DAC33699}">
-			<company>Former Japanese National Railways</company>
-			<type>62/63 series</type>
-			<name>ぶどう色</name>
+			<company>Japanese National Railways</company>
+			<type>62/63 Series</type>
+			<name>Dark Purple Color</name>
 			<author>――</author>
-			<description>
-			初期は戦時中に作られた電車で、戦後になると電車不足から大量に増備去れました。
-			鋼体車、半鋼体車のほか、ジュラルミンでつくられたジュラ電などがありました。
-		</description>
+			<description>Originally built during wartime, these electric trains were mass-produced after the war to ease rolling stock shortages. Variants included all-steel and semi-steel cars as well as the duralumin-bodied "Dura-den."</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -329,13 +316,11 @@
 			<base carRef="{67705E9E-T62A-49b2-budou-FE45DAC33699}-T" />
 		</contribution>
 		<contribution type="train" id="{67705E9E-4ED1-T63A-budou-FE45DAC33699}">
-			<company>Former Japanese National Railways</company>
-			<type>62/63 series</type>
-			<name>ぶどう色(2扉・クロスシート)</name>
+			<company>Japanese National Railways</company>
+			<type>62/63 Series</type>
+			<name>Dark Purple Color (2 doors/cross-seats)</name>
 			<author>――</author>
-			<description>
-			ローカル専用にクロスシート化および、2扉化されたタイプ。
-		</description>
+			<description>Local train variant with cross-seats and 2 doors.</description>
 			<fare>500</fare>
 			<price>20000000</price>
 			<amenity>85</amenity>
@@ -353,13 +338,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{67705E9E-4ED1-T63-bd-FE45DAC33699}">
-			<company>Former Japanese National Railways</company>
-			<type>62/63 series</type>
-			<name>ぶどう色+ジュラ電</name>
+			<company>Japanese National Railways</company>
+			<type>62/63 Series</type>
+			<name>Dark Purple Color + Duralumin</name>
 			<author>――</author>
-			<description>
-			一般車+ジュラ電の編成です
-		</description>
+			<description>Formation with normal and duralumin carriages.</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -415,14 +398,11 @@
 			<seatedcapacity>52</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{3991CE43-T101-4923-JNR-9DA7803AW}">
-			<company>Former Japanese National Railways</company>
-			<type>101 series</type>
-			<name>オレンジ</name>
+			<company>Japanese National Railways</company>
+			<type>101 Series</type>
+			<name>Orange Color</name>
 			<author>--</author>
-			<description>
-			老朽化した72系電車を置き換えるために作られたのが101系。
-			当初はオールM車であったが、電力設備の能力を超えたため最終的には6M4Tに変更された。
-		</description>
+			<description>The 101 series was developed to replace the aging 72 series EMUs. Originally built as all-motor formations, they exceeded power supply capacity and were eventually revised to 6M4T formations.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -441,13 +421,10 @@
 		</contribution>
 		<contribution type="train" id="{3991CE43-T101-4923-JRE-9DA7803A}">
 			<company>JR East</company>
-			<type>101 series</type>
-			<name>南武支線</name>
+			<type>101 Series</type>
+			<name>Nambu Branch Line</name>
 			<author>--</author>
-			<description>
-			南武の浜川崎支線で使われたいた塗装です。
-			浜川崎支線は最後の101系の活躍の場であったが、2003年12月を最後に205系に置き換われ引退しました。
-		</description>
+			<description>Used on Nambu's Hamagawasaki Branch Line. Hamagawasaki Branch Line was the last line 101 Series served on. Replaced by 205 Series in December 2003.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>90</amenity>
@@ -462,21 +439,49 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{8B8C5CB2-T80-43a5-ooito-4528788BF74E}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{8B8C5CB2-T80-43a5-kansai-4528788BF74E}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{8B8C5CB2-T80-43a5-kansaiEX-4528788BF74E}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{67705E9E-4ED1-T63-duralumin-FE45DAC33699}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{67705E9E-4ED1-T63-duralumin-FE45DAC33699}" field="type" source="62/63 series">62/63系</text>
-				<text contribution="{67705E9E-4ED1-T63-budou-FE45DAC33699}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{67705E9E-4ED1-T63-budou-FE45DAC33699}" field="type" source="62/63 series">62/63系</text>
-				<text contribution="{67705E9E-4ED1-T63A-budou-FE45DAC33699}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{67705E9E-4ED1-T63A-budou-FE45DAC33699}" field="type" source="62/63 series">62/63系</text>
-				<text contribution="{67705E9E-4ED1-T63-bd-FE45DAC33699}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{67705E9E-4ED1-T63-bd-FE45DAC33699}" field="type" source="62/63 series">62/63系</text>
-				<text contribution="{3991CE43-T101-4923-JNR-9DA7803AW}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{3991CE43-T101-4923-JNR-9DA7803AW}" field="type" source="101 series">101系</text>
+				<text contribution="{8B8C5CB2-T80-43a5-ooito-4528788BF74E}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{8B8C5CB2-T80-43a5-kansai-4528788BF74E}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{8B8C5CB2-T80-43a5-kansaiEX-4528788BF74E}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{67705E9E-4ED1-T63-duralumin-FE45DAC33699}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{67705E9E-4ED1-T63-duralumin-FE45DAC33699}" field="type" source="62/63 Series">62/63系</text>
+				<text contribution="{67705E9E-4ED1-T63-budou-FE45DAC33699}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{67705E9E-4ED1-T63-budou-FE45DAC33699}" field="type" source="62/63 Series">62/63系</text>
+				<text contribution="{67705E9E-4ED1-T63A-budou-FE45DAC33699}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{67705E9E-4ED1-T63A-budou-FE45DAC33699}" field="type" source="62/63 Series">62/63系</text>
+				<text contribution="{67705E9E-4ED1-T63-bd-FE45DAC33699}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{67705E9E-4ED1-T63-bd-FE45DAC33699}" field="type" source="62/63 Series">62/63系</text>
+				<text contribution="{3991CE43-T101-4923-JNR-9DA7803AW}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{3991CE43-T101-4923-JNR-9DA7803AW}" field="type" source="101 Series">101系</text>
 				<text contribution="{3991CE43-T101-4923-JRE-9DA7803A}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{3991CE43-T101-4923-JRE-9DA7803A}" field="type" source="101 series">101系</text>
+				<text contribution="{3991CE43-T101-4923-JRE-9DA7803A}" field="type" source="101 Series">101系</text>
+				<text field="title" source="JNR Electric Trains Plugin">国電プラグイン</text>
+				<text contribution="{8B8C5CB2-T80-43a5-ooito-4528788BF74E}" field="name" source="80 Series Oito Line Colors">80系大糸線色</text>
+				<text contribution="{8B8C5CB2-T80-43a5-ooito-4528788BF74E}" field="description" source="80 Series painted in Oito Line colors. The Oito Line 80 Series was in fact only registered in KuMoYuNi 81003 and used together with older electric trains.">80系の大糸線で使われていたスカイブルーの塗装です。
+			実際は大糸線の80系はクモユニ810003のみの在籍で、旧型電車と共に運行されていました。</text>
+				<text contribution="{8B8C5CB2-T80-43a5-ooito-4528788BF74E}" field="type" source="80 Series Electric Train">80系電車</text>
+				<text contribution="{8B8C5CB2-T80-43a5-kansai-4528788BF74E}" field="type" source="80 Series Electric Train">80系電車</text>
+				<text contribution="{8B8C5CB2-T80-43a5-kansai-4528788BF74E}" field="name" source="Marble Color">マーブル色</text>
+				<text contribution="{8B8C5CB2-T80-43a5-kansai-4528788BF74E}" field="description" source="80 Series in the Kansai region was painted in ivory and dark purple.">関西地方の80系はクリーム色とぶどう色に塗られて活躍しました。</text>
+				<text contribution="{8B8C5CB2-T80-43a5-kansaiEX-4528788BF74E}" field="type" source="80 Series Electric Train">80系電車</text>
+				<text contribution="{8B8C5CB2-T80-43a5-kansaiEX-4528788BF74E}" field="name" source="Kansai Express">関西急電</text>
+				<text contribution="{8B8C5CB2-T80-43a5-kansaiEX-4528788BF74E}" field="description" source='Operated as a Rapid service in the Kansai region, displaying the "Kyu" (Express) headmark.'>関西地方で急マークのヘッドマークをつけて快速として走行してました。</text>
+				<text contribution="{67705E9E-4ED1-T63-duralumin-FE45DAC33699}" field="name" source='900 Subseries "Dura-den"'>900番台ジュラ電</text>
+				<text contribution="{67705E9E-4ED1-T63-duralumin-FE45DAC33699}" field="description" source='The 63 series 900 subseries was built with duralumin bodies and nicknamed "Dura-den." Left unpainted, severe corrosion forced them to be painted like standard cars and eventually rebuilt with steel bodies.'>63形900番台はジュラルミンで車体を作られ、
+			通称ジュラ電といわれましたが無塗装ため腐食が激しく
+			一般車両のように塗装され、最終的には鋼体車体に改造されました。</text>
+				<text contribution="{67705E9E-4ED1-T63-budou-FE45DAC33699}" field="name" source="Dark Purple Color">ぶどう色</text>
+				<text contribution="{67705E9E-4ED1-T63-budou-FE45DAC33699}" field="description" source='Originally built during wartime, these electric trains were mass-produced after the war to ease rolling stock shortages. Variants included all-steel and semi-steel cars as well as the duralumin-bodied "Dura-den."'>初期は戦時中に作られた電車で、戦後になると電車不足から大量に増備去れました。
+			鋼体車、半鋼体車のほか、ジュラルミンでつくられたジュラ電などがありました。</text>
+				<text contribution="{67705E9E-4ED1-T63A-budou-FE45DAC33699}" field="name" source="Dark Purple Color (2 doors/cross-seats)">ぶどう色(2扉・クロスシート)</text>
+				<text contribution="{67705E9E-4ED1-T63A-budou-FE45DAC33699}" field="description" source="Local train variant with cross-seats and 2 doors.">ローカル専用にクロスシート化および、2扉化されたタイプ。</text>
+				<text contribution="{67705E9E-4ED1-T63-bd-FE45DAC33699}" field="name" source="Dark Purple Color + Duralumin">ぶどう色+ジュラ電</text>
+				<text contribution="{67705E9E-4ED1-T63-bd-FE45DAC33699}" field="description" source="Formation with normal and duralumin carriages.">一般車+ジュラ電の編成です</text>
+				<text contribution="{3991CE43-T101-4923-JNR-9DA7803AW}" field="name" source="Orange Color">オレンジ</text>
+				<text contribution="{3991CE43-T101-4923-JNR-9DA7803AW}" field="description" source="The 101 series was developed to replace the aging 72 series EMUs. Originally built as all-motor formations, they exceeded power supply capacity and were eventually revised to 6M4T formations.">老朽化した72系電車を置き換えるために作られたのが101系。
+			当初はオールM車であったが、電力設備の能力を超えたため最終的には6M4Tに変更された。</text>
+				<text contribution="{3991CE43-T101-4923-JRE-9DA7803A}" field="name" source="Nambu Branch Line">南武支線</text>
+				<text contribution="{3991CE43-T101-4923-JRE-9DA7803A}" field="description" source="Used on Nambu's Hamagawasaki Branch Line. Hamagawasaki Branch Line was the last line 101 Series served on. Replaced by 205 Series in December 2003.">南武の浜川崎支線で使われたいた塗装です。
+			浜川崎支線は最後の101系の活躍の場であったが、2003年12月を最後に205系に置き換われ引退しました。</text>
 			</locale>
 		</localizations>
 	</plug-in>

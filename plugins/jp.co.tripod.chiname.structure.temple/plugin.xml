@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>寺社セット</title>
+		<title>Temples and shrines</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{EDF30556-04D0-472E-C477-D7E5710D2025}">
 			<picture src="tower-5Lv.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{A672D45E-FA9B-405F-C477-0EE109E8B38D}">
-			<group>五重塔</group>
+			<group>5-storied pagoda</group>
 			<structure>
 				<category byid="590101" />
 			</structure>
@@ -19,14 +19,14 @@
 				<base>20</base>
 			</population>
 			<computerCannotBuild />
-			<design>瓦葺き</design>
+			<design>Tile roofing</design>
 			<sprite origin="0,0" offset="40">
 				<picture ref="{EDF30556-04D0-472E-C477-D7E5710D2025}" />
 			</sprite>
 			<category byid="590101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{DEBD4FD7-C11D-43E3-C477-84D3A2979DB8}">
-			<group>五重塔</group>
+			<group>5-storied pagoda</group>
 			<structure>
 				<category byid="590101" />
 			</structure>
@@ -38,7 +38,7 @@
 				<base>20</base>
 			</population>
 			<computerCannotBuild />
-			<design>檜皮葺き</design>
+			<design>Cypress bark roofing</design>
 			<sprite origin="32,0" offset="40">
 				<picture ref="{EDF30556-04D0-472E-C477-D7E5710D2025}" />
 			</sprite>
@@ -47,6 +47,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Temples and shrines">寺社セット</text>
+				<text contribution="{A672D45E-FA9B-405F-C477-0EE109E8B38D}" field="group" source="5-storied pagoda">五重塔</text>
+				<text contribution="{A672D45E-FA9B-405F-C477-0EE109E8B38D}" field="design" source="Tile roofing">瓦葺き</text>
+				<text contribution="{DEBD4FD7-C11D-43E3-C477-84D3A2979DB8}" field="group" source="5-storied pagoda">五重塔</text>
+				<text contribution="{DEBD4FD7-C11D-43E3-C477-84D3A2979DB8}" field="design" source="Cypress bark roofing">檜皮葺き</text>
 			</locale>
 		</localizations>
 	</plug-in>

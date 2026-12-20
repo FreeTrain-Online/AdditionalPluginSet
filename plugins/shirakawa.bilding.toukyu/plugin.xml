@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>取手とうきゅう</title>
-    <author>白河・モガミ</author>
+    <title>Toride Tokyu</title>
+    <author>Shirakawa &amp; Mogami</author>
     <homepage />
     <contribution type="picture" id="{shirakawa-building-toridetoukyu-picture-64A28EF056D1}">
       <picture src="toukyu.png">
   </picture>
     </contribution>
     <contribution type="GenericStructure" id="{shirakawa-building-toridetoukyu-C7EC9E5936B7}">
-      <group>取手とうきゅう</group>
+      <group>Toride Tokyu</group>
       <structure>
         <category byid="1050" />
       </structure>
@@ -41,4 +41,11 @@
       </sprite>
       <category byid="1050" />
     </contribution>
+    <localizations schemaVersion="1" sourceLocale="en">
+      <locale lang="ja">
+        <text field="title" source="Toride Tokyu">取手とうきゅう</text>
+        <text field="author" source="Shirakawa &amp; Mogami">白河・モガミ</text>
+        <text contribution="{shirakawa-building-toridetoukyu-C7EC9E5936B7}" field="group" source="Toride Tokyu">取手とうきゅう</text>
+      </locale>
+    </localizations>
   </plug-in>

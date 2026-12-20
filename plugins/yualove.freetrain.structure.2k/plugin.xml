@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Building Set</title>
-		<author>Yūa Construction</author>
+		<title>Buildings</title>
+		<author>Yua Construction</author>
 		<homepage>yu-a.love2@k5.dion.ne.jp</homepage>
 		<contribution type="commercial" id="{D50BA778-25F4-465B-8A73-4C15F8772362}">
 			<name>Fire station</name>
@@ -11,12 +11,12 @@
 			<sprite origin="0,0" offset="30">
 				<picture src="903.fire station.png" />
 			</sprite>
-			<category byid="00" />
+			<category byid="7068" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Building Set">建物セット</text>
-				<text field="author" source="Yūa Construction">ゆうあ建設</text>
+				<text field="title" source="Buildings">建物セット</text>
+				<text field="author" source="Yua Construction">ゆうあ建設</text>
 				<text contribution="{D50BA778-25F4-465B-8A73-4C15F8772362}" field="name" source="Fire station">消防署</text>
 			</locale>
 		</localizations>

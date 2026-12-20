@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>700T型</title>
+		<title>700T Series</title>
 		<author>Tyousen121</author>
 		<homepage>http://www.geocities.jp/m3685jp/</homepage>
 		<contribution type="trainCar" id="{tyousen-700T-free-train-projectA}">
@@ -30,12 +30,9 @@
 			<amenity>130</amenity>
 			<speed>superb</speed>
 			<author>Tyousen121</author>
-			<type>700T型</type>
-			<company>台湾高速鉄道</company>
-			<description>
-初の輸出用新幹線車両として、700系新幹線車両をベースに製造された。
-700系の編成に対し、700T型は12両編成である。
-</description>
+			<type>700T series</type>
+			<company>Taiwan High Speed Rail</company>
+			<description>Built based on the 700 series Shinkansen as the first exported Shinkansen rolling stock. Unlike the 700 series formations, the 700T runs in 12-car formations.</description>
 			<triprange>long</triprange>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
@@ -45,4 +42,13 @@
 				<composition>122222222223</composition>
 			</config>
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="700T Series">700T型</text>
+				<text contribution="{tyousen-121-700T-train-projectZ}" field="description" source="Built based on the 700 series Shinkansen as the first exported Shinkansen rolling stock. Unlike the 700 series formations, the 700T runs in 12-car formations.">初の輸出用新幹線車両として、700系新幹線車両をベースに製造された。
+700系の編成に対し、700T型は12両編成である。</text>
+				<text contribution="{tyousen-121-700T-train-projectZ}" field="company" source="Taiwan High Speed Rail">台湾高速鉄道</text>
+				<text contribution="{tyousen-121-700T-train-projectZ}" field="type" source="700T series">700T型</text>
+			</locale>
+		</localizations>
 	</plug-in>

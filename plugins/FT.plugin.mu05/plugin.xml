@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>駅の屋根</title>
-		<author>Mū05</author>
+		<title>Station roof</title>
+		<author>Mu05</author>
 		<homepage>http://tcct.zaq.ne.jp/bpbkn807</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="picture" id="{umafsu27-1532-8315-mu05-plugins00101}-1">
@@ -21,28 +21,28 @@
 		</picture>
 		</contribution>
 		<contribution type="electricPole" id="{umafsu27-1532-8315-mu05-plugins00101-front}-1">
-			<name>現代っぽい壁(前)</name>
+			<name>Modern wall (front)</name>
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{umafsu27-1532-8315-mu05-plugins00101}-1" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{umafsu27-1532-8315-mu05-plugins00102-rear}-2">
-			<name>現代っぽい壁(後)</name>
+			<name>Modern wall (back)</name>
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{umafsu27-1532-8315-mu05-plugins00102}-2" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{umafsu27-1532-8315-mu05-plugins00103-roof1}-3">
-			<name>現代っぽい屋根1</name>
+			<name>Modern roof 1</name>
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{umafsu27-1532-8315-mu05-plugins00103}-3" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{umafsu27-1532-8315-mu05-plugins00104-roof2}-4">
-			<name>現代っぽい屋根2</name>
+			<name>Modern roof 2</name>
 			<sprite origin=" 0, 0" offset="16">
 				<picture ref="{umafsu27-1532-8315-mu05-plugins00104}-4" />
 			</sprite>
@@ -50,7 +50,12 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Mū05">ムー05</text>
+				<text field="author" source="Mu05">ムー05</text>
+				<text field="title" source="Station roof">駅の屋根</text>
+				<text contribution="{umafsu27-1532-8315-mu05-plugins00101-front}-1" field="name" source="Modern wall (front)">現代っぽい壁(前)</text>
+				<text contribution="{umafsu27-1532-8315-mu05-plugins00102-rear}-2" field="name" source="Modern wall (back)">現代っぽい壁(後)</text>
+				<text contribution="{umafsu27-1532-8315-mu05-plugins00103-roof1}-3" field="name" source="Modern roof 1">現代っぽい屋根1</text>
+				<text contribution="{umafsu27-1532-8315-mu05-plugins00104-roof2}-4" field="name" source="Modern roof 2">現代っぽい屋根2</text>
 			</locale>
 		</localizations>
 	</plug-in>

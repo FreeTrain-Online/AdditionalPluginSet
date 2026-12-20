@@ -29,18 +29,13 @@
 		<contribution type="train" id="{sasaki-train-meitetsu5000-5000F-709E989B8B9F}">
 			<company>Nagoya Railroad</company>
 			<type>5000 series</type>
-			<name>5000系一次車</name>
+			<name>5000 Series 1st Batch</name>
 			<speed>medium</speed>
 			<author>Rione Sasaki</author>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
-			<description>特急列車の運行体系見直しにより、
-2000系「ミュースカイ」で運転される中部国際空港アクセス特急以外の列車は
-すべて一般車を連結した一部特別車編成に変更されることとなった。
-これにより余剰廃車となる1000系の全車特別車編成から主要機器を流用し、
-新規に製造された車体と組み合わせて誕生したのがこの列車である。
-3ドア、オールロングシート、フルカラーLED表示</description>
+			<description>Following a restructuring of Limited Express operations, all Limited Express trains other than the 2000 series "Mu-SKY" Chubu Centrair International Airport services were converted to mixed formations including general-class cars. This train was created by combining newly built car bodies with major electrical equipment salvaged from retired all-reserved-class 1000 series sets. Features 3 doors per side, all-longitudinal seating, and full-color LED displays.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="a" ref="{sasaki-train-meitetsu5000-5000F-709E989B8B9F-1}" />
@@ -58,6 +53,13 @@
 				<text contribution="{sasaki-train-meitetsu5000-5000F-709E989B8B9F}" field="company" source="Nagoya Railroad">名古屋鉄道</text>
 				<text contribution="{sasaki-train-meitetsu5000-5000F-709E989B8B9F}" field="type" source="5000 series">5000系</text>
 				<text contribution="{sasaki-train-meitetsu5000-5000F-709E989B8B9F}" field="author" source="Rione Sasaki">佐々木利恩音</text>
+				<text contribution="{sasaki-train-meitetsu5000-5000F-709E989B8B9F}" field="name" source="5000 Series 1st Batch">5000系一次車</text>
+				<text contribution="{sasaki-train-meitetsu5000-5000F-709E989B8B9F}" field="description" source='Following a restructuring of Limited Express operations, all Limited Express trains other than the 2000 series "Mu-SKY" Chubu Centrair International Airport services were converted to mixed formations including general-class cars. This train was created by combining newly built car bodies with major electrical equipment salvaged from retired all-reserved-class 1000 series sets. Features 3 doors per side, all-longitudinal seating, and full-color LED displays.'>特急列車の運行体系見直しにより、
+2000系「ミュースカイ」で運転される中部国際空港アクセス特急以外の列車は
+すべて一般車を連結した一部特別車編成に変更されることとなった。
+これにより余剰廃車となる1000系の全車特別車編成から主要機器を流用し、
+新規に製造された車体と組み合わせて誕生したのがこの列車である。
+3ドア、オールロングシート、フルカラーLED表示</text>
 			</locale>
 		</localizations>
 	</plug-in>

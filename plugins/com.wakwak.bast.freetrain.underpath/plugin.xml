@@ -12,7 +12,7 @@
 				<picture src="underpath.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{nekoneko-nyanyanya-underpath-2}">
 			<group>Underpasses</group>
@@ -23,7 +23,7 @@
 				<picture src="underpath.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{nekoneko-nyanyanya-underpath-3}">
 			<group>Underpasses</group>
@@ -34,7 +34,7 @@
 				<picture src="underpath.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{nekoneko-nyanyanya-underpath-4}">
 			<group>Underpasses</group>
@@ -45,7 +45,7 @@
 				<picture src="underpath.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{nekoneko-nyanyanya-underpath-5}">
 			<group>Underpasses</group>
@@ -56,7 +56,7 @@
 				<picture src="underpath.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{nekoneko-nyanyanya-underpath-6}">
 			<group>Underpasses</group>
@@ -67,7 +67,7 @@
 				<picture src="underpath.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{nekoneko-nyanyanya-underpath-7}">
 			<group>Underpasses</group>
@@ -78,7 +78,7 @@
 				<picture src="underpath.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{nekoneko-nyanyanya-underpath-8}">
 			<group>Underpasses</group>
@@ -89,7 +89,7 @@
 				<picture src="underpath.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">

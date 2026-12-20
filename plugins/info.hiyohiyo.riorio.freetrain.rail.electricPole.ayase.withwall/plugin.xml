@@ -1,88 +1,88 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>架線柱壁つき</title>
+		<title>Overhead Line Poles with Walls</title>
 		<author>Riorio ← Hiro Ayase and Hima</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-dual1-Left}">
-			<name>壁複線用(左)</name>
+			<name>Wall, Double-Track (Left)</name>
 			<sprite>
 				<picture src="kasen1left.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-dual1-Right}">
-			<name>壁複線用(右)</name>
+			<name>Wall, Double-Track (Right)</name>
 			<sprite>
 				<picture src="kasen1right.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-single1-0001}">
-			<name>壁単両柱1</name>
+			<name>Wall, Single-Track Double-Post 1</name>
 			<sprite>
 				<picture src="kasen1.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-single2-0002}">
-			<name>壁単両柱2</name>
+			<name>Wall, Single-Track Double-Post 2</name>
 			<sprite>
 				<picture src="kasen2.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-single3-0003}">
-			<name>壁単片柱1</name>
+			<name>Wall, Single-Track Single-Post 1</name>
 			<sprite>
 				<picture src="kasen33tan.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-single4-0004}">
-			<name>壁単片柱2</name>
+			<name>Wall, Single-Track Single-Post 2</name>
 			<sprite>
 				<picture src="kasen44tan.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-single3-0033}">
-			<name>壁単片柱1'</name>
+			<name>Wall, Single-Track Single-Post 1'</name>
 			<sprite>
 				<picture src="kasen33btan.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-single4-0044}">
-			<name>壁単片柱2'</name>
+			<name>Wall, Single-Track Single-Post 2'</name>
 			<sprite>
 				<picture src="kasen44btan.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-dual3-0003}">
-			<name>壁複片柱1</name>
+			<name>Wall, Double-Track Single-Post 1</name>
 			<sprite>
 				<picture src="kasen33fuku.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-dual4-0004}">
-			<name>壁複片柱2</name>
+			<name>Wall, Double-Track Single-Post 2</name>
 			<sprite>
 				<picture src="kasen44fuku.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-dual3-0033}">
-			<name>壁複片柱1'</name>
+			<name>Wall, Double-Track Single-Post 1'</name>
 			<sprite>
 				<picture src="kasen33bfuku.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-AYASE-Hiro-RailStructure-epwall-dual4-0044}">
-			<name>壁複片柱2'</name>
+			<name>Wall, Double-Track Single-Post 2'</name>
 			<sprite>
 				<picture src="kasen44bfuku.png" />
 			</sprite>
@@ -91,6 +91,19 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio ← Hiro Ayase and Hima">りおりお　←綾瀬ヒロ・暇</text>
+				<text field="title" source="Overhead Line Poles with Walls">架線柱壁つき</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-dual1-Left}" field="name" source="Wall, Double-Track (Left)">壁複線用(左)</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-dual1-Right}" field="name" source="Wall, Double-Track (Right)">壁複線用(右)</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-single1-0001}" field="name" source="Wall, Single-Track Double-Post 1">壁単両柱1</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-single2-0002}" field="name" source="Wall, Single-Track Double-Post 2">壁単両柱2</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-single3-0003}" field="name" source="Wall, Single-Track Single-Post 1">壁単片柱1</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-single4-0004}" field="name" source="Wall, Single-Track Single-Post 2">壁単片柱2</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-single3-0033}" field="name" source="Wall, Single-Track Single-Post 1'">壁単片柱1'</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-single4-0044}" field="name" source="Wall, Single-Track Single-Post 2'">壁単片柱2'</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-dual3-0003}" field="name" source="Wall, Double-Track Single-Post 1">壁複片柱1</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-dual4-0004}" field="name" source="Wall, Double-Track Single-Post 2">壁複片柱2</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-dual3-0033}" field="name" source="Wall, Double-Track Single-Post 1'">壁複片柱1'</text>
+				<text contribution="{riorio-AYASE-Hiro-RailStructure-epwall-dual4-0044}" field="name" source="Wall, Double-Track Single-Post 2'">壁複片柱2'</text>
 			</locale>
 		</localizations>
 	</plug-in>

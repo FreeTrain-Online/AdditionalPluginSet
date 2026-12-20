@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>JRE205系後期型車両プラグイン</title>
+		<title>Late JRE205 Series Trains Plugin</title>
 		<author>Altima</author>
 		<homepage>http://zero-d.web.infoseek.co.jp/</homepage>
 		<contribution type="picture" id="{AltimaTRAINS-EC-JREAST-205PIC01}">
@@ -51,12 +51,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-JREAST-205KY}">
 			<company>JR East</company>
-			<type>205系後期型</type>
-			<name>京葉線</name>
+			<type>205 Series Late Type</type>
+			<name>Keiyo Line</name>
 			<author>Altima</author>
-			<description>
-
-1990年の京葉線東京-蘇我間全通の際に205系が新製投入された。投入された車両は、従来車と大幅にイメージが異なるFRP製の白いフロントマスクになっているが、番台区分はされていない。</description>
+			<description>Newly built 205 series trains were introduced when the Keiyo Line opened in full between Tokyo and Soga in 1990. Although these trains feature a white FRP front mask with a dramatically different look from earlier units, they were not assigned a separate subseries.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -113,11 +111,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-JREAST-205MS}">
 			<company>JR East</company>
-			<type>205系後期型</type>
-			<name>武蔵野線</name>
+			<type>205 Series Late Type</type>
+			<name>Musashino Line</name>
 			<author>Altima</author>
-			<description>
-1991年の武蔵野線8両編成化に合わせて205系が新製投入された。京葉線に準じた後期型仕様になっているが、前面が銀色、スカート未装備、ドアエンジンの変更など差異も多い。</description>
+			<description>Newly built 205 series trains were introduced in 1991 as the Musashino Line transitioned to 8-car formations. While built to late-type specifications similar to the Keiyo Line units, they have many differences including a silver front, no skirt, and modified door operators.</description>
 			<speed>medium</speed>
 			<class name="freetrain.contributions.train.ParamTrainImpl" />
 			<composition>
@@ -174,11 +171,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-JREAST-205SG}">
 			<company>JR East</company>
-			<type>205-500 series</type>
-			<name>相模線</name>
+			<type>205 Series 500 Subseries</type>
+			<name>Sagami Line</name>
 			<author>Altima</author>
-			<description>
-1991年の相模線電化の際にこの205系500番台が新製投入された。半自動扉や乗務員支援装置を装備していて、0番台とはまったく異なるフロントマスクを持つ。</description>
+			<description>The 205-500 series was newly built and introduced when the Sagami Line was electrified in 1991. Equipped with semi-automatic doors and a crew support system, it features a front mask completely different from the 0 subseries.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -195,7 +191,16 @@
 				<text contribution="{AltimaTRAINS-EC-JREAST-205KY}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{AltimaTRAINS-EC-JREAST-205MS}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{AltimaTRAINS-EC-JREAST-205SG}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{AltimaTRAINS-EC-JREAST-205SG}" field="type" source="205-500 series">205系500番台</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205SG}" field="type" source="205 Series 500 Subseries">205系500番台</text>
+				<text field="title" source="Late JRE205 Series Trains Plugin">JRE205系後期型車両プラグイン</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205KY}" field="name" source="Keiyo Line">京葉線</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205KY}" field="description" source="Newly built 205 series trains were introduced when the Keiyo Line opened in full between Tokyo and Soga in 1990. Although these trains feature a white FRP front mask with a dramatically different look from earlier units, they were not assigned a separate subseries.">1990年の京葉線東京-蘇我間全通の際に205系が新製投入された。投入された車両は、従来車と大幅にイメージが異なるFRP製の白いフロントマスクになっているが、番台区分はされていない。</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205KY}" field="type" source="205 Series Late Type">205系後期型</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205MS}" field="type" source="205 Series Late Type">205系後期型</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205MS}" field="name" source="Musashino Line">武蔵野線</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205MS}" field="description" source="Newly built 205 series trains were introduced in 1991 as the Musashino Line transitioned to 8-car formations. While built to late-type specifications similar to the Keiyo Line units, they have many differences including a silver front, no skirt, and modified door operators.">1991年の武蔵野線8両編成化に合わせて205系が新製投入された。京葉線に準じた後期型仕様になっているが、前面が銀色、スカート未装備、ドアエンジンの変更など差異も多い。</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205SG}" field="name" source="Sagami Line">相模線</text>
+				<text contribution="{AltimaTRAINS-EC-JREAST-205SG}" field="description" source="The 205-500 series was newly built and introduced when the Sagami Line was electrified in 1991. Equipped with semi-automatic doors and a crew support system, it features a front mask completely different from the 0 subseries.">1991年の相模線電化の際にこの205系500番台が新製投入された。半自動扉や乗務員支援装置を装備していて、0番台とはまったく異なるフロントマスクを持つ。</text>
 			</locale>
 		</localizations>
 	</plug-in>

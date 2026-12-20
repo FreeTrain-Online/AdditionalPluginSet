@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>下町商店街</title>
+		<title>Downtown shopping district</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{77B6A74F-49BB-4B41-C477-0C93DFA1D890}">
@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{B208DD4E-CC9F-4654-C477-F170DDA2E8AE}">
-			<group>下町商店(小)</group>
+			<group>Downtown shop (small)</group>
 			<price>6000000</price>
 			<size>1,1</size>
 			<structure>
@@ -29,7 +29,7 @@
 			<category byid="1001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{A5B309F8-52E9-4462-C477-760BA4B011AC}">
-			<group>下町商店(小)</group>
+			<group>Downtown shop (small)</group>
 			<price>6000000</price>
 			<size>1,1</size>
 			<structure>
@@ -49,7 +49,7 @@
 			<category byid="1001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{D2BC3598-3CD8-42F6-C477-906CF24BF77D}">
-			<group>下町商店(小)</group>
+			<group>Downtown shop (small)</group>
 			<price>6000000</price>
 			<size>1,1</size>
 			<structure>
@@ -69,7 +69,7 @@
 			<category byid="1001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{945BB736-C273-40B4-C477-D5D6B2AFD679}">
-			<group>下町商店(小)</group>
+			<group>Downtown shop (small)</group>
 			<price>6000000</price>
 			<size>1,1</size>
 			<structure>
@@ -91,6 +91,11 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Downtown shopping district">下町商店街</text>
+				<text contribution="{B208DD4E-CC9F-4654-C477-F170DDA2E8AE}" field="group" source="Downtown shop (small)">下町商店(小)</text>
+				<text contribution="{A5B309F8-52E9-4462-C477-760BA4B011AC}" field="group" source="Downtown shop (small)">下町商店(小)</text>
+				<text contribution="{D2BC3598-3CD8-42F6-C477-906CF24BF77D}" field="group" source="Downtown shop (small)">下町商店(小)</text>
+				<text contribution="{945BB736-C273-40B4-C477-D5D6B2AFD679}" field="group" source="Downtown shop (small)">下町商店(小)</text>
 			</locale>
 		</localizations>
 	</plug-in>

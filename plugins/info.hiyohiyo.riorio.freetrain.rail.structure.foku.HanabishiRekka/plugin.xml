@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Forklift</title>
-		<author>Riorio Containers (repaint) ← Rekka Hanabishi</author>
+		<author>Riorio Containers (repaint) ← HanabishiRekka</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-HanabishiRekka-2516-4410-8800-D0EA1049D28D}">
 			<picture src="foku0.png" />
@@ -75,7 +75,7 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Forklift">フォークリフト</text>
-				<text field="author" source="Riorio Containers (repaint) ← Rekka Hanabishi">りおりお　コンテナ塗替←花菱烈火</text>
+				<text field="author" source="Riorio Containers (repaint) ← HanabishiRekka">りおりお　コンテナ塗替←花菱烈火</text>
 				<text contribution="{riorio-HanabishiRekka-3000-1010-HRE-D0EA1049D201}" field="group" source="Forklift">フォークリフト</text>
 				<text contribution="{riorio-HanabishiRekka-3000-1010-HRE-D0EA1049D202}" field="group" source="Forklift">フォークリフト</text>
 				<text contribution="{riorio-HanabishiRekka-3000-1010-HRE-D0EA1049D203}" field="group" source="Forklift">フォークリフト</text>

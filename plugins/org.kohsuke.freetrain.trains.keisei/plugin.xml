@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>京成電鉄車両セット</title>
+		<title>Keisei Electric Railway Train Set</title>
 		<author>iwasaki</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.trains.trainshare" />
@@ -13,11 +13,10 @@
 		</contribution>
 		<contribution type="train" id="{3700-keisei-iw200309301114}">
 			<company>Keisei Electric Railway</company>
-			<type>3700 type</type>
-			<name>特急など</name>
+			<type>3700 Series</type>
+			<name>Limited Express, etc.</name>
 			<author>iwasaki</author>
-			<description>特急などに活躍している電車です。
-		</description>
+			<description>Electric train serving on Limited Express and other services.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -30,8 +29,11 @@
 			<locale lang="ja">
 				<text field="author" source="iwasaki">iwasakiさん</text>
 				<text contribution="{3700-keisei-iw200309301114}" field="company" source="Keisei Electric Railway">京成電鉄</text>
-				<text contribution="{3700-keisei-iw200309301114}" field="type" source="3700 type">3700形</text>
+				<text contribution="{3700-keisei-iw200309301114}" field="type" source="3700 Series">3700形</text>
 				<text contribution="{3700-keisei-iw200309301114}" field="author" source="iwasaki">iwasakiさん</text>
+				<text field="title" source="Keisei Electric Railway Train Set">京成電鉄車両セット</text>
+				<text contribution="{3700-keisei-iw200309301114}" field="name" source="Limited Express, etc.">特急など</text>
+				<text contribution="{3700-keisei-iw200309301114}" field="description" source="Electric train serving on Limited Express and other services.">特急などに活躍している電車です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Railway Facilities</title>
+		<title>Railroad facilities</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RailStructureImg-TurnTable}">
 			<picture src="ttable.png" />
 		</contribution>
 		<contribution type="railStationary" id="{FreeTrain-AYASE-Hiro-RailStructureImpl-TurnTable-1}">
-			<group>転車台</group>
+			<group>Turntable</group>
 			<price>5000000</price>
 			<size>3,3</size>
 			<height>1</height>
@@ -19,8 +19,9 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Railway Facilities">鉄道施設プラグイン</text>
+				<text field="title" source="Railroad facilities">鉄道施設プラグイン</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RailStructureImpl-TurnTable-1}" field="group" source="Turntable">転車台</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,58 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>二車線道路</title>
+		<title>Two-lane roads</title>
 		<author>Hima</author>
 		<homepage>http://suzukams.tripod.co.jp/freetrain/</homepage>
 		<contribution type="road" id="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-A">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<name>白線二車線道路</name>
-			<description>白破線の道路</description>
+			<name>Two-lane road (White)</name>
+			<description>Road with white dashed lines</description>
 			<picture src="road2w.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-B">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="street" sidewalk="shoulder" lanes="2" />
-			<name>橙線二車線道路</name>
-			<description>橙線の道路</description>
+			<name>Two-lane road (Orange)</name>
+			<description>Road with orange lines</description>
 			<picture src="road2o.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-C">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>アスファルト</name>
-			<description>アスファルト</description>
+			<name>Asphalt</name>
+			<description>Asphalt</description>
 			<picture src="heiyou.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{0405292136}B4573646">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="footpath" />
-			<name>駅前歩道(交差青)</name>
-			<description>駅前などの広い歩道。十字の交差点に青●マークがついてます。</description>
+			<name>Station Sidewalk (Blue)</name>
+			<description>Wide sidewalk for station-front areas, etc. Features a blue circle mark at four-way intersections.</description>
 			<picture src="Walk01B.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{0405292136}g24734354">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="footpath" />
-			<name>駅前歩道(交差赤)</name>
-			<description>駅前などの広い歩道。十字の交差点に赤●マークがついてます。</description>
+			<name>Station Sidewalk (Red)</name>
+			<description>Wide sidewalk for station-front areas, etc. Features a red circle mark at four-way intersections.</description>
 			<picture src="Walk01R.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<contribution type="road" id="{0405292136}n1673126">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="footpath" />
-			<name>駅前歩道(交差黄)</name>
-			<description>駅前などの広い歩道。十字の交差点に黄●マークがついてます。</description>
+			<name>Station Sidewalk (Yellow)</name>
+			<description>Wide sidewalk for station-front areas, etc. Features a yellow circle mark at four-way intersections.</description>
 			<picture src="Walk01Y.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Hima">暇</text>
+				<text field="title" source="Two-lane roads">二車線道路</text>
+				<text contribution="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-A" field="name" source="Two-lane road (White)">白線二車線道路</text>
+				<text contribution="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-A" field="description" source="Road with white dashed lines">白破線の道路</text>
+				<text contribution="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-B" field="name" source="Two-lane road (Orange)">橙線二車線道路</text>
+				<text contribution="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-B" field="description" source="Road with orange lines">橙線の道路</text>
+				<text contribution="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-C" field="name" source="Asphalt">アスファルト</text>
+				<text contribution="{9B8BE657-6A04-4969-9FF8-0C9A04F12D9F}-C" field="description" source="Asphalt">アスファルト</text>
+				<text contribution="{0405292136}B4573646" field="name" source="Station Sidewalk (Blue)">駅前歩道(交差青)</text>
+				<text contribution="{0405292136}B4573646" field="description" source="Wide sidewalk for station-front areas, etc. Features a blue circle mark at four-way intersections.">駅前などの広い歩道。十字の交差点に青●マークがついてます。</text>
+				<text contribution="{0405292136}g24734354" field="name" source="Station Sidewalk (Red)">駅前歩道(交差赤)</text>
+				<text contribution="{0405292136}g24734354" field="description" source="Wide sidewalk for station-front areas, etc. Features a red circle mark at four-way intersections.">駅前などの広い歩道。十字の交差点に赤●マークがついてます。</text>
+				<text contribution="{0405292136}n1673126" field="name" source="Station Sidewalk (Yellow)">駅前歩道(交差黄)</text>
+				<text contribution="{0405292136}n1673126" field="description" source="Wide sidewalk for station-front areas, etc. Features a yellow circle mark at four-way intersections.">駅前などの広い歩道。十字の交差点に黄●マークがついてます。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　ては</title>
+		<title>Generic Structure Conversion: Teha</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="jp.zaq.pant012.structure.baseballstadium" />
@@ -26,7 +26,7 @@
 			<category byid="501001" />
 		</contribution>
 		<contribution type="GenericStructure" id="{nekoneko-nyanyanya-ground-overridtest}-gs">
-			<name>多目的グラウンド</name>
+			<name>Multipurpose Sports Ground</name>
 			<price>10000000</price>
 			<size>2,4</size>
 			<height>2</height>
@@ -43,6 +43,8 @@
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
 				<text contribution="{hanshin-yuusyou-mezasite-gangare}-gs" field="group" source="Baseball stadium">野球場</text>
+				<text field="title" source="Generic Structure Conversion: Teha">建物総合コンバート　ては</text>
+				<text contribution="{nekoneko-nyanyanya-ground-overridtest}-gs" field="name" source="Multipurpose Sports Ground">多目的グラウンド</text>
 			</locale>
 		</localizations>
 	</plug-in>

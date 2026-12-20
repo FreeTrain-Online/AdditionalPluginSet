@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-tutaya002-001}">
-			<name>ガソリンスタンド(中)</name>
+			<name>Gas Station (Medium)</name>
 			<price>10000000</price>
 			<size>2,2</size>
 			<height>1</height>
@@ -17,7 +17,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>120</base>
 			</population>
-			<design>ガソリンスタンド</design>
+			<design>Gas station</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -36,7 +36,7 @@
 			<category byid="1012" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-tutaya002-002}">
-			<name>ガソリンスタンド(中)</name>
+			<name>Gas Station (Medium)</name>
 			<price>10000000</price>
 			<size>2,2</size>
 			<height>1</height>
@@ -44,7 +44,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>120</base>
 			</population>
-			<design>ガソリンスタンド</design>
+			<design>Gas station</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -63,7 +63,7 @@
 			<category byid="1012" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-tutaya002-003}">
-			<name>ガソリンスタンド(中)</name>
+			<name>Gas Station (Medium)</name>
 			<price>10000000</price>
 			<size>2,2</size>
 			<height>1</height>
@@ -71,7 +71,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>120</base>
 			</population>
-			<design>ガソリンスタンド</design>
+			<design>Gas station</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -90,7 +90,7 @@
 			<category byid="1012" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-tutaya002-004}">
-			<name>ガソリンスタンド(中)</name>
+			<name>Gas Station (Medium)</name>
 			<price>10000000</price>
 			<size>2,2</size>
 			<height>1</height>
@@ -98,7 +98,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>120</base>
 			</population>
-			<design>ガソリンスタンド</design>
+			<design>Gas station</design>
 			<structure>
 				<category byid="1012" />
 			</structure>
@@ -120,6 +120,14 @@
 			<locale lang="ja">
 				<text field="title" source="Building Set">建物セット</text>
 				<text field="author" source="Rekka">烈火</text>
+				<text contribution="{rk-tateya-tutaya002-001}" field="name" source="Gas Station (Medium)">ガソリンスタンド(中)</text>
+				<text contribution="{rk-tateya-tutaya002-001}" field="design" source="Gas station">ガソリンスタンド</text>
+				<text contribution="{rk-tateya-tutaya002-002}" field="name" source="Gas Station (Medium)">ガソリンスタンド(中)</text>
+				<text contribution="{rk-tateya-tutaya002-002}" field="design" source="Gas station">ガソリンスタンド</text>
+				<text contribution="{rk-tateya-tutaya002-003}" field="name" source="Gas Station (Medium)">ガソリンスタンド(中)</text>
+				<text contribution="{rk-tateya-tutaya002-003}" field="design" source="Gas station">ガソリンスタンド</text>
+				<text contribution="{rk-tateya-tutaya002-004}" field="name" source="Gas Station (Medium)">ガソリンスタンド(中)</text>
+				<text contribution="{rk-tateya-tutaya002-004}" field="design" source="Gas station">ガソリンスタンド</text>
 			</locale>
 		</localizations>
 	</plug-in>

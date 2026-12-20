@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>架線柱タイプレンガ橋脚</title>
+		<title>Brick Piers (Overhead-Line Pole Type)</title>
 		<author>Riorio (modifications) ← Hiro Ayase</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
@@ -11,14 +11,14 @@
 			<picture src="tras_e.png" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-FreeTrain-RailStructureImpl-Base-Left}">
-			<name>鉄橋(橋脚, 左)</name>
+			<name>Iron Bridge (Pier, Left)</name>
 			<sprite>
 				<picture ref="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Left}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-FreeTrain-AYASE-Hiro-RailStructureImpl-Base-Right-Red}">
-			<name>鉄橋(橋脚, 右)</name>
+			<name>Iron Bridge (Pier, Right)</name>
 			<sprite>
 				<picture ref="{riorio-FreeTrain-AYASE-Hiro-RailStructureImg-Base-Right}" />
 			</sprite>
@@ -27,6 +27,9 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio (modifications) ← Hiro Ayase">りおりお改造←綾瀬ヒロ</text>
+				<text field="title" source="Brick Piers (Overhead-Line Pole Type)">架線柱タイプレンガ橋脚</text>
+				<text contribution="{riorio-FreeTrain-RailStructureImpl-Base-Left}" field="name" source="Iron Bridge (Pier, Left)">鉄橋(橋脚, 左)</text>
+				<text contribution="{riorio-FreeTrain-AYASE-Hiro-RailStructureImpl-Base-Right-Red}" field="name" source="Iron Bridge (Pier, Right)">鉄橋(橋脚, 右)</text>
 			</locale>
 		</localizations>
 	</plug-in>

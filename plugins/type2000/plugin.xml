@@ -36,12 +36,11 @@
       <seatedcapacity>56</seatedcapacity>
     </contribution>
     <contribution type="train" id="{79C7B654-0E5E-402D-87CB-525CA403F917}">
-      <company>Keikyu Corporation</company>
-      <type>2000形改造後(低)</type>
+      <company>Keihin Electric Express Railway</company>
+      <type>2000 Series Remodeled (slow)</type>
       <name>Keikyu Line</name>
       <author>Shino</author>
-      <description>1982年に登場した2000形2扉クロスシート車を改造した車両。改造後の車両は、扉を中央に増設し3扉化され、座席がクロスシートからロングシートに変更された。だが、性能はもともとの2扉クロスシート車時代のまま残されたため、快特運用の基本＆付属編成ともに活躍の場を広げた。(この車両は低速型)
-</description>
+      <description>Modified from the 2-door transverse-seat 2000 series introduced in 1982. The conversion added a center door to create a 3-door layout and replaced the transverse seats with longitudinal seating. However, its original performance was retained, expanding its role across both base and auxiliary formations on Rapid Limited Express services. (Low-speed version)</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -90,12 +89,11 @@
       <seatedcapacity>56</seatedcapacity>
     </contribution>
     <contribution type="train" id="{52C7B654-0E5E-402D-87CB-525CA403F917}">
-      <company>Keikyu Corporation</company>
-      <type>2000形改造後(中)</type>
+      <company>Keihin Electric Express Railway</company>
+      <type>2000 Series Remodeled (medium)</type>
       <name>Keikyu Line</name>
       <author>Shino</author>
-      <description>1982年に登場した2000形2扉クロスシート車を改造した車両。改造後の車両は、扉を中央に増設し3扉化され、座席がクロスシートからロングシートに変更された。だが、性能はもともとの2扉クロスシート車時代のまま残されたため、快特運用の基本＆付属編成ともに活躍の場を広げた。(この車両は中速型)
-</description>
+      <description>Modified from the 2-door transverse-seat 2000 series introduced in 1982. The conversion added a center door to create a 3-door layout and replaced the transverse seats with longitudinal seating. However, its original performance was retained, expanding its role across both base and auxiliary formations on Rapid Limited Express services. (Medium-speed version)</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -144,12 +142,11 @@
       <seatedcapacity>56</seatedcapacity>
     </contribution>
     <contribution type="train" id="{75G3A011-0E5E-402D-87CB-525CA403F917}">
-      <company>Keikyu Corporation</company>
-      <type>2000形改造後(高)</type>
+      <company>Keihin Electric Express Railway</company>
+      <type>2000 Series Remodeled (fast)</type>
       <name>Keikyu Line</name>
       <author>Shino</author>
-      <description>1982年に登場した2000形2扉クロスシート車を改造した車両。改造後の車両は、扉を中央に増設し3扉化され、座席がクロスシートからロングシートに変更された。だが、性能はもともとの2扉クロスシート車時代のまま残されたため、快特運用の基本＆付属編成ともに活躍の場を広げた。(この車両は高速型)
-</description>
+      <description>Modified from the 2-door transverse-seat 2000 series introduced in 1982. The conversion added a center door to create a 3-door layout and replaced the transverse seats with longitudinal seating. However, its original performance was retained, expanding its role across both base and auxiliary formations on Rapid Limited Express services. (High-speed version)</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -198,12 +195,11 @@
       <seatedcapacity>56</seatedcapacity>
     </contribution>
     <contribution type="train" id="{628615F9-AECD-4E43-A179-088290B7B216}">
-      <company>Keikyu Corporation</company>
-      <type>2000形改造前(低)</type>
+      <company>Keihin Electric Express Railway</company>
+      <type>2000 Series Nonremodeled (slow)</type>
       <name>Keikyu Line</name>
       <author>Shino</author>
-      <description>快速特急用として活躍してきた旧600形の後継車両として1982(昭和57)年に登場しました。室内は運転室の直後を除いてクロスシートが配列されています。編成は8輌固定編成の他に、12両編成に対応するための4輌編成が1985(昭和60)年から製造され、朝方夕方ラッシュ時の増結や、4輌＋4輌の8輌編成で運用されていました。(この車両は低速型)
-</description>
+      <description>Introduced as the successor of the old rapid train 600 Series in 1982. With the exception of the carriage right behind the cab, it was fitted with cross seats. Originally available only in an 8-car formation, an additional 4-car formation was manufactured from 1985. The 8 and 4-car formations could be connected to form a 12-car formation used during rush hours, or two 4-car formations could be used as an 8-car formation. (low-speed type)</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>110</amenity>
@@ -253,12 +249,11 @@
       <seatedcapacity>56</seatedcapacity>
     </contribution>
     <contribution type="train" id="{123F092D-91F0-449C-BCB3-9A2A189650B8}">
-      <company>Keikyu Corporation</company>
-      <type>2000形改造前(中)</type>
+      <company>Keihin Electric Express Railway</company>
+      <type>2000 Series Nonremodeled (medium)</type>
       <name>Keikyu Line</name>
       <author>Shino</author>
-      <description>快速特急用として活躍してきた旧600形の後継車両として1982(昭和57)年に登場しました。室内は運転室の直後を除いてクロスシートが配列されています。編成は8輌固定編成の他に、12両編成に対応するための4輌編成が1985(昭和60)年から製造され、朝方夕方ラッシュ時の増結や、4輌＋4輌の8輌編成で運用されていました。(この車両は中速型)
-</description>
+      <description>Introduced as the successor of the old rapid train 600 Series in 1982. With the exception of the carriage right behind the cab, it was fitted with cross seats. Originally available only in an 8-car formation, an additional 4-car formation was manufactured from 1985. The 8 and 4-car formations could be connected to form a 12-car formation used during rush hours, or two 4-car formations could be used as an 8-car formation. (medium-speed type)</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>110</amenity>
@@ -308,12 +303,11 @@
       <seatedcapacity>56</seatedcapacity>
     </contribution>
     <contribution type="train" id="{6204E5B8-6EB6-4F64-A14D-44694A5C5D02}">
-      <company>Keikyu Corporation</company>
-      <type>2000形改造前(高)</type>
+      <company>Keihin Electric Express Railway</company>
+      <type>2000 Series Nonremodeled (fast)</type>
       <name>Keikyu Line</name>
       <author>Shino</author>
-      <description>快速特急用として活躍してきた旧600形の後継車両として1982(昭和57)年に登場しました。室内は運転室の直後を除いてクロスシートが配列されています。編成は8輌固定編成の他に、12両編成に対応するための4輌編成が1985(昭和60)年から製造され、朝方夕方ラッシュ時の増結や、4輌＋4輌の8輌編成で運用されていました。(この車両は高速型)
-</description>
+      <description>Introduced as the successor of the old rapid train 600 Series in 1982. With the exception of the carriage right behind the cab, it was fitted with cross seats. Originally available only in an 8-car formation, an additional 4-car formation was manufactured from 1985. The 8 and 4-car formations could be connected to form a 12-car formation used during rush hours, or two 4-car formations could be used as an 8-car formation. (high-speed type)</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>110</amenity>
@@ -363,12 +357,11 @@
       <seatedcapacity>56</seatedcapacity>
     </contribution>
     <contribution type="train" id="{90G4AE26-7EB6-9D32-H49F-44694A5C5D02}">
-      <company>Keikyu Corporation</company>
-      <type>2000形改造前4輌＋4輌(高)</type>
+      <company>Keihin Electric Express Railway</company>
+      <type>2000 Series Nonremodeled 4+4-car (fast)</type>
       <name>Keikyu Line</name>
       <author>Shino</author>
-      <description>快速特急用として活躍してきた旧600形の後継車両として1982(昭和57)年に登場しました。室内は運転室の直後を除いてクロスシートが配列されています。編成は8輌固定編成の他に、12両編成に対応するための4輌編成が1985(昭和60)年から製造され、朝方夕方ラッシュ時の増結や、4輌＋4輌の8輌編成で運用されていました。(4輌＆4輌＋4輌編成高速型)
-</description>
+      <description>Introduced as the successor of the old rapid train 600 Series in 1982. With the exception of the carriage right behind the cab, it was fitted with cross seats. Originally available only in an 8-car formation, an additional 4-car formation was manufactured from 1985. The 8 and 4-car formations could be connected to form a 12-car formation used during rush hours, or two 4-car formations could be used as an 8-car formation. (high-speed 4-car or 4+4-car type)</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>110</amenity>
@@ -387,27 +380,41 @@
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
         <text field="author" source="Shino">しの</text>
-        <text contribution="{79C7B654-0E5E-402D-87CB-525CA403F917}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
+        <text contribution="{79C7B654-0E5E-402D-87CB-525CA403F917}" field="company" source="Keihin Electric Express Railway">京浜急行電鉄</text>
         <text contribution="{79C7B654-0E5E-402D-87CB-525CA403F917}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{79C7B654-0E5E-402D-87CB-525CA403F917}" field="author" source="Shino">しの</text>
-        <text contribution="{52C7B654-0E5E-402D-87CB-525CA403F917}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
+        <text contribution="{52C7B654-0E5E-402D-87CB-525CA403F917}" field="company" source="Keihin Electric Express Railway">京浜急行電鉄</text>
         <text contribution="{52C7B654-0E5E-402D-87CB-525CA403F917}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{52C7B654-0E5E-402D-87CB-525CA403F917}" field="author" source="Shino">しの</text>
-        <text contribution="{75G3A011-0E5E-402D-87CB-525CA403F917}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
+        <text contribution="{75G3A011-0E5E-402D-87CB-525CA403F917}" field="company" source="Keihin Electric Express Railway">京浜急行電鉄</text>
         <text contribution="{75G3A011-0E5E-402D-87CB-525CA403F917}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{75G3A011-0E5E-402D-87CB-525CA403F917}" field="author" source="Shino">しの</text>
-        <text contribution="{628615F9-AECD-4E43-A179-088290B7B216}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
+        <text contribution="{628615F9-AECD-4E43-A179-088290B7B216}" field="company" source="Keihin Electric Express Railway">京浜急行電鉄</text>
         <text contribution="{628615F9-AECD-4E43-A179-088290B7B216}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{628615F9-AECD-4E43-A179-088290B7B216}" field="author" source="Shino">しの</text>
-        <text contribution="{123F092D-91F0-449C-BCB3-9A2A189650B8}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
+        <text contribution="{123F092D-91F0-449C-BCB3-9A2A189650B8}" field="company" source="Keihin Electric Express Railway">京浜急行電鉄</text>
         <text contribution="{123F092D-91F0-449C-BCB3-9A2A189650B8}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{123F092D-91F0-449C-BCB3-9A2A189650B8}" field="author" source="Shino">しの</text>
-        <text contribution="{6204E5B8-6EB6-4F64-A14D-44694A5C5D02}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
+        <text contribution="{6204E5B8-6EB6-4F64-A14D-44694A5C5D02}" field="company" source="Keihin Electric Express Railway">京浜急行電鉄</text>
         <text contribution="{6204E5B8-6EB6-4F64-A14D-44694A5C5D02}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{6204E5B8-6EB6-4F64-A14D-44694A5C5D02}" field="author" source="Shino">しの</text>
-        <text contribution="{90G4AE26-7EB6-9D32-H49F-44694A5C5D02}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
+        <text contribution="{90G4AE26-7EB6-9D32-H49F-44694A5C5D02}" field="company" source="Keihin Electric Express Railway">京浜急行電鉄</text>
         <text contribution="{90G4AE26-7EB6-9D32-H49F-44694A5C5D02}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{90G4AE26-7EB6-9D32-H49F-44694A5C5D02}" field="author" source="Shino">しの</text>
+        <text contribution="{79C7B654-0E5E-402D-87CB-525CA403F917}" field="description" source="Modified from the 2-door transverse-seat 2000 series introduced in 1982. The conversion added a center door to create a 3-door layout and replaced the transverse seats with longitudinal seating. However, its original performance was retained, expanding its role across both base and auxiliary formations on Rapid Limited Express services. (Low-speed version)">1982年に登場した2000形2扉クロスシート車を改造した車両。改造後の車両は、扉を中央に増設し3扉化され、座席がクロスシートからロングシートに変更された。だが、性能はもともとの2扉クロスシート車時代のまま残されたため、快特運用の基本＆付属編成ともに活躍の場を広げた。(この車両は低速型)</text>
+        <text contribution="{79C7B654-0E5E-402D-87CB-525CA403F917}" field="type" source="2000 Series Remodeled (slow)">2000形改造後(低)</text>
+        <text contribution="{52C7B654-0E5E-402D-87CB-525CA403F917}" field="description" source="Modified from the 2-door transverse-seat 2000 series introduced in 1982. The conversion added a center door to create a 3-door layout and replaced the transverse seats with longitudinal seating. However, its original performance was retained, expanding its role across both base and auxiliary formations on Rapid Limited Express services. (Medium-speed version)">1982年に登場した2000形2扉クロスシート車を改造した車両。改造後の車両は、扉を中央に増設し3扉化され、座席がクロスシートからロングシートに変更された。だが、性能はもともとの2扉クロスシート車時代のまま残されたため、快特運用の基本＆付属編成ともに活躍の場を広げた。(この車両は中速型)</text>
+        <text contribution="{52C7B654-0E5E-402D-87CB-525CA403F917}" field="type" source="2000 Series Remodeled (medium)">2000形改造後(中)</text>
+        <text contribution="{75G3A011-0E5E-402D-87CB-525CA403F917}" field="description" source="Modified from the 2-door transverse-seat 2000 series introduced in 1982. The conversion added a center door to create a 3-door layout and replaced the transverse seats with longitudinal seating. However, its original performance was retained, expanding its role across both base and auxiliary formations on Rapid Limited Express services. (High-speed version)">1982年に登場した2000形2扉クロスシート車を改造した車両。改造後の車両は、扉を中央に増設し3扉化され、座席がクロスシートからロングシートに変更された。だが、性能はもともとの2扉クロスシート車時代のまま残されたため、快特運用の基本＆付属編成ともに活躍の場を広げた。(この車両は高速型)</text>
+        <text contribution="{75G3A011-0E5E-402D-87CB-525CA403F917}" field="type" source="2000 Series Remodeled (fast)">2000形改造後(高)</text>
+        <text contribution="{628615F9-AECD-4E43-A179-088290B7B216}" field="description" source="Introduced as the successor of the old rapid train 600 Series in 1982. With the exception of the carriage right behind the cab, it was fitted with cross seats. Originally available only in an 8-car formation, an additional 4-car formation was manufactured from 1985. The 8 and 4-car formations could be connected to form a 12-car formation used during rush hours, or two 4-car formations could be used as an 8-car formation. (low-speed type)">快速特急用として活躍してきた旧600形の後継車両として1982(昭和57)年に登場しました。室内は運転室の直後を除いてクロスシートが配列されています。編成は8輌固定編成の他に、12両編成に対応するための4輌編成が1985(昭和60)年から製造され、朝方夕方ラッシュ時の増結や、4輌＋4輌の8輌編成で運用されていました。(この車両は低速型)</text>
+        <text contribution="{628615F9-AECD-4E43-A179-088290B7B216}" field="type" source="2000 Series Nonremodeled (slow)">2000形改造前(低)</text>
+        <text contribution="{123F092D-91F0-449C-BCB3-9A2A189650B8}" field="description" source="Introduced as the successor of the old rapid train 600 Series in 1982. With the exception of the carriage right behind the cab, it was fitted with cross seats. Originally available only in an 8-car formation, an additional 4-car formation was manufactured from 1985. The 8 and 4-car formations could be connected to form a 12-car formation used during rush hours, or two 4-car formations could be used as an 8-car formation. (medium-speed type)">快速特急用として活躍してきた旧600形の後継車両として1982(昭和57)年に登場しました。室内は運転室の直後を除いてクロスシートが配列されています。編成は8輌固定編成の他に、12両編成に対応するための4輌編成が1985(昭和60)年から製造され、朝方夕方ラッシュ時の増結や、4輌＋4輌の8輌編成で運用されていました。(この車両は中速型)</text>
+        <text contribution="{123F092D-91F0-449C-BCB3-9A2A189650B8}" field="type" source="2000 Series Nonremodeled (medium)">2000形改造前(中)</text>
+        <text contribution="{6204E5B8-6EB6-4F64-A14D-44694A5C5D02}" field="description" source="Introduced as the successor of the old rapid train 600 Series in 1982. With the exception of the carriage right behind the cab, it was fitted with cross seats. Originally available only in an 8-car formation, an additional 4-car formation was manufactured from 1985. The 8 and 4-car formations could be connected to form a 12-car formation used during rush hours, or two 4-car formations could be used as an 8-car formation. (high-speed type)">快速特急用として活躍してきた旧600形の後継車両として1982(昭和57)年に登場しました。室内は運転室の直後を除いてクロスシートが配列されています。編成は8輌固定編成の他に、12両編成に対応するための4輌編成が1985(昭和60)年から製造され、朝方夕方ラッシュ時の増結や、4輌＋4輌の8輌編成で運用されていました。(この車両は高速型)</text>
+        <text contribution="{6204E5B8-6EB6-4F64-A14D-44694A5C5D02}" field="type" source="2000 Series Nonremodeled (fast)">2000形改造前(高)</text>
+        <text contribution="{90G4AE26-7EB6-9D32-H49F-44694A5C5D02}" field="description" source="Introduced as the successor of the old rapid train 600 Series in 1982. With the exception of the carriage right behind the cab, it was fitted with cross seats. Originally available only in an 8-car formation, an additional 4-car formation was manufactured from 1985. The 8 and 4-car formations could be connected to form a 12-car formation used during rush hours, or two 4-car formations could be used as an 8-car formation. (high-speed 4-car or 4+4-car type)">快速特急用として活躍してきた旧600形の後継車両として1982(昭和57)年に登場しました。室内は運転室の直後を除いてクロスシートが配列されています。編成は8輌固定編成の他に、12両編成に対応するための4輌編成が1985(昭和60)年から製造され、朝方夕方ラッシュ時の増結や、4輌＋4輌の8輌編成で運用されていました。(4輌＆4輌＋4輌編成高速型)</text>
+        <text contribution="{90G4AE26-7EB6-9D32-H49F-44694A5C5D02}" field="type" source="2000 Series Nonremodeled 4+4-car (fast)">2000形改造前4輌＋4輌(高)</text>
       </locale>
     </localizations>
   </plug-in>

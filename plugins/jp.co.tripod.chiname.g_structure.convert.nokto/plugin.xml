@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>ミラービル＆工場</title>
+		<title>Mirrored Building &amp; Factory</title>
 		<author>nokto</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.nokto" />
@@ -42,7 +42,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{235CBE6F-7AD4-4334-8FFB-E54B2F0643A2}-gs">
 			<group>Factory</group>
-			<design>重工業系の工場</design>
+			<design>Heavy industry factory</design>
 			<structure>
 				<category byid="21" />
 			</structure>
@@ -61,6 +61,8 @@
 				<text contribution="{C6ECBE6F-7034-4d94-8F00-E89BAF06D3A2}-gs" field="name" source="Mirror Building">ミラービル</text>
 				<text contribution="{AD825AF4-A4C9-438a-8F0C-B2DD581F2192}-gs" field="name" source="Mirror Building">ミラービル</text>
 				<text contribution="{235CBE6F-7AD4-4334-8FFB-E54B2F0643A2}-gs" field="group" source="Factory">工場</text>
+				<text contribution="{235CBE6F-7AD4-4334-8FFB-E54B2F0643A2}-gs" field="design" source="Heavy industry factory">重工業系の工場</text>
+				<text field="title" source="Mirrored Building &amp; Factory">ミラービル＆工場</text>
 			</locale>
 		</localizations>
 	</plug-in>

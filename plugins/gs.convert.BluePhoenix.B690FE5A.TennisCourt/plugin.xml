@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　狼月楼夜</title>
+		<title>Generic Structure Conversion: RougetsuRouya</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depend on="BluePhoenix.B690FE5A.TennisCourt" />
@@ -76,6 +76,7 @@
 				<text contribution="{TennisCourt-commercial-C000-000c-B690FE5A-狼月}-gs" field="group" source="Tennis courts">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000e-B690FE5A-狼月}-gs" field="name" source="Tennis courts">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000e-B690FE5A-狼月}-gs" field="group" source="Tennis courts">テニスコート</text>
+				<text field="title" source="Generic Structure Conversion: RougetsuRouya">建物総合コンバート　狼月楼夜</text>
 			</locale>
 		</localizations>
 	</plug-in>

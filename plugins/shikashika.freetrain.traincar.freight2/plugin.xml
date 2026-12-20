@@ -2,7 +2,7 @@
 <plug-in>
 		<author>RK</author>
 		<homepage />
-		<title>車輌レール専用</title>
+		<title>Rolling Stock (Dedicated Rail Transport)</title>
 		<!-- レール連用チキ -->
 		<!-- イメージ画像定義 -->
 		<!-- 貨車 チキ7000 -->
@@ -44,10 +44,9 @@
 		<contribution type="train" id="{9D2E8E41-7777-43DE3-8C54-99470E371046}">
 			<company>JR Freight</company>
 			<type>DE10</type>
-			<name>入換専用機</name>
-			<author>Rekka Hanabishi</author>
-			<description>
-ＤＥ１０入換専用機…　</description>
+			<name>Dedicated Switcher</name>
+			<author>HanabishiRekka</author>
+			<description>DE10 dedicated switcher...</description>
 			<price>30000000</price>
 			<fare>0</fare>
 			<amenity>100</amenity>
@@ -61,7 +60,10 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{9D2E8E41-7777-43DE3-8C54-99470E371046}" field="company" source="JR Freight">JR貨物</text>
-				<text contribution="{9D2E8E41-7777-43DE3-8C54-99470E371046}" field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text contribution="{9D2E8E41-7777-43DE3-8C54-99470E371046}" field="author" source="HanabishiRekka">花菱烈火</text>
+				<text field="title" source="Rolling Stock (Dedicated Rail Transport)">車輌レール専用</text>
+				<text contribution="{9D2E8E41-7777-43DE3-8C54-99470E371046}" field="name" source="Dedicated Switcher">入換専用機</text>
+				<text contribution="{9D2E8E41-7777-43DE3-8C54-99470E371046}" field="description" source="DE10 dedicated switcher...">ＤＥ１０入換専用機…</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>ＪＲ東日本485系改造ジョイフルトレイン車両プラグインセット</title>
-		<author>Ichii</author>
+		<title>JR East 485 Series Joyful Train Set</title>
+		<author>Itchy</author>
 		<homepage>http://www.geocities.jp/cyber_express_1703d/freetrain/FT_plugin.html</homepage>
 		<!-- ベース車両 -->
 		<contribution type="picture" id="{cyber-express-1703d-040331-485jt}-h">
@@ -239,13 +239,10 @@
 		<!-- きらきらうえつ -->
 		<contribution type="train" id="{cyber-express-1703d-040331-485uetsu}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>きらきらうえつ</name>
-			<author>Ichii</author>
-			<description>羽越線方面を訪れる観光客用として2001年11月に登場した。
-車両は485系特急形電車を改造した4両編成で、先頭車は展望車、2号車はラウンジ車で、茶屋と和風ラウンジスペースが設けられている。
-また、改造に合わせてバリアフリーに対応した設備に変更した。主に新潟～酒田間で、週末を中心に運転されている。
-</description>
+			<type>485 Series</type>
+			<name>Kirakira Uetsu</name>
+			<author>Itchy</author>
+			<description>It appeared in 2001 November for sightseers who want to travel along the Uetsu Line. The cars were remodelled 485 Series limited express type. The lead coach was an observation car while the second car was a lounge car with a teahouse and Japanese-style lounge space. Also, barrier-free facilities were installed during remodelling. It mainly runs weekend services between Niigata and Sakata.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<amenity>130</amenity>
@@ -260,13 +257,12 @@
 		<!-- ニューなのはな -->
 		<contribution type="train" id="{cyber-express-1703d-040331-485nnanohana}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>ニューなのはな</name>
-			<author>Ichii</author>
-			<description>房総方面へ訪れる観光客用として1998年に登場した。車両は485系特急形電車を改造した6両編成。
-座席は、掘りごたつ付きのお座敷にも4人がけボックスシートにも変更可能な構造となっている。
-千葉県内からの団体列車や、臨時の特急列車等に使用されている。
-</description>
+			<type>485 Series</type>
+			<name>New Nanohana</name>
+			<author>Itchy</author>
+			<description>Introduced in 1998 for tourists visiting the Boso region. It is a 6-car formation converted from 485 series limited express EMUs.
+Its seating can be configured as either tatami-mat ozashiki seating with sunken kotatsu tables or 4-person box seats.
+Used for charter group trains departing from Chiba Prefecture as well as seasonal Limited Express trains.</description>
 			<fare>800</fare>
 			<price>56000000</price>
 			<amenity>130</amenity>
@@ -281,13 +277,12 @@
 		<!-- やまなみ -->
 		<contribution type="train" id="{cyber-express-1703d-040331-485yamanami}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>やまなみ</name>
-			<author>Ichii</author>
-			<description>群馬県方面へ訪れる観光客用として1999年に登場した。
-車両は485系特急形電車を改造した4両編成で、掘りごたつ付きのお座敷車両である。
-「せせらぎ」と共に、群馬県内からの団体列車や高崎線・上越線の臨時快速列車として使用されている。
-</description>
+			<type>485 Series</type>
+			<name>Yamanami</name>
+			<author>Itchy</author>
+			<description>Introduced in 1999 for tourists visiting Gunma Prefecture.
+It is a 4-car ozashiki (tatami-mat) train with sunken kotatsu tables, converted from 485 series limited express EMUs.
+Together with the "Seseragi," it is used for charter group trains from Gunma Prefecture and seasonal Rapid trains on the Takasaki and Joetsu Lines.</description>
 			<fare>1000</fare>
 			<price>60000000</price>
 			<amenity>130</amenity>
@@ -302,13 +297,12 @@
 		<!-- せせらぎ -->
 		<contribution type="train" id="{cyber-express-1703d-040331-485seseragi}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>せせらぎ</name>
-			<author>Ichii</author>
-			<description>群馬県方面へ訪れる観光客用として2001年に登場した。
-車両は485系特急形電車を改造した4両編成で「やまなみ」とほぼ同じ構造の掘りごたつ付きお座敷車両である。
-「やまなみ」と共に、群馬県内からの団体列車や高崎線・上越線の臨時快速列車として使用されている。
-</description>
+			<type>485 Series</type>
+			<name>Seseragi</name>
+			<author>Itchy</author>
+			<description>Introduced in 2001 for tourists visiting Gunma Prefecture.
+Converted from 485 series limited express EMUs into a 4-car formation, it is an ozashiki (tatami-mat) train with sunken kotatsu tables of virtually identical design to the "Yamanami."
+Together with the "Yamanami," it is used for charter group trains from Gunma Prefecture and seasonal Rapid trains on the Takasaki and Joetsu Lines.</description>
 			<fare>1000</fare>
 			<price>60000000</price>
 			<amenity>130</amenity>
@@ -323,12 +317,11 @@
 		<!-- やまなみせせらぎ -->
 		<contribution type="train" id="{cyber-express-1703d-040331-485yamasese}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>やまなみ＋せせらぎ</name>
-			<author>Ichii</author>
-			<description>※8両編成のみです。
-それぞれ4両編成の「やまなみ」「せせらぎ」を併結し、8両編成の「やまなみ・せせらぎ号」として団体列車や臨時快速列車として使用する事もある。
-</description>
+			<type>485 Series</type>
+			<name>Yamanami + Seseragi</name>
+			<author>Itchy</author>
+			<description>Note: 8-car formation only.
+The 4-car "Yamanami" and "Seseragi" sets are sometimes coupled together to operate as an 8-car "Yamanami-Seseragi" formation for charter group trains and seasonal Rapid services.</description>
 			<fare>1000</fare>
 			<price>60000000</price>
 			<triprange>long</triprange>
@@ -348,14 +341,13 @@
 		<!-- 宴 -->
 		<contribution type="train" id="{cyber-express-1703d-040331-485utage}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>宴</name>
-			<author>Ichii</author>
-			<description>1994年に登場したジョイフルトレイン。
-車両は485系特急形電車を改造した6両編成の掘りごたつ付きお座敷車両である。
-ほとんど全ての電化区間の他、ディーゼル機関車と併結して非電化区間も走る事ができる。
-「華」と共に東京、神奈川、山梨方面での団体列車や、東海道線や中央線で臨時快速列車として使用されている。
-</description>
+			<type>485 Series</type>
+			<name>Utage</name>
+			<author>Itchy</author>
+			<description>A Joyful Train introduced in 1994.
+Converted from 485 series limited express EMUs, it is a 6-car ozashiki (tatami-mat) train with sunken kotatsu tables.
+In addition to running on nearly all electrified sections, it can also be hauled by a diesel locomotive over non-electrified lines.
+Together with the "Hana," it is used for charter group trains in the Tokyo, Kanagawa, and Yamanashi areas, as well as seasonal Rapid trains on the Tokaido and Chuo Lines.</description>
 			<fare>1000</fare>
 			<price>60000000</price>
 			<amenity>130</amenity>
@@ -370,14 +362,13 @@
 		<!-- 華 -->
 		<contribution type="train" id="{cyber-express-1703d-040331-485hana}">
 			<company>JR East</company>
-			<type>485 series</type>
-			<name>華</name>
-			<author>Ichii</author>
-			<description>1996年に登場したジョイフルトレイン。
-車両は485系特急形電車を改造した6両編成の掘りごたつ付きお座敷車両である。
-ほとんど全ての電化区間の他、ディーゼル機関車と併結して非電化区間も走る事ができる。
-「宴」と共に、東京、神奈川、山梨方面で団体列車や、東海道線や中央線で臨時快速列車として使用されている。
-</description>
+			<type>485 Series</type>
+			<name>Hana</name>
+			<author>Itchy</author>
+			<description>A Joyful Train introduced in 1996.
+Converted from 485 series limited express EMUs, it is a 6-car ozashiki (tatami-mat) train with sunken kotatsu tables.
+In addition to running on nearly all electrified sections, it can also be hauled by a diesel locomotive over non-electrified lines.
+Together with the "Utage," it is used for charter group trains in the Tokyo, Kanagawa, and Yamanashi areas, as well as seasonal Rapid trains on the Tokaido and Chuo Lines.</description>
 			<fare>1000</fare>
 			<price>60000000</price>
 			<amenity>130</amenity>
@@ -391,28 +382,58 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Ichii">いっちー</text>
+				<text field="author" source="Itchy">いっちー</text>
 				<text contribution="{cyber-express-1703d-040331-485uetsu}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{cyber-express-1703d-040331-485uetsu}" field="type" source="485 series">485系</text>
-				<text contribution="{cyber-express-1703d-040331-485uetsu}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{cyber-express-1703d-040331-485uetsu}" field="type" source="485 Series">485系</text>
+				<text contribution="{cyber-express-1703d-040331-485uetsu}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{cyber-express-1703d-040331-485nnanohana}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{cyber-express-1703d-040331-485nnanohana}" field="type" source="485 series">485系</text>
-				<text contribution="{cyber-express-1703d-040331-485nnanohana}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{cyber-express-1703d-040331-485nnanohana}" field="type" source="485 Series">485系</text>
+				<text contribution="{cyber-express-1703d-040331-485nnanohana}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{cyber-express-1703d-040331-485yamanami}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{cyber-express-1703d-040331-485yamanami}" field="type" source="485 series">485系</text>
-				<text contribution="{cyber-express-1703d-040331-485yamanami}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{cyber-express-1703d-040331-485yamanami}" field="type" source="485 Series">485系</text>
+				<text contribution="{cyber-express-1703d-040331-485yamanami}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{cyber-express-1703d-040331-485seseragi}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{cyber-express-1703d-040331-485seseragi}" field="type" source="485 series">485系</text>
-				<text contribution="{cyber-express-1703d-040331-485seseragi}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{cyber-express-1703d-040331-485seseragi}" field="type" source="485 Series">485系</text>
+				<text contribution="{cyber-express-1703d-040331-485seseragi}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{cyber-express-1703d-040331-485yamasese}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{cyber-express-1703d-040331-485yamasese}" field="type" source="485 series">485系</text>
-				<text contribution="{cyber-express-1703d-040331-485yamasese}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{cyber-express-1703d-040331-485yamasese}" field="type" source="485 Series">485系</text>
+				<text contribution="{cyber-express-1703d-040331-485yamasese}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{cyber-express-1703d-040331-485utage}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{cyber-express-1703d-040331-485utage}" field="type" source="485 series">485系</text>
-				<text contribution="{cyber-express-1703d-040331-485utage}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{cyber-express-1703d-040331-485utage}" field="type" source="485 Series">485系</text>
+				<text contribution="{cyber-express-1703d-040331-485utage}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{cyber-express-1703d-040331-485hana}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{cyber-express-1703d-040331-485hana}" field="type" source="485 series">485系</text>
-				<text contribution="{cyber-express-1703d-040331-485hana}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{cyber-express-1703d-040331-485hana}" field="type" source="485 Series">485系</text>
+				<text contribution="{cyber-express-1703d-040331-485hana}" field="author" source="Itchy">いっちー</text>
+				<text field="title" source="JR East 485 Series Joyful Train Set">ＪＲ東日本485系改造ジョイフルトレイン車両プラグインセット</text>
+				<text contribution="{cyber-express-1703d-040331-485uetsu}" field="name" source="Kirakira Uetsu">きらきらうえつ</text>
+				<text contribution="{cyber-express-1703d-040331-485uetsu}" field="description" source="It appeared in 2001 November for sightseers who want to travel along the Uetsu Line. The cars were remodelled 485 Series limited express type. The lead coach was an observation car while the second car was a lounge car with a teahouse and Japanese-style lounge space. Also, barrier-free facilities were installed during remodelling. It mainly runs weekend services between Niigata and Sakata.">羽越線方面を訪れる観光客用として2001年11月に登場した。
+車両は485系特急形電車を改造した4両編成で、先頭車は展望車、2号車はラウンジ車で、茶屋と和風ラウンジスペースが設けられている。
+また、改造に合わせてバリアフリーに対応した設備に変更した。主に新潟～酒田間で、週末を中心に運転されている。</text>
+				<text contribution="{cyber-express-1703d-040331-485nnanohana}" field="name" source="New Nanohana">ニューなのはな</text>
+				<text contribution="{cyber-express-1703d-040331-485nnanohana}" field="description" source="Introduced in 1998 for tourists visiting the Boso region. It is a 6-car formation converted from 485 series limited express EMUs.&#10;Its seating can be configured as either tatami-mat ozashiki seating with sunken kotatsu tables or 4-person box seats.&#10;Used for charter group trains departing from Chiba Prefecture as well as seasonal Limited Express trains.">房総方面へ訪れる観光客用として1998年に登場した。車両は485系特急形電車を改造した6両編成。
+座席は、掘りごたつ付きのお座敷にも4人がけボックスシートにも変更可能な構造となっている。
+千葉県内からの団体列車や、臨時の特急列車等に使用されている。</text>
+				<text contribution="{cyber-express-1703d-040331-485yamanami}" field="name" source="Yamanami">やまなみ</text>
+				<text contribution="{cyber-express-1703d-040331-485yamanami}" field="description" source='Introduced in 1999 for tourists visiting Gunma Prefecture.&#10;It is a 4-car ozashiki (tatami-mat) train with sunken kotatsu tables, converted from 485 series limited express EMUs.&#10;Together with the "Seseragi," it is used for charter group trains from Gunma Prefecture and seasonal Rapid trains on the Takasaki and Joetsu Lines.'>群馬県方面へ訪れる観光客用として1999年に登場した。
+車両は485系特急形電車を改造した4両編成で、掘りごたつ付きのお座敷車両である。
+「せせらぎ」と共に、群馬県内からの団体列車や高崎線・上越線の臨時快速列車として使用されている。</text>
+				<text contribution="{cyber-express-1703d-040331-485seseragi}" field="name" source="Seseragi">せせらぎ</text>
+				<text contribution="{cyber-express-1703d-040331-485seseragi}" field="description" source='Introduced in 2001 for tourists visiting Gunma Prefecture.&#10;Converted from 485 series limited express EMUs into a 4-car formation, it is an ozashiki (tatami-mat) train with sunken kotatsu tables of virtually identical design to the "Yamanami."&#10;Together with the "Yamanami," it is used for charter group trains from Gunma Prefecture and seasonal Rapid trains on the Takasaki and Joetsu Lines.'>群馬県方面へ訪れる観光客用として2001年に登場した。
+車両は485系特急形電車を改造した4両編成で「やまなみ」とほぼ同じ構造の掘りごたつ付きお座敷車両である。
+「やまなみ」と共に、群馬県内からの団体列車や高崎線・上越線の臨時快速列車として使用されている。</text>
+				<text contribution="{cyber-express-1703d-040331-485yamasese}" field="name" source="Yamanami + Seseragi">やまなみ＋せせらぎ</text>
+				<text contribution="{cyber-express-1703d-040331-485yamasese}" field="description" source='Note: 8-car formation only.&#10;The 4-car "Yamanami" and "Seseragi" sets are sometimes coupled together to operate as an 8-car "Yamanami-Seseragi" formation for charter group trains and seasonal Rapid services.'>※8両編成のみです。
+それぞれ4両編成の「やまなみ」「せせらぎ」を併結し、8両編成の「やまなみ・せせらぎ号」として団体列車や臨時快速列車として使用する事もある。</text>
+				<text contribution="{cyber-express-1703d-040331-485utage}" field="name" source="Utage">宴</text>
+				<text contribution="{cyber-express-1703d-040331-485utage}" field="description" source='A Joyful Train introduced in 1994.&#10;Converted from 485 series limited express EMUs, it is a 6-car ozashiki (tatami-mat) train with sunken kotatsu tables.&#10;In addition to running on nearly all electrified sections, it can also be hauled by a diesel locomotive over non-electrified lines.&#10;Together with the "Hana," it is used for charter group trains in the Tokyo, Kanagawa, and Yamanashi areas, as well as seasonal Rapid trains on the Tokaido and Chuo Lines.'>1994年に登場したジョイフルトレイン。
+車両は485系特急形電車を改造した6両編成の掘りごたつ付きお座敷車両である。
+ほとんど全ての電化区間の他、ディーゼル機関車と併結して非電化区間も走る事ができる。
+「華」と共に東京、神奈川、山梨方面での団体列車や、東海道線や中央線で臨時快速列車として使用されている。</text>
+				<text contribution="{cyber-express-1703d-040331-485hana}" field="name" source="Hana">華</text>
+				<text contribution="{cyber-express-1703d-040331-485hana}" field="description" source='A Joyful Train introduced in 1996.&#10;Converted from 485 series limited express EMUs, it is a 6-car ozashiki (tatami-mat) train with sunken kotatsu tables.&#10;In addition to running on nearly all electrified sections, it can also be hauled by a diesel locomotive over non-electrified lines.&#10;Together with the "Utage," it is used for charter group trains in the Tokyo, Kanagawa, and Yamanashi areas, as well as seasonal Rapid trains on the Tokaido and Chuo Lines.'>1996年に登場したジョイフルトレイン。
+車両は485系特急形電車を改造した6両編成の掘りごたつ付きお座敷車両である。
+ほとんど全ての電化区間の他、ディーゼル機関車と併結して非電化区間も走る事ができる。
+「宴」と共に、東京、神奈川、山梨方面で団体列車や、東海道線や中央線で臨時快速列車として使用されている。</text>
 			</locale>
 		</localizations>
 	</plug-in>

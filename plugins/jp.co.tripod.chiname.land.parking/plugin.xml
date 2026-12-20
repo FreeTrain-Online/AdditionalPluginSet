@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>駐車場</title>
+		<title>Parking Area</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}">
@@ -264,7 +264,7 @@
 			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,0">
-			<group>駐車場(空)</group>
+			<group>Parking Areas (vacant)</group>
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -276,7 +276,7 @@
 			<sprite origin="544, 0" offset="0">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-0,1">
 			<group>Parking Areas</group>
@@ -534,7 +534,7 @@
 			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,1">
-			<group>駐車場(空)</group>
+			<group>Parking Areas (vacant)</group>
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -546,7 +546,7 @@
 			<sprite origin="544, 16" offset="0">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-0,2">
 			<group>Parking Areas</group>
@@ -804,7 +804,7 @@
 			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,2">
-			<group>駐車場(空)</group>
+			<group>Parking Areas (vacant)</group>
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -816,7 +816,7 @@
 			<sprite origin="544, 32" offset="0">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-0,3">
 			<group>Parking Areas</group>
@@ -1074,7 +1074,7 @@
 			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,3">
-			<group>駐車場(空)</group>
+			<group>Parking Areas (vacant)</group>
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1086,10 +1086,10 @@
 			<sprite origin="544, 48" offset="0">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{E03EA757-EA6D-4C27-C477-133AC779BEE6}">
-			<group>駐車場(満)</group>
+			<group>Parking Areas (full)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1106,10 +1106,10 @@
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-9,0
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-a,0
 		</lands>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{B85E1958-738E-4FF5-C477-818CCCDCBDF5}">
-			<group>駐車場(満)</group>
+			<group>Parking Areas (full)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1126,10 +1126,10 @@
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-9,1
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-a,1
 		</lands>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{A637DB88-DA7C-4584-C477-809412830CF0}">
-			<group>駐車場(満)</group>
+			<group>Parking Areas (full)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1146,10 +1146,10 @@
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-9,2
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-a,2
 		</lands>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{46EC8E50-CC82-4053-C477-D8E23B4603CA}">
-			<group>駐車場(満)</group>
+			<group>Parking Areas (full)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1166,10 +1166,10 @@
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-9,3
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-a,3
 		</lands>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{84959F71-1536-472B-C477-39E44BC6C139}">
-			<group>駐車場(空)</group>
+			<group>Parking Areas (vacant)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1183,10 +1183,10 @@
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-g,0
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,0
 		</lands>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{17840D3B-4D17-4042-C477-11A96C271A1D}">
-			<group>駐車場(空)</group>
+			<group>Parking Areas (vacant)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1200,10 +1200,10 @@
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-g,1
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,1
 		</lands>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{79531864-0844-4A99-C477-5C9051E48BA8}">
-			<group>駐車場(空)</group>
+			<group>Parking Areas (vacant)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1217,10 +1217,10 @@
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-g,2
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,2
 		</lands>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<contribution type="land" id="{D90124DC-A9D1-4FA8-C477-CFC972EB5A1B}">
-			<group>駐車場(空)</group>
+			<group>Parking Areas (vacant)</group>
 			<class name="freetrain.contributions.land.RandomLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
@@ -1234,7 +1234,7 @@
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-g,3
 			{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,3
 		</lands>
-			<category byid="00" />
+			<category byid="8101" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
@@ -1307,6 +1307,19 @@
 				<text contribution="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-e,3" field="group" source="Parking Areas">駐車場</text>
 				<text contribution="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-f,3" field="group" source="Parking Areas">駐車場</text>
 				<text contribution="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-g,3" field="group" source="Parking Areas">駐車場</text>
+				<text field="title" source="Parking Area">駐車場</text>
+				<text contribution="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,0" field="group" source="Parking Areas (vacant)">駐車場(空)</text>
+				<text contribution="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,1" field="group" source="Parking Areas (vacant)">駐車場(空)</text>
+				<text contribution="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,2" field="group" source="Parking Areas (vacant)">駐車場(空)</text>
+				<text contribution="{640E6B1D-EA22-4D50-C477-15CDF83A3C5B}-h,3" field="group" source="Parking Areas (vacant)">駐車場(空)</text>
+				<text contribution="{84959F71-1536-472B-C477-39E44BC6C139}" field="group" source="Parking Areas (vacant)">駐車場(空)</text>
+				<text contribution="{17840D3B-4D17-4042-C477-11A96C271A1D}" field="group" source="Parking Areas (vacant)">駐車場(空)</text>
+				<text contribution="{79531864-0844-4A99-C477-5C9051E48BA8}" field="group" source="Parking Areas (vacant)">駐車場(空)</text>
+				<text contribution="{D90124DC-A9D1-4FA8-C477-CFC972EB5A1B}" field="group" source="Parking Areas (vacant)">駐車場(空)</text>
+				<text contribution="{E03EA757-EA6D-4C27-C477-133AC779BEE6}" field="group" source="Parking Areas (full)">駐車場(満)</text>
+				<text contribution="{B85E1958-738E-4FF5-C477-818CCCDCBDF5}" field="group" source="Parking Areas (full)">駐車場(満)</text>
+				<text contribution="{A637DB88-DA7C-4584-C477-809412830CF0}" field="group" source="Parking Areas (full)">駐車場(満)</text>
+				<text contribution="{46EC8E50-CC82-4053-C477-D8E23B4603CA}" field="group" source="Parking Areas (full)">駐車場(満)</text>
 			</locale>
 		</localizations>
 	</plug-in>

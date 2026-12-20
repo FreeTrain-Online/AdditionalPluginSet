@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物"picture"(FreeTrain-想作館)</title>
+		<title>Buildings "picture" (FreeTrain-Sousakukan)</title>
 		<author>haru</author>
 		<homepage>http://hb4.seikyou.ne.jp/home/Go-Ro/FreeTrain/</homepage>
 		<!-- vhbi_016 -->
@@ -11,8 +11,8 @@
 		</contribution>
 		<!-- インテリジェントビル[B] -->
 		<contribution type="GenericStructure" id="{vhbi_016-GenericStructure-C001-000A-4C8B212Dharu}">
-			<name>インテリジェントビル</name>
-			<design>(タイプB)</design>
+			<name>Intelligent Office Building</name>
+			<design>Type B</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -64,8 +64,8 @@
 		</contribution>
 		<!-- 雑居ビル(2x2) -->
 		<contribution type="GenericStructure" id="{vhbi_016-GenericStructure-C001-000B-4C8B212Dharu}">
-			<name>雑居ビル(2x2)</name>
-			<design>(タイプA)</design>
+			<name>Mixed-Use Commercial Building (2×2)</name>
+			<design>Type A</design>
 			<structure>
 				<category byid="1101" />
 			</structure>
@@ -115,4 +115,13 @@
 			</pictures>
 			<category byid="1101" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source='Buildings "picture" (FreeTrain-Sousakukan)'>建物"picture"(FreeTrain-想作館)</text>
+				<text contribution="{vhbi_016-GenericStructure-C001-000A-4C8B212Dharu}" field="name" source="Intelligent Office Building">インテリジェントビル</text>
+				<text contribution="{vhbi_016-GenericStructure-C001-000A-4C8B212Dharu}" field="design" source="Type B">(タイプB)</text>
+				<text contribution="{vhbi_016-GenericStructure-C001-000B-4C8B212Dharu}" field="name" source="Mixed-Use Commercial Building (2×2)">雑居ビル(2x2)</text>
+				<text contribution="{vhbi_016-GenericStructure-C001-000B-4C8B212Dharu}" field="design" source="Type A">(タイプA)</text>
+			</locale>
+		</localizations>
 	</plug-in>

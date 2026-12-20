@@ -201,10 +201,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-1blue-tank-YO}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>一次青 ガソリン輸送貨物列車</name>
+			<name>1st Batch Blue Gasoline Freight Train</name>
 			<author>Riorio ← Hiro Ayase and Shikashika</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF60一次車の青。
-		</description>
+			<description>A freight train for transporting gasoline and other volatile fuels. Hauled by a blue 1st-batch EF60.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -234,10 +233,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-1brown-tank-YO}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>一次茶 ガソリン輸送貨物列車</name>
+			<name>1st Batch Brown Gasoline Freight Train</name>
 			<author>Riorio ← Hiro Ayase and Shikashika</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF60一次車の茶。
-		</description>
+			<description>A freight train for transporting gasoline and other volatile fuels. Hauled by a brown 1st-batch EF60.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -267,10 +265,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-3blue-tank-YO}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>三次青 ガソリン輸送貨物列車</name>
+			<name>3rd Batch Blue Gasoline Freight Train</name>
 			<author>Riorio ← Hiro Ayase and Shikashika</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF60三次車の青。
-		</description>
+			<description>A freight train for transporting gasoline and other volatile fuels. Hauled by a blue 3rd-batch EF60.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -300,10 +297,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-3brown-tank-YO}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>三次茶 ガソリン輸送貨物列車</name>
+			<name>3rd Batch Brown Gasoline Freight Train</name>
 			<author>Riorio ← Hiro Ayase and Shikashika</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF60三次車の茶。
-		</description>
+			<description>A freight train for transporting gasoline and other volatile fuels. Hauled by a brown 3rd-batch EF60.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -333,10 +329,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-Freight-mix}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>一次茶 雑貨物列車</name>
+			<name>1st Batch Brown Mixed Freight Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60一次車茶が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A mixed freight train hauled by a brown 1st-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -369,10 +364,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3brown-Freight-mix}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>三次茶 雑貨物列車</name>
+			<name>3rd Batch Brown Mixed Freight Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60三次車茶が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A mixed freight train hauled by a brown 3rd-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -405,10 +399,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1blue-Freight-mix}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>一次青 雑貨物列車</name>
+			<name>1st Batch Blue Mixed Freight Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60一次車青が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A mixed freight train hauled by a blue 1st-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -441,10 +434,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-Freight-mix}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>三次青 雑貨物列車</name>
+			<name>3rd Batch Blue Mixed Freight Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60三次車青が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A mixed freight train hauled by a blue 3rd-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -477,10 +469,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-container}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>一次茶 コンテナ列車</name>
+			<name>1st Batch Brown Container Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60一次車茶が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A container freight train hauled by a brown 1st-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -510,10 +501,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3brown-container}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>三次茶 コンテナ列車</name>
+			<name>3rd Batch Brown Container Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60三次車茶が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A container freight train hauled by a brown 3rd-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -543,10 +533,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1blue-container}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>一次青 コンテナ列車</name>
+			<name>1st Batch Blue Container Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60一次車青が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A container freight train hauled by a blue 1st-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -576,10 +565,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-container}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>三次青 コンテナ列車</name>
+			<name>3rd Batch Blue Container Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60三次車青が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A container freight train hauled by a blue 3rd-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -609,10 +597,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-Freight-wamu}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>一次茶 有蓋貨物列車</name>
+			<name>1st Batch Brown Boxcar Freight Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60一次車茶がワム80000を牽引する貨物列車です。ワム80000は紙やビールの輸送に使われていました。
-		</description>
+			<description>A freight train of WaMu 80000 boxcars hauled by a brown 1st-batch EF60 electric locomotive. WaMu 80000 cars were used to transport paper and beer.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -641,10 +628,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-Freight-wamu}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 60</type>
-			<name>三次青 有蓋貨物列車</name>
+			<name>3rd Batch Blue Boxcar Freight Train</name>
 			<author>Riorio ← Shikashika and Hiro Ayase</author>
-			<description>電気機関車EF60三次車青がワム80000を牽引する貨物列車です。ワム80000は紙やビールの輸送に使われていました。
-		</description>
+			<description>A freight train of WaMu 80000 boxcars hauled by a blue 3rd-batch EF60 electric locomotive. WaMu 80000 cars were used to transport paper and beer.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -672,11 +658,10 @@
 		</contribution>
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-05-YO}">
 			<company>Former Japanese National Railways</company>
-			<type>EF 65 特急色</type>
-			<name>ガソリン輸送貨物列車（ヨつき）</name>
-			<author>りおりお←綾瀬ヒロ（ヨ＝しかしか）</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF65単機または重連。
-		</description>
+			<type>EF 65 Limited Express Livery</type>
+			<name>Gasoline Freight Train (with Yo caboose)</name>
+			<author>Riorio ← Hiro Ayase (Yo caboose: Shikashika)</author>
+			<description>A freight train for transporting gasoline and other volatile fuels. Hauled by a single or double-headed EF65.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -707,10 +692,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-02-YO}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 64</type>
-			<name>ガソリン輸送貨物列車（ヨつき）</name>
-			<author>りおりお←綾瀬ヒロ（ヨ＝しかしか）</author>
-			<description>ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF64単機または重連。
-		</description>
+			<name>Gasoline Freight Train (with Yo caboose)</name>
+			<author>Riorio ← Hiro Ayase (Yo caboose: Shikashika)</author>
+			<description>A freight train for transporting gasoline and other volatile fuels. Hauled by a single or double-headed EF64.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -741,10 +725,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF64-Freight-mix}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 64</type>
-			<name>雑貨物列車</name>
-			<author>りおりお←しかしか・機関車綾瀬ヒロ</author>
-			<description>電気機関車EF64が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<name>Mixed Freight Train</name>
+			<author>Riorio ← Shikashika (locomotive: Hiro Ayase)</author>
+			<description>A mixed freight train hauled by an EF64 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -778,10 +761,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-Tank}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>タンカー列車</name>
+			<name>Tanker Train</name>
 			<author>Riorio ← Shikashika</author>
-			<description>電気機関車EF58(デッキ付)が牽引する、タンク貨物です。最後尾に昭和37年から製造された車掌車を連結しています。貨物だとEF18かもしれませんが。
-		</description>
+			<description>A tank-car freight train hauled by an EF58 (with end decks) electric locomotive. A caboose built starting in 1962 is coupled at the rear. Though for freight service it might technically be an EF18.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -810,10 +792,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-Waki}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>有蓋貨物列車</name>
+			<name>Boxcar Freight Train</name>
 			<author>Riorio ← Shikashika</author>
-			<description>電気機関車EF58(デッキ付)が牽引する、ワム80000有蓋貨物です。ワム80000は紙やビールの輸送に使用されました。貨物だとEF18かもしれませんが。
-		</description>
+			<description>A WaMu 80000 boxcar freight train hauled by an EF58 (with end decks) electric locomotive. WaMu 80000 cars were used to transport paper and beer. Though for freight service it might technically be an EF18.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -840,10 +821,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-mix}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>雑貨物列車</name>
+			<name>Mixed Freight Train</name>
 			<author>Riorio ← Shikashika</author>
-			<description>電気機関車EF58(デッキ付)が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。貨物だとEF18かもしれませんが。
-		</description>
+			<description>A mixed freight train hauled by an EF58 (with end decks) electric locomotive. A caboose built starting in 1962 is coupled at the rear. Though for freight service it might technically be an EF18.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -875,10 +855,9 @@
 		<contribution type="train" id="{FreeTrain-riorio-shikashika-RailroadTrain-EF58-brown-container}">
 			<company>Former Japanese National Railways</company>
 			<type>EF 58</type>
-			<name>デッキ コンテナ列車</name>
+			<name>Deck-type Container Train</name>
 			<author>Riorio ← Shikashika</author>
-			<description>電気機関車EF58デッキ形が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。
-		</description>
+			<description>A container freight train hauled by a deck-type EF58 electric locomotive. A caboose built starting in 1962 is coupled at the rear.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -908,10 +887,9 @@
 		<contribution type="train" id="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-koki}">
 			<company>Former Japanese National Railways</company>
 			<type>EH 10</type>
-			<name>*2コンテナ列車</name>
+			<name>*2 Container Train</name>
 			<author>Riorio ← Shikashika</author>
-			<description>重貨物用電気機関車EH10が牽引する、一般コンテナ荷物列車です。
-		</description>
+			<description>A general container freight train hauled by an EH10 heavy-freight electric locomotive.</description>
 			<fare>0</fare>
 			<price>40000000</price>
 			<amenity>100</amenity>
@@ -939,11 +917,10 @@
 		</contribution>
 		<contribution type="train" id="{riorio-shikashika-train-Freight-Container-koki100101-JRF-01}">
 			<company>JR Freight</company>
-			<type>コキ101</type>
+			<type>KoKi 101</type>
 			<name>Container freight train A</name>
 			<author>Riorio</author>
-			<description>コキ100とコキ101が4両でユニットを組んでいます。パターンA。
-		</description>
+			<description>KoKi 100 and KoKi 101 cars are coupled together in 4-car units. Pattern A.</description>
 			<fare>0</fare>
 			<price>5000000</price>
 			<amenity>100</amenity>
@@ -1002,11 +979,10 @@
 		</contribution>
 		<contribution type="train" id="{riorio-shikashika-train-Freight-Container-koki100101-JRF-02}">
 			<company>JR Freight</company>
-			<type>コキ101</type>
+			<type>KoKi 101</type>
 			<name>Container freight train B</name>
 			<author>Riorio</author>
-			<description>コキ100とコキ101が4両でユニットを組んでいます。パターンB。
-		</description>
+			<description>KoKi 100 and KoKi 101 cars are coupled together in 4-car units. Pattern B.</description>
 			<fare>0</fare>
 			<price>5000000</price>
 			<amenity>100</amenity>
@@ -1065,11 +1041,10 @@
 		</contribution>
 		<contribution type="train" id="{riorio-shikashika-train-Freight-Container-koki100101-JRF-03}">
 			<company>JR Freight</company>
-			<type>コキ101</type>
+			<type>KoKi 101</type>
 			<name>Container freight train C</name>
 			<author>Riorio</author>
-			<description>コキ100とコキ101が4両でユニットを組んでいます。パターンC。
-		</description>
+			<description>KoKi 100 and KoKi 101 cars are coupled together in 4-car units. Pattern C.</description>
 			<fare>0</fare>
 			<price>5000000</price>
 			<amenity>100</amenity>
@@ -1128,11 +1103,10 @@
 		</contribution>
 		<contribution type="train" id="{riorio-shikashika-train-Freight-Container-koki100101-JRF-04}">
 			<company>JR Freight</company>
-			<type>コキ101</type>
+			<type>KoKi 101</type>
 			<name>Container freight train D</name>
 			<author>Riorio</author>
-			<description>コキ100とコキ101が4両でユニットを組んでいます。パターンD。
-		</description>
+			<description>KoKi 100 and KoKi 101 cars are coupled together in 4-car units. Pattern D.</description>
 			<fare>0</fare>
 			<price>5000000</price>
 			<amenity>100</amenity>
@@ -1192,10 +1166,9 @@
 		<contribution type="train" id="{riorio-shikashika-RailroadTrain-EF200-Freight-only1-JRF}">
 			<company>JR Freight</company>
 			<type>EF 200</type>
-			<name>単機</name>
+			<name>Single Locomotive</name>
 			<author>Riorio ← Shikashika</author>
-			<description>6000kWという狭軌で世界一の出力を誇る貨物用直流電気機関車EF200です。
-		</description>
+			<description>The EF200 DC freight electric locomotive, boasting 6,000 kW of output, the highest in the world for narrow gauge.</description>
 			<fare>0</fare>
 			<price>50000000</price>
 			<amenity>100</amenity>
@@ -1209,10 +1182,9 @@
 		<contribution type="train" id="{riorio-shikashika-RailroadTrain-EF210-000-Freight-only1-JRF}">
 			<company>JR Freight</company>
 			<type>EF 210</type>
-			<name>-0番台 単機</name>
+			<name>-0 Subseries Single Locomotive</name>
 			<author>Riorio ← Shikashika</author>
-			<description>「ECO-POWER桃太郎」の愛称をもつ貨物用直流電気機関車EF210(0番台)です。
-		</description>
+			<description>The EF210 (0 subseries) DC freight electric locomotive, nicknamed "ECO-POWER Momotaro".</description>
 			<fare>0</fare>
 			<price>40000000</price>
 			<amenity>100</amenity>
@@ -1226,10 +1198,9 @@
 		<contribution type="train" id="{riorio-shikashika-RailroadTrain-EF210-100SA-Freight-only1-JRF}">
 			<company>JR Freight</company>
 			<type>EF 210</type>
-			<name>シングルアームパンタグラフ 単機</name>
+			<name>Single-Arm Pantograph Single Locomotive</name>
 			<author>Riorio ← Shikashika</author>
-			<description>「ECO-POWER桃太郎」の愛称をもつ貨物用直流電気機関車EF210(100番台シングルアームパンタグラフ)です。
-		</description>
+			<description>The EF210 (100 subseries, single-arm pantograph) DC freight electric locomotive, nicknamed "ECO-POWER Momotaro".</description>
 			<fare>0</fare>
 			<price>40000000</price>
 			<amenity>100</amenity>
@@ -1243,10 +1214,9 @@
 		<contribution type="train" id="{riorio-shikashika-RailroadTrain-DD51-Freight-only1-JRF}">
 			<company>JR Freight</company>
 			<type>DD 51</type>
-			<name>単機</name>
+			<name>Single Locomotive</name>
 			<author>Riorio ← Shikashika</author>
-			<description>液体式ディーゼル機関車DD51(JR貨物更新機)です。
-		</description>
+			<description>The DD51 (JR Freight refurbished) diesel-hydraulic locomotive.</description>
 			<fare>0</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -1260,10 +1230,9 @@
 		<contribution type="train" id="{riorio-AYASE-Hiroa-RailroadTrain-EF64-Freight-only1-JRF}">
 			<company>JR Freight</company>
 			<type>EF 64</type>
-			<name>単機</name>
+			<name>Single Locomotive</name>
 			<author>Riorio ← Hiro Ayase</author>
-			<description>中央線などの勾配線区むけに製造された直流形電気機関車です。
-		</description>
+			<description>A DC electric locomotive built for steep-gradient lines such as the Chuo Line.</description>
 			<fare>0</fare>
 			<price>40000000</price>
 			<amenity>100</amenity>
@@ -1276,11 +1245,10 @@
 		</contribution>
 		<contribution type="train" id="{riorio-AYASE-Hiroa-RailroadTrain-EF65-500-Freight-only1-JRF}">
 			<company>JR Freight</company>
-			<type>EF 65 特急色</type>
-			<name>単機</name>
+			<type>EF 65 Limited Express Livery</type>
+			<name>Single Locomotive</name>
 			<author>Riorio ← Hiro Ayase</author>
-			<description>東海道線などの平坦線区むけに製造された直流形電気機関車です。
-		</description>
+			<description>A DC electric locomotive built for flat main lines such as the Tokaido Line.</description>
 			<fare>0</fare>
 			<price>40000000</price>
 			<amenity>100</amenity>
@@ -1360,6 +1328,75 @@
 				<text contribution="{riorio-AYASE-Hiroa-RailroadTrain-EF64-Freight-only1-JRF}" field="author" source="Riorio ← Hiro Ayase">りおりお　←綾瀬ヒロ</text>
 				<text contribution="{riorio-AYASE-Hiroa-RailroadTrain-EF65-500-Freight-only1-JRF}" field="company" source="JR Freight">JR貨物</text>
 				<text contribution="{riorio-AYASE-Hiroa-RailroadTrain-EF65-500-Freight-only1-JRF}" field="author" source="Riorio ← Hiro Ayase">りおりお　←綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-1blue-tank-YO}" field="name" source="1st Batch Blue Gasoline Freight Train">一次青 ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-1blue-tank-YO}" field="description" source="A freight train for transporting gasoline and other volatile fuels. Hauled by a blue 1st-batch EF60.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF60一次車の青。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-1brown-tank-YO}" field="name" source="1st Batch Brown Gasoline Freight Train">一次茶 ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-1brown-tank-YO}" field="description" source="A freight train for transporting gasoline and other volatile fuels. Hauled by a brown 1st-batch EF60.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF60一次車の茶。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-3blue-tank-YO}" field="name" source="3rd Batch Blue Gasoline Freight Train">三次青 ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-3blue-tank-YO}" field="description" source="A freight train for transporting gasoline and other volatile fuels. Hauled by a blue 3rd-batch EF60.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF60三次車の青。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-3brown-tank-YO}" field="name" source="3rd Batch Brown Gasoline Freight Train">三次茶 ガソリン輸送貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-EF60-3brown-tank-YO}" field="description" source="A freight train for transporting gasoline and other volatile fuels. Hauled by a brown 3rd-batch EF60.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF60三次車の茶。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-Freight-mix}" field="name" source="1st Batch Brown Mixed Freight Train">一次茶 雑貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-Freight-mix}" field="description" source="A mixed freight train hauled by a brown 1st-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF60一次車茶が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3brown-Freight-mix}" field="name" source="3rd Batch Brown Mixed Freight Train">三次茶 雑貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3brown-Freight-mix}" field="description" source="A mixed freight train hauled by a brown 3rd-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF60三次車茶が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1blue-Freight-mix}" field="name" source="1st Batch Blue Mixed Freight Train">一次青 雑貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1blue-Freight-mix}" field="description" source="A mixed freight train hauled by a blue 1st-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF60一次車青が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-Freight-mix}" field="name" source="3rd Batch Blue Mixed Freight Train">三次青 雑貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-Freight-mix}" field="description" source="A mixed freight train hauled by a blue 3rd-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF60三次車青が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-container}" field="name" source="1st Batch Brown Container Train">一次茶 コンテナ列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-container}" field="description" source="A container freight train hauled by a brown 1st-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF60一次車茶が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3brown-container}" field="name" source="3rd Batch Brown Container Train">三次茶 コンテナ列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3brown-container}" field="description" source="A container freight train hauled by a brown 3rd-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF60三次車茶が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1blue-container}" field="name" source="1st Batch Blue Container Train">一次青 コンテナ列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1blue-container}" field="description" source="A container freight train hauled by a blue 1st-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF60一次車青が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-container}" field="name" source="3rd Batch Blue Container Train">三次青 コンテナ列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-container}" field="description" source="A container freight train hauled by a blue 3rd-batch EF60 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF60三次車青が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-Freight-wamu}" field="name" source="1st Batch Brown Boxcar Freight Train">一次茶 有蓋貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-1brown-Freight-wamu}" field="description" source="A freight train of WaMu 80000 boxcars hauled by a brown 1st-batch EF60 electric locomotive. WaMu 80000 cars were used to transport paper and beer.">電気機関車EF60一次車茶がワム80000を牽引する貨物列車です。ワム80000は紙やビールの輸送に使われていました。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-Freight-wamu}" field="name" source="3rd Batch Blue Boxcar Freight Train">三次青 有蓋貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF60-3blue-Freight-wamu}" field="description" source="A freight train of WaMu 80000 boxcars hauled by a blue 3rd-batch EF60 electric locomotive. WaMu 80000 cars were used to transport paper and beer.">電気機関車EF60三次車青がワム80000を牽引する貨物列車です。ワム80000は紙やビールの輸送に使われていました。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-05-YO}" field="name" source="Gasoline Freight Train (with Yo caboose)">ガソリン輸送貨物列車（ヨつき）</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-05-YO}" field="description" source="A freight train for transporting gasoline and other volatile fuels. Hauled by a single or double-headed EF65.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF65単機または重連。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-05-YO}" field="author" source="Riorio ← Hiro Ayase (Yo caboose: Shikashika)">りおりお←綾瀬ヒロ（ヨ＝しかしか）</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-05-YO}" field="type" source="EF 65 Limited Express Livery">EF 65 特急色</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-02-YO}" field="name" source="Gasoline Freight Train (with Yo caboose)">ガソリン輸送貨物列車（ヨつき）</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-02-YO}" field="author" source="Riorio ← Hiro Ayase (Yo caboose: Shikashika)">りおりお←綾瀬ヒロ（ヨ＝しかしか）</text>
+				<text contribution="{FreeTrain-riorio-AYASE-Hiro-TrainHensei-K02-02-YO}" field="description" source="A freight train for transporting gasoline and other volatile fuels. Hauled by a single or double-headed EF64.">ガソリン等揮発油輸送を目的とした貨物列車。牽引はEF64単機または重連。</text>
+				<text contribution="{riorio-AYASE-Hiroa-RailroadTrain-EF65-500-Freight-only1-JRF}" field="type" source="EF 65 Limited Express Livery">EF 65 特急色</text>
+				<text contribution="{riorio-AYASE-Hiroa-RailroadTrain-EF65-500-Freight-only1-JRF}" field="name" source="Single Locomotive">単機</text>
+				<text contribution="{riorio-AYASE-Hiroa-RailroadTrain-EF65-500-Freight-only1-JRF}" field="description" source="A DC electric locomotive built for flat main lines such as the Tokaido Line.">東海道線などの平坦線区むけに製造された直流形電気機関車です。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF64-Freight-mix}" field="name" source="Mixed Freight Train">雑貨物列車</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF64-Freight-mix}" field="description" source="A mixed freight train hauled by an EF64 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF64が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-riorio-AYASE-HIRO-Shika-RailroadTrain-EF64-Freight-mix}" field="author" source="Riorio ← Shikashika (locomotive: Hiro Ayase)">りおりお←しかしか・機関車綾瀬ヒロ</text>
+				<text contribution="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-mix}" field="name" source="Mixed Freight Train">雑貨物列車</text>
+				<text contribution="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-mix}" field="description" source="A mixed freight train hauled by an EF58 (with end decks) electric locomotive. A caboose built starting in 1962 is coupled at the rear. Though for freight service it might technically be an EF18.">電気機関車EF58(デッキ付)が牽引する、雑貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。貨物だとEF18かもしれませんが。</text>
+				<text contribution="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-Tank}" field="name" source="Tanker Train">タンカー列車</text>
+				<text contribution="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-Tank}" field="description" source="A tank-car freight train hauled by an EF58 (with end decks) electric locomotive. A caboose built starting in 1962 is coupled at the rear. Though for freight service it might technically be an EF18.">電気機関車EF58(デッキ付)が牽引する、タンク貨物です。最後尾に昭和37年から製造された車掌車を連結しています。貨物だとEF18かもしれませんが。</text>
+				<text contribution="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-Waki}" field="name" source="Boxcar Freight Train">有蓋貨物列車</text>
+				<text contribution="{FreeTrain-riorio-Shika-RailroadTrain-EF58-Freight-Waki}" field="description" source="A WaMu 80000 boxcar freight train hauled by an EF58 (with end decks) electric locomotive. WaMu 80000 cars were used to transport paper and beer. Though for freight service it might technically be an EF18.">電気機関車EF58(デッキ付)が牽引する、ワム80000有蓋貨物です。ワム80000は紙やビールの輸送に使用されました。貨物だとEF18かもしれませんが。</text>
+				<text contribution="{FreeTrain-riorio-shikashika-RailroadTrain-EF58-brown-container}" field="name" source="Deck-type Container Train">デッキ コンテナ列車</text>
+				<text contribution="{FreeTrain-riorio-shikashika-RailroadTrain-EF58-brown-container}" field="description" source="A container freight train hauled by a deck-type EF58 electric locomotive. A caboose built starting in 1962 is coupled at the rear.">電気機関車EF58デッキ形が牽引する、コンテナ貨物列車です。最後尾に昭和37年から製造された車掌車を連結しています。</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-koki}" field="name" source="*2 Container Train">*2コンテナ列車</text>
+				<text contribution="{FreeTrain-Shika-RailroadTrain-EH10-2-Freight-koki}" field="description" source="A general container freight train hauled by an EH10 heavy-freight electric locomotive.">重貨物用電気機関車EH10が牽引する、一般コンテナ荷物列車です。</text>
+				<text contribution="{riorio-shikashika-train-Freight-Container-koki100101-JRF-01}" field="description" source="KoKi 100 and KoKi 101 cars are coupled together in 4-car units. Pattern A.">コキ100とコキ101が4両でユニットを組んでいます。パターンA。</text>
+				<text contribution="{riorio-shikashika-train-Freight-Container-koki100101-JRF-01}" field="type" source="KoKi 101">コキ101</text>
+				<text contribution="{riorio-shikashika-train-Freight-Container-koki100101-JRF-02}" field="type" source="KoKi 101">コキ101</text>
+				<text contribution="{riorio-shikashika-train-Freight-Container-koki100101-JRF-02}" field="description" source="KoKi 100 and KoKi 101 cars are coupled together in 4-car units. Pattern B.">コキ100とコキ101が4両でユニットを組んでいます。パターンB。</text>
+				<text contribution="{riorio-shikashika-train-Freight-Container-koki100101-JRF-03}" field="type" source="KoKi 101">コキ101</text>
+				<text contribution="{riorio-shikashika-train-Freight-Container-koki100101-JRF-03}" field="description" source="KoKi 100 and KoKi 101 cars are coupled together in 4-car units. Pattern C.">コキ100とコキ101が4両でユニットを組んでいます。パターンC。</text>
+				<text contribution="{riorio-shikashika-train-Freight-Container-koki100101-JRF-04}" field="type" source="KoKi 101">コキ101</text>
+				<text contribution="{riorio-shikashika-train-Freight-Container-koki100101-JRF-04}" field="description" source="KoKi 100 and KoKi 101 cars are coupled together in 4-car units. Pattern D.">コキ100とコキ101が4両でユニットを組んでいます。パターンD。</text>
+				<text contribution="{riorio-shikashika-RailroadTrain-EF200-Freight-only1-JRF}" field="name" source="Single Locomotive">単機</text>
+				<text contribution="{riorio-shikashika-RailroadTrain-EF200-Freight-only1-JRF}" field="description" source="The EF200 DC freight electric locomotive, boasting 6,000 kW of output, the highest in the world for narrow gauge.">6000kWという狭軌で世界一の出力を誇る貨物用直流電気機関車EF200です。</text>
+				<text contribution="{riorio-shikashika-RailroadTrain-DD51-Freight-only1-JRF}" field="name" source="Single Locomotive">単機</text>
+				<text contribution="{riorio-shikashika-RailroadTrain-DD51-Freight-only1-JRF}" field="description" source="The DD51 (JR Freight refurbished) diesel-hydraulic locomotive.">液体式ディーゼル機関車DD51(JR貨物更新機)です。</text>
+				<text contribution="{riorio-AYASE-Hiroa-RailroadTrain-EF64-Freight-only1-JRF}" field="name" source="Single Locomotive">単機</text>
+				<text contribution="{riorio-AYASE-Hiroa-RailroadTrain-EF64-Freight-only1-JRF}" field="description" source="A DC electric locomotive built for steep-gradient lines such as the Chuo Line.">中央線などの勾配線区むけに製造された直流形電気機関車です。</text>
+				<text contribution="{riorio-shikashika-RailroadTrain-EF210-000-Freight-only1-JRF}" field="name" source="-0 Subseries Single Locomotive">-0番台 単機</text>
+				<text contribution="{riorio-shikashika-RailroadTrain-EF210-000-Freight-only1-JRF}" field="description" source='The EF210 (0 subseries) DC freight electric locomotive, nicknamed "ECO-POWER Momotaro".'>「ECO-POWER桃太郎」の愛称をもつ貨物用直流電気機関車EF210(0番台)です。</text>
+				<text contribution="{riorio-shikashika-RailroadTrain-EF210-100SA-Freight-only1-JRF}" field="name" source="Single-Arm Pantograph Single Locomotive">シングルアームパンタグラフ 単機</text>
+				<text contribution="{riorio-shikashika-RailroadTrain-EF210-100SA-Freight-only1-JRF}" field="description" source='The EF210 (100 subseries, single-arm pantograph) DC freight electric locomotive, nicknamed "ECO-POWER Momotaro".'>「ECO-POWER桃太郎」の愛称をもつ貨物用直流電気機関車EF210(100番台シングルアームパンタグラフ)です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>TAKUROU</title>
-		<author>Unknown</author>
+		<author>TAKUROU</author>
 		<homepage>kei@viola.club.ne.jp</homepage>
 		<!-- ばんかれさんの画像を拝借しました  -->
  
@@ -9,14 +9,14 @@
 			<picture src="drug.png" origin="0,0" offset="16" />
 		</contribution>
 		<contribution type="commercial" id="{88FE76FB-7343-11D7-A4B7-A959391A9B37}">
-			<group>Drugstores</group>
+			<group>Drugstore</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{88FE76FA-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="1010" />
 		</contribution>
 		<contribution type="commercial" id="{88FE76FC-7343-11D7-A4B7-A959391A9B37}">
 			<group>Drugstores</group>
@@ -26,17 +26,17 @@
 			<sprite origin="32,0" offset="16">
 				<picture ref="{88FE76FA-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="1010" />
 		</contribution>
 		<contribution type="commercial" id="{88FE76FD-7343-11D7-A4B7-A959391A9B37}">
-			<group>Drugstores</group>
+			<group>Drugstore</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
 			<sprite origin="64,0" offset="16">
 				<picture ref="{88FE76FA-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="1010" />
 		</contribution>
 		<contribution type="commercial" id="{88FE76FE-7343-11D7-A4B7-A959391A9B37}">
 			<group>Drugstores</group>
@@ -46,10 +46,10 @@
 			<sprite origin="96,0" offset="16">
 				<picture ref="{88FE76FA-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="1010" />
 		</contribution>
 		<contribution type="commercial" id="{88FE76FF-7343-11D7-A4B7-A959391A9B37}">
-			<group>Drugstores</group>
+			<group>Drugstore</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -57,7 +57,7 @@
 				<picture ref="{88FE76FA-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1010" />
 		</contribution>
 		<contribution type="commercial" id="{88FE7700-7343-11D7-A4B7-A959391A9B37}">
 			<group>Drugstores</group>
@@ -68,14 +68,14 @@
 				<picture ref="{88FE76FA-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1010" />
 		</contribution>
 
 　　　　　　<contribution type="picture" id="{88FE7701-7343-11D7-A4B7-A959391A9B37}">
 			<picture src="supermarket2.png" origin="0,0" offset="16" />
 		</contribution>
 		<contribution type="commercial" id="{88FE7702-7343-11D7-A4B7-A959391A9B37}">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (M)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -83,10 +83,10 @@
 				<picture ref="{88FE7701-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1020" />
 		</contribution>
 		<contribution type="commercial" id="{88FE7703-7343-11D7-A4B7-A959391A9B37}">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (Medium-Sized)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -94,10 +94,10 @@
 				<picture ref="{88FE7701-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1020" />
 		</contribution>
 		<contribution type="commercial" id="{88FE7704-7343-11D7-A4B7-A959391A9B37}">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (M)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -105,10 +105,10 @@
 				<picture ref="{88FE7701-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1020" />
 		</contribution>
 		<contribution type="commercial" id="{88FE7705-7343-11D7-A4B7-A959391A9B37}">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (Medium-Sized)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -116,10 +116,10 @@
 				<picture ref="{88FE7701-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1020" />
 		</contribution>
 		<contribution type="commercial" id="{88FE7706-7343-11D7-A4B7-A959391A9B37}">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (M)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -127,10 +127,10 @@
 				<picture ref="{88FE7701-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1020" />
 		</contribution>
 		<contribution type="commercial" id="{88FE7707-7343-11D7-A4B7-A959391A9B37}">
-			<group>スーパーマーケット（中型店）</group>
+			<group>Supermarket (Medium-Sized)</group>
 			<price>10000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -138,16 +138,22 @@
 				<picture ref="{88FE7701-7343-11D7-A4B7-A959391A9B37}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1020" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{88FE76FB-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstores">ドラッグストアー</text>
+				<text contribution="{88FE76FB-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstore">ドラッグストアー</text>
 				<text contribution="{88FE76FC-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstores">ドラッグストアー</text>
-				<text contribution="{88FE76FD-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstores">ドラッグストアー</text>
+				<text contribution="{88FE76FD-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstore">ドラッグストアー</text>
 				<text contribution="{88FE76FE-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstores">ドラッグストアー</text>
-				<text contribution="{88FE76FF-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstores">ドラッグストアー</text>
+				<text contribution="{88FE76FF-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstore">ドラッグストアー</text>
 				<text contribution="{88FE7700-7343-11D7-A4B7-A959391A9B37}" field="group" source="Drugstores">ドラッグストアー</text>
+				<text contribution="{88FE7702-7343-11D7-A4B7-A959391A9B37}" field="group" source="Supermarket (M)">スーパーマーケット（中型店）</text>
+				<text contribution="{88FE7703-7343-11D7-A4B7-A959391A9B37}" field="group" source="Supermarket (Medium-Sized)">スーパーマーケット（中型店）</text>
+				<text contribution="{88FE7704-7343-11D7-A4B7-A959391A9B37}" field="group" source="Supermarket (M)">スーパーマーケット（中型店）</text>
+				<text contribution="{88FE7705-7343-11D7-A4B7-A959391A9B37}" field="group" source="Supermarket (Medium-Sized)">スーパーマーケット（中型店）</text>
+				<text contribution="{88FE7706-7343-11D7-A4B7-A959391A9B37}" field="group" source="Supermarket (M)">スーパーマーケット（中型店）</text>
+				<text contribution="{88FE7707-7343-11D7-A4B7-A959391A9B37}" field="group" source="Supermarket (Medium-Sized)">スーパーマーケット（中型店）</text>
 			</locale>
 		</localizations>
 	</plug-in>

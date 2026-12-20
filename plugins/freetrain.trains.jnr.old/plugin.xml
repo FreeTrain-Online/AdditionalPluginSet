@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>旧型国電プラグイン</title>
+		<title>Classic JNR Electric Trains Plugin</title>
 		<author>Nanashi</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- 63系電車ジュラ電 -->
@@ -45,17 +45,11 @@
 			<base carRef="{Freetrain-Type63-JNR-duralumin-moha63902}" />
 		</contribution>
 		<contribution type="train" id="{Freetrain-T63-JNR-duralumin}">
-			<company>Former Japanese National Railways</company>
-			<type>Classic JNR electric multiple units</type>
-			<name>63系900番台ジュラ電</name>
+			<company>Japanese National Railways</company>
+			<type>JNR Old Type</type>
+			<name>63 Series 900 Subseries "Dura-den"</name>
 			<author>Nanashi</author>
-			<description>
-			鋼体車体の試作車としてジュラルミンで車体を作られ
-			車内は蛍光灯採用され通称ジュラ電といわれましたが
-			無塗装ため腐食が激しく一般車両のように塗装され、
-			最終的には一般の鋼体車体に改造されました。
-			
-		</description>
+			<description>Built with duralumin bodies and fluorescent interior lighting as prototypes for all-steel cars, they were nicknamed "Dura-den." Left unpainted, they suffered severe corrosion, were later painted like standard cars, and were eventually rebuilt with standard steel bodies.</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -90,13 +84,11 @@
 			<seatedcapacity>104</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{Freetrain-Oldtype-JNR-2doors-budou}">
-			<company>Former Japanese National Railways</company>
-			<type>Classic JNR electric multiple units</type>
-			<name>モハ62・クハ77</name>
+			<company>Japanese National Railways</company>
+			<type>JNR Old Type</type>
+			<name>MoHa 62 / KuHa 77</name>
 			<author>Nanashi</author>
-			<description>
-			戦前型の旧型電車。ローカル線用にクロスシート化改造されたタイプです
-		</description>
+			<description>An old train type from before the War. This is the type refitted with cross seats for local lines.</description>
 			<fare>500</fare>
 			<price>25000000</price>
 			<amenity>85</amenity>
@@ -153,16 +145,11 @@
 			<seatedcapacity>0</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{Freetrain-Oldtype-JNR-ooito}">
-			<company>Former Japanese National Railways</company>
-			<type>Classic JNR electric multiple units</type>
-			<name>Ōito Line</name>
+			<company>Japanese National Railways</company>
+			<type>JNR Old Type</type>
+			<name>Oito Line</name>
 			<author>――</author>
-			<description>
-			大糸線で活躍していたクモハ43・クモハ60・クハ55です。
-			当時としては珍しくスカイブルー一色に塗られており
-			クモユニ81003と共に1981年まで活躍しました。
-
-		</description>
+			<description>This is KuMoHa 43 / KuMoHa 60 / KuHa 55 active on the Oito Line. It has a rare sky blue paint-work and served together with KuMoYuNi 81003 until 1981.</description>
 			<fare>500</fare>
 			<price>25000000</price>
 			<amenity>85</amenity>
@@ -226,16 +213,11 @@
 			<base carRef="{Freetrain-Type72-JNR-budou-Kuha79-modernization}" />
 		</contribution>
 		<contribution type="train" id="{{Freetrain-Type72-JNR-budou}">
-			<company>Former Japanese National Railways</company>
-			<type>Classic JNR electric multiple units</type>
-			<name>73系電車近代化改造車</name>
+			<company>Japanese National Railways</company>
+			<type>JNR Old Type</type>
+			<name>73 Series Modernized Train</name>
 			<author>Nanashi</author>
-			<description>
-			桜木町事故を教訓とし、63系電車を諸改造した形式。
-			63系電車は20メートルの車体に4扉と後の通勤型電車の原型となった車両です。
-			戦後に足回りの改良のほか車体の鋼体化・101系に準じた前面になった近代化改造されたタイプです。
-
-		</description>
+			<description>A class extensively modified from the 63 series following lessons from the Sakuragicho train fire. With 20-meter bodies and four doors per side, the 63 series set the template for subsequent commuter EMUs. This modernized variant received postwar running-gear upgrades, all-steel body conversions, and front ends modeled after the 101 series.</description>
 			<fare>400</fare>
 			<price>25000000</price>
 			<amenity>80</amenity>
@@ -281,13 +263,11 @@
 			<base carRef="{Freetrain-Type72-JNR-budou-Kuha79}" />
 		</contribution>
 		<contribution type="train" id="{{Freetrain-Type72-JNR-oldtype}">
-			<company>Former Japanese National Railways</company>
-			<type>Classic JNR electric multiple units</type>
-			<name>73系ぶどう色</name>
+			<company>Japanese National Railways</company>
+			<type>JNR Old Type</type>
+			<name>73 Series Grape Color</name>
 			<author>Nanashi</author>
-			<description>
-			足回り等の近代化改造前の旧タイプです。。
-		</description>
+			<description>An older non-modernized type.</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -310,13 +290,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{{Freetrain-Type72-JNR-Mix}">
-			<company>Former Japanese National Railways</company>
-			<type>Classic JNR electric multiple units</type>
-			<name>73系ぶどう色+ジュラ電</name>
+			<company>Japanese National Railways</company>
+			<type>JNR Old Type</type>
+			<name>73 Series Grape Color + Dura Electric Train</name>
 			<author>Nanashi</author>
-			<description>
-			一般タイプとジュラ電の混合編成です。
-		</description>
+			<description>A mixed formation of normal and duralumin cars.</description>
 			<fare>400</fare>
 			<price>20000000</price>
 			<amenity>80</amenity>
@@ -379,13 +357,11 @@
 			<base carRef="{Freetrain-Type72-JNR-sukasyoku-Kuha79}" />
 		</contribution>
 		<contribution type="train" id="{Freetrain-Type72-JNR-sukasyoku}">
-			<company>Former Japanese National Railways</company>
-			<type>Classic JNR electric multiple units</type>
-			<name>73系スカ色</name>
+			<company>Japanese National Railways</company>
+			<type>JNR Old Type</type>
+			<name>73 Series Yokosuka Colors</name>
 			<author>――</author>
-			<description>
-			御殿場線電化の際に転属してきた近代化73系電車の横須賀色です。
-		</description>
+			<description>Modernized 73 series EMUs in Yokosuka livery transferred upon the electrification of the Gotemba Line.</description>
 			<fare>400</fare>
 			<price>25000000</price>
 			<amenity>80</amenity>
@@ -409,26 +385,47 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Nanashi">ななし</text>
-				<text contribution="{Freetrain-T63-JNR-duralumin}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-T63-JNR-duralumin}" field="type" source="Classic JNR electric multiple units">旧型国電</text>
+				<text contribution="{Freetrain-T63-JNR-duralumin}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-T63-JNR-duralumin}" field="type" source="JNR Old Type">旧型国電</text>
 				<text contribution="{Freetrain-T63-JNR-duralumin}" field="author" source="Nanashi">ななし</text>
-				<text contribution="{Freetrain-Oldtype-JNR-2doors-budou}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-Oldtype-JNR-2doors-budou}" field="type" source="Classic JNR electric multiple units">旧型国電</text>
+				<text contribution="{Freetrain-Oldtype-JNR-2doors-budou}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-Oldtype-JNR-2doors-budou}" field="type" source="JNR Old Type">旧型国電</text>
 				<text contribution="{Freetrain-Oldtype-JNR-2doors-budou}" field="author" source="Nanashi">ななし</text>
-				<text contribution="{Freetrain-Oldtype-JNR-ooito}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-Oldtype-JNR-ooito}" field="type" source="Classic JNR electric multiple units">旧型国電</text>
-				<text contribution="{Freetrain-Oldtype-JNR-ooito}" field="name" source="Ōito Line">大糸線</text>
-				<text contribution="{{Freetrain-Type72-JNR-budou}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{{Freetrain-Type72-JNR-budou}" field="type" source="Classic JNR electric multiple units">旧型国電</text>
+				<text contribution="{Freetrain-Oldtype-JNR-ooito}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-Oldtype-JNR-ooito}" field="type" source="JNR Old Type">旧型国電</text>
+				<text contribution="{Freetrain-Oldtype-JNR-ooito}" field="name" source="Oito Line">大糸線</text>
+				<text contribution="{{Freetrain-Type72-JNR-budou}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{{Freetrain-Type72-JNR-budou}" field="type" source="JNR Old Type">旧型国電</text>
 				<text contribution="{{Freetrain-Type72-JNR-budou}" field="author" source="Nanashi">ななし</text>
-				<text contribution="{{Freetrain-Type72-JNR-oldtype}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{{Freetrain-Type72-JNR-oldtype}" field="type" source="Classic JNR electric multiple units">旧型国電</text>
+				<text contribution="{{Freetrain-Type72-JNR-oldtype}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{{Freetrain-Type72-JNR-oldtype}" field="type" source="JNR Old Type">旧型国電</text>
 				<text contribution="{{Freetrain-Type72-JNR-oldtype}" field="author" source="Nanashi">ななし</text>
-				<text contribution="{{Freetrain-Type72-JNR-Mix}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{{Freetrain-Type72-JNR-Mix}" field="type" source="Classic JNR electric multiple units">旧型国電</text>
+				<text contribution="{{Freetrain-Type72-JNR-Mix}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{{Freetrain-Type72-JNR-Mix}" field="type" source="JNR Old Type">旧型国電</text>
 				<text contribution="{{Freetrain-Type72-JNR-Mix}" field="author" source="Nanashi">ななし</text>
-				<text contribution="{Freetrain-Type72-JNR-sukasyoku}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{Freetrain-Type72-JNR-sukasyoku}" field="type" source="Classic JNR electric multiple units">旧型国電</text>
+				<text contribution="{Freetrain-Type72-JNR-sukasyoku}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{Freetrain-Type72-JNR-sukasyoku}" field="type" source="JNR Old Type">旧型国電</text>
+				<text field="title" source="Classic JNR Electric Trains Plugin">旧型国電プラグイン</text>
+				<text contribution="{Freetrain-T63-JNR-duralumin}" field="name" source='63 Series 900 Subseries "Dura-den"'>63系900番台ジュラ電</text>
+				<text contribution="{Freetrain-T63-JNR-duralumin}" field="description" source='Built with duralumin bodies and fluorescent interior lighting as prototypes for all-steel cars, they were nicknamed "Dura-den." Left unpainted, they suffered severe corrosion, were later painted like standard cars, and were eventually rebuilt with standard steel bodies.'>鋼体車体の試作車としてジュラルミンで車体を作られ
+			車内は蛍光灯採用され通称ジュラ電といわれましたが
+			無塗装ため腐食が激しく一般車両のように塗装され、
+			最終的には一般の鋼体車体に改造されました。</text>
+				<text contribution="{Freetrain-Oldtype-JNR-2doors-budou}" field="name" source="MoHa 62 / KuHa 77">モハ62・クハ77</text>
+				<text contribution="{Freetrain-Oldtype-JNR-2doors-budou}" field="description" source="An old train type from before the War. This is the type refitted with cross seats for local lines.">戦前型の旧型電車。ローカル線用にクロスシート化改造されたタイプです</text>
+				<text contribution="{Freetrain-Oldtype-JNR-ooito}" field="description" source="This is KuMoHa 43 / KuMoHa 60 / KuHa 55 active on the Oito Line. It has a rare sky blue paint-work and served together with KuMoYuNi 81003 until 1981.">大糸線で活躍していたクモハ43・クモハ60・クハ55です。
+			当時としては珍しくスカイブルー一色に塗られており
+			クモユニ81003と共に1981年まで活躍しました。</text>
+				<text contribution="{{Freetrain-Type72-JNR-budou}" field="name" source="73 Series Modernized Train">73系電車近代化改造車</text>
+				<text contribution="{{Freetrain-Type72-JNR-budou}" field="description" source="A class extensively modified from the 63 series following lessons from the Sakuragicho train fire. With 20-meter bodies and four doors per side, the 63 series set the template for subsequent commuter EMUs. This modernized variant received postwar running-gear upgrades, all-steel body conversions, and front ends modeled after the 101 series.">桜木町事故を教訓とし、63系電車を諸改造した形式。
+			63系電車は20メートルの車体に4扉と後の通勤型電車の原型となった車両です。
+			戦後に足回りの改良のほか車体の鋼体化・101系に準じた前面になった近代化改造されたタイプです。</text>
+				<text contribution="{{Freetrain-Type72-JNR-oldtype}" field="name" source="73 Series Grape Color">73系ぶどう色</text>
+				<text contribution="{{Freetrain-Type72-JNR-oldtype}" field="description" source="An older non-modernized type.">足回り等の近代化改造前の旧タイプです。。</text>
+				<text contribution="{{Freetrain-Type72-JNR-Mix}" field="name" source="73 Series Grape Color + Dura Electric Train">73系ぶどう色+ジュラ電</text>
+				<text contribution="{{Freetrain-Type72-JNR-Mix}" field="description" source="A mixed formation of normal and duralumin cars.">一般タイプとジュラ電の混合編成です。</text>
+				<text contribution="{Freetrain-Type72-JNR-sukasyoku}" field="name" source="73 Series Yokosuka Colors">73系スカ色</text>
+				<text contribution="{Freetrain-Type72-JNR-sukasyoku}" field="description" source="Modernized 73 series EMUs in Yokosuka livery transferred upon the electrification of the Gotemba Line.">御殿場線電化の際に転属してきた近代化73系電車の横須賀色です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

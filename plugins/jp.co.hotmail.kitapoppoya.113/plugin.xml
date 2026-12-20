@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>113系パック</title>
+    <title>113 Series Pack</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 113系先頭車横須賀 -->
@@ -143,10 +143,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-113YOKOSUKA}">
       <company>JR East</company>
       <type>113 series</type>
-      <name>横須賀・総武線</name>
+      <name>Yokosuka &amp; Sobu Lines</name>
       <author>Kita no Kisha-ya</author>
-      <description>国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。横須賀線に配備されていたものは東海道線と同様Wデッカーのグリーン車と平屋構造のグリーン車のニタイプを連結していた。
-</description>
+      <description>Developed by JNR as a standard suburban train, now progressively being retired. Formations assigned to the Yokosuka Line, like those on the Tokaido Line, coupled two types of Green Cars: a double-decker Green Car and a single-deck Green Car.</description>
       <fare>550</fare>
       <price>38500000</price>
       <amenity>110</amenity>
@@ -171,9 +170,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC3-B-113SUKASHOKU}">
       <company>JR East</company>
       <type>113 series</type>
-      <name>スカ色</name>
+      <name>Yokosuka (Suka) Livery</name>
       <author>Kita no Kisha-ya</author>
-      <description>国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。横須賀線のカラーリングに準じたものをスカ色と呼ぶ。</description>
+      <description>Developed by JNR as a standard suburban train, now progressively being retired. The color scheme modeled after the Yokosuka Line is known as the "Suka livery."</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>95</amenity>
@@ -188,10 +187,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-BE-113TOKAIDO}">
       <company>JR East</company>
       <type>113 series</type>
-      <name>東海道線</name>
+      <name>Tokaido Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。東海道線に配備されていたものは横須賀線と同様Wデッカーのグリーン車と平屋構造のグリーン車のニタイプを連結している。
-</description>
+      <description>Developed by JNR as a standard suburban train, now progressively being retired. Formations assigned to the Tokaido Line, like those on the Yokosuka Line, couple two types of Green Cars: a double-decker Green Car and a single-deck Green Car.</description>
       <fare>550</fare>
       <price>38500000</price>
       <triprange>middle</triprange>
@@ -214,10 +212,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B-113TOKAIDO2}">
       <company>JR East</company>
       <type>113 series</type>
-      <name>東海道線(横須賀サロ124組み込み)</name>
+      <name>Tokaido Line (with Yokosuka SaRo 124)</name>
       <author>Kita no Kisha-ya</author>
-      <description>国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。横須賀線の113系が淘汰された際、車齢の若いサロ124のみを東海道線の113系に組み込んだこのような編成も活躍している。
-</description>
+      <description>Developed by JNR as a standard suburban train, now progressively being retired. When the Yokosuka Line 113 series fleet was retired, formations like this one were also operated with only the newer SaRo 124 cars transferred into Tokaido Line 113 series sets.</description>
       <fare>550</fare>
       <price>38500000</price>
       <amenity>110</amenity>
@@ -240,9 +237,9 @@
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC-B-113SHONANSHOKU}">
       <company>JR East</company>
       <type>113 series</type>
-      <name>湘南色(kitapoppoya)</name>
+      <name>Shonan Livery (kitapoppoya)</name>
       <author>Kita no Kisha-ya</author>
-      <description>国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。東海道線のカラーリングに準じたものを湘南色と呼ぶ。</description>
+      <description>Developed by JNR as a standard suburban train, now progressively being retired. The color scheme modeled after the Tokaido Line is known as the "Shonan livery."</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>95</amenity>
@@ -272,6 +269,17 @@
         <text contribution="{669D5BDE-23F1-43BD-AC-B-113SHONANSHOKU}" field="company" source="JR East">JR東日本</text>
         <text contribution="{669D5BDE-23F1-43BD-AC-B-113SHONANSHOKU}" field="type" source="113 series">113系</text>
         <text contribution="{669D5BDE-23F1-43BD-AC-B-113SHONANSHOKU}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="113 Series Pack">113系パック</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-113YOKOSUKA}" field="name" source="Yokosuka &amp; Sobu Lines">横須賀・総武線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-113YOKOSUKA}" field="description" source="Developed by JNR as a standard suburban train, now progressively being retired. Formations assigned to the Yokosuka Line, like those on the Tokaido Line, coupled two types of Green Cars: a double-decker Green Car and a single-deck Green Car.">国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。横須賀線に配備されていたものは東海道線と同様Wデッカーのグリーン車と平屋構造のグリーン車のニタイプを連結していた。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC3-B-113SUKASHOKU}" field="name" source="Yokosuka (Suka) Livery">スカ色</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC3-B-113SUKASHOKU}" field="description" source='Developed by JNR as a standard suburban train, now progressively being retired. The color scheme modeled after the Yokosuka Line is known as the "Suka livery."'>国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。横須賀線のカラーリングに準じたものをスカ色と呼ぶ。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-BE-113TOKAIDO}" field="name" source="Tokaido Line">東海道線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-BE-113TOKAIDO}" field="description" source="Developed by JNR as a standard suburban train, now progressively being retired. Formations assigned to the Tokaido Line, like those on the Yokosuka Line, couple two types of Green Cars: a double-decker Green Car and a single-deck Green Car.">国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。東海道線に配備されていたものは横須賀線と同様Wデッカーのグリーン車と平屋構造のグリーン車のニタイプを連結している。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-113TOKAIDO2}" field="name" source="Tokaido Line (with Yokosuka SaRo 124)">東海道線(横須賀サロ124組み込み)</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B-113TOKAIDO2}" field="description" source="Developed by JNR as a standard suburban train, now progressively being retired. When the Yokosuka Line 113 series fleet was retired, formations like this one were also operated with only the newer SaRo 124 cars transferred into Tokaido Line 113 series sets.">国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。横須賀線の113系が淘汰された際、車齢の若いサロ124のみを東海道線の113系に組み込んだこのような編成も活躍している。</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-113SHONANSHOKU}" field="name" source="Shonan Livery (kitapoppoya)">湘南色(kitapoppoya)</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC-B-113SHONANSHOKU}" field="description" source='Developed by JNR as a standard suburban train, now progressively being retired. The color scheme modeled after the Tokaido Line is known as the "Shonan livery."'>国鉄が標準型近郊型車両として開発したもの。現在は淘汰が進んでいる。東海道線のカラーリングに準じたものを湘南色と呼ぶ。</text>
       </locale>
     </localizations>
   </plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>FreeTrainExAVer用資材(地表・柵)</title>
+		<title>FreeTrainExAVer Materials (Ground &amp; Fences)</title>
 		<author>HEUER</author>
 		<homepage>http://freetrain.finito-web.com/</homepage>
 		<contribution type="picture" id="{HEUER-0001-FENCE-PICTURE-0001}">
@@ -118,7 +118,7 @@
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1001}">
 			<group>Fences</group>
-			<name>枕木柵</name>
+			<name>Sleeper Fence</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1001}" offset="16">
@@ -128,11 +128,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>100000</price>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1002}">
-			<group>柵(落石防護)</group>
-			<name>落石防護柵A</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rockfall Protection Fence A</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1002}" offset="16">
@@ -142,11 +142,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>400000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1003}">
-			<group>柵(落石防護)</group>
-			<name>落石防護柵B</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rockfall Protection Fence B</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1003}" offset="16">
@@ -156,11 +156,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>800000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1004}">
-			<group>柵(落石防護)</group>
-			<name>落石防護柵C</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rockfall Protection Fence C</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1004}" offset="16">
@@ -170,11 +170,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1200000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1005}">
-			<group>柵(落石防護)</group>
-			<name>落石防護柵D</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rockfall Protection Fence D</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1005}" offset="16">
@@ -184,11 +184,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10051}">
-			<group>柵(落石防護)</group>
-			<name>落石防護柵E</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rockfall Protection Fence E</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-10051}" offset="16">
@@ -198,11 +198,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10052}">
-			<group>柵(落石防護)</group>
-			<name>ロックシェッドA</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rock Shed A</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-10052}" offset="16">
@@ -212,11 +212,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10053}">
-			<group>柵(落石防護)</group>
-			<name>ロックシェッドAx</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rock Shed Ax</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-10052}" offset="16">
@@ -226,11 +226,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>12000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10054}">
-			<group>柵(落石防護)</group>
-			<name>ロックシェッドAy</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rock Shed Ay</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-10052}" offset="16">
@@ -240,11 +240,11 @@
 				<right_back>352,0</right_back>
 			</picture>
 			<price>12000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10055}">
-			<group>柵(落石防護)</group>
-			<name>ロックシェッドB</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rock Shed B</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="colorMapped">
@@ -267,11 +267,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10056}">
-			<group>柵(落石防護)</group>
-			<name>ロックシェッドBx</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rock Shed Bx</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="colorMapped">
@@ -294,11 +294,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>12000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10057}">
-			<group>柵(落石防護)</group>
-			<name>ロックシェッドBy</name>
+			<group>Fences (Rockfall Protection)</group>
+			<name>Rock Shed By</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="colorMapped">
@@ -321,11 +321,11 @@
 				<right_back>352,0</right_back>
 			</picture>
 			<price>12000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1006}">
-			<group>柵(岸壁用)</group>
-			<name>岸壁用車止めA</name>
+			<group>Fences (Quay)</group>
+			<name>Quay Wheel Stop A</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1006}" offset="16">
@@ -335,11 +335,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>200000</price>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1007}">
-			<group>柵(岸壁用)</group>
-			<name>岸壁用車止めB</name>
+			<group>Fences (Quay)</group>
+			<name>Quay Wheel Stop B</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1007}" offset="16">
@@ -349,11 +349,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>400000</price>
-			<category byid="00" />
+			<category byid="280190" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1008}">
-			<group>柵(雪崩防止)</group>
-			<name>雪崩防止柵A</name>
+			<group>Fences (Avalanche Prevention)</group>
+			<name>Avalanche Fence A</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1008}" offset="16">
@@ -363,11 +363,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10081}">
-			<group>柵(雪崩防止)</group>
-			<name>雪崩防止柵B</name>
+			<group>Fences (Avalanche Prevention)</group>
+			<name>Avalanche Fence B</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-10081}" offset="16">
@@ -377,11 +377,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10082}">
-			<group>柵(雪崩防止)</group>
-			<name>雪崩防止柵X</name>
+			<group>Fences (Avalanche Prevention)</group>
+			<name>Avalanche Fence X</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-10082}" offset="16">
@@ -391,11 +391,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-10083}">
-			<group>柵(雪崩防止)</group>
-			<name>雪崩防止柵Y</name>
+			<group>Fences (Avalanche Prevention)</group>
+			<name>Avalanche Fence Y</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-10083}" offset="16">
@@ -405,11 +405,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-1009}">
-			<group>柵(防雪)</group>
-			<name>防雪柵</name>
+			<group>Fences (Snow Protection)</group>
+			<name>Snow Fence</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-1009}" offset="16">
@@ -419,11 +419,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1000000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0021}">
 			<group>Fences for gradients</group>
-			<name>柵w0-1a</name>
+			<name>Fence w0-1a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -436,11 +436,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0022}">
 			<group>Fences for gradients</group>
-			<name>柵w1-2a</name>
+			<name>Fence w1-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -453,11 +453,11 @@
 				<right_back>224,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0023}">
 			<group>Fences for gradients</group>
-			<name>柵w2-3a</name>
+			<name>Fence w2-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -470,11 +470,11 @@
 				<right_back>224,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0024}">
 			<group>Fences for gradients</group>
-			<name>柵w3-4a</name>
+			<name>Fence w3-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -487,11 +487,11 @@
 				<right_back>224,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0025}">
 			<group>Fences for gradients</group>
-			<name>柵w0-1b</name>
+			<name>Fence w0-1b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -504,11 +504,11 @@
 				<right_back>352,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0026}">
 			<group>Fences for gradients</group>
-			<name>柵w1-2b</name>
+			<name>Fence w1-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -521,11 +521,11 @@
 				<right_back>352,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0027}">
 			<group>Fences for gradients</group>
-			<name>柵w2-3b</name>
+			<name>Fence w2-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -538,11 +538,11 @@
 				<right_back>352,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0028}">
 			<group>Fences for gradients</group>
-			<name>柵w3-4b</name>
+			<name>Fence w3-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -555,11 +555,11 @@
 				<right_back>352,16</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0031}">
 			<group>Fences for gradients</group>
-			<name>柵g0-1a</name>
+			<name>Fence g0-1a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -572,11 +572,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0032}">
 			<group>Fences for gradients</group>
-			<name>柵g1-2a</name>
+			<name>Fence g1-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -589,11 +589,11 @@
 				<right_back>224,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0033}">
 			<group>Fences for gradients</group>
-			<name>柵g2-3a</name>
+			<name>Fence g2-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -606,11 +606,11 @@
 				<right_back>224,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0034}">
 			<group>Fences for gradients</group>
-			<name>柵g3-4a</name>
+			<name>Fence g3-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -623,11 +623,11 @@
 				<right_back>224,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0035}">
 			<group>Fences for gradients</group>
-			<name>柵g0-1b</name>
+			<name>Fence g0-1b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -640,11 +640,11 @@
 				<right_back>352,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0036}">
 			<group>Fences for gradients</group>
-			<name>柵g1-2b</name>
+			<name>Fence g1-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -657,11 +657,11 @@
 				<right_back>352,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0037}">
 			<group>Fences for gradients</group>
-			<name>柵g2-3b</name>
+			<name>Fence g2-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -674,11 +674,11 @@
 				<right_back>352,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0038}">
 			<group>Fences for gradients</group>
-			<name>柵g3-4b</name>
+			<name>Fence g3-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -691,11 +691,11 @@
 				<right_back>352,16</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0001}">
 			<group>Fences for gradients</group>
-			<name>コンクリ塀0-1a</name>
+			<name>Concrete Wall 0-1a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -708,11 +708,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0002}">
 			<group>Fences for gradients</group>
-			<name>コンクリ塀1-2a</name>
+			<name>Concrete Wall 1-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -725,11 +725,11 @@
 				<right_back>224,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0003}">
 			<group>Fences for gradients</group>
-			<name>コンクリ塀2-3a</name>
+			<name>Concrete Wall 2-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -742,11 +742,11 @@
 				<right_back>224,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0004}">
 			<group>Fences for gradients</group>
-			<name>コンクリ塀3-4a</name>
+			<name>Concrete Wall 3-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -759,11 +759,11 @@
 				<right_back>224,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0005}">
 			<group>Fences for gradients</group>
-			<name>コンクリ塀0-1b</name>
+			<name>Concrete Wall 0-1b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -776,11 +776,11 @@
 				<right_back>352,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0006}">
 			<group>Fences for gradients</group>
-			<name>コンクリ塀1-2b</name>
+			<name>Concrete Wall 1-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -793,11 +793,11 @@
 				<right_back>352,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0007}">
 			<group>Fences for gradients</group>
-			<name>コンクリ塀2-3b</name>
+			<name>Concrete Wall 2-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -810,11 +810,11 @@
 				<right_back>352,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0008}">
 			<group>Fences for gradients</group>
-			<name>コンクリ塀3-4b</name>
+			<name>Concrete Wall 3-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -827,11 +827,11 @@
 				<right_back>352,16</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0011}">
 			<group>Fences for gradients</group>
-			<name>ブロック塀0-1a</name>
+			<name>Block Wall 0-1a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -844,11 +844,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0012}">
 			<group>Fences for gradients</group>
-			<name>ブロック塀1-2a</name>
+			<name>Block Wall 1-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -861,11 +861,11 @@
 				<right_back>224,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0013}">
 			<group>Fences for gradients</group>
-			<name>ブロック塀2-3a</name>
+			<name>Block Wall 2-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -878,11 +878,11 @@
 				<right_back>224,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0014}">
 			<group>Fences for gradients</group>
-			<name>ブロック塀3-4a</name>
+			<name>Block Wall 3-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -895,11 +895,11 @@
 				<right_back>224,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0015}">
 			<group>Fences for gradients</group>
-			<name>ブロック塀0-1b</name>
+			<name>Block Wall 0-1b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -912,11 +912,11 @@
 				<right_back>352,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0016}">
 			<group>Fences for gradients</group>
-			<name>ブロック塀1-2b</name>
+			<name>Block Wall 1-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -929,11 +929,11 @@
 				<right_back>352,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0017}">
 			<group>Fences for gradients</group>
-			<name>ブロック塀2-3b</name>
+			<name>Block Wall 2-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -946,11 +946,11 @@
 				<right_back>352,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0018}">
 			<group>Fences for gradients</group>
-			<name>ブロック塀3-4b</name>
+			<name>Block Wall 3-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -963,11 +963,11 @@
 				<right_back>352,16</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0221}">
 			<group>Fences for steep gradients</group>
-			<name>柵w0-2a</name>
+			<name>Fence w0-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -980,11 +980,11 @@
 				<right_back>480,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0222}">
 			<group>Fences for steep gradients</group>
-			<name>柵w1-3a</name>
+			<name>Fence w1-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -997,11 +997,11 @@
 				<right_back>480,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0223}">
 			<group>Fences for steep gradients</group>
-			<name>柵w2-4a</name>
+			<name>Fence w2-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1014,11 +1014,11 @@
 				<right_back>480,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0224}">
 			<group>Fences for steep gradients</group>
-			<name>柵w0-2b</name>
+			<name>Fence w0-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1031,11 +1031,11 @@
 				<right_back>608,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0225}">
 			<group>Fences for steep gradients</group>
-			<name>柵w1-3b</name>
+			<name>Fence w1-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1048,11 +1048,11 @@
 				<right_back>608,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0226}">
 			<group>Fences for steep gradients</group>
-			<name>柵w2-4b</name>
+			<name>Fence w2-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1065,11 +1065,11 @@
 				<right_back>608,16</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0231}">
 			<group>Fences for steep gradients</group>
-			<name>柵g0-2a</name>
+			<name>Fence g0-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1082,11 +1082,11 @@
 				<right_back>480,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0232}">
 			<group>Fences for steep gradients</group>
-			<name>柵g1-3a</name>
+			<name>Fence g1-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1099,11 +1099,11 @@
 				<right_back>480,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0233}">
 			<group>Fences for steep gradients</group>
-			<name>柵g2-4a</name>
+			<name>Fence g2-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1116,11 +1116,11 @@
 				<right_back>480,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0234}">
 			<group>Fences for steep gradients</group>
-			<name>柵g0-2b</name>
+			<name>Fence g0-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1133,11 +1133,11 @@
 				<right_back>608,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0235}">
 			<group>Fences for steep gradients</group>
-			<name>柵g1-3b</name>
+			<name>Fence g1-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1150,11 +1150,11 @@
 				<right_back>608,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0236}">
 			<group>Fences for steep gradients</group>
-			<name>柵g2-4b</name>
+			<name>Fence g2-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1167,11 +1167,11 @@
 				<right_back>608,16</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0201}">
 			<group>Fences for steep gradients</group>
-			<name>コンクリ塀0-2a</name>
+			<name>Concrete Wall 0-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1184,11 +1184,11 @@
 				<right_back>480,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0202}">
 			<group>Fences for steep gradients</group>
-			<name>コンクリ塀1-3a</name>
+			<name>Concrete Wall 1-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1201,11 +1201,11 @@
 				<right_back>480,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0203}">
 			<group>Fences for steep gradients</group>
-			<name>コンクリ塀2-4a</name>
+			<name>Concrete Wall 2-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1218,11 +1218,11 @@
 				<right_back>480,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0204}">
 			<group>Fences for steep gradients</group>
-			<name>コンクリ塀0-2b</name>
+			<name>Concrete Wall 0-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1235,11 +1235,11 @@
 				<right_back>608,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0205}">
 			<group>Fences for steep gradients</group>
-			<name>コンクリ塀1-3b</name>
+			<name>Concrete Wall 1-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1252,11 +1252,11 @@
 				<right_back>608,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0206}">
 			<group>Fences for steep gradients</group>
-			<name>コンクリ塀2-4b</name>
+			<name>Concrete Wall 2-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1269,11 +1269,11 @@
 				<right_back>608,16</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0211}">
 			<group>Fences for steep gradients</group>
-			<name>ブロック塀0-2a</name>
+			<name>Block Wall 0-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1286,11 +1286,11 @@
 				<right_back>480,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0212}">
 			<group>Fences for steep gradients</group>
-			<name>ブロック塀1-3a</name>
+			<name>Block Wall 1-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1303,11 +1303,11 @@
 				<right_back>480,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0213}">
 			<group>Fences for steep gradients</group>
-			<name>ブロック塀2-4a</name>
+			<name>Block Wall 2-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1320,11 +1320,11 @@
 				<right_back>480,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0214}">
 			<group>Fences for steep gradients</group>
-			<name>ブロック塀0-2b</name>
+			<name>Block Wall 0-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1337,11 +1337,11 @@
 				<right_back>608,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0215}">
 			<group>Fences for steep gradients</group>
-			<name>ブロック塀1-3b</name>
+			<name>Block Wall 1-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1354,11 +1354,11 @@
 				<right_back>608,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0216}">
 			<group>Fences for steep gradients</group>
-			<name>ブロック塀2-4b</name>
+			<name>Block Wall 2-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1371,11 +1371,11 @@
 				<right_back>608,16</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0101}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁0-1a</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 0-1a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0011}" offset="16">
@@ -1385,11 +1385,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>400000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0102}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁1-2a</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 1-2a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0012}" offset="16">
@@ -1399,11 +1399,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>800000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0103}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁2-3a</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 2-3a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0013}" offset="16">
@@ -1413,11 +1413,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1200000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0104}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁3-4a</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 3-4a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0014}" offset="16">
@@ -1427,11 +1427,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0105}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁0-1b</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 0-1b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0015}" offset="16">
@@ -1441,11 +1441,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>400000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0106}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁1-2b</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 1-2b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0016}" offset="16">
@@ -1455,11 +1455,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>800000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0107}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁2-3b</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 2-3b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0017}" offset="16">
@@ -1469,11 +1469,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1200000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0108}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁3-4b</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 3-4b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0018}" offset="16">
@@ -1483,11 +1483,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0109}">
-			<group>柵(勾配擁壁用)</group>
-			<name>コンクリ擁壁4-4</name>
+			<group>Fences (Gradient Retaining Walls)</group>
+			<name>Concrete Retaining Wall 4-4</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<picture ref="{HEUER-0001-FENCE-PICTURE-0019}" offset="16">
@@ -1497,11 +1497,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0110}">
-			<group>柵(擁壁)</group>
-			<name>コンクリ擁壁a</name>
+			<group>Fences (Retaining Walls)</group>
+			<name>Concrete Retaining Wall a</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1514,11 +1514,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0111}">
-			<group>柵(擁壁)</group>
-			<name>コンクリ擁壁b</name>
+			<group>Fences (Retaining Walls)</group>
+			<name>Concrete Retaining Wall b</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1531,11 +1531,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0112}">
-			<group>柵(擁壁)</group>
-			<name>コンクリ擁壁c</name>
+			<group>Fences (Retaining Walls)</group>
+			<name>Concrete Retaining Wall c</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1548,11 +1548,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0113}">
-			<group>柵(擁壁)</group>
-			<name>コンクリ擁壁d</name>
+			<group>Fences (Retaining Walls)</group>
+			<name>Concrete Retaining Wall d</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1565,11 +1565,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0114}">
-			<group>柵(擁壁)</group>
-			<name>コンクリ擁壁e</name>
+			<group>Fences (Retaining Walls)</group>
+			<name>Concrete Retaining Wall e</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1582,11 +1582,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0115}">
-			<group>柵(擁壁)</group>
-			<name>コンクリ擁壁f</name>
+			<group>Fences (Retaining Walls)</group>
+			<name>Concrete Retaining Wall f</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1599,11 +1599,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0116}">
-			<group>柵(擁壁)</group>
-			<name>コンクリ擁壁g</name>
+			<group>Fences (Retaining Walls)</group>
+			<name>Concrete Retaining Wall g</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1616,11 +1616,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0117}">
-			<group>柵(擁壁)</group>
-			<name>コンクリ擁壁h</name>
+			<group>Fences (Retaining Walls)</group>
+			<name>Concrete Retaining Wall h</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1633,11 +1633,11 @@
 				<right_back>224,0</right_back>
 			</picture>
 			<price>1600000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0520}">
-			<group>柵(勾配B用)</group>
-			<name>柵w0-0</name>
+			<group>Fences (Gradient B)</group>
+			<name>Fence w0-0</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1650,11 +1650,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0521}">
-			<group>柵(勾配B用)</group>
-			<name>柵w1-1</name>
+			<group>Fences (Gradient B)</group>
+			<name>Fence w1-1</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1667,11 +1667,11 @@
 				<right_back>96,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0522}">
-			<group>柵(勾配B用)</group>
-			<name>柵w2-2</name>
+			<group>Fences (Gradient B)</group>
+			<name>Fence w2-2</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1684,11 +1684,11 @@
 				<right_back>96,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0523}">
-			<group>柵(勾配B用)</group>
-			<name>柵w3-3</name>
+			<group>Fences (Gradient B)</group>
+			<name>Fence w3-3</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1701,11 +1701,11 @@
 				<right_back>96,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0530}">
-			<group>柵(勾配B用)</group>
-			<name>柵g0-0</name>
+			<group>Fences (Gradient B)</group>
+			<name>Fence g0-0</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1718,11 +1718,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0531}">
-			<group>柵(勾配B用)</group>
-			<name>柵g1-1</name>
+			<group>Fences (Gradient B)</group>
+			<name>Fence g1-1</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1735,11 +1735,11 @@
 				<right_back>96,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0532}">
-			<group>柵(勾配B用)</group>
-			<name>柵g2-2</name>
+			<group>Fences (Gradient B)</group>
+			<name>Fence g2-2</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1752,11 +1752,11 @@
 				<right_back>96,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0533}">
-			<group>柵(勾配B用)</group>
-			<name>柵g3-3</name>
+			<group>Fences (Gradient B)</group>
+			<name>Fence g3-3</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1769,11 +1769,11 @@
 				<right_back>96,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0500}">
-			<group>柵(勾配B用)</group>
-			<name>コンクリ塀0-0</name>
+			<group>Fences (Gradient B)</group>
+			<name>Concrete Wall 0-0</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1786,11 +1786,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0501}">
-			<group>柵(勾配B用)</group>
-			<name>コンクリ塀1-1</name>
+			<group>Fences (Gradient B)</group>
+			<name>Concrete Wall 1-1</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1803,11 +1803,11 @@
 				<right_back>96,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0502}">
-			<group>柵(勾配B用)</group>
-			<name>コンクリ塀2-2</name>
+			<group>Fences (Gradient B)</group>
+			<name>Concrete Wall 2-2</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1820,11 +1820,11 @@
 				<right_back>96,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0503}">
-			<group>柵(勾配B用)</group>
-			<name>コンクリ塀3-3</name>
+			<group>Fences (Gradient B)</group>
+			<name>Concrete Wall 3-3</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1837,11 +1837,11 @@
 				<right_back>96,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0510}">
-			<group>柵(勾配B用)</group>
-			<name>ブロック塀0-0</name>
+			<group>Fences (Gradient B)</group>
+			<name>Block Wall 0-0</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1854,11 +1854,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0511}">
-			<group>柵(勾配B用)</group>
-			<name>ブロック塀1-1</name>
+			<group>Fences (Gradient B)</group>
+			<name>Block Wall 1-1</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1871,11 +1871,11 @@
 				<right_back>96,4</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0512}">
-			<group>柵(勾配B用)</group>
-			<name>ブロック塀2-2</name>
+			<group>Fences (Gradient B)</group>
+			<name>Block Wall 2-2</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1888,11 +1888,11 @@
 				<right_back>96,8</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-0513}">
-			<group>柵(勾配B用)</group>
-			<name>ブロック塀3-3</name>
+			<group>Fences (Gradient B)</group>
+			<name>Block Wall 3-3</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<spriteType name="hueTransform">
@@ -1905,10 +1905,10 @@
 				<right_back>96,12</right_back>
 			</picture>
 			<price>20000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2001}">
-			<name>TN坑口単A</name>
+			<name>Single-Track Tunnel Portal A</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1919,10 +1919,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2002}">
-			<name>TN坑口単A'</name>
+			<name>Single-Track Tunnel Portal A'</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1933,10 +1933,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2003}">
-			<name>TN坑口単B</name>
+			<name>Single-Track Tunnel Portal B</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1947,10 +1947,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2004}">
-			<name>TN坑口単B'</name>
+			<name>Single-Track Tunnel Portal B'</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1961,10 +1961,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2011}">
-			<name>TN坑口単C</name>
+			<name>Single-Track Tunnel Portal C</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1975,10 +1975,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2012}">
-			<name>TN坑口単Da</name>
+			<name>Single-Track Tunnel Portal Da</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -1989,10 +1989,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2013}">
-			<name>TN坑口単Da'</name>
+			<name>Single-Track Tunnel Portal Da'</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2003,10 +2003,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2014}">
-			<name>TN坑口単Db</name>
+			<name>Single-Track Tunnel Portal Db</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2017,10 +2017,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2101}">
-			<name>TN坑口複A左</name>
+			<name>Double-Track Tunnel Portal A (Left)</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2031,10 +2031,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2102}">
-			<name>TN坑口複A'左</name>
+			<name>Double-Track Tunnel Portal A' (Left)</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2045,10 +2045,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2103}">
-			<name>TN坑口複A右</name>
+			<name>Double-Track Tunnel Portal A (Right)</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2059,10 +2059,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2104}">
-			<name>TN坑口複B左</name>
+			<name>Double-Track Tunnel Portal B (Left)</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2073,10 +2073,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2105}">
-			<name>TN坑口複B'左</name>
+			<name>Double-Track Tunnel Portal B' (Left)</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2087,10 +2087,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2106}">
-			<name>TN坑口複B右</name>
+			<name>Double-Track Tunnel Portal B (Right)</name>
 			<group>Tunnel portal</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2101,11 +2101,11 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2501}">
-			<name>TN緩衝工単A</name>
-			<group>トンネル緩衝工</group>
+			<name>Single-Track Tunnel Portal Hood A</name>
+			<group>Tunnel Portal Hoods</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<price>40000000</price>
@@ -2115,11 +2115,11 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2502}">
-			<name>TN緩衝工複A左</name>
-			<group>トンネル緩衝工</group>
+			<name>Double-Track Tunnel Portal Hood A (Left)</name>
+			<group>Tunnel Portal Hoods</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<price>40000000</price>
@@ -2129,11 +2129,11 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-2503}">
-			<name>TN緩衝工複A右</name>
-			<group>トンネル緩衝工</group>
+			<name>Double-Track Tunnel Portal Hood A (Right)</name>
+			<group>Tunnel Portal Hoods</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
 			<price>40000000</price>
@@ -2143,10 +2143,10 @@
 				<left_back>0,0</left_back>
 				<right_back>0,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8001" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5001}">
-			<name>峡谷0-1</name>
+			<name>Gorge 0-1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2157,10 +2157,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5002}">
-			<name>峡谷1-2</name>
+			<name>Gorge 1-2</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2171,10 +2171,10 @@
 				<left_back>320,8</left_back>
 				<right_back>320,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5003}">
-			<name>峡谷2-3</name>
+			<name>Gorge 2-3</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2185,10 +2185,10 @@
 				<left_back>320,12</left_back>
 				<right_back>320,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5004}">
-			<name>峡谷3-4</name>
+			<name>Gorge 3-4</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2199,10 +2199,10 @@
 				<left_back>320,16</left_back>
 				<right_back>320,16</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5005}">
-			<name>峡谷0-1a1</name>
+			<name>Gorge 0-1a1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2213,10 +2213,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5006}">
-			<name>峡谷1-2a1</name>
+			<name>Gorge 1-2a1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2227,10 +2227,10 @@
 				<left_back>320,8</left_back>
 				<right_back>320,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5007}">
-			<name>峡谷2-3a1</name>
+			<name>Gorge 2-3a1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2241,10 +2241,10 @@
 				<left_back>320,12</left_back>
 				<right_back>320,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5008}">
-			<name>峡谷3-4a1</name>
+			<name>Gorge 3-4a1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2255,10 +2255,10 @@
 				<left_back>320,16</left_back>
 				<right_back>320,16</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5009}">
-			<name>峡谷0-1b1</name>
+			<name>Gorge 0-1b1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2269,10 +2269,10 @@
 				<left_back>256,0</left_back>
 				<right_back>256,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5010}">
-			<name>峡谷1-2b1</name>
+			<name>Gorge 1-2b1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2283,10 +2283,10 @@
 				<left_back>256,4</left_back>
 				<right_back>256,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5011}">
-			<name>峡谷2-3b1</name>
+			<name>Gorge 2-3b1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2297,10 +2297,10 @@
 				<left_back>256,8</left_back>
 				<right_back>256,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5012}">
-			<name>峡谷3-4b1</name>
+			<name>Gorge 3-4b1</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2311,10 +2311,10 @@
 				<left_back>256,12</left_back>
 				<right_back>256,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5013}">
-			<name>峡谷0-2a2</name>
+			<name>Gorge 0-2a2</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2325,10 +2325,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5014}">
-			<name>峡谷1-3a2</name>
+			<name>Gorge 1-3a2</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2339,10 +2339,10 @@
 				<left_back>320,8</left_back>
 				<right_back>320,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5015}">
-			<name>峡谷2-4a2</name>
+			<name>Gorge 2-4a2</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2353,10 +2353,10 @@
 				<left_back>320,12</left_back>
 				<right_back>320,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5016}">
-			<name>峡谷0-2b2</name>
+			<name>Gorge 0-2b2</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2367,10 +2367,10 @@
 				<left_back>256,4</left_back>
 				<right_back>256,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5017}">
-			<name>峡谷1-3b2</name>
+			<name>Gorge 1-3b2</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2381,10 +2381,10 @@
 				<left_back>256,8</left_back>
 				<right_back>256,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5018}">
-			<name>峡谷2-4b2</name>
+			<name>Gorge 2-4b2</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2395,10 +2395,10 @@
 				<left_back>256,12</left_back>
 				<right_back>256,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5019}">
-			<name>峡谷0-3a3</name>
+			<name>Gorge 0-3a3</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2409,10 +2409,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5020}">
-			<name>峡谷1-4a3</name>
+			<name>Gorge 1-4a3</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2423,10 +2423,10 @@
 				<left_back>320,8</left_back>
 				<right_back>320,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5021}">
-			<name>峡谷0-3b3</name>
+			<name>Gorge 0-3b3</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2437,10 +2437,10 @@
 				<left_back>256,8</left_back>
 				<right_back>256,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5022}">
-			<name>峡谷1-4b3</name>
+			<name>Gorge 1-4b3</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2451,10 +2451,10 @@
 				<left_back>256,12</left_back>
 				<right_back>256,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5023}">
-			<name>峡谷0-4a4</name>
+			<name>Gorge 0-4a4</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2465,10 +2465,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5024}">
-			<name>峡谷0-4b4</name>
+			<name>Gorge 0-4b4</name>
 			<group>Gorges</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2479,10 +2479,10 @@
 				<left_back>256,12</left_back>
 				<right_back>256,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5101}">
-			<name>渓谷0-1</name>
+			<name>Ravine 0-1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2493,10 +2493,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5102}">
-			<name>渓谷1-2</name>
+			<name>Ravine 1-2</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2507,10 +2507,10 @@
 				<left_back>320,8</left_back>
 				<right_back>320,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5103}">
-			<name>渓谷2-3</name>
+			<name>Ravine 2-3</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2521,10 +2521,10 @@
 				<left_back>320,12</left_back>
 				<right_back>320,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5104}">
-			<name>渓谷3-4</name>
+			<name>Ravine 3-4</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2535,10 +2535,10 @@
 				<left_back>320,16</left_back>
 				<right_back>320,16</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5105}">
-			<name>渓谷0-1a1</name>
+			<name>Ravine 0-1a1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2549,10 +2549,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5106}">
-			<name>渓谷1-2a1</name>
+			<name>Ravine 1-2a1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2563,10 +2563,10 @@
 				<left_back>320,8</left_back>
 				<right_back>320,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5107}">
-			<name>渓谷2-3a1</name>
+			<name>Ravine 2-3a1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2577,10 +2577,10 @@
 				<left_back>320,12</left_back>
 				<right_back>320,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5108}">
-			<name>渓谷3-4a1</name>
+			<name>Ravine 3-4a1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2591,10 +2591,10 @@
 				<left_back>320,16</left_back>
 				<right_back>320,16</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5109}">
-			<name>渓谷0-1b1</name>
+			<name>Ravine 0-1b1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2605,10 +2605,10 @@
 				<left_back>256,0</left_back>
 				<right_back>256,0</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5110}">
-			<name>渓谷1-2b1</name>
+			<name>Ravine 1-2b1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2619,10 +2619,10 @@
 				<left_back>256,4</left_back>
 				<right_back>256,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5111}">
-			<name>渓谷2-3b1</name>
+			<name>Ravine 2-3b1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2633,10 +2633,10 @@
 				<left_back>256,8</left_back>
 				<right_back>256,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5112}">
-			<name>渓谷3-4b1</name>
+			<name>Ravine 3-4b1</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2647,10 +2647,10 @@
 				<left_back>256,12</left_back>
 				<right_back>256,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5113}">
-			<name>渓谷0-2a2</name>
+			<name>Ravine 0-2a2</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2661,10 +2661,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5114}">
-			<name>渓谷1-3a2</name>
+			<name>Ravine 1-3a2</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2675,10 +2675,10 @@
 				<left_back>320,8</left_back>
 				<right_back>320,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5115}">
-			<name>渓谷2-4a2</name>
+			<name>Ravine 2-4a2</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2689,10 +2689,10 @@
 				<left_back>320,12</left_back>
 				<right_back>320,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5116}">
-			<name>渓谷0-2b2</name>
+			<name>Ravine 0-2b2</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2703,10 +2703,10 @@
 				<left_back>256,4</left_back>
 				<right_back>256,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5117}">
-			<name>渓谷1-3b2</name>
+			<name>Ravine 1-3b2</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2717,10 +2717,10 @@
 				<left_back>256,8</left_back>
 				<right_back>256,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5118}">
-			<name>渓谷2-4b2</name>
+			<name>Ravine 2-4b2</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2731,10 +2731,10 @@
 				<left_back>256,12</left_back>
 				<right_back>256,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5119}">
-			<name>渓谷0-3a3</name>
+			<name>Ravine 0-3a3</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2745,10 +2745,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5120}">
-			<name>渓谷1-4a3</name>
+			<name>Ravine 1-4a3</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2759,10 +2759,10 @@
 				<left_back>320,8</left_back>
 				<right_back>320,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5121}">
-			<name>渓谷0-3b3</name>
+			<name>Ravine 0-3b3</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2773,10 +2773,10 @@
 				<left_back>256,8</left_back>
 				<right_back>256,8</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5122}">
-			<name>渓谷1-4b3</name>
+			<name>Ravine 1-4b3</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2787,10 +2787,10 @@
 				<left_back>256,12</left_back>
 				<right_back>256,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5123}">
-			<name>渓谷0-4a4</name>
+			<name>Ravine 0-4a4</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2801,10 +2801,10 @@
 				<left_back>320,4</left_back>
 				<right_back>320,4</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-FENCE-STRUCTURE-5124}">
-			<name>渓谷0-4b4</name>
+			<name>Ravine 0-4b4</name>
 			<group>Ravines</group>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Debug/Fence.DLL" />
@@ -2815,7 +2815,7 @@
 				<left_back>256,12</left_back>
 				<right_back>256,12</right_back>
 			</picture>
-			<category byid="00" />
+			<category byid="8550" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00011}">
 			<group>Weeds</group>
@@ -2831,7 +2831,7 @@
 			<count>6</count>
 			<density>10</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00012}">
 			<group>Weeds</group>
@@ -2847,7 +2847,7 @@
 			<count>6</count>
 			<density>20</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0001}">
 			<group>Weeds</group>
@@ -2863,7 +2863,7 @@
 			<count>6</count>
 			<density>30</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00111}">
 			<group>Weeds</group>
@@ -2879,7 +2879,7 @@
 			<count>6</count>
 			<density>10</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00112}">
 			<group>Weeds</group>
@@ -2895,7 +2895,7 @@
 			<count>6</count>
 			<density>20</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0011}">
 			<group>Weeds</group>
@@ -2911,7 +2911,7 @@
 			<count>6</count>
 			<density>30</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00211}">
 			<group>Weeds</group>
@@ -2927,7 +2927,7 @@
 			<count>6</count>
 			<density>10</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00212}">
 			<group>Weeds</group>
@@ -2943,7 +2943,7 @@
 			<count>6</count>
 			<density>20</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0021}">
 			<group>Weeds</group>
@@ -2959,10 +2959,10 @@
 			<count>6</count>
 			<density>30</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00021}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -2978,10 +2978,10 @@
 			<count>6</count>
 			<density>10</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00022}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -2997,10 +2997,10 @@
 			<count>6</count>
 			<density>20</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0002}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -3016,10 +3016,10 @@
 			<count>6</count>
 			<density>30</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00121}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -3035,10 +3035,10 @@
 			<count>6</count>
 			<density>10</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00122}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -3054,10 +3054,10 @@
 			<count>6</count>
 			<density>20</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0012}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -3073,10 +3073,10 @@
 			<count>6</count>
 			<density>30</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00221}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -3092,10 +3092,10 @@
 			<count>6</count>
 			<density>10</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00222}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -3111,10 +3111,10 @@
 			<count>6</count>
 			<density>20</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0022}">
-			<group>雑草(山肌)</group>
+			<group>Weeds (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -3130,10 +3130,10 @@
 			<count>6</count>
 			<density>30</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00031}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3149,10 +3149,10 @@
 			<count>6</count>
 			<density>10</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00032}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3168,10 +3168,10 @@
 			<count>6</count>
 			<density>20</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0003}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3187,10 +3187,10 @@
 			<count>6</count>
 			<density>30</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00131}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3206,10 +3206,10 @@
 			<count>6</count>
 			<density>10</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00132}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3225,10 +3225,10 @@
 			<count>6</count>
 			<density>20</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0013}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3244,10 +3244,10 @@
 			<count>6</count>
 			<density>30</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00231}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3263,10 +3263,10 @@
 			<count>6</count>
 			<density>10</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-00232}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3282,10 +3282,10 @@
 			<count>6</count>
 			<density>20</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WEED-STRUCTURE-0023}">
-			<group>雑草(草原)</group>
+			<group>Weeds (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3301,10 +3301,10 @@
 			<count>6</count>
 			<density>30</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="851020" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0101}">
-			<group>湿地</group>
+			<group>Wetlands</group>
 			<name>A</name>
 			<computerCannotBuild />
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
@@ -3313,10 +3313,10 @@
 			<count>12</count>
 			<density>1</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0102}">
-			<group>湿地(山肌)</group>
+			<group>Wetlands (Mountainside)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
 			</ground>
@@ -3328,10 +3328,10 @@
 			<count>12</count>
 			<density>1</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0103}">
-			<group>湿地(草原)</group>
+			<group>Wetlands (Grassland)</group>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
 			</ground>
@@ -3343,10 +3343,10 @@
 			<count>12</count>
 			<density>1</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0001}">
-			<group>湿地</group>
+			<group>Wetlands</group>
 			<name>A</name>
 			<computerCannotBuild />
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
@@ -3355,10 +3355,10 @@
 			<count>6</count>
 			<density>2</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0002}">
-			<group>湿地(山肌)</group>
+			<group>Wetlands (Mountainside)</group>
 			<name>A</name>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
@@ -3370,10 +3370,10 @@
 			<count>6</count>
 			<density>2</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0003}">
-			<group>湿地(草原)</group>
+			<group>Wetlands (Grassland)</group>
 			<name>A</name>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
@@ -3385,10 +3385,10 @@
 			<count>6</count>
 			<density>2</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0011}">
-			<group>湿地</group>
+			<group>Wetlands</group>
 			<name>B</name>
 			<computerCannotBuild />
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
@@ -3397,10 +3397,10 @@
 			<count>6</count>
 			<density>7</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0012}">
-			<group>湿地(山肌)</group>
+			<group>Wetlands (Mountainside)</group>
 			<name>B</name>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
@@ -3412,10 +3412,10 @@
 			<count>6</count>
 			<density>7</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0013}">
-			<group>湿地(草原)</group>
+			<group>Wetlands (Grassland)</group>
 			<name>B</name>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
@@ -3427,10 +3427,10 @@
 			<count>6</count>
 			<density>7</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0021}">
-			<group>湿地</group>
+			<group>Wetlands</group>
 			<name>C</name>
 			<computerCannotBuild />
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
@@ -3439,10 +3439,10 @@
 			<count>6</count>
 			<density>18</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0022}">
-			<group>湿地(山肌)</group>
+			<group>Wetlands (Mountainside)</group>
 			<name>C</name>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
@@ -3454,10 +3454,10 @@
 			<count>6</count>
 			<density>18</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0023}">
-			<group>湿地(草原)</group>
+			<group>Wetlands (Grassland)</group>
 			<name>C</name>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
@@ -3469,10 +3469,10 @@
 			<count>6</count>
 			<density>18</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0031}">
-			<group>湿地</group>
+			<group>Wetlands</group>
 			<name>D</name>
 			<computerCannotBuild />
 			<class name="freetrain.world.land.forest.ForestBuilder" codebase="../org.kohsuke.freetrain.land.forest/bin/Debug/FreeTrain.Forest.dll" />
@@ -3481,10 +3481,10 @@
 			<count>6</count>
 			<density>40</density>
 			<price>50000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0032}">
-			<group>湿地(山肌)</group>
+			<group>Wetlands (Mountainside)</group>
 			<name>D</name>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="0,0" />
@@ -3496,10 +3496,10 @@
 			<count>6</count>
 			<density>40</density>
 			<price>55000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{HEUER-0001-WL-STRUCTURE-0033}">
-			<group>湿地(草原)</group>
+			<group>Wetlands (Grassland)</group>
 			<name>D</name>
 			<ground>
 				<picture ref="{HEUER-0001-GND-PICTURE-0001}" origin="32,0" />
@@ -3511,7 +3511,7 @@
 			<count>6</count>
 			<density>40</density>
 			<price>60000</price>
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
@@ -3643,6 +3643,267 @@
 				<text contribution="{HEUER-0001-WEED-STRUCTURE-00211}" field="group" source="Weeds">雑草</text>
 				<text contribution="{HEUER-0001-WEED-STRUCTURE-00212}" field="group" source="Weeds">雑草</text>
 				<text contribution="{HEUER-0001-WEED-STRUCTURE-0021}" field="group" source="Weeds">雑草</text>
+				<text field="title" source="FreeTrainExAVer Materials (Ground &amp; Fences)">FreeTrainExAVer用資材(地表・柵)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1001}" field="name" source="Sleeper Fence">枕木柵</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1002}" field="name" source="Rockfall Protection Fence A">落石防護柵A</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1002}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1003}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1003}" field="name" source="Rockfall Protection Fence B">落石防護柵B</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1004}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1004}" field="name" source="Rockfall Protection Fence C">落石防護柵C</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1005}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1005}" field="name" source="Rockfall Protection Fence D">落石防護柵D</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10051}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10051}" field="name" source="Rockfall Protection Fence E">落石防護柵E</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10052}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10052}" field="name" source="Rock Shed A">ロックシェッドA</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10053}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10053}" field="name" source="Rock Shed Ax">ロックシェッドAx</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10054}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10054}" field="name" source="Rock Shed Ay">ロックシェッドAy</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10055}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10055}" field="name" source="Rock Shed B">ロックシェッドB</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10056}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10056}" field="name" source="Rock Shed Bx">ロックシェッドBx</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10057}" field="group" source="Fences (Rockfall Protection)">柵(落石防護)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10057}" field="name" source="Rock Shed By">ロックシェッドBy</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1006}" field="name" source="Quay Wheel Stop A">岸壁用車止めA</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1006}" field="group" source="Fences (Quay)">柵(岸壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1007}" field="group" source="Fences (Quay)">柵(岸壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1007}" field="name" source="Quay Wheel Stop B">岸壁用車止めB</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1008}" field="name" source="Avalanche Fence A">雪崩防止柵A</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1008}" field="group" source="Fences (Avalanche Prevention)">柵(雪崩防止)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10081}" field="group" source="Fences (Avalanche Prevention)">柵(雪崩防止)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10081}" field="name" source="Avalanche Fence B">雪崩防止柵B</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10082}" field="group" source="Fences (Avalanche Prevention)">柵(雪崩防止)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10082}" field="name" source="Avalanche Fence X">雪崩防止柵X</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10083}" field="group" source="Fences (Avalanche Prevention)">柵(雪崩防止)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-10083}" field="name" source="Avalanche Fence Y">雪崩防止柵Y</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1009}" field="name" source="Snow Fence">防雪柵</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-1009}" field="group" source="Fences (Snow Protection)">柵(防雪)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0021}" field="name" source="Fence w0-1a">柵w0-1a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0022}" field="name" source="Fence w1-2a">柵w1-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0023}" field="name" source="Fence w2-3a">柵w2-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0024}" field="name" source="Fence w3-4a">柵w3-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0025}" field="name" source="Fence w0-1b">柵w0-1b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0026}" field="name" source="Fence w1-2b">柵w1-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0027}" field="name" source="Fence w2-3b">柵w2-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0028}" field="name" source="Fence w3-4b">柵w3-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0031}" field="name" source="Fence g0-1a">柵g0-1a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0032}" field="name" source="Fence g1-2a">柵g1-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0033}" field="name" source="Fence g2-3a">柵g2-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0034}" field="name" source="Fence g3-4a">柵g3-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0035}" field="name" source="Fence g0-1b">柵g0-1b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0036}" field="name" source="Fence g1-2b">柵g1-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0037}" field="name" source="Fence g2-3b">柵g2-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0038}" field="name" source="Fence g3-4b">柵g3-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0001}" field="name" source="Concrete Wall 0-1a">コンクリ塀0-1a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0002}" field="name" source="Concrete Wall 1-2a">コンクリ塀1-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0003}" field="name" source="Concrete Wall 2-3a">コンクリ塀2-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0004}" field="name" source="Concrete Wall 3-4a">コンクリ塀3-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0005}" field="name" source="Concrete Wall 0-1b">コンクリ塀0-1b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0006}" field="name" source="Concrete Wall 1-2b">コンクリ塀1-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0007}" field="name" source="Concrete Wall 2-3b">コンクリ塀2-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0008}" field="name" source="Concrete Wall 3-4b">コンクリ塀3-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0011}" field="name" source="Block Wall 0-1a">ブロック塀0-1a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0012}" field="name" source="Block Wall 1-2a">ブロック塀1-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0013}" field="name" source="Block Wall 2-3a">ブロック塀2-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0014}" field="name" source="Block Wall 3-4a">ブロック塀3-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0015}" field="name" source="Block Wall 0-1b">ブロック塀0-1b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0016}" field="name" source="Block Wall 1-2b">ブロック塀1-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0017}" field="name" source="Block Wall 2-3b">ブロック塀2-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0018}" field="name" source="Block Wall 3-4b">ブロック塀3-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0221}" field="name" source="Fence w0-2a">柵w0-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0222}" field="name" source="Fence w1-3a">柵w1-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0223}" field="name" source="Fence w2-4a">柵w2-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0224}" field="name" source="Fence w0-2b">柵w0-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0225}" field="name" source="Fence w1-3b">柵w1-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0226}" field="name" source="Fence w2-4b">柵w2-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0231}" field="name" source="Fence g0-2a">柵g0-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0232}" field="name" source="Fence g1-3a">柵g1-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0233}" field="name" source="Fence g2-4a">柵g2-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0234}" field="name" source="Fence g0-2b">柵g0-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0235}" field="name" source="Fence g1-3b">柵g1-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0236}" field="name" source="Fence g2-4b">柵g2-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0201}" field="name" source="Concrete Wall 0-2a">コンクリ塀0-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0202}" field="name" source="Concrete Wall 1-3a">コンクリ塀1-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0203}" field="name" source="Concrete Wall 2-4a">コンクリ塀2-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0204}" field="name" source="Concrete Wall 0-2b">コンクリ塀0-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0205}" field="name" source="Concrete Wall 1-3b">コンクリ塀1-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0206}" field="name" source="Concrete Wall 2-4b">コンクリ塀2-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0211}" field="name" source="Block Wall 0-2a">ブロック塀0-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0212}" field="name" source="Block Wall 1-3a">ブロック塀1-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0213}" field="name" source="Block Wall 2-4a">ブロック塀2-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0214}" field="name" source="Block Wall 0-2b">ブロック塀0-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0215}" field="name" source="Block Wall 1-3b">ブロック塀1-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0216}" field="name" source="Block Wall 2-4b">ブロック塀2-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0101}" field="name" source="Concrete Retaining Wall 0-1a">コンクリ擁壁0-1a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0101}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0102}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0102}" field="name" source="Concrete Retaining Wall 1-2a">コンクリ擁壁1-2a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0103}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0103}" field="name" source="Concrete Retaining Wall 2-3a">コンクリ擁壁2-3a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0104}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0104}" field="name" source="Concrete Retaining Wall 3-4a">コンクリ擁壁3-4a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0105}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0105}" field="name" source="Concrete Retaining Wall 0-1b">コンクリ擁壁0-1b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0106}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0106}" field="name" source="Concrete Retaining Wall 1-2b">コンクリ擁壁1-2b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0107}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0107}" field="name" source="Concrete Retaining Wall 2-3b">コンクリ擁壁2-3b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0108}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0108}" field="name" source="Concrete Retaining Wall 3-4b">コンクリ擁壁3-4b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0109}" field="group" source="Fences (Gradient Retaining Walls)">柵(勾配擁壁用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0109}" field="name" source="Concrete Retaining Wall 4-4">コンクリ擁壁4-4</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0110}" field="name" source="Concrete Retaining Wall a">コンクリ擁壁a</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0110}" field="group" source="Fences (Retaining Walls)">柵(擁壁)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0111}" field="group" source="Fences (Retaining Walls)">柵(擁壁)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0111}" field="name" source="Concrete Retaining Wall b">コンクリ擁壁b</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0112}" field="group" source="Fences (Retaining Walls)">柵(擁壁)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0112}" field="name" source="Concrete Retaining Wall c">コンクリ擁壁c</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0113}" field="group" source="Fences (Retaining Walls)">柵(擁壁)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0113}" field="name" source="Concrete Retaining Wall d">コンクリ擁壁d</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0114}" field="group" source="Fences (Retaining Walls)">柵(擁壁)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0114}" field="name" source="Concrete Retaining Wall e">コンクリ擁壁e</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0115}" field="group" source="Fences (Retaining Walls)">柵(擁壁)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0115}" field="name" source="Concrete Retaining Wall f">コンクリ擁壁f</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0116}" field="group" source="Fences (Retaining Walls)">柵(擁壁)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0116}" field="name" source="Concrete Retaining Wall g">コンクリ擁壁g</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0117}" field="group" source="Fences (Retaining Walls)">柵(擁壁)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0117}" field="name" source="Concrete Retaining Wall h">コンクリ擁壁h</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0520}" field="name" source="Fence w0-0">柵w0-0</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0520}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0521}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0521}" field="name" source="Fence w1-1">柵w1-1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0522}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0522}" field="name" source="Fence w2-2">柵w2-2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0523}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0523}" field="name" source="Fence w3-3">柵w3-3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0530}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0530}" field="name" source="Fence g0-0">柵g0-0</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0531}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0531}" field="name" source="Fence g1-1">柵g1-1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0532}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0532}" field="name" source="Fence g2-2">柵g2-2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0533}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0533}" field="name" source="Fence g3-3">柵g3-3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0500}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0500}" field="name" source="Concrete Wall 0-0">コンクリ塀0-0</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0501}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0501}" field="name" source="Concrete Wall 1-1">コンクリ塀1-1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0502}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0502}" field="name" source="Concrete Wall 2-2">コンクリ塀2-2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0503}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0503}" field="name" source="Concrete Wall 3-3">コンクリ塀3-3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0510}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0510}" field="name" source="Block Wall 0-0">ブロック塀0-0</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0511}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0511}" field="name" source="Block Wall 1-1">ブロック塀1-1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0512}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0512}" field="name" source="Block Wall 2-2">ブロック塀2-2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0513}" field="group" source="Fences (Gradient B)">柵(勾配B用)</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-0513}" field="name" source="Block Wall 3-3">ブロック塀3-3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2001}" field="name" source="Single-Track Tunnel Portal A">TN坑口単A</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2002}" field="name" source="Single-Track Tunnel Portal A'">TN坑口単A'</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2003}" field="name" source="Single-Track Tunnel Portal B">TN坑口単B</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2004}" field="name" source="Single-Track Tunnel Portal B'">TN坑口単B'</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2011}" field="name" source="Single-Track Tunnel Portal C">TN坑口単C</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2012}" field="name" source="Single-Track Tunnel Portal Da">TN坑口単Da</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2013}" field="name" source="Single-Track Tunnel Portal Da'">TN坑口単Da'</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2014}" field="name" source="Single-Track Tunnel Portal Db">TN坑口単Db</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2101}" field="name" source="Double-Track Tunnel Portal A (Left)">TN坑口複A左</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2102}" field="name" source="Double-Track Tunnel Portal A' (Left)">TN坑口複A'左</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2103}" field="name" source="Double-Track Tunnel Portal A (Right)">TN坑口複A右</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2104}" field="name" source="Double-Track Tunnel Portal B (Left)">TN坑口複B左</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2105}" field="name" source="Double-Track Tunnel Portal B' (Left)">TN坑口複B'左</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2106}" field="name" source="Double-Track Tunnel Portal B (Right)">TN坑口複B右</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2501}" field="name" source="Single-Track Tunnel Portal Hood A">TN緩衝工単A</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2501}" field="group" source="Tunnel Portal Hoods">トンネル緩衝工</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2502}" field="group" source="Tunnel Portal Hoods">トンネル緩衝工</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2502}" field="name" source="Double-Track Tunnel Portal Hood A (Left)">TN緩衝工複A左</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2503}" field="group" source="Tunnel Portal Hoods">トンネル緩衝工</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-2503}" field="name" source="Double-Track Tunnel Portal Hood A (Right)">TN緩衝工複A右</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5001}" field="name" source="Gorge 0-1">峡谷0-1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5002}" field="name" source="Gorge 1-2">峡谷1-2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5003}" field="name" source="Gorge 2-3">峡谷2-3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5004}" field="name" source="Gorge 3-4">峡谷3-4</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5005}" field="name" source="Gorge 0-1a1">峡谷0-1a1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5006}" field="name" source="Gorge 1-2a1">峡谷1-2a1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5007}" field="name" source="Gorge 2-3a1">峡谷2-3a1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5008}" field="name" source="Gorge 3-4a1">峡谷3-4a1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5009}" field="name" source="Gorge 0-1b1">峡谷0-1b1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5010}" field="name" source="Gorge 1-2b1">峡谷1-2b1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5011}" field="name" source="Gorge 2-3b1">峡谷2-3b1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5012}" field="name" source="Gorge 3-4b1">峡谷3-4b1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5013}" field="name" source="Gorge 0-2a2">峡谷0-2a2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5014}" field="name" source="Gorge 1-3a2">峡谷1-3a2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5015}" field="name" source="Gorge 2-4a2">峡谷2-4a2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5016}" field="name" source="Gorge 0-2b2">峡谷0-2b2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5017}" field="name" source="Gorge 1-3b2">峡谷1-3b2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5018}" field="name" source="Gorge 2-4b2">峡谷2-4b2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5019}" field="name" source="Gorge 0-3a3">峡谷0-3a3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5020}" field="name" source="Gorge 1-4a3">峡谷1-4a3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5021}" field="name" source="Gorge 0-3b3">峡谷0-3b3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5022}" field="name" source="Gorge 1-4b3">峡谷1-4b3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5023}" field="name" source="Gorge 0-4a4">峡谷0-4a4</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5024}" field="name" source="Gorge 0-4b4">峡谷0-4b4</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5101}" field="name" source="Ravine 0-1">渓谷0-1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5102}" field="name" source="Ravine 1-2">渓谷1-2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5103}" field="name" source="Ravine 2-3">渓谷2-3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5104}" field="name" source="Ravine 3-4">渓谷3-4</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5105}" field="name" source="Ravine 0-1a1">渓谷0-1a1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5106}" field="name" source="Ravine 1-2a1">渓谷1-2a1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5107}" field="name" source="Ravine 2-3a1">渓谷2-3a1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5108}" field="name" source="Ravine 3-4a1">渓谷3-4a1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5109}" field="name" source="Ravine 0-1b1">渓谷0-1b1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5110}" field="name" source="Ravine 1-2b1">渓谷1-2b1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5111}" field="name" source="Ravine 2-3b1">渓谷2-3b1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5112}" field="name" source="Ravine 3-4b1">渓谷3-4b1</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5113}" field="name" source="Ravine 0-2a2">渓谷0-2a2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5114}" field="name" source="Ravine 1-3a2">渓谷1-3a2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5115}" field="name" source="Ravine 2-4a2">渓谷2-4a2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5116}" field="name" source="Ravine 0-2b2">渓谷0-2b2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5117}" field="name" source="Ravine 1-3b2">渓谷1-3b2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5118}" field="name" source="Ravine 2-4b2">渓谷2-4b2</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5119}" field="name" source="Ravine 0-3a3">渓谷0-3a3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5120}" field="name" source="Ravine 1-4a3">渓谷1-4a3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5121}" field="name" source="Ravine 0-3b3">渓谷0-3b3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5122}" field="name" source="Ravine 1-4b3">渓谷1-4b3</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5123}" field="name" source="Ravine 0-4a4">渓谷0-4a4</text>
+				<text contribution="{HEUER-0001-FENCE-STRUCTURE-5124}" field="name" source="Ravine 0-4b4">渓谷0-4b4</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00021}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00022}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-0002}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00121}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00122}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-0012}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00221}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00222}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-0022}" field="group" source="Weeds (Mountainside)">雑草(山肌)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00031}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00032}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-0003}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00131}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00132}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-0013}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00231}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-00232}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WEED-STRUCTURE-0023}" field="group" source="Weeds (Grassland)">雑草(草原)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0101}" field="group" source="Wetlands">湿地</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0001}" field="group" source="Wetlands">湿地</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0011}" field="group" source="Wetlands">湿地</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0021}" field="group" source="Wetlands">湿地</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0031}" field="group" source="Wetlands">湿地</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0102}" field="group" source="Wetlands (Mountainside)">湿地(山肌)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0002}" field="group" source="Wetlands (Mountainside)">湿地(山肌)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0012}" field="group" source="Wetlands (Mountainside)">湿地(山肌)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0022}" field="group" source="Wetlands (Mountainside)">湿地(山肌)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0032}" field="group" source="Wetlands (Mountainside)">湿地(山肌)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0103}" field="group" source="Wetlands (Grassland)">湿地(草原)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0003}" field="group" source="Wetlands (Grassland)">湿地(草原)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0013}" field="group" source="Wetlands (Grassland)">湿地(草原)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0023}" field="group" source="Wetlands (Grassland)">湿地(草原)</text>
+				<text contribution="{HEUER-0001-WL-STRUCTURE-0033}" field="group" source="Wetlands (Grassland)">湿地(草原)</text>
 			</locale>
 		</localizations>
 	</plug-in>

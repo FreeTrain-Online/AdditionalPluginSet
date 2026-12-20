@@ -5,7 +5,7 @@
 		<homepage>kei@viola.club.ne.jp</homepage>
 		<depend on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{357BF062-3812-44D7-B46C-6CEE9FF2CFA6}">
-			<name>非電化電信柱</name>
+			<name>Non-Electrified Telegraph Pole</name>
 			<sprite>
 				<picture src="signal.png" />
 			</sprite>
@@ -14,6 +14,7 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
+				<text contribution="{357BF062-3812-44D7-B46C-6CEE9FF2CFA6}" field="name" source="Non-Electrified Telegraph Pole">非電化電信柱</text>
 			</locale>
 		</localizations>
 	</plug-in>

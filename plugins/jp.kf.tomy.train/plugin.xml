@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>列車プラグイン</title>
+		<title>Train Plugin</title>
 		<author>TOMY</author>
 		<homepage>Nothing</homepage>
 		<!-- 国鉄 -->
@@ -32,7 +32,7 @@
 			<type>415 series</type>
 			<name />
 			<author>TOMY</author>
-			<description>1971年に登場した交流50/60Hz両用の整流器を搭載し、かつ直流との切替えができる｢三電気方式｣の近郊形電車</description>
+			<description>A tri-voltage suburban EMU introduced in 1971, equipped with a 50/60 Hz AC rectifier and capable of switching to DC operation.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -80,9 +80,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050531-jre251}">
 			<company>JR East</company>
 			<type>251 series</type>
-			<name>スーパービュー踊り子(新)</name>
+			<name>Super View Odoriko (New)</name>
 			<author>TOMY</author>
-			<description>1990年,伊豆への行楽用に登場した特急型電車。見晴らしの良いハイデッカーとダブルデッカーの豪華な編成。2002年から,座席や塗装のリフレッシュが順次行われた。</description>
+			<description>A Limited Express EMU introduced in 1990 for leisure travel to Izu, featuring a luxurious consist of high-decker and double-decker cars with panoramic views. Starting in 2002, its seating and livery were progressively refreshed.</description>
 			<fare>800</fare>
 			<price>58000000</price>
 			<amenity>130</amenity>
@@ -138,9 +138,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050531-jre251o}">
 			<company>JR East</company>
 			<type>251 series</type>
-			<name>スーパービュー踊り子(旧)</name>
+			<name>Super View Odoriko (Old)</name>
 			<author>TOMY</author>
-			<description>1990年,伊豆への行楽用に登場した特急型電車。見晴らしの良いハイデッカーとダブルデッカーの豪華な編成。</description>
+			<description>A Limited Express EMU introduced in 1990 for leisure travel to Izu, featuring a luxurious consist of high-decker and double-decker cars with panoramic views.</description>
 			<fare>800</fare>
 			<price>58000000</price>
 			<amenity>130</amenity>
@@ -197,12 +197,12 @@
 		<contribution type="train" id="{freetrain-tomy-train-20051005-jreE233}">
 			<company>JR East</company>
 			<type>E233 series</type>
-			<name>中央線(快速)</name>
+			<name>Chuo Line (Rapid)</name>
 			<author>TOMY</author>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
-			<description>201系の後継列車として2006年に登場する新型車輌。E231系を基に設計され、最高速度は120km/h、車体はステンレス製4扉(半自動機能付),主回路装置はVVVFインバータ,列車情報管理装置(TIMS),LED式車内案内表示機等が装備される。</description>
+			<description>A new train introduced in 2006 to succeed the 201 series. Based on the E231 series with a top speed of 120 km/h, it features 4-door stainless-steel bodies with semi-automatic door controls, VVVF inverter traction, a Train Information Management System (TIMS), and interior LED information displays.</description>
 			<speed>medium</speed>
 			<composition>
 				<head carRef="{freetrain-tomy-train-20051005-jreE233}-h" />
@@ -236,9 +236,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050531-jreE531}">
 			<company>JR East</company>
 			<type>E531 series</type>
-			<name>常磐線</name>
+			<name>Joban Line</name>
 			<author>TOMY</author>
-			<description>2005年開通の｢つくばエクスプレス｣に対抗するために,403,415系の置換え用として登場する新型の交直流車輌。車体はステンレス製4扉(半自動機能付),主回路装置はVVVFインバータ,列車情報管理装置(TIMS),LED式車内案内表示機等が装備される。E217,E501,E231系の最高速度は120km/hであったが,本車輌は130km/hと特急列車並になっている。</description>
+			<description>A new dual-voltage (AC/DC) train introduced to replace the 403 and 415 series and compete with the Tsukuba Express, which opened in 2005. It features 4-door stainless-steel bodies with semi-automatic door controls, VVVF inverter traction, TIMS, and interior LED information displays. While the E217, E501, and E231 series topped out at 120 km/h, this train reaches 130 km/h, matching Limited Express speeds.</description>
 			<fare>500</fare>
 			<price>38000000</price>
 			<amenity>110</amenity>
@@ -276,9 +276,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050531-jreE993}">
 			<company>JR East</company>
 			<type>E993 series</type>
-			<name>ＡＣトレイン</name>
+			<name>AC Train</name>
 			<author>TOMY</author>
-			<description>次世代通勤車両を目指して技術開発を行っている試験用車輌。扉は客室空間の拡大を狙った外吊り式。JRでは初の連接台車を採用し,メンテナンスの省力化と騒音減少効果を狙っている。中間車は特急タイプの内装が施され,パソコン用電源やモニター画面が装備されている。埼京線の川越電車区を本拠地に,試験走行が埼京線や中央線で随時行われている。</description>
+			<description>An experimental train developed to test technologies for next-generation commuter trains. It uses outside-hung sliding doors to maximize cabin space and is JR's first train to adopt articulated bogies, aiming to reduce maintenance and noise. Intermediate cars feature Limited Express-style interiors equipped with laptop power outlets and monitor screens. Based at Kawagoe Rolling Stock Center on the Saikyo Line, it conducts trial runs on the Saikyo and Chuo Lines.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -302,9 +302,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050530-jrwK120etumi}">
 			<company>JR West</company>
 			<type>KiHa 120 series</type>
-			<name>越美北線</name>
+			<name>Etsumi-Hoku Line</name>
 			<author>TOMY</author>
-			<description>JR西日本発足後の初の新製軽快気動車。</description>
+			<description>The first newly built lightweight diesel railcar introduced after the founding of JR West.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -327,9 +327,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050530-jrwK120fukuen}">
 			<company>JR West</company>
 			<type>KiHa 120 series</type>
-			<name>福塩線</name>
+			<name>Fukuen Line</name>
 			<author>TOMY</author>
-			<description>JR西日本発足後の初の新製軽快気動車。</description>
+			<description>The first newly built lightweight diesel railcar introduced after the founding of JR West.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -352,9 +352,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050530-jrwK120mine}">
 			<company>JR West</company>
 			<type>KiHa 120 series</type>
-			<name>美祢線</name>
+			<name>Mine Line</name>
 			<author>TOMY</author>
-			<description>JR西日本発足後の初の新製軽快気動車。</description>
+			<description>The first newly built lightweight diesel railcar introduced after the founding of JR West.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -377,10 +377,10 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050530-jrwK120sanko}">
 			<company>JR West</company>
 			<type>KiHa 120 series</type>
-			<name>三江線</name>
+			<name>Sanko Line</name>
 			<triprange>middle</triprange>
 			<author>TOMY</author>
-			<description>JR西日本発足後の初の新製軽快気動車。</description>
+			<description>The first newly built lightweight diesel railcar introduced after the founding of JR West.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -402,9 +402,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050530-jrwK120takayama-b}">
 			<company>JR West</company>
 			<type>KiHa 120 series</type>
-			<name>高山本線(青)</name>
+			<name>Takayama Main Line (Blue)</name>
 			<author>TOMY</author>
-			<description>JR西日本発足後の初の新製軽快気動車。</description>
+			<description>The first newly built lightweight diesel railcar introduced after the founding of JR West.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>105</amenity>
@@ -427,9 +427,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050530-jrwK120takayama-r}">
 			<company>JR West</company>
 			<type>KiHa 120 series</type>
-			<name>高山本線(赤)</name>
+			<name>Takayama Main Line (Red)</name>
 			<author>TOMY</author>
-			<description>JR西日本発足後の初の新製軽快気動車。</description>
+			<description>The first newly built lightweight diesel railcar introduced after the founding of JR West.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>105</amenity>
@@ -452,9 +452,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050530-jrwK120tuyama}">
 			<company>JR West</company>
 			<type>KiHa 120 series</type>
-			<name>津山線</name>
+			<name>Tsuyama Line</name>
 			<author>TOMY</author>
-			<description>JR西日本発足後の初の新製軽快気動車。</description>
+			<description>The first newly built lightweight diesel railcar introduced after the founding of JR West.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -479,7 +479,7 @@
 			<type>KiHa 126 series</type>
 			<name />
 			<author>TOMY</author>
-			<description>2001年の山陰本線(安来～益田間)高速化工事にともなって登場した車輌。ワンマン運転に対応し,最高速度は100km/h。</description>
+			<description>Introduced alongside the 2001 speed-up improvements on the San'in Main Line (Yasugi–Masuda section). Equipped for one-person operation with a top speed of 100 km/h.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -520,7 +520,7 @@
 			<name />
 			<author>TOMY</author>
 			<speed>medium</speed>
-			<description>国鉄時代に交直流用急行型電車として登場したが,現在では鹿児島本線のローカル線として運用。</description>
+			<description>Originally built during the JNR era as a dual-voltage (AC/DC) Express EMU, now operated on Local services along the Kagoshima Main Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -557,10 +557,10 @@
 		<contribution type="train" id="{freetrain-20050325-train-811green}">
 			<company>JR Kyushu</company>
 			<type>811 series</type>
-			<name>グリーンランド</name>
+			<name>Greenland</name>
 			<author>TOMY</author>
 			<speed>medium</speed>
-			<description>福岡･北九州都市圏の輸送改善のため421系等の置換え用として1989年に登場した。4両編成を基本とし813系との混結もできる。ステンレス車体のサイリスタ位相制御で最高速度は120km/h。</description>
+			<description>Introduced in 1989 to replace the 421 series and improve transport in the Fukuoka–Kitakyushu metropolitan area. Normally operated in 4-car formations and capable of mixed formations with the 813 series. Features a stainless-steel body, thyristor phase control, and a top speed of 120 km/h.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -597,10 +597,10 @@
 		<contribution type="train" id="{freetrain-20050325-train-811space}">
 			<company>JR Kyushu</company>
 			<type>811 series</type>
-			<name>スペースワールド</name>
+			<name>Space World</name>
 			<author>TOMY</author>
 			<speed>medium</speed>
-			<description>福岡･北九州都市圏の輸送改善のため421系等の置換え用として1989年に登場した。4両編成を基本とし813系との混結もできる。ステンレス車体のサイリスタ位相制御で最高速度は120km/h。</description>
+			<description>Introduced in 1989 to replace the 421 series and improve transport in the Fukuoka–Kitakyushu metropolitan area. Normally operated in 4-car formations and capable of mixed formations with the 813 series. Features a stainless-steel body, thyristor phase control, and a top speed of 120 km/h.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -631,7 +631,7 @@
 			<name />
 			<author>TOMY</author>
 			<speed>medium</speed>
-			<description>1999年の豊肥本線(熊本－肥後大津間)の電化開業に合わせて登場したワンマン運転対応電車。基本は2両編成で811系や813系とも併結が可能である。軽量化や機器の向上により大幅な省エネルギー化を達成している。</description>
+			<description>An EMU equipped for one-person operation, introduced for the 1999 electrification of the Hohi Main Line (Kumamoto–Higo-Ozu section). Normally operated in 2-car formations and able to couple with the 811 and 813 series. Lightweight construction and improved equipment achieve substantial energy savings.</description>
 			<fare>400</fare>
 			<price>30000000</price>
 			<triprange>middle</triprange>
@@ -674,7 +674,7 @@
 			<name />
 			<author>TOMY</author>
 			<speed>medium</speed>
-			<description>2001年の筑豊本線･篠栗線の電化開業に合わせて製造された通勤型電車。基本的には815系の流れを汲んでいるが座席はクロスシートで木と本皮を組み合わせたものになっているなど従来の通勤電車のイメージを一新したものになっている。</description>
+			<description>A commuter EMU built for the 2001 electrification of the Chikuho Main Line and Sasaguri Line. Derived from the 815 series, it redefines traditional commuter train design with transverse seating crafted from wood and genuine leather.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -700,7 +700,7 @@
 			<name />
 			<author>TOMY</author>
 			<speed>slow</speed>
-			<description>1987年の国鉄分割民営化に先立ち,経営が厳しい地方路線に登場。ステンレス製車体で動力以外は廃車品を転用。肥薩線,三角線,日南線などで運用。 </description>
+			<description>Introduced ahead of JNR's 1987 privatization for financially struggling rural lines. Built with a stainless-steel body while reusing components from retired cars for everything except the powertrain. Operated on the Hisatsu, Misumi, and Nichinan Lines.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -735,14 +735,14 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050601-jrq800}">
 			<company>JR Kyushu</company>
 			<type>800 series</type>
-			<name>つばめ</name>
+			<name>Tsubame</name>
 			<author>TOMY</author>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>135</amenity>
 			<triprange>long</triprange>
 			<speed>superb</speed>
-			<description>2004年,九州新幹線開業と供に登場。全通開通になると鹿児島～博多間の運用となる。700系を基に設計され,室内は｢和｣と｢木のぬくもり｣を強調した内装となっている。</description>
+			<description>Introduced in 2004 for the opening of the Kyushu Shinkansen, slated to operate between Kagoshima and Hakata once the full line opens. Based on the 700 series, its interior emphasizes traditional Japanese aesthetics and the warmth of wood.</description>
 			<composition>
 				<head carRef="{freetrain-tomy-train-20050601-jrq800}-h" />
 				<body carRef="{freetrain-tomy-train-20050601-jrq800}-m" />
@@ -773,7 +773,7 @@
 			<amenity>100</amenity>
 			<triprange>middle</triprange>
 			<author>TOMY</author>
-			<description>国鉄末期の1986年に登場。205系を基に設計された車輌で,分割民営後の四国では独自に4桁カタカナ無しの型式番号となり,3桁型式は本車輌が最後である。予讃･土讃線で運用。</description>
+			<description>Introduced in 1986 near the end of the JNR era and based on the 205 series. After privatization, JR Shikoku adopted its own 4-digit class numbering without katakana prefixes, making this the last 3-digit class. Operated on the Yosan and Dosan Lines.</description>
 			<speed>medium</speed>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
@@ -819,9 +819,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050603-jrs5000}">
 			<company>JR Shikoku</company>
 			<type>5000 series</type>
-			<name>マリンライナー</name>
+			<name>Marine Liner</name>
 			<author>TOMY</author>
-			<description>2003年に本四備讃線(瀬戸大橋線)の輸送改善を目的とし,213系の置換え用として登場した直流近郊形電車。平屋車輌は223系を,2階建て車輌はE217系を基に設計されており,狭小トンネルがある予讃線箕浦駅以遠への乗入れは考慮されていない。</description>
+			<description>A DC suburban EMU introduced in 2003 to replace the 213 series and improve service on the Honshi-Bisan Line (Seto-Ohashi Line). Its single-level cars are based on the 223 series and its double-decker car on the E217 series; operation beyond Minoura Station on the Yosan Line, which has narrow tunnels, was not factored into its design.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<amenity>115</amenity>
@@ -847,7 +847,7 @@
 			<type>7000 series</type>
 			<name />
 			<author>TOMY</author>
-			<description>1990年の松山地区電化開業(予讃線･土讃線)に伴い登場した直流近郊形電車。トイレが設置されていないため本四備讃線(瀬戸大橋線)での運用はない。</description>
+			<description>A DC suburban EMU introduced with the 1990 electrification of the Matsuyama area (Yosan and Dosan Lines). Because it is not equipped with restrooms, it does not operate on the Honshi-Bisan Line (Seto-Ohashi Line).</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -892,9 +892,9 @@
 		<contribution type="train" id="{freetrain-tomy-train-20050603-jrs8000}">
 			<company>JR Shikoku</company>
 			<type>8000 series</type>
-			<name>しおかぜ</name>
+			<name>Shiokaze</name>
 			<author>TOMY</author>
-			<description>1993年の新居浜駅～今治駅間電化開業に伴い登場した特急型直流電車。VVVFインバータ制御装置,制御付振り子装置,架線追従装置を装備。塗装面では,橙は指定席,赤はグリーン席,青は自由席と判別しやすくしている。</description>
+			<description>A DC Limited Express EMU introduced with the 1993 electrification between Niihama and Imabari stations. Equipped with VVVF inverter control, controlled tilting, and pantograph-tracking mechanisms. Its livery color-codes seating classes for easy identification: orange for reserved seats, red for Green Car seats, and blue for non-reserved seats.</description>
 			<fare>750</fare>
 			<price>56000000</price>
 			<triprange>long</triprange>
@@ -944,7 +944,7 @@
 			<type>KiHa 185 series</type>
 			<name />
 			<author>TOMY</author>
-			<description>国鉄末期の1986年に分割民営化後の経営を考慮し,四国用特急型気動車として登場。気動車としては初のステンレス製車体となった。</description>
+			<description>Introduced in 1986 near the end of the JNR era as a Limited Express diesel railcar for Shikoku, designed with post-privatization economics in mind. It was the first diesel railcar to feature a stainless-steel body.</description>
 			<fare>750</fare>
 			<price>52000000</price>
 			<triprange>long</triprange>
@@ -1021,7 +1021,7 @@
 			<triprange>long</triprange>
 			<amenity>120</amenity>
 			<author>TOMY</author>
-			<description>老朽化した80系気動車の置換え用として投入された特急型気動車</description>
+			<description>A Limited Express diesel railcar introduced to replace the aging KiHa 80 series diesel railcars.</description>
 			<speed>medium</speed>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
@@ -1096,6 +1096,51 @@
 				<text contribution="{freetrain-tomy-train-20050603-jrsK185}" field="type" source="KiHa 185 series">キハ185系</text>
 				<text contribution="{freetrain-20050407-jrh-k183-0}" field="company" source="JR Hokkaido">JR北海道</text>
 				<text contribution="{freetrain-20050407-jrh-k183-0}" field="type" source="KiHa 183 series">キハ183系</text>
+				<text field="title" source="Train Plugin">列車プラグイン</text>
+				<text contribution="{freetrain-tomy-20050530-jnr415}" field="description" source="A tri-voltage suburban EMU introduced in 1971, equipped with a 50/60 Hz AC rectifier and capable of switching to DC operation.">1971年に登場した交流50/60Hz両用の整流器を搭載し、かつ直流との切替えができる｢三電気方式｣の近郊形電車</text>
+				<text contribution="{freetrain-tomy-train-20050531-jre251}" field="name" source="Super View Odoriko (New)">スーパービュー踊り子(新)</text>
+				<text contribution="{freetrain-tomy-train-20050531-jre251}" field="description" source="A Limited Express EMU introduced in 1990 for leisure travel to Izu, featuring a luxurious consist of high-decker and double-decker cars with panoramic views. Starting in 2002, its seating and livery were progressively refreshed.">1990年,伊豆への行楽用に登場した特急型電車。見晴らしの良いハイデッカーとダブルデッカーの豪華な編成。2002年から,座席や塗装のリフレッシュが順次行われた。</text>
+				<text contribution="{freetrain-tomy-train-20050531-jre251o}" field="name" source="Super View Odoriko (Old)">スーパービュー踊り子(旧)</text>
+				<text contribution="{freetrain-tomy-train-20050531-jre251o}" field="description" source="A Limited Express EMU introduced in 1990 for leisure travel to Izu, featuring a luxurious consist of high-decker and double-decker cars with panoramic views.">1990年,伊豆への行楽用に登場した特急型電車。見晴らしの良いハイデッカーとダブルデッカーの豪華な編成。</text>
+				<text contribution="{freetrain-tomy-train-20051005-jreE233}" field="name" source="Chuo Line (Rapid)">中央線(快速)</text>
+				<text contribution="{freetrain-tomy-train-20051005-jreE233}" field="description" source="A new train introduced in 2006 to succeed the 201 series. Based on the E231 series with a top speed of 120 km/h, it features 4-door stainless-steel bodies with semi-automatic door controls, VVVF inverter traction, a Train Information Management System (TIMS), and interior LED information displays.">201系の後継列車として2006年に登場する新型車輌。E231系を基に設計され、最高速度は120km/h、車体はステンレス製4扉(半自動機能付),主回路装置はVVVFインバータ,列車情報管理装置(TIMS),LED式車内案内表示機等が装備される。</text>
+				<text contribution="{freetrain-tomy-train-20050531-jreE531}" field="name" source="Joban Line">常磐線</text>
+				<text contribution="{freetrain-tomy-train-20050531-jreE531}" field="description" source="A new dual-voltage (AC/DC) train introduced to replace the 403 and 415 series and compete with the Tsukuba Express, which opened in 2005. It features 4-door stainless-steel bodies with semi-automatic door controls, VVVF inverter traction, TIMS, and interior LED information displays. While the E217, E501, and E231 series topped out at 120 km/h, this train reaches 130 km/h, matching Limited Express speeds.">2005年開通の｢つくばエクスプレス｣に対抗するために,403,415系の置換え用として登場する新型の交直流車輌。車体はステンレス製4扉(半自動機能付),主回路装置はVVVFインバータ,列車情報管理装置(TIMS),LED式車内案内表示機等が装備される。E217,E501,E231系の最高速度は120km/hであったが,本車輌は130km/hと特急列車並になっている。</text>
+				<text contribution="{freetrain-tomy-train-20050531-jreE993}" field="name" source="AC Train">ＡＣトレイン</text>
+				<text contribution="{freetrain-tomy-train-20050531-jreE993}" field="description" source="An experimental train developed to test technologies for next-generation commuter trains. It uses outside-hung sliding doors to maximize cabin space and is JR's first train to adopt articulated bogies, aiming to reduce maintenance and noise. Intermediate cars feature Limited Express-style interiors equipped with laptop power outlets and monitor screens. Based at Kawagoe Rolling Stock Center on the Saikyo Line, it conducts trial runs on the Saikyo and Chuo Lines.">次世代通勤車両を目指して技術開発を行っている試験用車輌。扉は客室空間の拡大を狙った外吊り式。JRでは初の連接台車を採用し,メンテナンスの省力化と騒音減少効果を狙っている。中間車は特急タイプの内装が施され,パソコン用電源やモニター画面が装備されている。埼京線の川越電車区を本拠地に,試験走行が埼京線や中央線で随時行われている。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120etumi}" field="name" source="Etsumi-Hoku Line">越美北線</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120etumi}" field="description" source="The first newly built lightweight diesel railcar introduced after the founding of JR West.">JR西日本発足後の初の新製軽快気動車。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120fukuen}" field="description" source="The first newly built lightweight diesel railcar introduced after the founding of JR West.">JR西日本発足後の初の新製軽快気動車。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120fukuen}" field="name" source="Fukuen Line">福塩線</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120mine}" field="description" source="The first newly built lightweight diesel railcar introduced after the founding of JR West.">JR西日本発足後の初の新製軽快気動車。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120mine}" field="name" source="Mine Line">美祢線</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120sanko}" field="description" source="The first newly built lightweight diesel railcar introduced after the founding of JR West.">JR西日本発足後の初の新製軽快気動車。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120sanko}" field="name" source="Sanko Line">三江線</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120takayama-b}" field="description" source="The first newly built lightweight diesel railcar introduced after the founding of JR West.">JR西日本発足後の初の新製軽快気動車。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120takayama-b}" field="name" source="Takayama Main Line (Blue)">高山本線(青)</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120takayama-r}" field="description" source="The first newly built lightweight diesel railcar introduced after the founding of JR West.">JR西日本発足後の初の新製軽快気動車。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120takayama-r}" field="name" source="Takayama Main Line (Red)">高山本線(赤)</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120tuyama}" field="description" source="The first newly built lightweight diesel railcar introduced after the founding of JR West.">JR西日本発足後の初の新製軽快気動車。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK120tuyama}" field="name" source="Tsuyama Line">津山線</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrwK126sanin}" field="description" source="Introduced alongside the 2001 speed-up improvements on the San'in Main Line (Yasugi–Masuda section). Equipped for one-person operation with a top speed of 100 km/h.">2001年の山陰本線(安来～益田間)高速化工事にともなって登場した車輌。ワンマン運転に対応し,最高速度は100km/h。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrq457}" field="description" source="Originally built during the JNR era as a dual-voltage (AC/DC) Express EMU, now operated on Local services along the Kagoshima Main Line.">国鉄時代に交直流用急行型電車として登場したが,現在では鹿児島本線のローカル線として運用。</text>
+				<text contribution="{freetrain-20050325-train-811green}" field="name" source="Greenland">グリーンランド</text>
+				<text contribution="{freetrain-20050325-train-811green}" field="description" source="Introduced in 1989 to replace the 421 series and improve transport in the Fukuoka–Kitakyushu metropolitan area. Normally operated in 4-car formations and capable of mixed formations with the 813 series. Features a stainless-steel body, thyristor phase control, and a top speed of 120 km/h.">福岡･北九州都市圏の輸送改善のため421系等の置換え用として1989年に登場した。4両編成を基本とし813系との混結もできる。ステンレス車体のサイリスタ位相制御で最高速度は120km/h。</text>
+				<text contribution="{freetrain-20050325-train-811space}" field="description" source="Introduced in 1989 to replace the 421 series and improve transport in the Fukuoka–Kitakyushu metropolitan area. Normally operated in 4-car formations and capable of mixed formations with the 813 series. Features a stainless-steel body, thyristor phase control, and a top speed of 120 km/h.">福岡･北九州都市圏の輸送改善のため421系等の置換え用として1989年に登場した。4両編成を基本とし813系との混結もできる。ステンレス車体のサイリスタ位相制御で最高速度は120km/h。</text>
+				<text contribution="{freetrain-20050325-train-811space}" field="name" source="Space World">スペースワールド</text>
+				<text contribution="{freetrain-20050325-train815}" field="description" source="An EMU equipped for one-person operation, introduced for the 1999 electrification of the Hohi Main Line (Kumamoto–Higo-Ozu section). Normally operated in 2-car formations and able to couple with the 811 and 813 series. Lightweight construction and improved equipment achieve substantial energy savings.">1999年の豊肥本線(熊本－肥後大津間)の電化開業に合わせて登場したワンマン運転対応電車。基本は2両編成で811系や813系とも併結が可能である。軽量化や機器の向上により大幅な省エネルギー化を達成している。</text>
+				<text contribution="{freetrain-20050325-train817}" field="description" source="A commuter EMU built for the 2001 electrification of the Chikuho Main Line and Sasaguri Line. Derived from the 815 series, it redefines traditional commuter train design with transverse seating crafted from wood and genuine leather.">2001年の筑豊本線･篠栗線の電化開業に合わせて製造された通勤型電車。基本的には815系の流れを汲んでいるが座席はクロスシートで木と本皮を組み合わせたものになっているなど従来の通勤電車のイメージを一新したものになっている。</text>
+				<text contribution="{freetrain-tomy-train-20050530-jrqk31}" field="description" source="Introduced ahead of JNR's 1987 privatization for financially struggling rural lines. Built with a stainless-steel body while reusing components from retired cars for everything except the powertrain. Operated on the Hisatsu, Misumi, and Nichinan Lines.">1987年の国鉄分割民営化に先立ち,経営が厳しい地方路線に登場。ステンレス製車体で動力以外は廃車品を転用。肥薩線,三角線,日南線などで運用。</text>
+				<text contribution="{freetrain-tomy-train-20050601-jrq800}" field="name" source="Tsubame">つばめ</text>
+				<text contribution="{freetrain-tomy-train-20050601-jrq800}" field="description" source="Introduced in 2004 for the opening of the Kyushu Shinkansen, slated to operate between Kagoshima and Hakata once the full line opens. Based on the 700 series, its interior emphasizes traditional Japanese aesthetics and the warmth of wood.">2004年,九州新幹線開業と供に登場。全通開通になると鹿児島～博多間の運用となる。700系を基に設計され,室内は｢和｣と｢木のぬくもり｣を強調した内装となっている。</text>
+				<text contribution="{freetrain-tomy-train-20050603-jrs121}" field="description" source="Introduced in 1986 near the end of the JNR era and based on the 205 series. After privatization, JR Shikoku adopted its own 4-digit class numbering without katakana prefixes, making this the last 3-digit class. Operated on the Yosan and Dosan Lines.">国鉄末期の1986年に登場。205系を基に設計された車輌で,分割民営後の四国では独自に4桁カタカナ無しの型式番号となり,3桁型式は本車輌が最後である。予讃･土讃線で運用。</text>
+				<text contribution="{freetrain-tomy-train-20050603-jrs5000}" field="name" source="Marine Liner">マリンライナー</text>
+				<text contribution="{freetrain-tomy-train-20050603-jrs5000}" field="description" source="A DC suburban EMU introduced in 2003 to replace the 213 series and improve service on the Honshi-Bisan Line (Seto-Ohashi Line). Its single-level cars are based on the 223 series and its double-decker car on the E217 series; operation beyond Minoura Station on the Yosan Line, which has narrow tunnels, was not factored into its design.">2003年に本四備讃線(瀬戸大橋線)の輸送改善を目的とし,213系の置換え用として登場した直流近郊形電車。平屋車輌は223系を,2階建て車輌はE217系を基に設計されており,狭小トンネルがある予讃線箕浦駅以遠への乗入れは考慮されていない。</text>
+				<text contribution="{freetrain-tomy-train-20050603-jrs7000}" field="description" source="A DC suburban EMU introduced with the 1990 electrification of the Matsuyama area (Yosan and Dosan Lines). Because it is not equipped with restrooms, it does not operate on the Honshi-Bisan Line (Seto-Ohashi Line).">1990年の松山地区電化開業(予讃線･土讃線)に伴い登場した直流近郊形電車。トイレが設置されていないため本四備讃線(瀬戸大橋線)での運用はない。</text>
+				<text contribution="{freetrain-tomy-train-20050603-jrs8000}" field="name" source="Shiokaze">しおかぜ</text>
+				<text contribution="{freetrain-tomy-train-20050603-jrs8000}" field="description" source="A DC Limited Express EMU introduced with the 1993 electrification between Niihama and Imabari stations. Equipped with VVVF inverter control, controlled tilting, and pantograph-tracking mechanisms. Its livery color-codes seating classes for easy identification: orange for reserved seats, red for Green Car seats, and blue for non-reserved seats.">1993年の新居浜駅～今治駅間電化開業に伴い登場した特急型直流電車。VVVFインバータ制御装置,制御付振り子装置,架線追従装置を装備。塗装面では,橙は指定席,赤はグリーン席,青は自由席と判別しやすくしている。</text>
+				<text contribution="{freetrain-tomy-train-20050603-jrsK185}" field="description" source="Introduced in 1986 near the end of the JNR era as a Limited Express diesel railcar for Shikoku, designed with post-privatization economics in mind. It was the first diesel railcar to feature a stainless-steel body.">国鉄末期の1986年に分割民営化後の経営を考慮し,四国用特急型気動車として登場。気動車としては初のステンレス製車体となった。</text>
+				<text contribution="{freetrain-20050407-jrh-k183-0}" field="description" source="A Limited Express diesel railcar introduced to replace the aging KiHa 80 series diesel railcars.">老朽化した80系気動車の置換え用として投入された特急型気動車</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>京急1000系列プラグイン</title>
+    <title>Keikyu 1000 Series Family Plugin</title>
     <author>201-nishi</author>
     <homepage />
     <!-- 京急1000先頭車 -->
@@ -29,9 +29,9 @@
     <contribution type="train" id="{201-nishi-Keikyu-1000-train-Kotei-4ECEE83C543B-Aa}">
       <company>Keikyu Corporation</company>
       <type>1000 type</type>
-      <name>固定編成(中速)</name>
+      <name>Fixed Formation (Medium speed)</name>
       <author>201-nishi</author>
-      <description>1959年に登場し、それ以来京急線の全線で使用されてきた車種。2～8両までの偶数両のみ購入可能。2・8両固定編成は現存せず。</description>
+      <description>Introduced in 1959 and operated across the entire Keikyu network ever since. Available in even-numbered formations of 2 to 8 cars only. Fixed 2-car and 8-car formations no longer exist.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>95</amenity>
@@ -50,9 +50,9 @@
     <contribution type="train" id="{201-nishi-Keikyu-1000-train-Kotei-4ECEE83C543B-Ab}">
       <company>Keikyu Corporation</company>
       <type>1000 type</type>
-      <name>固定編成(高速)</name>
+      <name>Fixed Formation (High speed)</name>
       <author>201-nishi</author>
-      <description>1959年に登場し、それ以来京急線の全線で使用されてきた車種。2～8両までの偶数両のみ購入可能。2・8両固定編成は現存せず。</description>
+      <description>Introduced in 1959 and operated across the entire Keikyu network ever since. Available in even-numbered formations of 2 to 8 cars only. Fixed 2-car and 8-car formations no longer exist.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>95</amenity>
@@ -71,9 +71,9 @@
     <contribution type="train" id="{201-nishi-Keikyu-1000-train-Bunkatsu-4ECEE83C543B-Ba}">
       <company>Keikyu Corporation</company>
       <type>1000 type</type>
-      <name>分割編成(中速)</name>
+      <name>Split Formation (Medium speed)</name>
       <author>201-nishi</author>
-      <description>1959年に登場し、それ以来京急線の全線で使用されてきた車種。8・12両のみ購入可能。</description>
+      <description>Introduced in 1959 and operated across the entire Keikyu network ever since. Available in 8- and 12-car formations only.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>95</amenity>
@@ -90,9 +90,9 @@
     <contribution type="train" id="{201-nishi-Keikyu-1000-train-Bunkatsu-4ECEE83C543B-Bb}">
       <company>Keikyu Corporation</company>
       <type>1000 type</type>
-      <name>分割編成(高速)</name>
+      <name>Split Formation (High speed)</name>
       <author>201-nishi</author>
-      <description>1959年に登場し、それ以来京急線の全線で使用されてきた車種。8・12両のみ購入可能。</description>
+      <description>Introduced in 1959 and operated across the entire Keikyu network ever since. Available in 8- and 12-car formations only.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>95</amenity>
@@ -123,9 +123,9 @@
     <contribution type="train" id="{201-nishi-kotoden-1080-train-4ECEE83C543B-A}">
       <company>Takamatsu-Kotohira Electric Railroad</company>
       <type>1080 type</type>
-      <name>琴平線(中速)</name>
+      <name>Kotohira Line (Medium speed)</name>
       <author>201-nishi</author>
-      <description>当時非冷房車が多かった琴電の冷房化をするため、京急で廃車になった1000形を改造して琴電で使用している車両。1080形は琴平線の車両で、黄色の帯が塗られている。2、4両編成のみ購入可能。</description>
+      <description>Retired Keikyu 1000 type cars refurbished for Kotoden to introduce air conditioning to a fleet that was largely non-air-conditioned at the time. The 1080 type runs on the Kotohira Line and wears a yellow stripe. Available in 2- and 4-car formations only.</description>
       <fare>400</fare>
       <price>26000000</price>
       <amenity>95</amenity>
@@ -141,9 +141,9 @@
     <contribution type="train" id="{201-nishi-kotoden-1080-train-4ECEE83C543B-B}">
       <company>Takamatsu-Kotohira Electric Railroad</company>
       <type>1080 type</type>
-      <name>琴平線(低速)</name>
+      <name>Kotohira Line (Low speed)</name>
       <author>201-nishi</author>
-      <description>当時非冷房車が多かった琴電の冷房化をするため、京急で廃車になった1000形を改造して琴電で使用している車両。1080形は琴平線の車両で、黄色の帯が塗られている。2、4両編成のみ購入可能。</description>
+      <description>Retired Keikyu 1000 type cars refurbished for Kotoden to introduce air conditioning to a fleet that was largely non-air-conditioned at the time. The 1080 type runs on the Kotohira Line and wears a yellow stripe. Available in 2- and 4-car formations only.</description>
       <fare>400</fare>
       <price>26000000</price>
       <amenity>95</amenity>
@@ -173,9 +173,9 @@
     <contribution type="train" id="{201-nishi-kotoden-1300-train-4ECEE83C543B-A}">
       <company>Takamatsu-Kotohira Electric Railroad</company>
       <type>1300 type</type>
-      <name>長尾線(中速)</name>
+      <name>Nagao Line (Medium speed)</name>
       <author>201-nishi</author>
-      <description>当時非冷房車が多かった琴電の冷房化をするため、京急で廃車になった1000形を改造して琴電で使用している車両。1300形は長尾線の車両で、緑色の帯が塗られている。2、4両編成のみ購入可能。</description>
+      <description>Retired Keikyu 1000 type cars refurbished for Kotoden to introduce air conditioning to a fleet that was largely non-air-conditioned at the time. The 1300 type runs on the Nagao Line and wears a green stripe. Available in 2- and 4-car formations only.</description>
       <fare>400</fare>
       <price>26000000</price>
       <amenity>95</amenity>
@@ -191,9 +191,9 @@
     <contribution type="train" id="{201-nishi-kotoden-1300-train-4ECEE83C543B-B}">
       <company>Takamatsu-Kotohira Electric Railroad</company>
       <type>1300 type</type>
-      <name>長尾線(低速)</name>
+      <name>Nagao Line (Low speed)</name>
       <author>201-nishi</author>
-      <description>当時非冷房車が多かった琴電の冷房化をするため、京急で廃車になった1000形を改造して琴電で使用している車両。1300形は長尾線の車両で、緑色の帯が塗られている。2、4両編成のみ購入可能。</description>
+      <description>Retired Keikyu 1000 type cars refurbished for Kotoden to introduce air conditioning to a fleet that was largely non-air-conditioned at the time. The 1300 type runs on the Nagao Line and wears a green stripe. Available in 2- and 4-car formations only.</description>
       <fare>400</fare>
       <price>26000000</price>
       <amenity>95</amenity>
@@ -224,6 +224,23 @@
         <text contribution="{201-nishi-kotoden-1300-train-4ECEE83C543B-A}" field="type" source="1300 type">1300形</text>
         <text contribution="{201-nishi-kotoden-1300-train-4ECEE83C543B-B}" field="company" source="Takamatsu-Kotohira Electric Railroad">高松琴平電鉄</text>
         <text contribution="{201-nishi-kotoden-1300-train-4ECEE83C543B-B}" field="type" source="1300 type">1300形</text>
+        <text field="title" source="Keikyu 1000 Series Family Plugin">京急1000系列プラグイン</text>
+        <text contribution="{201-nishi-Keikyu-1000-train-Kotei-4ECEE83C543B-Aa}" field="name" source="Fixed Formation (Medium speed)">固定編成(中速)</text>
+        <text contribution="{201-nishi-Keikyu-1000-train-Kotei-4ECEE83C543B-Aa}" field="description" source="Introduced in 1959 and operated across the entire Keikyu network ever since. Available in even-numbered formations of 2 to 8 cars only. Fixed 2-car and 8-car formations no longer exist.">1959年に登場し、それ以来京急線の全線で使用されてきた車種。2～8両までの偶数両のみ購入可能。2・8両固定編成は現存せず。</text>
+        <text contribution="{201-nishi-Keikyu-1000-train-Kotei-4ECEE83C543B-Ab}" field="description" source="Introduced in 1959 and operated across the entire Keikyu network ever since. Available in even-numbered formations of 2 to 8 cars only. Fixed 2-car and 8-car formations no longer exist.">1959年に登場し、それ以来京急線の全線で使用されてきた車種。2～8両までの偶数両のみ購入可能。2・8両固定編成は現存せず。</text>
+        <text contribution="{201-nishi-Keikyu-1000-train-Kotei-4ECEE83C543B-Ab}" field="name" source="Fixed Formation (High speed)">固定編成(高速)</text>
+        <text contribution="{201-nishi-Keikyu-1000-train-Bunkatsu-4ECEE83C543B-Ba}" field="name" source="Split Formation (Medium speed)">分割編成(中速)</text>
+        <text contribution="{201-nishi-Keikyu-1000-train-Bunkatsu-4ECEE83C543B-Ba}" field="description" source="Introduced in 1959 and operated across the entire Keikyu network ever since. Available in 8- and 12-car formations only.">1959年に登場し、それ以来京急線の全線で使用されてきた車種。8・12両のみ購入可能。</text>
+        <text contribution="{201-nishi-Keikyu-1000-train-Bunkatsu-4ECEE83C543B-Bb}" field="description" source="Introduced in 1959 and operated across the entire Keikyu network ever since. Available in 8- and 12-car formations only.">1959年に登場し、それ以来京急線の全線で使用されてきた車種。8・12両のみ購入可能。</text>
+        <text contribution="{201-nishi-Keikyu-1000-train-Bunkatsu-4ECEE83C543B-Bb}" field="name" source="Split Formation (High speed)">分割編成(高速)</text>
+        <text contribution="{201-nishi-kotoden-1080-train-4ECEE83C543B-A}" field="name" source="Kotohira Line (Medium speed)">琴平線(中速)</text>
+        <text contribution="{201-nishi-kotoden-1080-train-4ECEE83C543B-A}" field="description" source="Retired Keikyu 1000 type cars refurbished for Kotoden to introduce air conditioning to a fleet that was largely non-air-conditioned at the time. The 1080 type runs on the Kotohira Line and wears a yellow stripe. Available in 2- and 4-car formations only.">当時非冷房車が多かった琴電の冷房化をするため、京急で廃車になった1000形を改造して琴電で使用している車両。1080形は琴平線の車両で、黄色の帯が塗られている。2、4両編成のみ購入可能。</text>
+        <text contribution="{201-nishi-kotoden-1080-train-4ECEE83C543B-B}" field="description" source="Retired Keikyu 1000 type cars refurbished for Kotoden to introduce air conditioning to a fleet that was largely non-air-conditioned at the time. The 1080 type runs on the Kotohira Line and wears a yellow stripe. Available in 2- and 4-car formations only.">当時非冷房車が多かった琴電の冷房化をするため、京急で廃車になった1000形を改造して琴電で使用している車両。1080形は琴平線の車両で、黄色の帯が塗られている。2、4両編成のみ購入可能。</text>
+        <text contribution="{201-nishi-kotoden-1080-train-4ECEE83C543B-B}" field="name" source="Kotohira Line (Low speed)">琴平線(低速)</text>
+        <text contribution="{201-nishi-kotoden-1300-train-4ECEE83C543B-A}" field="name" source="Nagao Line (Medium speed)">長尾線(中速)</text>
+        <text contribution="{201-nishi-kotoden-1300-train-4ECEE83C543B-A}" field="description" source="Retired Keikyu 1000 type cars refurbished for Kotoden to introduce air conditioning to a fleet that was largely non-air-conditioned at the time. The 1300 type runs on the Nagao Line and wears a green stripe. Available in 2- and 4-car formations only.">当時非冷房車が多かった琴電の冷房化をするため、京急で廃車になった1000形を改造して琴電で使用している車両。1300形は長尾線の車両で、緑色の帯が塗られている。2、4両編成のみ購入可能。</text>
+        <text contribution="{201-nishi-kotoden-1300-train-4ECEE83C543B-B}" field="description" source="Retired Keikyu 1000 type cars refurbished for Kotoden to introduce air conditioning to a fleet that was largely non-air-conditioned at the time. The 1300 type runs on the Nagao Line and wears a green stripe. Available in 2- and 4-car formations only.">当時非冷房車が多かった琴電の冷房化をするため、京急で廃車になった1000形を改造して琴電で使用している車両。1300形は長尾線の車両で、緑色の帯が塗られている。2、4両編成のみ購入可能。</text>
+        <text contribution="{201-nishi-kotoden-1300-train-4ECEE83C543B-B}" field="name" source="Nagao Line (Low speed)">長尾線(低速)</text>
       </locale>
     </localizations>
   </plug-in>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Tennis courts</title>
-		<author>狼月楼夜さん</author>
+		<title>Tennis Court</title>
+		<author>RougetsuRouya</author>
 		<homepage />
 		<contribution type="picture" id="{TennisCourt-picture-C000-0000-B690FE5A-狼月}">
 			<picture src="TennisCourt.png" />
 		</contribution>
 		<contribution type="commercial" id="{TennisCourt-commercial-C000-000a-B690FE5A-狼月}">
-			<name>Tennis courts</name>
-			<group>Tennis courts</group>
+			<name>Tennis court</name>
+			<group>Tennis Court</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -37,8 +37,8 @@
 			<category byid="501110" />
 		</contribution>
 		<contribution type="commercial" id="{TennisCourt-commercial-C000-000c-B690FE5A-狼月}">
-			<name>Tennis courts</name>
-			<group>Tennis courts</group>
+			<name>Tennis court</name>
+			<group>Tennis Court</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -67,8 +67,8 @@
 			<category byid="501110" />
 		</contribution>
 		<contribution type="commercial" id="{TennisCourt-commercial-C000-000e-B690FE5A-狼月}">
-			<name>Tennis courts</name>
-			<group>Tennis courts</group>
+			<name>Tennis court</name>
+			<group>Tennis Court</group>
 			<price>1000000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -98,19 +98,20 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Tennis courts">テニスコート</text>
-				<text contribution="{TennisCourt-commercial-C000-000a-B690FE5A-狼月}" field="name" source="Tennis courts">テニスコート</text>
-				<text contribution="{TennisCourt-commercial-C000-000a-B690FE5A-狼月}" field="group" source="Tennis courts">テニスコート</text>
+				<text field="title" source="Tennis Court">テニスコート</text>
+				<text contribution="{TennisCourt-commercial-C000-000a-B690FE5A-狼月}" field="name" source="Tennis court">テニスコート</text>
+				<text contribution="{TennisCourt-commercial-C000-000a-B690FE5A-狼月}" field="group" source="Tennis Court">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000b-B690FE5A-狼月}" field="name" source="Tennis courts">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000b-B690FE5A-狼月}" field="group" source="Tennis courts">テニスコート</text>
-				<text contribution="{TennisCourt-commercial-C000-000c-B690FE5A-狼月}" field="name" source="Tennis courts">テニスコート</text>
-				<text contribution="{TennisCourt-commercial-C000-000c-B690FE5A-狼月}" field="group" source="Tennis courts">テニスコート</text>
+				<text contribution="{TennisCourt-commercial-C000-000c-B690FE5A-狼月}" field="name" source="Tennis court">テニスコート</text>
+				<text contribution="{TennisCourt-commercial-C000-000c-B690FE5A-狼月}" field="group" source="Tennis Court">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000d-B690FE5A-狼月}" field="name" source="Tennis courts">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000d-B690FE5A-狼月}" field="group" source="Tennis courts">テニスコート</text>
-				<text contribution="{TennisCourt-commercial-C000-000e-B690FE5A-狼月}" field="name" source="Tennis courts">テニスコート</text>
-				<text contribution="{TennisCourt-commercial-C000-000e-B690FE5A-狼月}" field="group" source="Tennis courts">テニスコート</text>
+				<text contribution="{TennisCourt-commercial-C000-000e-B690FE5A-狼月}" field="name" source="Tennis court">テニスコート</text>
+				<text contribution="{TennisCourt-commercial-C000-000e-B690FE5A-狼月}" field="group" source="Tennis Court">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000f-B690FE5A-狼月}" field="name" source="Tennis courts">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000f-B690FE5A-狼月}" field="group" source="Tennis courts">テニスコート</text>
+				<text field="author" source="RougetsuRouya">狼月楼夜さん</text>
 			</locale>
 		</localizations>
 	</plug-in>

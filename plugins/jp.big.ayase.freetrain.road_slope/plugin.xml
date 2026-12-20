@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>道路プラグイン</title>
+		<title>Road Plugin</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.or.jp/~ayase/freetrain/</homepage>
 		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-RoadImg-Slope}">
@@ -12,7 +12,7 @@
 			</picture>
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-RoadImg-SlopeN}">
-			<group>勾配道路(一般)</group>
+			<group>Slope road (normal)</group>
 			<price>10000000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -20,10 +20,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-RoadImg-Slope}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-RoadImg-SlopeS}">
-			<group>勾配道路(一般)</group>
+			<group>Sloped Road (General)</group>
 			<price>10000000</price>
 			<size>4,1</size>
 			<height>1</height>
@@ -31,10 +31,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-RoadImg-Slope}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-RoadImg-SlopeW}">
-			<group>勾配道路(一般)</group>
+			<group>Sloped Road (General)</group>
 			<price>10000000</price>
 			<size>1,4</size>
 			<height>1</height>
@@ -42,10 +42,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-RoadImg-Slope}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-RoadImg-SlopeE}">
-			<group>勾配道路(一般)</group>
+			<group>Sloped Road (General)</group>
 			<price>10000000</price>
 			<size>4,1</size>
 			<height>1</height>
@@ -53,10 +53,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-RoadImg-Slope}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-RoadImg-Slope2N}">
-			<group>勾配道路(高速)</group>
+			<group>Slope road (expressway)</group>
 			<price>10000000</price>
 			<size>1,4</size>
 			<height>2</height>
@@ -64,10 +64,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-RoadImg-Slope2}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-RoadImg-Slope2S}">
-			<group>勾配道路(高速)</group>
+			<group>Sloped Road (Expressway)</group>
 			<price>10000000</price>
 			<size>4,1</size>
 			<height>2</height>
@@ -75,10 +75,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-RoadImg-Slope2}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-RoadImg-Slope2W}">
-			<group>勾配道路(高速)</group>
+			<group>Sloped Road (Expressway)</group>
 			<price>10000000</price>
 			<size>1,4</size>
 			<height>2</height>
@@ -86,10 +86,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-RoadImg-Slope2}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-RoadImg-Slope2E}">
-			<group>勾配道路(高速)</group>
+			<group>Sloped Road (Expressway)</group>
 			<price>10000000</price>
 			<size>4,1</size>
 			<height>2</height>
@@ -97,11 +97,20 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-RoadImg-Slope2}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
+				<text field="title" source="Road Plugin">道路プラグイン</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-SlopeN}" field="group" source="Slope road (normal)">勾配道路(一般)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-SlopeS}" field="group" source="Sloped Road (General)">勾配道路(一般)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-SlopeW}" field="group" source="Sloped Road (General)">勾配道路(一般)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-SlopeE}" field="group" source="Sloped Road (General)">勾配道路(一般)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-Slope2N}" field="group" source="Slope road (expressway)">勾配道路(高速)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-Slope2S}" field="group" source="Sloped Road (Expressway)">勾配道路(高速)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-Slope2W}" field="group" source="Sloped Road (Expressway)">勾配道路(高速)</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-RoadImg-Slope2E}" field="group" source="Sloped Road (Expressway)">勾配道路(高速)</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>団地（４方向）</title>
+		<title>Housing Complex (4 Directions)</title>
 		<author>toaru</author>
 		<homepage> / </homepage>
 		<contribution type="picture" id="{toaru-building-danchi-picture-E7D95B0D8FCE}">
@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{toaru-building-danchi-gs01-E7D95B0D8FCE-1}">
-			<name>公団スターハウス</name>
+			<name>Public Housing Star House</name>
 			<price>460000000</price>
 			<size>2,2</size>
 			<structure>
@@ -53,7 +53,7 @@
 			<category byid="0102" />
 		</contribution>
 		<contribution type="GenericStructure" id="{toaru-building-danchi-gs01-E7D95B0D8FCE-2}">
-			<name>公団団地１</name>
+			<name>Public Housing Complex 1</name>
 			<price>460000000</price>
 			<size>1,2</size>
 			<structure>
@@ -91,7 +91,7 @@
 			<category byid="0102" />
 		</contribution>
 		<contribution type="GenericStructure" id="{toaru-building-danchi-gs01-E7D95B0D8FCE-3}">
-			<name>公団団地１</name>
+			<name>Public Housing Complex 1</name>
 			<price>460000000</price>
 			<size>2,1</size>
 			<structure>
@@ -128,4 +128,12 @@
 			</spriteType>
 			<category byid="0102" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Housing Complex (4 Directions)">団地（４方向）</text>
+				<text contribution="{toaru-building-danchi-gs01-E7D95B0D8FCE-1}" field="name" source="Public Housing Star House">公団スターハウス</text>
+				<text contribution="{toaru-building-danchi-gs01-E7D95B0D8FCE-2}" field="name" source="Public Housing Complex 1">公団団地１</text>
+				<text contribution="{toaru-building-danchi-gs01-E7D95B0D8FCE-3}" field="name" source="Public Housing Complex 1">公団団地１</text>
+			</locale>
+		</localizations>
 	</plug-in>

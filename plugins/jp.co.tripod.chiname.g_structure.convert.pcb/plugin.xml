@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>立体駐車場</title>
+		<title>Multi-Story Parking Garage</title>
 		<author>Bankare</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.pcb" />
@@ -30,6 +30,7 @@
 			<locale lang="ja">
 				<text field="author" source="Bankare">ばんかれさん</text>
 				<text contribution="{72AF542C-3251-43ad-9094-43E6FDDE9420}-gs" field="group" source="Multistory parking garage">立体駐車場</text>
+				<text field="title" source="Multi-Story Parking Garage">立体駐車場</text>
 			</locale>
 		</localizations>
 	</plug-in>

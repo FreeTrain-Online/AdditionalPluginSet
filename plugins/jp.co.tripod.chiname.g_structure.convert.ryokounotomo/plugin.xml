@@ -5,8 +5,8 @@
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.ryokounotomo" />
 		<contribution type="GenericStructure" id="{8361A9CC-DC1D-4432-8E21-7FB3564FA5CF}-gs">
-			<name>分譲マンション(2x2)</name>
-			<design>組込</design>
+			<name>Condominium (2×2)</name>
+			<design>Built-in</design>
 			<structure>
 				<category byid="010401" />
 			</structure>
@@ -41,6 +41,8 @@
 				<text field="title" source="Building Set">建物セット</text>
 				<text field="author" source="Ryokounotomo">旅行の友さん</text>
 				<text contribution="{9DEDC549-A1A8-4a14-A7A5-D18F388BE975}-gs" field="name" source="Park">公園</text>
+				<text contribution="{8361A9CC-DC1D-4432-8E21-7FB3564FA5CF}-gs" field="name" source="Condominium (2×2)">分譲マンション(2x2)</text>
+				<text contribution="{8361A9CC-DC1D-4432-8E21-7FB3564FA5CF}-gs" field="design" source="Built-in">組込</text>
 			</locale>
 		</localizations>
 	</plug-in>

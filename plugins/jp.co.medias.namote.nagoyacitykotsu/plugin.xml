@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Transportation Bureau of the City of Nagoya</title>
-		<author>Namō</author>
+		<title>Nagoya City Transportation Bureau</title>
+		<author>Namo</author>
 		<homepage>http://www.medias.co.jp/~bell8528/freetrain/</homepage>
 		<!-- 名城線2000形先頭 -->
 		<contribution type="trainCar" id="{DD0220E0-7438-4E8B-A17D-C6116089B1CF-1}">
@@ -27,18 +27,16 @@
 			<base carRef="{DD0220E0-7438-4E8B-A17D-C6116089B1CF-1}" />
 		</contribution>
 		<contribution type="train" id="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}">
-			<company>Transportation Bureau of the City of Nagoya</company>
-			<type>2000 type</type>
-			<name>名城線・4号線</name>
+			<company>Nagoya City Transportation Bureau</company>
+			<type>2000 Series</type>
+			<name>Meijo Line / Line 4</name>
 			<speed>medium</speed>
-			<author>Namō</author>
+			<author>Namo</author>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
-			<description>
-平成元年の世界デザイン博を機に、名城線・4号線に導入した車両で、以後既存車両の買い換え用として毎年導入している。
-この車両は、従来からの車両設計の基本理念としているSpeedy Safety Silentの3Sを基礎にし、最新の技術を導入して、省エネルギー、省メンテナンスを実現するとともに乗客サービスの向上を図り、乗り心地の向上を始めとする居住性、快適性を追求した。
-</description>
+			<description>Introduced on the Meijo Line / Line 4 in 1989 for the World Design Expo, with additional sets delivered annually thereafter to replace older rolling stock.
+Built upon the traditional "3S" design philosophy—Speedy, Safety, Silent—it incorporates modern technology to achieve energy savings and low maintenance while enhancing passenger service, ride quality, interior comfort, and livability.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="前" ref="{DD0220E0-7438-4E8B-A17D-C6116089B1CF-1}" />
@@ -71,18 +69,16 @@
 			<base carRef="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563-1}" />
 		</contribution>
 		<contribution type="train" id="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}">
-			<company>Transportation Bureau of the City of Nagoya</company>
-			<type>5050 type</type>
-			<name>東山線</name>
+			<company>Nagoya City Transportation Bureau</company>
+			<type>5050 Series</type>
+			<name>Higashiyama Line</name>
 			<speed>medium</speed>
-			<author>Namō</author>
+			<author>Namo</author>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
-			<description>
-昭和55年に5000形車両（チョッパ制御車）を導入して車両の冷房化をすすめてきましたが、さらに省エネルギー、省メンテナンスを実現すべく新形式5050形車両を導入した。
-従来からの車両設計の基本理念としているSpeedy Safety Silentの3Sを基礎にし、乗り心地の向上を始めとする居住性、快適性を追求し、「人にやさしい車両」とした。
-</description>
+			<description>After introducing the 5000 type (chopper-controlled) in 1980 to expand air conditioning across the fleet, the new 5050 type was introduced for even greater energy savings and lower maintenance.
+Based on the traditional "3S" design philosophy—Speedy, Safety, Silent—it pursues improved ride quality, interior comfort, and livability as a "people-friendly train."</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="前" ref="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563-1}" />
@@ -93,14 +89,20 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Transportation Bureau of the City of Nagoya">名古屋市交通局</text>
-				<text field="author" source="Namō">なもー</text>
-				<text contribution="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}" field="company" source="Transportation Bureau of the City of Nagoya">名古屋市交通局</text>
-				<text contribution="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}" field="type" source="2000 type">2000形</text>
-				<text contribution="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}" field="author" source="Namō">なもー</text>
-				<text contribution="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}" field="company" source="Transportation Bureau of the City of Nagoya">名古屋市交通局</text>
-				<text contribution="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}" field="type" source="5050 type">5050形</text>
-				<text contribution="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}" field="author" source="Namō">なもー</text>
+				<text field="title" source="Nagoya City Transportation Bureau">名古屋市交通局</text>
+				<text field="author" source="Namo">なもー</text>
+				<text contribution="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}" field="company" source="Nagoya City Transportation Bureau">名古屋市交通局</text>
+				<text contribution="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}" field="type" source="2000 Series">2000形</text>
+				<text contribution="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}" field="author" source="Namo">なもー</text>
+				<text contribution="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}" field="company" source="Nagoya City Transportation Bureau">名古屋市交通局</text>
+				<text contribution="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}" field="type" source="5050 Series">5050形</text>
+				<text contribution="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}" field="author" source="Namo">なもー</text>
+				<text contribution="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}" field="name" source="Meijo Line / Line 4">名城線・4号線</text>
+				<text contribution="{DD0220E0-7438-4E8B-A17D-C6116089B1CF}" field="description" source='Introduced on the Meijo Line / Line 4 in 1989 for the World Design Expo, with additional sets delivered annually thereafter to replace older rolling stock.&#10;Built upon the traditional "3S" design philosophy—Speedy, Safety, Silent—it incorporates modern technology to achieve energy savings and low maintenance while enhancing passenger service, ride quality, interior comfort, and livability.'>平成元年の世界デザイン博を機に、名城線・4号線に導入した車両で、以後既存車両の買い換え用として毎年導入している。
+この車両は、従来からの車両設計の基本理念としているSpeedy Safety Silentの3Sを基礎にし、最新の技術を導入して、省エネルギー、省メンテナンスを実現するとともに乗客サービスの向上を図り、乗り心地の向上を始めとする居住性、快適性を追求した。</text>
+				<text contribution="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}" field="name" source="Higashiyama Line">東山線</text>
+				<text contribution="{00263A5E-ED2F-4DDB-BBB9-11BF0269C563}" field="description" source='After introducing the 5000 type (chopper-controlled) in 1980 to expand air conditioning across the fleet, the new 5050 type was introduced for even greater energy savings and lower maintenance.&#10;Based on the traditional "3S" design philosophy—Speedy, Safety, Silent—it pursues improved ride quality, interior comfort, and livability as a "people-friendly train."'>昭和55年に5000形車両（チョッパ制御車）を導入して車両の冷房化をすすめてきましたが、さらに省エネルギー、省メンテナンスを実現すべく新形式5050形車両を導入した。
+従来からの車両設計の基本理念としているSpeedy Safety Silentの3Sを基礎にし、乗り心地の向上を始めとする居住性、快適性を追求し、「人にやさしい車両」とした。</text>
 			</locale>
 		</localizations>
 	</plug-in>

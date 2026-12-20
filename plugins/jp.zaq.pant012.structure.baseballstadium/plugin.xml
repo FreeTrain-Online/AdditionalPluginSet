@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Baseball stadium</title>
+		<title>Baseball Stadium</title>
 		<author>Teha</author>
 		<homepage>http://www.cwo.zaq.ne.jp/pant012/freetrain/</homepage>
 		<contribution type="commercial" id="{hanshin-yuusyou-mezasite-gangare}">
@@ -12,10 +12,10 @@
 				<picture src="baseballstadium.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="501001" />
 		</contribution>
 		<contribution type="commercial" id="{nekoneko-nyanyanya-ground-overridtest}">
-			<name>多目的グラウンド</name>
+			<name>Multipurpose ground</name>
 			<price>10000000</price>
 			<size>2,4</size>
 			<height>2</height>
@@ -24,13 +24,14 @@
 					<override when="summer" src="ground2.png" />
 				</picture>
 			</sprite>
-			<category byid="00" />
+			<category byid="5011" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Baseball stadium">野球場</text>
+				<text field="title" source="Baseball Stadium">野球場</text>
 				<text field="author" source="Teha">ては</text>
 				<text contribution="{hanshin-yuusyou-mezasite-gangare}" field="group" source="Baseball stadium">野球場</text>
+				<text contribution="{nekoneko-nyanyanya-ground-overridtest}" field="name" source="Multipurpose ground">多目的グラウンド</text>
 			</locale>
 		</localizations>
 	</plug-in>

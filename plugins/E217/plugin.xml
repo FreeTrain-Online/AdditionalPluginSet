@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>E217系</title>
-    <author>Ichii</author>
+    <title>E217 Series</title>
+    <author>Itchy</author>
     <homepage>cyber_express_1703d@ybb.ne.jp</homepage>
     <!-- E217先頭車 -->
 　<contribution type="trainCar" id="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217}-A">
@@ -37,16 +37,15 @@
     </contribution>
     <contribution type="train" id="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}">
       <company>JR East</company>
-      <type>E217 series</type>
-      <name>総武快速・横須賀線</name>
-      <author>Ichii</author>
-      <description>総武快速・横須賀線の混雑緩和、スピードアップを目的として登場した車両。
-ＪＲ東日本の通勤路線として初めて120ｋｍ/ｈ運転を開始した。
-4ドア、ロングシート配列という209系のスタイルを踏襲しつつ、長距離客に配慮して3両のセミクロスシート車を連結。
-横須賀線ならではのグリーン車(２階建て)を2両連結している。
-現在は湘南新宿ラインとして新宿駅にも乗り入れしている。
-編成は4両、11両、15両の3種類に、4両編成を2・3編成連結した８・12両を用意しました。
-</description>
+      <type>E217 Series</type>
+      <name>Sobu Rapid/Yokosuka Line</name>
+      <author>Itchy</author>
+      <description>Introduced to ease congestion and increase speeds on the Sobu Rapid and Yokosuka Lines.
+It was the first train on a JR East commuter line to begin 120 km/h operation.
+While following the 209 series' 4-door, longitudinal-seating layout, it includes 3 cars with semi-cross seating for long-distance passengers.
+It also includes 2 double-decker Green Cars characteristic of the Yokosuka Line.
+It now also runs through to Shinjuku Station on the Shonan-Shinjuku Line.
+Available in 4-, 11-, and 15-car formations, as well as 8- and 12-car formations consisting of two or three coupled 4-car sets.</description>
       <fare>550</fare>
       <price>38500000</price>
       <triprange>middle</triprange>
@@ -67,10 +66,18 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="author" source="Ichii">いっちー</text>
+        <text field="author" source="Itchy">いっちー</text>
         <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="company" source="JR East">JR東日本</text>
-        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="type" source="E217 series">E217系</text>
-        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="author" source="Ichii">いっちー</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="type" source="E217 Series">E217系</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="author" source="Itchy">いっちー</text>
+        <text field="title" source="E217 Series">E217系</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="name" source="Sobu Rapid/Yokosuka Line">総武快速・横須賀線</text>
+        <text contribution="{669D5BDE-23F1-43BD-AC36-B4B5A4-E217-W}" field="description" source="Introduced to ease congestion and increase speeds on the Sobu Rapid and Yokosuka Lines.&#10;It was the first train on a JR East commuter line to begin 120 km/h operation.&#10;While following the 209 series' 4-door, longitudinal-seating layout, it includes 3 cars with semi-cross seating for long-distance passengers.&#10;It also includes 2 double-decker Green Cars characteristic of the Yokosuka Line.&#10;It now also runs through to Shinjuku Station on the Shonan-Shinjuku Line.&#10;Available in 4-, 11-, and 15-car formations, as well as 8- and 12-car formations consisting of two or three coupled 4-car sets.">総武快速・横須賀線の混雑緩和、スピードアップを目的として登場した車両。
+ＪＲ東日本の通勤路線として初めて120ｋｍ/ｈ運転を開始した。
+4ドア、ロングシート配列という209系のスタイルを踏襲しつつ、長距離客に配慮して3両のセミクロスシート車を連結。
+横須賀線ならではのグリーン車(２階建て)を2両連結している。
+現在は湘南新宿ラインとして新宿駅にも乗り入れしている。
+編成は4両、11両、15両の3種類に、4両編成を2・3編成連結した８・12両を用意しました。</text>
       </locale>
     </localizations>
   </plug-in>

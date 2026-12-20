@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>柵(水平)</title>
-		<author>Rekka Hanabishi</author>
+		<title>Fences (Horizontal)</title>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="picture" id="{rk-kabe0001-FENCE-STRUCTURE-1001}">
 			<picture src="kabe001.png" />
@@ -38,7 +38,7 @@
 			<picture src="kabe010.png" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1001}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -49,10 +49,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1002}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -63,10 +63,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1003}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -77,10 +77,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1004}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -91,10 +91,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1005}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -105,10 +105,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1006}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -119,10 +119,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1007}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -133,10 +133,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1008}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -147,10 +147,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1009}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -161,10 +161,10 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<contribution type="land" id="{rk-kabe0001-FENCE-PICTURE-1010}">
-			<group>柵(水平)</group>
+			<group>Fences (Horizontal)</group>
 			<name>Precast concrete wall</name>
 			<computerCannotBuild />
 			<class name="freetrain.contributions.fence.FenceBuilder" codebase="../jp.co.tripod.chiname.lib.fence/bin/Fence.DLL" />
@@ -175,11 +175,11 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="00" />
+			<category byid="82" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
 				<text contribution="{rk-kabe0001-FENCE-PICTURE-1001}" field="name" source="Precast concrete wall">PC壁</text>
 				<text contribution="{rk-kabe0001-FENCE-PICTURE-1002}" field="name" source="Precast concrete wall">PC壁</text>
 				<text contribution="{rk-kabe0001-FENCE-PICTURE-1003}" field="name" source="Precast concrete wall">PC壁</text>
@@ -190,6 +190,17 @@
 				<text contribution="{rk-kabe0001-FENCE-PICTURE-1008}" field="name" source="Precast concrete wall">PC壁</text>
 				<text contribution="{rk-kabe0001-FENCE-PICTURE-1009}" field="name" source="Precast concrete wall">PC壁</text>
 				<text contribution="{rk-kabe0001-FENCE-PICTURE-1010}" field="name" source="Precast concrete wall">PC壁</text>
+				<text field="title" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1001}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1002}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1003}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1004}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1005}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1006}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1007}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1008}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1009}" field="group" source="Fences (Horizontal)">柵(水平)</text>
+				<text contribution="{rk-kabe0001-FENCE-PICTURE-1010}" field="group" source="Fences (Horizontal)">柵(水平)</text>
 			</locale>
 		</localizations>
 	</plug-in>

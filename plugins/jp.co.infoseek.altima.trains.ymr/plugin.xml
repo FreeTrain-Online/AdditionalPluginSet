@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>横浜高速鉄道車両プラグイン</title>
+		<title>Yokohama Minatomirai Railway Train Plugins</title>
 		<author>Altima</author>
 		<homepage>http://zero-d.web.infoseek.co.jp/</homepage>
 		<contribution type="picture" id="{C8A90EE2-2C5E-4F1E-ALTM-YMRY500PIC01}">
@@ -26,10 +26,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-YMR01A00Y000}">
 			<company>Yokohama Minatomirai Railway</company>
-			<type>Y000 series</type>
-			<name>こどもの国線</name>
+			<type>Y000 Series</type>
+			<name>Kodomonokuni Line</name>
 			<author>Altima</author>
-			<description>2000年のこどもの国線の通勤線化に伴い投入された車両。東急3000系をベースに、3扉、2両固定編成となっている。3本が在籍し、シーズン時には2連＋2連で走行することもある。(2連、4連、6連のみ編成可能)</description>
+			<description>Introduced in 2000 when the Kodomonokuni Line was upgraded to a commuter line. Based on the Tokyu 3000 series, it has three doors per side and is built in fixed 2-car formations. Three sets are in service, sometimes running as 2+2-car formations during peak seasons. (Can only be formed in 2-, 4-, or 6-car formations)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -189,10 +189,10 @@
 		</contribution>
 		<contribution type="train" id="{C8A90EE2-2C5E-4F1E-ALTM-YMR02A00Y500}">
 			<company>Yokohama Minatomirai Railway</company>
-			<type>Y500 series</type>
-			<name>みなとみらい線</name>
+			<type>Y500 Series</type>
+			<name>Minatomirai Line</name>
 			<author>Altima</author>
-			<description>2004年に開通したみなとみらい線用に登場。車体構造は東急5000系と共通で、「みなとみらい」や横浜の伝統をモチーフとした斬新なカラーデザインを採用した。6編成在籍。(4、6、8、10、12、14、16連を編成可能)</description>
+			<description>Introduced for the Minatomirai Line, which opened in 2004. Sharing its car body structure with the Tokyu 5000 series, it features a bold color design inspired by Minatomirai and Yokohama's traditions. Six sets are in service. (Can be formed in 4-, 6-, 8-, 10-, 12-, 14-, or 16-car formations)</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -217,9 +217,14 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR01A00Y000}" field="company" source="Yokohama Minatomirai Railway">横浜高速鉄道</text>
-				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR01A00Y000}" field="type" source="Y000 series">Y000系</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR01A00Y000}" field="type" source="Y000 Series">Y000系</text>
 				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR02A00Y500}" field="company" source="Yokohama Minatomirai Railway">横浜高速鉄道</text>
-				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR02A00Y500}" field="type" source="Y500 series">Y500系</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR02A00Y500}" field="type" source="Y500 Series">Y500系</text>
+				<text field="title" source="Yokohama Minatomirai Railway Train Plugins">横浜高速鉄道車両プラグイン</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR01A00Y000}" field="name" source="Kodomonokuni Line">こどもの国線</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR01A00Y000}" field="description" source="Introduced in 2000 when the Kodomonokuni Line was upgraded to a commuter line. Based on the Tokyu 3000 series, it has three doors per side and is built in fixed 2-car formations. Three sets are in service, sometimes running as 2+2-car formations during peak seasons. (Can only be formed in 2-, 4-, or 6-car formations)">2000年のこどもの国線の通勤線化に伴い投入された車両。東急3000系をベースに、3扉、2両固定編成となっている。3本が在籍し、シーズン時には2連＋2連で走行することもある。(2連、4連、6連のみ編成可能)</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR02A00Y500}" field="name" source="Minatomirai Line">みなとみらい線</text>
+				<text contribution="{C8A90EE2-2C5E-4F1E-ALTM-YMR02A00Y500}" field="description" source="Introduced for the Minatomirai Line, which opened in 2004. Sharing its car body structure with the Tokyu 5000 series, it features a bold color design inspired by Minatomirai and Yokohama's traditions. Six sets are in service. (Can be formed in 4-, 6-, 8-, 10-, 12-, 14-, or 16-car formations)">2004年に開通したみなとみらい線用に登場。車体構造は東急5000系と共通で、「みなとみらい」や横浜の伝統をモチーフとした斬新なカラーデザインを採用した。6編成在籍。(4、6、8、10、12、14、16連を編成可能)</text>
 			</locale>
 		</localizations>
 	</plug-in>

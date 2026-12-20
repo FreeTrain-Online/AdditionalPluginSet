@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>小田急電鉄車両パック</title>
+		<title>Odakyu Train Pack</title>
 		<author>Altima</author>
 		<homepage>http://zero-d.web.infoseek.co.jp/</homepage>
 		<contribution type="picture" id="{AltimaTRAINS-EC-ODAKYU-8000-PIC01}">
@@ -31,10 +31,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-2600-2670F}">
 			<company>Odakyu Electric Railway</company>
-			<type>2600形旧塗装 2670F</type>
+			<type>2600 Series (Old Livery) 2670F</type>
 			<name />
 			<author>Altima</author>
-			<description>1964年に小田急初の20m通勤車として登場。広幅・裾絞り車体、両開き4扉など近代の小田急電車の基本となった。最後まで残った2670Fは、ダークブルーとオレンジイエローの旧塗装に復元された。</description>
+			<description>Introduced in 1964 as Odakyu's first 20 m commuter train. Featuring a wide, tapered-skirt body and four double-leaf doors per side, it established the template for modern Odakyu trains. The last surviving set, 2670F, was restored to the old dark blue and orange-yellow livery.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>95</amenity>
@@ -71,10 +71,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-5000}">
 			<company>Odakyu Electric Railway</company>
-			<type>5000形/5200形</type>
+			<type>5000 Series / 5200 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>1969年に優等列車向けの車両として登場。2600形を基本とし、電動カム軸抵抗バーニア制御を採用。4連は5000形、6連は5200形となっている。1990年からは修繕・更新工事を順次実施している。</description>
+			<description>Introduced in 1969 for express services. Based on the 2600 type, it adopts motor-driven camshaft vernier resistor control. Four-car sets are designated as the 5000 type and 6-car sets as the 5200 type. Overhaul and refurbishment work has been carried out progressively since 1990.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -111,10 +111,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-8000}">
 			<company>Odakyu Electric Railway</company>
-			<type>8000 type</type>
+			<type>8000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>1982年に地上線用として登場。当時流行のブラックフェイスを取り入れたスタイル。制御装置は9000形と同じ界磁チョッパ。一部車両はIGBT-VVVF採用などの更新工事を実施している。</description>
+			<description>Introduced in 1982 for above-ground lines, adopting the black-face front styling popular at the time. It uses the same field chopper control system as the 9000 type. Some cars have undergone refurbishment, including conversion to IGBT-VVVF control.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -180,10 +180,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-1000}">
 			<company>Odakyu Electric Railway</company>
-			<type>1000 type</type>
+			<type>1000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>1987年に登場。同社初のステンレス車体、GTO-VVVF車で、一部を除き地下鉄直通に対応。長期間増備され形式バリエーションが豊富で、200両近い大所帯を誇る。</description>
+			<description>Introduced in 1987. Odakyu's first stainless-steel-bodied GTO-VVVF train, compatible with subway through operation except for certain units. Built over a long production run with many variations, it forms a large fleet of nearly 200 cars.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -220,10 +220,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-1700}">
 			<company>Odakyu Electric Railway</company>
-			<type>1500形/1700形</type>
+			<type>1500 Series / 1700 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>1991年に登場した車両で、乗降時間対策として2mドアを採用。その後1.6m開口制限と座席の増加改造を行なった。4連は1500形、6連は1700形となっていたが、2004年からは6連化改造と改番を行なう。</description>
+			<description>Introduced in 1991, adopting 2 m wide doors to reduce boarding and alighting times. Later modified to restrict door openings to 1.6 m and increase seating capacity. Originally 4-car sets were designated 1500 type and 6-car sets 1700 type, with conversion to 6-car formations and renumbering beginning in 2004.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>98</amenity>
@@ -260,10 +260,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-2000}">
 			<company>Odakyu Electric Railway</company>
-			<type>2000 type</type>
+			<type>2000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>1995年に登場した車両。車体は1000形とほとんど同じだが、IGBT-VVVFやLED表示器・案内装置、1.6mドアを採用している。</description>
+			<description>Introduced in 1995. While the car body is nearly identical to the 1000 type, it adopts IGBT-VVVF control, LED displays and passenger information systems, and 1.6 m wide doors.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -300,11 +300,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-3000-1ST}">
 			<company>Odakyu Electric Railway</company>
-			<type>3000形 1次車</type>
+			<type>3000 Series 1st Batch</type>
 			<name />
 			<author>Altima</author>
-			<description>
-2001年デビューの最新型車両。ストレート車体や前面非貫通構造など、近年の小田急電車の特徴を覆す車両となった。1次車は1.6mワイドドアを採用、ブロック工法を用いた車体構造となっている。</description>
+			<description>A new train that debuted in 2001, departing from recent Odakyu design traditions with a straight-sided body and a non-gangwayed front end. The 1st batch features 1.6 m wide doors and a modular block-built car body.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -341,11 +340,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-3000-2ND}">
 			<company>Odakyu Electric Railway</company>
-			<type>3000形 2次車</type>
+			<type>3000 Series 2nd Batch</type>
 			<name />
 			<author>Altima</author>
-			<description>
-2001年デビューの最新型車両。ストレート車体や前面非貫通構造など、近年の小田急電車の特徴を覆す車両となった。2次車は戸袋窓の廃止、ドア幅1.3m、内装仕様の変更などが行なわれた。</description>
+			<description>A new train that debuted in 2001, departing from recent Odakyu design traditions with a straight-sided body and a non-gangwayed front end. The 2nd batch eliminated door pocket windows, narrowed door width to 1.3 m, and updated interior specifications.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -373,11 +371,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-3000-3RD}">
 			<company>Odakyu Electric Railway</company>
-			<type>3000形 3次車</type>
+			<type>3000 Series 3rd Batch</type>
 			<name />
 			<author>Altima</author>
-			<description>
-2001年デビューの最新型車両。ストレート車体や前面非貫通構造など、近年の小田急電車の特徴を覆す車両となった。3次車は制御装置の変更、ドアエンジンの変更、フルカバースカートの採用など。</description>
+			<description>A new train that debuted in 2001, departing from recent Odakyu design traditions with a straight-sided body and a non-gangwayed front end. The 3rd batch introduced a revised traction control system, modified door operators, and full-coverage skirts.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -414,11 +411,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-3000-3263F}">
 			<company>Odakyu Electric Railway</company>
-			<type>3000形 3次車 3263F</type>
+			<type>3000 Series 3rd Batch 3263F</type>
 			<name />
 			<author>Altima</author>
-			<description>
-2001年デビューの最新型車両。ストレート車体や前面非貫通構造など、近年の小田急電車の特徴を覆す車両となった。3次車トップバッターの3263Fは、防音効果実証試験の為、床下機器を覆うマウントカバーを装着、特徴的な外観となっている。</description>
+			<description>A new train that debuted in 2001, departing from recent Odakyu design traditions with a straight-sided body and a non-gangwayed front end. Set 3263F, the first unit of the 3rd batch, was fitted with underfloor equipment covers for noise-reduction trials, giving it a distinctive appearance.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -432,11 +428,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-2600+5000}">
 			<company>Odakyu Electric Railway</company>
-			<type>2600形＋5000形</type>
+			<type>2600 Series + 5000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-2600形6連と5000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 2600 type and a 4-car 5000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>98</amenity>
@@ -454,11 +449,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-5200+8000}">
 			<company>Odakyu Electric Railway</company>
-			<type>5200形＋8000形</type>
+			<type>5200 Series + 8000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-5200形6連と8000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 5200 type and a 4-car 8000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -476,11 +470,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-5200+1000}">
 			<company>Odakyu Electric Railway</company>
-			<type>5200形＋1000形</type>
+			<type>5200 Series + 1000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-5200形6連と1000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 5200 type and a 4-car 1000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -498,11 +491,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-8000+5000}">
 			<company>Odakyu Electric Railway</company>
-			<type>8000形＋5000形</type>
+			<type>8000 Series + 5000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-8000形6連と5000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 8000 type and a 4-car 5000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -520,11 +512,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-8000+1000}">
 			<company>Odakyu Electric Railway</company>
-			<type>8000形＋1000形</type>
+			<type>8000 Series + 1000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-8000形6連と1000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 8000 type and a 4-car 1000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -542,11 +533,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-1000+5000}">
 			<company>Odakyu Electric Railway</company>
-			<type>1000形＋5000形</type>
+			<type>1000 Series + 5000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-1000形6連と5000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 1000 type and a 4-car 5000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -564,11 +554,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-1000+8000}">
 			<company>Odakyu Electric Railway</company>
-			<type>1000形＋8000形</type>
+			<type>1000 Series + 8000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-1000形6連と8000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 1000 type and a 4-car 8000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -586,11 +575,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-3000-1+5000}">
 			<company>Odakyu Electric Railway</company>
-			<type>3000形1次車＋5000形</type>
+			<type>3000 Series 1st Batch + 5000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-3000形1次車6連と5000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 3000 type (1st batch) and a 4-car 5000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -608,11 +596,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-3000-2+8000}">
 			<company>Odakyu Electric Railway</company>
-			<type>3000形2次車＋8000形</type>
+			<type>3000 Series 2nd Batch + 8000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-3000形2次車6連と8000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 3000 type (2nd batch) and a 4-car 8000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -630,11 +617,10 @@
 		</contribution>
 		<contribution type="train" id="{AltimaTRAINS-EC-ODAKYU-3000-3+1000}">
 			<company>Odakyu Electric Railway</company>
-			<type>3000形3次車＋1000形</type>
+			<type>3000 Series 3rd Batch + 1000 Series</type>
 			<name />
 			<author>Altima</author>
-			<description>
-3000形3次車6連と1000形4連の10両編成</description>
+			<description>10-car formation of a 6-car 3000 type (3rd batch) and a 4-car 1000 type</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -655,12 +641,12 @@
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-2600-2670F}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-5000}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-8000}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
-				<text contribution="{AltimaTRAINS-EC-ODAKYU-8000}" field="type" source="8000 type">8000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-8000}" field="type" source="8000 Series">8000形</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-1000}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
-				<text contribution="{AltimaTRAINS-EC-ODAKYU-1000}" field="type" source="1000 type">1000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-1000}" field="type" source="1000 Series">1000形</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-1700}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-2000}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
-				<text contribution="{AltimaTRAINS-EC-ODAKYU-2000}" field="type" source="2000 type">2000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-2000}" field="type" source="2000 Series">2000形</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-1ST}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-2ND}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-3RD}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
@@ -675,6 +661,44 @@
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-1+5000}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-2+8000}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
 				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-3+1000}" field="company" source="Odakyu Electric Railway">小田急電鉄</text>
+				<text field="title" source="Odakyu Train Pack">小田急電鉄車両パック</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-2600-2670F}" field="description" source="Introduced in 1964 as Odakyu's first 20 m commuter train. Featuring a wide, tapered-skirt body and four double-leaf doors per side, it established the template for modern Odakyu trains. The last surviving set, 2670F, was restored to the old dark blue and orange-yellow livery.">1964年に小田急初の20m通勤車として登場。広幅・裾絞り車体、両開き4扉など近代の小田急電車の基本となった。最後まで残った2670Fは、ダークブルーとオレンジイエローの旧塗装に復元された。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-2600-2670F}" field="type" source="2600 Series (Old Livery) 2670F">2600形旧塗装 2670F</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-5000}" field="description" source="Introduced in 1969 for express services. Based on the 2600 type, it adopts motor-driven camshaft vernier resistor control. Four-car sets are designated as the 5000 type and 6-car sets as the 5200 type. Overhaul and refurbishment work has been carried out progressively since 1990.">1969年に優等列車向けの車両として登場。2600形を基本とし、電動カム軸抵抗バーニア制御を採用。4連は5000形、6連は5200形となっている。1990年からは修繕・更新工事を順次実施している。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-5000}" field="type" source="5000 Series / 5200 Series">5000形/5200形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-8000}" field="description" source="Introduced in 1982 for above-ground lines, adopting the black-face front styling popular at the time. It uses the same field chopper control system as the 9000 type. Some cars have undergone refurbishment, including conversion to IGBT-VVVF control.">1982年に地上線用として登場。当時流行のブラックフェイスを取り入れたスタイル。制御装置は9000形と同じ界磁チョッパ。一部車両はIGBT-VVVF採用などの更新工事を実施している。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-1000}" field="description" source="Introduced in 1987. Odakyu's first stainless-steel-bodied GTO-VVVF train, compatible with subway through operation except for certain units. Built over a long production run with many variations, it forms a large fleet of nearly 200 cars.">1987年に登場。同社初のステンレス車体、GTO-VVVF車で、一部を除き地下鉄直通に対応。長期間増備され形式バリエーションが豊富で、200両近い大所帯を誇る。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-1700}" field="description" source="Introduced in 1991, adopting 2 m wide doors to reduce boarding and alighting times. Later modified to restrict door openings to 1.6 m and increase seating capacity. Originally 4-car sets were designated 1500 type and 6-car sets 1700 type, with conversion to 6-car formations and renumbering beginning in 2004.">1991年に登場した車両で、乗降時間対策として2mドアを採用。その後1.6m開口制限と座席の増加改造を行なった。4連は1500形、6連は1700形となっていたが、2004年からは6連化改造と改番を行なう。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-1700}" field="type" source="1500 Series / 1700 Series">1500形/1700形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-2000}" field="description" source="Introduced in 1995. While the car body is nearly identical to the 1000 type, it adopts IGBT-VVVF control, LED displays and passenger information systems, and 1.6 m wide doors.">1995年に登場した車両。車体は1000形とほとんど同じだが、IGBT-VVVFやLED表示器・案内装置、1.6mドアを採用している。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-1ST}" field="description" source="A new train that debuted in 2001, departing from recent Odakyu design traditions with a straight-sided body and a non-gangwayed front end. The 1st batch features 1.6 m wide doors and a modular block-built car body.">2001年デビューの最新型車両。ストレート車体や前面非貫通構造など、近年の小田急電車の特徴を覆す車両となった。1次車は1.6mワイドドアを採用、ブロック工法を用いた車体構造となっている。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-1ST}" field="type" source="3000 Series 1st Batch">3000形 1次車</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-2ND}" field="description" source="A new train that debuted in 2001, departing from recent Odakyu design traditions with a straight-sided body and a non-gangwayed front end. The 2nd batch eliminated door pocket windows, narrowed door width to 1.3 m, and updated interior specifications.">2001年デビューの最新型車両。ストレート車体や前面非貫通構造など、近年の小田急電車の特徴を覆す車両となった。2次車は戸袋窓の廃止、ドア幅1.3m、内装仕様の変更などが行なわれた。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-2ND}" field="type" source="3000 Series 2nd Batch">3000形 2次車</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-3RD}" field="description" source="A new train that debuted in 2001, departing from recent Odakyu design traditions with a straight-sided body and a non-gangwayed front end. The 3rd batch introduced a revised traction control system, modified door operators, and full-coverage skirts.">2001年デビューの最新型車両。ストレート車体や前面非貫通構造など、近年の小田急電車の特徴を覆す車両となった。3次車は制御装置の変更、ドアエンジンの変更、フルカバースカートの採用など。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-3RD}" field="type" source="3000 Series 3rd Batch">3000形 3次車</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-3263F}" field="description" source="A new train that debuted in 2001, departing from recent Odakyu design traditions with a straight-sided body and a non-gangwayed front end. Set 3263F, the first unit of the 3rd batch, was fitted with underfloor equipment covers for noise-reduction trials, giving it a distinctive appearance.">2001年デビューの最新型車両。ストレート車体や前面非貫通構造など、近年の小田急電車の特徴を覆す車両となった。3次車トップバッターの3263Fは、防音効果実証試験の為、床下機器を覆うマウントカバーを装着、特徴的な外観となっている。</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-3263F}" field="type" source="3000 Series 3rd Batch 3263F">3000形 3次車 3263F</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-2600+5000}" field="description" source="10-car formation of a 6-car 2600 type and a 4-car 5000 type">2600形6連と5000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-2600+5000}" field="type" source="2600 Series + 5000 Series">2600形＋5000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-5200+8000}" field="description" source="10-car formation of a 6-car 5200 type and a 4-car 8000 type">5200形6連と8000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-5200+8000}" field="type" source="5200 Series + 8000 Series">5200形＋8000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-5200+1000}" field="description" source="10-car formation of a 6-car 5200 type and a 4-car 1000 type">5200形6連と1000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-5200+1000}" field="type" source="5200 Series + 1000 Series">5200形＋1000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-8000+5000}" field="description" source="10-car formation of a 6-car 8000 type and a 4-car 5000 type">8000形6連と5000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-8000+5000}" field="type" source="8000 Series + 5000 Series">8000形＋5000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-8000+1000}" field="description" source="10-car formation of a 6-car 8000 type and a 4-car 1000 type">8000形6連と1000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-8000+1000}" field="type" source="8000 Series + 1000 Series">8000形＋1000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-1000+5000}" field="description" source="10-car formation of a 6-car 1000 type and a 4-car 5000 type">1000形6連と5000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-1000+5000}" field="type" source="1000 Series + 5000 Series">1000形＋5000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-1000+8000}" field="description" source="10-car formation of a 6-car 1000 type and a 4-car 8000 type">1000形6連と8000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-1000+8000}" field="type" source="1000 Series + 8000 Series">1000形＋8000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-1+5000}" field="description" source="10-car formation of a 6-car 3000 type (1st batch) and a 4-car 5000 type">3000形1次車6連と5000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-1+5000}" field="type" source="3000 Series 1st Batch + 5000 Series">3000形1次車＋5000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-2+8000}" field="description" source="10-car formation of a 6-car 3000 type (2nd batch) and a 4-car 8000 type">3000形2次車6連と8000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-2+8000}" field="type" source="3000 Series 2nd Batch + 8000 Series">3000形2次車＋8000形</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-3+1000}" field="description" source="10-car formation of a 6-car 3000 type (3rd batch) and a 4-car 1000 type">3000形3次車6連と1000形4連の10両編成</text>
+				<text contribution="{AltimaTRAINS-EC-ODAKYU-3000-3+1000}" field="type" source="3000 Series 3rd Batch + 1000 Series">3000形3次車＋1000形</text>
 			</locale>
 		</localizations>
 	</plug-in>

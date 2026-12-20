@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>800形（旧色）</title>
+    <title>800 series (Old Livery)</title>
     <author>Noz</author>
     <homepage />
     <!-- 京急800形先頭車(旧色) -->
@@ -28,15 +28,13 @@
     </contribution>
     <contribution type="train" id="{902A4BEB-9F84-4D5A-969D-0675037O800F}">
       <company>Keikyu Corporation</company>
-      <type>800形(高)(旧色)</type>
+      <type>800 series (High speed) (Old Livery)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>
-1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
-かつてはD急行などでも使われていました。
-この塗装は登場時のものです。
-3、6両編成を用意しております。
-</description>
+      <description>Built in 1978 to speed up express services during rush hour.
+Formerly also used on D-Express services and others.
+This livery is the original scheme from its debut.
+Available in 3- and 6-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -52,15 +50,13 @@
     </contribution>
     <contribution type="train" id="{902A4BEB-9F84-4D5A-969D-0675037O800M}">
       <company>Keikyu Corporation</company>
-      <type>800形(中)(旧色)</type>
+      <type>800 series (Medium speed) (Old Livery)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>
-1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
-かつてはD急行などでも使われていました。
-この塗装は登場時のものです。
-3、6両編成を用意しております。
-</description>
+      <description>Built in 1978 to speed up express services during rush hour.
+Formerly also used on D-Express services and others.
+This livery is the original scheme from its debut.
+Available in 3- and 6-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -76,15 +72,13 @@
     </contribution>
     <contribution type="train" id="{902A4BEB-9F84-4D5A-969D-0675037O800S}">
       <company>Keikyu Corporation</company>
-      <type>800形(低)(旧色)</type>
+      <type>800 series (Low speed) (Old Livery)</type>
       <name>Keikyu Line</name>
       <author>Noz</author>
-      <description>
-1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
-かつてはD急行などでも使われていました。
-この塗装は登場時のものです。
-3、6両編成を用意しております。
-</description>
+      <description>Built in 1978 to speed up express services during rush hour.
+Formerly also used on D-Express services and others.
+This livery is the original scheme from its debut.
+Available in 3- and 6-car formations.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -106,6 +100,22 @@
         <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800M}" field="name" source="Keikyu Line">京急線</text>
         <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800S}" field="company" source="Keikyu Corporation">京浜急行電鉄</text>
         <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800S}" field="name" source="Keikyu Line">京急線</text>
+        <text field="title" source="800 series (Old Livery)">800形（旧色）</text>
+        <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800F}" field="description" source="Built in 1978 to speed up express services during rush hour.&#10;Formerly also used on D-Express services and others.&#10;This livery is the original scheme from its debut.&#10;Available in 3- and 6-car formations.">1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
+かつてはD急行などでも使われていました。
+この塗装は登場時のものです。
+3、6両編成を用意しております。</text>
+        <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800F}" field="type" source="800 series (High speed) (Old Livery)">800形(高)(旧色)</text>
+        <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800M}" field="description" source="Built in 1978 to speed up express services during rush hour.&#10;Formerly also used on D-Express services and others.&#10;This livery is the original scheme from its debut.&#10;Available in 3- and 6-car formations.">1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
+かつてはD急行などでも使われていました。
+この塗装は登場時のものです。
+3、6両編成を用意しております。</text>
+        <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800M}" field="type" source="800 series (Medium speed) (Old Livery)">800形(中)(旧色)</text>
+        <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800S}" field="description" source="Built in 1978 to speed up express services during rush hour.&#10;Formerly also used on D-Express services and others.&#10;This livery is the original scheme from its debut.&#10;Available in 3- and 6-car formations.">1978年、ラッシュ時間帯の優等列車の速度向上を実現するために製造された車両。
+かつてはD急行などでも使われていました。
+この塗装は登場時のものです。
+3、6両編成を用意しております。</text>
+        <text contribution="{902A4BEB-9F84-4D5A-969D-0675037O800S}" field="type" source="800 series (Low speed) (Old Livery)">800形(低)(旧色)</text>
       </locale>
     </localizations>
   </plug-in>

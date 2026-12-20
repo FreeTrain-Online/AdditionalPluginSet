@@ -14,7 +14,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-009-001}">
-			<name>ハンバーガー店</name>
+			<name>Hamburger Shop</name>
 			<price>3600000</price>
 			<size>2,2</size>
 			<height>1</height>
@@ -22,7 +22,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>90</base>
 			</population>
-			<design>音楽ホール</design>
+			<design>Concert hall</design>
 			<structure>
 				<category byid="401101" />
 			</structure>
@@ -35,7 +35,7 @@
 			<category byid="401101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-tateya-009-002}">
-			<name>ハンバーガー店</name>
+			<name>Hamburger Shop</name>
 			<price>3600000</price>
 			<size>2,2</size>
 			<height>1</height>
@@ -43,7 +43,7 @@
 				<class name="freetrain.contributions.population.ShopperPopulation" />
 				<base>90</base>
 			</population>
-			<design>音楽ホール</design>
+			<design>Concert hall</design>
 			<structure>
 				<category byid="401101" />
 			</structure>
@@ -59,6 +59,10 @@
 			<locale lang="ja">
 				<text field="title" source="Building Set">建物セット</text>
 				<text field="author" source="Rekka">烈火</text>
+				<text contribution="{rk-tateya-009-001}" field="name" source="Hamburger Shop">ハンバーガー店</text>
+				<text contribution="{rk-tateya-009-001}" field="design" source="Concert hall">音楽ホール</text>
+				<text contribution="{rk-tateya-009-002}" field="name" source="Hamburger Shop">ハンバーガー店</text>
+				<text contribution="{rk-tateya-009-002}" field="design" source="Concert hall">音楽ホール</text>
 			</locale>
 		</localizations>
 	</plug-in>

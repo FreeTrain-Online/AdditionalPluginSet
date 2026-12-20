@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Railway Facilities</title>
-		<author>Rekka Hanabishi</author>
+		<author>HanabishiRekka</author>
 		<homepage />
 		<contribution type="railStationary" id="{DD1224B0-2F1B-4c26-9E66-4E604F3342C8}">
-			<group>下線1</group>
+			<group>Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -21,7 +21,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{DD1224B1-2F1C-4c27-9E67-4E604F3342C9}">
-			<group>下線2</group>
+			<group>Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -38,7 +38,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{DD1224B4-2F1C-4c29-9E69-4E604F3342CB}">
-			<group>下線3</group>
+			<group>Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -55,7 +55,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{DD1224B5-2F1C-4c29-9E69-4E604F3342CB}">
-			<group>下線4</group>
+			<group>Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -72,7 +72,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{AA1224B5-2F1C-4c29-9E69-4E604F3342CB}">
-			<group>下線5</group>
+			<group>Overhead Line 5</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -89,7 +89,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{AA1224B5-2F1C-4c29-9E70-4E604F3342CB}">
-			<group>下線6</group>
+			<group>Overhead Line 6</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -106,7 +106,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{DD1224B2-2F1D-4c28-9E68-4E604F3342CA}">
-			<group>下線無し1</group>
+			<group>No Overhead Line 1</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -123,7 +123,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{DD1224B3-2F1C-4c29-9E69-4E604F3342CB}">
-			<group>下線無し2</group>
+			<group>No Overhead Line 2</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -140,7 +140,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{DD1224B2-2F1D-4c30-9E68-4E604F3342CA}">
-			<group>下線無し3</group>
+			<group>No Overhead Line 3</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -157,7 +157,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{DD1224B3-2F1C-4c31-9E69-4E604F3342CB}">
-			<group>下線無し4</group>
+			<group>No Overhead Line 4</group>
 			<price>2500000</price>
 			<size>1,1</size>
 			<height>2</height>
@@ -176,7 +176,17 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Railway Facilities">鉄道施設プラグイン</text>
-				<text field="author" source="Rekka Hanabishi">花菱烈火</text>
+				<text field="author" source="HanabishiRekka">花菱烈火</text>
+				<text contribution="{DD1224B0-2F1B-4c26-9E66-4E604F3342C8}" field="group" source="Overhead Line 1">下線1</text>
+				<text contribution="{DD1224B1-2F1C-4c27-9E67-4E604F3342C9}" field="group" source="Overhead Line 2">下線2</text>
+				<text contribution="{DD1224B4-2F1C-4c29-9E69-4E604F3342CB}" field="group" source="Overhead Line 3">下線3</text>
+				<text contribution="{DD1224B5-2F1C-4c29-9E69-4E604F3342CB}" field="group" source="Overhead Line 4">下線4</text>
+				<text contribution="{AA1224B5-2F1C-4c29-9E69-4E604F3342CB}" field="group" source="Overhead Line 5">下線5</text>
+				<text contribution="{AA1224B5-2F1C-4c29-9E70-4E604F3342CB}" field="group" source="Overhead Line 6">下線6</text>
+				<text contribution="{DD1224B2-2F1D-4c28-9E68-4E604F3342CA}" field="group" source="No Overhead Line 1">下線無し1</text>
+				<text contribution="{DD1224B3-2F1C-4c29-9E69-4E604F3342CB}" field="group" source="No Overhead Line 2">下線無し2</text>
+				<text contribution="{DD1224B2-2F1D-4c30-9E68-4E604F3342CA}" field="group" source="No Overhead Line 3">下線無し3</text>
+				<text contribution="{DD1224B3-2F1C-4c31-9E69-4E604F3342CB}" field="group" source="No Overhead Line 4">下線無し4</text>
 			</locale>
 		</localizations>
 	</plug-in>

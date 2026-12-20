@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Roads</title>
+		<title>Road</title>
 		<author>Hiro Ayase</author>
 		<homepage>http://www14.big.oir.jp/~ayase/</homepage>
 		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImage-hashi-01}">
@@ -16,7 +16,7 @@
 			<picture src="bridge4.png" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01a}">
-			<group>Road bridges</group>
+			<group>Highway bridge</group>
 			<price>1000000</price>
 			<height>2</height>
 			<size>4,3</size>
@@ -24,7 +24,7 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-01}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01b}">
 			<group>Road bridges</group>
@@ -35,10 +35,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-01}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02a}">
-			<group>Road bridges</group>
+			<group>Highway bridge</group>
 			<price>1000000</price>
 			<height>2</height>
 			<size>4,3</size>
@@ -46,7 +46,7 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-02}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02b}">
 			<group>Road bridges</group>
@@ -57,10 +57,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-02}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03a}">
-			<group>Road bridges</group>
+			<group>Highway bridge</group>
 			<price>1000000</price>
 			<height>2</height>
 			<size>4,3</size>
@@ -68,7 +68,7 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-03}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03b}">
 			<group>Road bridges</group>
@@ -79,10 +79,10 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-03}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04a}">
-			<group>Road bridges</group>
+			<group>Highway bridge</group>
 			<price>1000000</price>
 			<height>2</height>
 			<size>4,3</size>
@@ -90,7 +90,7 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-04}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<contribution type="commercial" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04b}">
 			<group>Road bridges</group>
@@ -101,19 +101,19 @@
 				<picture ref="{FreeTrain-AYASE-Hiro-StructureImage-hashi-04}" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Roads">道路</text>
+				<text field="title" source="Road">道路</text>
 				<text field="author" source="Hiro Ayase">綾瀬ヒロ</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01a}" field="group" source="Road bridges">道路橋</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01a}" field="group" source="Highway bridge">道路橋</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01b}" field="group" source="Road bridges">道路橋</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02a}" field="group" source="Road bridges">道路橋</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02a}" field="group" source="Highway bridge">道路橋</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02b}" field="group" source="Road bridges">道路橋</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03a}" field="group" source="Road bridges">道路橋</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03a}" field="group" source="Highway bridge">道路橋</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03b}" field="group" source="Road bridges">道路橋</text>
-				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04a}" field="group" source="Road bridges">道路橋</text>
+				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04a}" field="group" source="Highway bridge">道路橋</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-04b}" field="group" source="Road bridges">道路橋</text>
 			</locale>
 		</localizations>

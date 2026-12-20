@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>プラントタンク</title>
+		<title>Plant tank</title>
 		<author>C477@2-ryome</author>
 		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
 		<contribution type="picture" id="{FF3D7E3E-8BD3-4EBC-C477-4185D693B62B}">
@@ -8,7 +8,7 @@
 		</contribution>
 		<!-- silo -->
 		<contribution type="GenericStructure" id="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-0">
-			<group>PM-サイロ</group>
+			<group>Plant-Silo</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -22,7 +22,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-1">
-			<group>PM-サイロ</group>
+			<group>Plant-Silo</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -36,7 +36,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-2">
-			<group>PM-サイロ</group>
+			<group>Plant-Silo</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -50,7 +50,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-3">
-			<group>PM-サイロ</group>
+			<group>Plant-Silo</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -64,7 +64,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-4">
-			<group>PM-サイロ</group>
+			<group>Plant-Silo</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -78,7 +78,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-5">
-			<group>PM-サイロ</group>
+			<group>Plant-Silo</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -92,7 +92,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-6">
-			<group>PM-サイロ</group>
+			<group>Plant-Silo</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -107,7 +107,7 @@
 		</contribution>
 		<!-- tank -->
 		<contribution type="GenericStructure" id="{4892DDB3-904E-447E-C477-D6C743D0C04F}-0">
-			<group>PM-タンク</group>
+			<group>Plant-Tank</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -121,7 +121,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4892DDB3-904E-447E-C477-D6C743D0C04F}-1">
-			<group>PM-タンク</group>
+			<group>Plant-Tank</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -135,7 +135,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4892DDB3-904E-447E-C477-D6C743D0C04F}-2">
-			<group>PM-タンク</group>
+			<group>Plant-Tank</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -149,7 +149,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4892DDB3-904E-447E-C477-D6C743D0C04F}-3">
-			<group>PM-タンク</group>
+			<group>Plant-Tank</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -163,7 +163,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4892DDB3-904E-447E-C477-D6C743D0C04F}-4">
-			<group>PM-タンク</group>
+			<group>Plant-Tank</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -177,7 +177,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4892DDB3-904E-447E-C477-D6C743D0C04F}-5">
-			<group>PM-タンク</group>
+			<group>Plant-Tank</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -191,7 +191,7 @@
 			<category byid="2101" />
 		</contribution>
 		<contribution type="GenericStructure" id="{4892DDB3-904E-447E-C477-D6C743D0C04F}-6">
-			<group>PM-タンク</group>
+			<group>Plant-Tank</group>
 			<structure>
 				<category byid="2101" />
 			</structure>
@@ -207,6 +207,21 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text field="title" source="Plant tank">プラントタンク</text>
+				<text contribution="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-0" field="group" source="Plant-Silo">PM-サイロ</text>
+				<text contribution="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-1" field="group" source="Plant-Silo">PM-サイロ</text>
+				<text contribution="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-2" field="group" source="Plant-Silo">PM-サイロ</text>
+				<text contribution="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-3" field="group" source="Plant-Silo">PM-サイロ</text>
+				<text contribution="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-4" field="group" source="Plant-Silo">PM-サイロ</text>
+				<text contribution="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-5" field="group" source="Plant-Silo">PM-サイロ</text>
+				<text contribution="{1AA3CB42-243C-40AB-C477-8F0118B689A9}-6" field="group" source="Plant-Silo">PM-サイロ</text>
+				<text contribution="{4892DDB3-904E-447E-C477-D6C743D0C04F}-0" field="group" source="Plant-Tank">PM-タンク</text>
+				<text contribution="{4892DDB3-904E-447E-C477-D6C743D0C04F}-1" field="group" source="Plant-Tank">PM-タンク</text>
+				<text contribution="{4892DDB3-904E-447E-C477-D6C743D0C04F}-2" field="group" source="Plant-Tank">PM-タンク</text>
+				<text contribution="{4892DDB3-904E-447E-C477-D6C743D0C04F}-3" field="group" source="Plant-Tank">PM-タンク</text>
+				<text contribution="{4892DDB3-904E-447E-C477-D6C743D0C04F}-4" field="group" source="Plant-Tank">PM-タンク</text>
+				<text contribution="{4892DDB3-904E-447E-C477-D6C743D0C04F}-5" field="group" source="Plant-Tank">PM-タンク</text>
+				<text contribution="{4892DDB3-904E-447E-C477-D6C743D0C04F}-6" field="group" source="Plant-Tank">PM-タンク</text>
 			</locale>
 		</localizations>
 	</plug-in>

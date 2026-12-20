@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>河川構造物</title>
-		<author>狼月楼夜＆HEUER</author>
+		<title>River Structures</title>
+		<author>RougetsuRouya &amp; HEUER</author>
 		<homepage>http://freetrain.finito-web.com/</homepage>
 		<contribution type="picture" id="{LAND1001-8058-11D7-BB78-0090FE1AB959}">
 			<picture src="Riv.png">
@@ -13,7 +13,7 @@
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -22,13 +22,13 @@
 			<sprite origin="0,0" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1102-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -37,13 +37,13 @@
 			<sprite origin="32,0" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1103-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -52,13 +52,13 @@
 			<sprite origin="64,0" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1104-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -67,13 +67,13 @@
 			<sprite origin="0,16" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1105-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -82,13 +82,13 @@
 			<sprite origin="32,16" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1106-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -97,13 +97,13 @@
 			<sprite origin="64,16" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1107-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -112,13 +112,13 @@
 			<sprite origin="0,32" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1108-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -127,13 +127,13 @@
 			<sprite origin="32,32" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1109-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -142,13 +142,13 @@
 			<sprite origin="64,32" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1110-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -157,13 +157,13 @@
 			<sprite origin="0,48" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1111-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -172,13 +172,13 @@
 			<sprite origin="32,48" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1112-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -187,13 +187,13 @@
 			<sprite origin="64,48" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1113-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -202,13 +202,13 @@
 			<sprite origin="0,64" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1114-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -217,13 +217,13 @@
 			<sprite origin="32,64" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1115-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -232,13 +232,13 @@
 			<sprite origin="64,64" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<contribution type="land" id="{LAND1116-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<price>100000</price>
 			<computerCannotBuild />
-			<group>Streams</group>
+			<group>Stream</group>
 			<population>
 				<class name="freetrain.contributions.population.ResidentialPopulation" />
 				<base>1</base>
@@ -247,26 +247,28 @@
 			<sprite origin="0,80" offset="0">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
-			<category byid="00" />
+			<category byid="852020" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text contribution="{LAND1101-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1102-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1103-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1104-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1105-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1106-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1107-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1108-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1109-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1110-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1111-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1112-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1113-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1114-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1115-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
-				<text contribution="{LAND1116-8058-11D7-BB78-0090FE1AB959}" field="group" source="Streams">小川</text>
+				<text contribution="{LAND1101-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1102-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1103-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1104-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1105-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1106-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1107-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1108-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1109-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1110-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1111-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1112-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1113-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1114-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1115-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text contribution="{LAND1116-8058-11D7-BB78-0090FE1AB959}" field="group" source="Stream">小川</text>
+				<text field="title" source="River Structures">河川構造物</text>
+				<text field="author" source="RougetsuRouya &amp; HEUER">狼月楼夜＆HEUER</text>
 			</locale>
 		</localizations>
 	</plug-in>

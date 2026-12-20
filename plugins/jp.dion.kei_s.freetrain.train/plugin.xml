@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>Former Japanese National Railways</title>
-		<author>Unknown</author>
+		<title>Japanese National Railways</title>
+		<author>Kei</author>
 		<homepage>kei@viola.club.ne.jp</homepage>
 		<!-- イメージ画像定義 -->
 		<!-- キハ45(一般) -->
@@ -173,12 +173,11 @@
 		<!--客車-->
 		<!-- 編成の定義 -->
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-KIHA82}">
-			<company>Former Japanese National Railways</company>
-			<type>キハ 82</type>
-			<name>特急型気動車</name>
+			<company>Japanese National Railways</company>
+			<type>KiHa 82</type>
+			<name>Limited Express Railcar</name>
 			<author>Kei</author>
-			<description>全国の非電化区間での特急サービスアップのため導入された初の気動車特急。初期のキハ81型はボンネット車体であった。晩年は主に北海道・紀勢方面で活躍。
-		</description>
+			<description>Was introduced to provide limited express service on non-electrified sections of Japan and was the first diesel limited express. Early KiHa 81 models had the bonnet-body type. In its later years of service, it was mainly used in the Hokkaido and Kisei regions.</description>
 			<fare>750</fare>
 			<price>50000000</price>
 			<amenity>120</amenity>
@@ -207,12 +206,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0001}">
-			<company>Former Japanese National Railways</company>
-			<type>一般型気動車</type>
-			<name>気動車混合編成</name>
+			<company>Japanese National Railways</company>
+			<type>General Railcar</type>
+			<name>Mixed Railcar Formation</name>
 			<author>Kei</author>
-			<description>一般型であるキハ20、30、45、40型および急行型であるキハ58型気動車などを混合した編成。雑多な車種と塗装が特徴。郵便車や荷物車を組み込むこともある。
-		</description>
+			<description>A mixed formation combining general-purpose KiHa 20, 30, 45, and 40 diesel railcars with Express-type KiHa 58 cars. Characterized by its varied mix of car types and liveries, it can also include mail and baggage cars.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>90</amenity>
@@ -245,12 +243,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0002}">
-			<company>Former Japanese National Railways</company>
-			<type>キハ45系一般型気動車</type>
-			<name>キハ４５</name>
+			<company>Japanese National Railways</company>
+			<type>KiHa 45 Series diesel train</type>
+			<name>KiHa 45</name>
 			<author>Kei</author>
-			<description>キハ20系一般型気動車を置き換えるために作られた車両。現在ではキハ40系に置き換えられ、本州型のキハ45、北海道型のキハ24・46は形式消滅。本州型両運転台のキハ23・53系のみが細々と生き延びている。
-		</description>
+			<description>This vehicle was made in order to replace the KiHa 20. Today it has been replaced by the KiHa 40. Honshu's KiHa 45 as well as Hokkaido's KiHa 24 and 46 have all gone out of service. Only the KiHa 23 and 53 on Honshu are still in service in small scale.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>90</amenity>
@@ -277,12 +274,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-1">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 54</type>
-			<name>旧客普通列車（茶）</name>
-			<author>Kei(客車は綾瀬さん)</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<name>Old-Fashioned Local Passenger Train (Brown)</name>
+			<author>Kei (coaches by Ayase)</author>
+			<description>A local train which includes a set of old-fashioned passenger cars. It also includes a baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>long</triprange>
@@ -314,12 +310,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-2">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 54</type>
-			<name>旧客普通列車（青）</name>
-			<author>Kei(客車は綾瀬さん)</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<name>Old-Fashioned Local Passenger Train (Blue)</name>
+			<author>Kei (coaches by Ayase)</author>
+			<description>A local train which includes a set of old-fashioned passenger cars. It also includes a baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>long</triprange>
@@ -351,12 +346,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-3">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DD 54</type>
-			<name>20系ブルートレイン(出雲)</name>
-			<author>Kei(客車は綾瀬さん)</author>
-			<description>走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。
-		</description>
+			<name>20 Series Blue Train (Izumo)</name>
+			<author>Kei (coaches by Ayase)</author>
+			<description>A classic overnight Limited Express formed of the original Blue Train coaches, once hailed as a "rolling hotel."</description>
 			<fare>1100</fare>
 			<price>77000000</price>
 			<triprange>long</triprange>
@@ -396,12 +390,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-911-01">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>911</type>
-			<name>新幹線用ディーゼル機関車</name>
+			<name>Shinkansen Diesel Locomotive</name>
 			<author>Kei</author>
-			<description>日本最速・最強のディーゼル機関車。新幹線16両を130Km/hで牽引でき、単機では160Km/hを誇る。しかし、新幹線は無事故であったため、活躍する機会のないまま全車引退した。
-		</description>
+			<description>Japan's fastest and most powerful diesel locomotive, capable of hauling a 16-car Shinkansen train at 130 km/h and reaching 160 km/h as a single locomotive. However, thanks to the Shinkansen's accident-free record, all units were retired without ever seeing emergency rescue service.</description>
 			<fare>0</fare>
 			<price>70000000</price>
 			<amenity>100</amenity>
@@ -417,12 +410,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-1">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DF 50</type>
-			<name>旧客普通列車（茶）</name>
-			<author>Kei(客車は綾瀬さん)</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<name>Old-Fashioned Local Passenger Train (Brown)</name>
+			<author>Kei (coaches by Ayase)</author>
+			<description>A local train which includes a set of old-fashioned passenger cars. It also includes a baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>90</amenity>
@@ -454,12 +446,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-2">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DF 50</type>
-			<name>旧客普通列車（青）</name>
-			<author>Kei(客車は綾瀬さん)</author>
-			<description>旧式客車で編成された普通列車。荷物車も併結する。
-		</description>
+			<name>Old-Fashioned Local Passenger Train (Blue)</name>
+			<author>Kei (coaches by Ayase)</author>
+			<description>A local train which includes a set of old-fashioned passenger cars. It also includes a baggage car.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>90</amenity>
@@ -491,12 +482,11 @@
 			</config>
 		</contribution>
 		<contribution type="train" id="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-3">
-			<company>Former Japanese National Railways</company>
+			<company>Japanese National Railways</company>
 			<type>DF 50</type>
-			<name>20系ブルートレイン</name>
-			<author>Kei(客車は綾瀬さん)</author>
-			<description>走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。
-		</description>
+			<name>20 Series Blue Train</name>
+			<author>Kei (coaches by Ayase)</author>
+			<description>A classic overnight Limited Express formed of the original Blue Train coaches, once hailed as a "rolling hotel."</description>
 			<fare>1100</fare>
 			<price>77000000</price>
 			<amenity>150</amenity>
@@ -537,17 +527,46 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="title" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-KIHA82}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0001}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0002}" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-1" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-2" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-3" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-911-01" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-1" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-2" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
-				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-3" field="company" source="Former Japanese National Railways">旧日本国有鉄道</text>
+				<text field="title" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-KIHA82}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0001}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0002}" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-1" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-2" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-3" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-911-01" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-1" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-2" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-3" field="company" source="Japanese National Railways">旧日本国有鉄道</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-KIHA82}" field="name" source="Limited Express Railcar">特急型気動車</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-KIHA82}" field="description" source="Was introduced to provide limited express service on non-electrified sections of Japan and was the first diesel limited express. Early KiHa 81 models had the bonnet-body type. In its later years of service, it was mainly used in the Hokkaido and Kisei regions.">全国の非電化区間での特急サービスアップのため導入された初の気動車特急。初期のキハ81型はボンネット車体であった。晩年は主に北海道・紀勢方面で活躍。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-KIHA82}" field="type" source="KiHa 82">キハ 82</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0001}" field="name" source="Mixed Railcar Formation">気動車混合編成</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0001}" field="description" source="A mixed formation combining general-purpose KiHa 20, 30, 45, and 40 diesel railcars with Express-type KiHa 58 cars. Characterized by its varied mix of car types and liveries, it can also include mail and baggage cars.">一般型であるキハ20、30、45、40型および急行型であるキハ58型気動車などを混合した編成。雑多な車種と塗装が特徴。郵便車や荷物車を組み込むこともある。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0001}" field="type" source="General Railcar">一般型気動車</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0002}" field="name" source="KiHa 45">キハ４５</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0002}" field="description" source="This vehicle was made in order to replace the KiHa 20. Today it has been replaced by the KiHa 40. Honshu's KiHa 45 as well as Hokkaido's KiHa 24 and 46 have all gone out of service. Only the KiHa 23 and 53 on Honshu are still in service in small scale.">キハ20系一般型気動車を置き換えるために作られた車両。現在ではキハ40系に置き換えられ、本州型のキハ45、北海道型のキハ24・46は形式消滅。本州型両運転台のキハ23・53系のみが細々と生き延びている。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DC0002}" field="type" source="KiHa 45 Series diesel train">キハ45系一般型気動車</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-1" field="name" source="Old-Fashioned Local Passenger Train (Brown)">旧客普通列車（茶）</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-1" field="description" source="A local train which includes a set of old-fashioned passenger cars. It also includes a baggage car.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-1" field="author" source="Kei (coaches by Ayase)">Kei(客車は綾瀬さん)</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-1" field="name" source="Old-Fashioned Local Passenger Train (Brown)">旧客普通列車（茶）</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-1" field="description" source="A local train which includes a set of old-fashioned passenger cars. It also includes a baggage car.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-1" field="author" source="Kei (coaches by Ayase)">Kei(客車は綾瀬さん)</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-2" field="description" source="A local train which includes a set of old-fashioned passenger cars. It also includes a baggage car.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-2" field="author" source="Kei (coaches by Ayase)">Kei(客車は綾瀬さん)</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-2" field="name" source="Old-Fashioned Local Passenger Train (Blue)">旧客普通列車（青）</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-2" field="description" source="A local train which includes a set of old-fashioned passenger cars. It also includes a baggage car.">旧式客車で編成された普通列車。荷物車も併結する。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-2" field="author" source="Kei (coaches by Ayase)">Kei(客車は綾瀬さん)</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-2" field="name" source="Old-Fashioned Local Passenger Train (Blue)">旧客普通列車（青）</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-3" field="author" source="Kei (coaches by Ayase)">Kei(客車は綾瀬さん)</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-3" field="name" source="20 Series Blue Train (Izumo)">20系ブルートレイン(出雲)</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DD54-3" field="description" source='A classic overnight Limited Express formed of the original Blue Train coaches, once hailed as a "rolling hotel."'>走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-3" field="author" source="Kei (coaches by Ayase)">Kei(客車は綾瀬さん)</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-3" field="description" source='A classic overnight Limited Express formed of the original Blue Train coaches, once hailed as a "rolling hotel."'>走るホテルと絶賛された初代ブルートレイン車両による往年の夜行特急列車。</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-DF50-3" field="name" source="20 Series Blue Train">20系ブルートレイン</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-911-01" field="name" source="Shinkansen Diesel Locomotive">新幹線用ディーゼル機関車</text>
+				<text contribution="{FreeTrain-N1K2J-KeiH-TrainHensei-911-01" field="description" source="Japan's fastest and most powerful diesel locomotive, capable of hauling a 16-car Shinkansen train at 130 km/h and reaching 160 km/h as a single locomotive. However, thanks to the Shinkansen's accident-free record, all units were retired without ever seeing emergency rescue service.">日本最速・最強のディーゼル機関車。新幹線16両を130Km/hで牽引でき、単機では160Km/hを誇る。しかし、新幹線は無事故であったため、活躍する機会のないまま全車引退した。</text>
 			</locale>
 		</localizations>
 	</plug-in>

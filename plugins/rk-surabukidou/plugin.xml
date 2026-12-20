@@ -6,8 +6,8 @@
 		<contribution type="road" id="{DD1224B0-B003-1100-hana-4E604F3342C8}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="railballast" />
-			<name>スラブ軌道</name>
-			<description>スラブ軌道</description>
+			<name>Slab Track</name>
+			<description>Slab track</description>
 			<picture src="surabu01.png" size="32,32" offset="16" />
 			<category byid="81" />
 		</contribution>
@@ -15,7 +15,7 @@
 			<picture src="surabu-kouka.png" />
 		</contribution>
 		<contribution type="railStationary" id="{rk-sura200306011157001}-A">
-			<group>スラブ高架</group>
+			<group>Slab Track Viaduct</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -25,7 +25,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{rk-sura200306011157001}-B">
-			<group>スラブ高架</group>
+			<group>Slab Track Viaduct</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -35,7 +35,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{rk-sura200306011157001}-C">
-			<group>スラブ高架</group>
+			<group>Slab Track Viaduct</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -45,7 +45,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{rk-sura200306011157001}-D">
-			<group>スラブ高架</group>
+			<group>Slab Track Viaduct</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -55,7 +55,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{ra-suraC001-1400-4C8B212DD67}">
-			<group>スラブ高架カーブ</group>
+			<group>Slab Track Viaduct Curve</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -65,7 +65,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{ra-suraC002-1400-4C8B212DD67}">
-			<group>スラブ高架カーブ</group>
+			<group>Slab Track Viaduct Curve</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -75,7 +75,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{ra-suraC003-1400-4C8B212DD67}">
-			<group>スラブ高架カーブ</group>
+			<group>Slab Track Viaduct Curve</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -85,7 +85,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{ra-suraC004-1400-4C8B212DD67}">
-			<group>スラブ高架カーブ</group>
+			<group>Slab Track Viaduct Curve</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -95,7 +95,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="railStationary" id="{ra-suraC005-1400-4C8B212DD67}">
-			<group>スラブ高架</group>
+			<group>Slab Track Viaduct</group>
 			<price>300000</price>
 			<size>1,1</size>
 			<height>1</height>
@@ -107,6 +107,17 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Overhead line poles">架線柱</text>
+				<text contribution="{DD1224B0-B003-1100-hana-4E604F3342C8}" field="name" source="Slab Track">スラブ軌道</text>
+				<text contribution="{DD1224B0-B003-1100-hana-4E604F3342C8}" field="description" source="Slab track">スラブ軌道</text>
+				<text contribution="{rk-sura200306011157001}-A" field="group" source="Slab Track Viaduct">スラブ高架</text>
+				<text contribution="{rk-sura200306011157001}-B" field="group" source="Slab Track Viaduct">スラブ高架</text>
+				<text contribution="{rk-sura200306011157001}-C" field="group" source="Slab Track Viaduct">スラブ高架</text>
+				<text contribution="{rk-sura200306011157001}-D" field="group" source="Slab Track Viaduct">スラブ高架</text>
+				<text contribution="{ra-suraC005-1400-4C8B212DD67}" field="group" source="Slab Track Viaduct">スラブ高架</text>
+				<text contribution="{ra-suraC001-1400-4C8B212DD67}" field="group" source="Slab Track Viaduct Curve">スラブ高架カーブ</text>
+				<text contribution="{ra-suraC002-1400-4C8B212DD67}" field="group" source="Slab Track Viaduct Curve">スラブ高架カーブ</text>
+				<text contribution="{ra-suraC003-1400-4C8B212DD67}" field="group" source="Slab Track Viaduct Curve">スラブ高架カーブ</text>
+				<text contribution="{ra-suraC004-1400-4C8B212DD67}" field="group" source="Slab Track Viaduct Curve">スラブ高架カーブ</text>
 			</locale>
 		</localizations>
 	</plug-in>

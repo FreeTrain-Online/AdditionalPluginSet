@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>建物総合コンバート　花菱烈火　漁港</title>
+		<title>Generic Structure Conversion: HanabishiRekka - Fishing Port</title>
 		<author>Riorio</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-gsconvert-rekka-picture-minato-0001}">
@@ -19,7 +19,7 @@
 			<picture src="shared/rk-minato/minato006.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-minato-n001}-gs">
-			<group>港</group>
+			<group>Port</group>
 			<design>A</design>
 			<price>1000</price>
 			<size>3,3</size>
@@ -37,7 +37,7 @@
 			<category byid="280190" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-minato-n003}-gs">
-			<group>港</group>
+			<group>Port</group>
 			<design>B</design>
 			<price>1000</price>
 			<size>3,3</size>
@@ -55,7 +55,7 @@
 			<category byid="280190" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-minato-n005}-gs">
-			<group>港</group>
+			<group>Port</group>
 			<design>C</design>
 			<price>1000</price>
 			<size>3,2</size>
@@ -74,7 +74,7 @@ opposite="true"&gt;
 			<category byid="280190" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-minato-n007}-gs">
-			<group>港</group>
+			<group>Port</group>
 			<design>D</design>
 			<price>1000</price>
 			<size>3,3</size>
@@ -92,7 +92,7 @@ opposite="true"&gt;
 			<category byid="280190" />
 		</contribution>
 		<contribution type="GenericStructure" id="{rk-minato-n010}-gs">
-			<group>港</group>
+			<group>Port</group>
 			<design>E</design>
 			<price>1000</price>
 			<size>3,3</size>
@@ -112,6 +112,12 @@ opposite="true"&gt;
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Riorio">りおりお</text>
+				<text field="title" source="Generic Structure Conversion: HanabishiRekka - Fishing Port">建物総合コンバート　花菱烈火　漁港</text>
+				<text contribution="{rk-minato-n001}-gs" field="group" source="Port">港</text>
+				<text contribution="{rk-minato-n003}-gs" field="group" source="Port">港</text>
+				<text contribution="{rk-minato-n005}-gs" field="group" source="Port">港</text>
+				<text contribution="{rk-minato-n007}-gs" field="group" source="Port">港</text>
+				<text contribution="{rk-minato-n010}-gs" field="group" source="Port">港</text>
 			</locale>
 		</localizations>
 	</plug-in>

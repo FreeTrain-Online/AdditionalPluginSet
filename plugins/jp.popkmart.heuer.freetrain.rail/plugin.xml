@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>トンネル坑口 / 踏切 / 車止め / ロックシェッド / 橋脚 / バラスト</title>
+		<title>Tunnel Portals / Level Crossings / Buffer Stops / Rock Sheds / Piers / Ballast</title>
 		<author>HEUER</author>
 		<homepage>http://freetrain.finito-web.com/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{RAIL0100-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN坑口(単線A)</name>
+			<name>Tunnel entrance (single-A)</name>
 			<sprite>
 				<picture src="tunnel.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0105-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN坑口(単線B)</name>
+			<name>Tunnel entrance (single-B)</name>
 			<sprite>
 				<picture src="tunnel2.png">
 					<override when="winter" src="tunnel2w.png" />
@@ -21,7 +21,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0110-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN坑口(単線Ca)</name>
+			<name>Tunnel Portal (Single-Track Ca)</name>
 			<sprite>
 				<picture src="tunnel3a.png">
 					<override when="summer" src="tunnel3a_s.png" />
@@ -32,7 +32,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0111-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN坑口(単線Cb)</name>
+			<name>Tunnel Portal (Single-Track Cb)</name>
 			<sprite>
 				<picture src="tunnel3b.png">
 					<override when="summer" src="tunnel3b_s.png" />
@@ -43,49 +43,49 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0101-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN坑口(複線A左)</name>
+			<name>Tunnel entrance (double-A, left)</name>
 			<sprite>
 				<picture src="tunnel_l.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0102-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN坑口(複線A右)</name>
+			<name>Tunnel entrance (double-A, right)</name>
 			<sprite>
 				<picture src="tunnel_r.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0103-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN坑口(複線B左)</name>
+			<name>Tunnel entrance (double-B, left)</name>
 			<sprite>
 				<picture src="tunnel2_l.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0104-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN坑口(複線B右)</name>
+			<name>Tunnel entrance (double-B, right)</name>
 			<sprite>
 				<picture src="tunnel2_r.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL5000-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN緩衝工(単線)</name>
+			<name>Tunnel Portal Hood (Single-Track)</name>
 			<sprite>
 				<picture src="tnb.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL5001-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN緩衝工(複線左)</name>
+			<name>Tunnel Portal Hood (Double-Track Left)</name>
 			<sprite>
 				<picture src="tnb_l.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL5002-8058-11D7-BB78-0090FE1AB959}">
-			<name>TN緩衝工(複線右)</name>
+			<name>Tunnel Portal Hood (Double-Track Right)</name>
 			<sprite>
 				<picture src="tnb_r.png" />
 			</sprite>
@@ -93,7 +93,7 @@
 		</contribution>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{RAIL0401-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切</name>
+			<name>Gantry Level Crossing</name>
 			<sprite>
 				<picture src="rc1.png">
 					<override when="night" src="rc1_n.png" />
@@ -102,7 +102,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0402-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/左</name>
+			<name>Gantry Level Crossing / Left</name>
 			<sprite>
 				<picture src="rc1l.png">
 					<override when="night" src="rc1l_n.png" />
@@ -111,7 +111,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0403-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/右</name>
+			<name>Gantry Level Crossing / Right</name>
 			<sprite>
 				<picture src="rc1r.png">
 					<override when="night" src="rc1r_n.png" />
@@ -120,14 +120,14 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0404-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/中</name>
+			<name>Gantry Level Crossing / Center</name>
 			<sprite>
 				<picture src="rc1o.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0411-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/奥</name>
+			<name>Gantry Level Crossing / Back</name>
 			<sprite>
 				<picture src="rc1b.png">
 					<override when="night" src="rc1b_n.png" />
@@ -136,7 +136,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0412-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/前</name>
+			<name>Gantry Level Crossing / Front</name>
 			<sprite>
 				<picture src="rc1a.png">
 					<override when="night" src="rc1a_n.png" />
@@ -145,7 +145,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0413-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/左奥</name>
+			<name>Gantry Level Crossing / Left-Back</name>
 			<sprite>
 				<picture src="rc1lb.png">
 					<override when="night" src="rc1lb_n.png" />
@@ -154,7 +154,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0414-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/左前</name>
+			<name>Gantry Level Crossing / Left-Front</name>
 			<sprite>
 				<picture src="rc1la.png">
 					<override when="night" src="rc1la_n.png" />
@@ -163,7 +163,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0415-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/右奥</name>
+			<name>Gantry Level Crossing / Right-Back</name>
 			<sprite>
 				<picture src="rc1rb.png">
 					<override when="night" src="rc1rb_n.png" />
@@ -172,7 +172,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0416-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/右前</name>
+			<name>Gantry Level Crossing / Right-Front</name>
 			<sprite>
 				<picture src="rc1ra.png">
 					<override when="night" src="rc1ra_n.png" />
@@ -181,14 +181,14 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0417-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/中奥</name>
+			<name>Gantry Level Crossing / Center-Back</name>
 			<sprite>
 				<picture src="rc1ob.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0418-8058-11D7-BB78-0090FE1AB959}">
-			<name>門型踏切/中前</name>
+			<name>Gantry Level Crossing / Center-Front</name>
 			<sprite>
 				<picture src="rc1oa.png" />
 			</sprite>
@@ -196,112 +196,112 @@
 		</contribution>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{RAIL0511-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/A/前</name>
+			<name>Buffer Stop / A / Front</name>
 			<sprite>
 				<picture src="sr1a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0512-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/A/奥</name>
+			<name>Buffer Stop / A / Back</name>
 			<sprite>
 				<picture src="sr1b.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0521-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/B/前</name>
+			<name>Buffer Stop / B / Front</name>
 			<sprite>
 				<picture src="sr2a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0522-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/B/奥</name>
+			<name>Buffer Stop / B / Back</name>
 			<sprite>
 				<picture src="sr2b.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0531-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/C/前</name>
+			<name>Buffer Stop / C / Front</name>
 			<sprite>
 				<picture src="sr30a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0532-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/C/奥</name>
+			<name>Buffer Stop / C / Back</name>
 			<sprite>
 				<picture src="sr30b.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0533-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/C+A/前</name>
+			<name>Buffer Stop / C+A / Front</name>
 			<sprite>
 				<picture src="sr31a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0534-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/C+A/奥</name>
+			<name>Buffer Stop / C+A / Back</name>
 			<sprite>
 				<picture src="sr31b.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0535-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/C+B/前</name>
+			<name>Buffer Stop / C+B / Front</name>
 			<sprite>
 				<picture src="sr32a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0536-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/C+B/奥</name>
+			<name>Buffer Stop / C+B / Back</name>
 			<sprite>
 				<picture src="sr32b.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0541-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/D/前</name>
+			<name>Buffer Stop / D / Front</name>
 			<sprite>
 				<picture src="sr40a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0542-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/D/奥</name>
+			<name>Buffer Stop / D / Back</name>
 			<sprite>
 				<picture src="sr40b.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0543-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/D+A/前</name>
+			<name>Buffer Stop / D+A / Front</name>
 			<sprite>
 				<picture src="sr41a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0544-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/D+A/奥</name>
+			<name>Buffer Stop / D+A / Back</name>
 			<sprite>
 				<picture src="sr41b.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0545-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/D+B/前</name>
+			<name>Buffer Stop / D+B / Front</name>
 			<sprite>
 				<picture src="sr42a.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0546-8058-11D7-BB78-0090FE1AB959}">
-			<name>車止め/D+B/奥</name>
+			<name>Buffer Stop / D+B / Back</name>
 			<sprite>
 				<picture src="sr42b.png" />
 			</sprite>
@@ -309,7 +309,7 @@
 		</contribution>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{RAIL0200-8058-11D7-BB78-0090FE1AB959}">
-			<name>ロックシェッドA1</name>
+			<name>Rock shed A1</name>
 			<sprite>
 				<picture src="rsa1.png">
 					<override when="winter" src="rsa1w.png" />
@@ -318,7 +318,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0201-8058-11D7-BB78-0090FE1AB959}">
-			<name>ロックシェッドA1c</name>
+			<name>Rock shed A1c</name>
 			<sprite>
 				<picture src="rsa1c.png">
 					<override when="winter" src="rsa1cw.png" />
@@ -327,7 +327,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0202-8058-11D7-BB78-0090FE1AB959}">
-			<name>ロックシェッドA2</name>
+			<name>Rock shed A2</name>
 			<sprite>
 				<picture src="rsa2.png">
 					<override when="winter" src="rsa2w.png" />
@@ -336,7 +336,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0203-8058-11D7-BB78-0090FE1AB959}">
-			<name>ロックシェッドA2c</name>
+			<name>Rock shed A2c</name>
 			<sprite>
 				<picture src="rsa2c.png">
 					<override when="winter" src="rsa2cw.png" />
@@ -345,7 +345,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0204-8058-11D7-BB78-0090FE1AB959}">
-			<name>ロックシェッドAx</name>
+			<name>Rock shed Ax</name>
 			<sprite>
 				<picture src="rsax.png">
 					<override when="winter" src="rsaxw.png" />
@@ -354,7 +354,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0205-8058-11D7-BB78-0090FE1AB959}">
-			<name>ロックシェッドAy</name>
+			<name>Rock shed Ay</name>
 			<sprite>
 				<picture src="rsay.png">
 					<override when="winter" src="rsayw.png" />
@@ -364,28 +364,28 @@
 		</contribution>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="electricPole" id="{RAIL0251-8058-11D7-BB78-0090FE1AB959}">
-			<name>ラーメン橋脚A1</name>
+			<name>Rigid-Frame Pier A1</name>
 			<sprite>
 				<picture src="bpr1.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0252-8058-11D7-BB78-0090FE1AB959}">
-			<name>ラーメン橋脚A2</name>
+			<name>Rigid-Frame Pier A2</name>
 			<sprite>
 				<picture src="bpr2.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0253-8058-11D7-BB78-0090FE1AB959}">
-			<name>ラーメン橋脚A3</name>
+			<name>Rigid-Frame Pier A3</name>
 			<sprite>
 				<picture src="bpr3.png" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{RAIL0254-8058-11D7-BB78-0090FE1AB959}">
-			<name>ラーメン橋脚A4</name>
+			<name>Rigid-Frame Pier A4</name>
 			<sprite>
 				<picture src="bpr4.png" />
 			</sprite>
@@ -393,7 +393,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0301-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/砂利/[ Ｘ ]a</name>
+			<name>Ballast / Gravel / [X]a</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_a1.png" size="32,16" offset="0" />
@@ -401,7 +401,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0302-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/砂利/[ Ｘ ]b</name>
+			<name>Ballast / Gravel / [X]b</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_a2.png" size="32,16" offset="0" />
@@ -409,7 +409,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0303-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/砂利/[＋]単</name>
+			<name>Ballast / Gravel / [+] Single</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_a3.png" size="32,16" offset="0" />
@@ -417,7 +417,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0304-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/砂利/[＋]複</name>
+			<name>Ballast / Gravel / [+] Double</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_a4.png" size="32,16" offset="0" />
@@ -425,7 +425,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0311-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/草原/[ Ｘ ]a</name>
+			<name>Ballast / Grassland / [X]a</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_b1.png" size="32,16" offset="0">
@@ -436,7 +436,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0312-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/草原/[ Ｘ ]b</name>
+			<name>Ballast / Grassland / [X]b</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_b2.png" size="32,16" offset="0">
@@ -447,7 +447,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0313-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/草原/[＋]単</name>
+			<name>Ballast / Grassland / [+] Single</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_b3.png" size="32,16" offset="0">
@@ -458,7 +458,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0314-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/草原/[＋]複</name>
+			<name>Ballast / Grassland / [+] Double</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_b4.png" size="32,16" offset="0">
@@ -469,7 +469,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0321-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/山肌/[ Ｘ ]a</name>
+			<name>Ballast / Mountainside / [X]a</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_c1.png" size="32,16" offset="0">
@@ -481,7 +481,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0322-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/山肌/[ Ｘ ]b</name>
+			<name>Ballast / Mountainside / [X]b</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_c2.png" size="32,16" offset="0">
@@ -493,7 +493,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0323-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/山肌/[＋]単</name>
+			<name>Ballast / Mountainside / [+] Single</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_c3.png" size="32,16" offset="0">
@@ -505,7 +505,7 @@
 		</contribution>
 		<contribution type="road" id="{RAIL0324-8058-11D7-BB78-0090FE1AB959}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
-			<name>バラスト/山肌/[＋]複</name>
+			<name>Ballast / Mountainside / [+] Double</name>
 			<style name="railballast" />
 			<description>Ballast</description>
 			<picture src="ballast_c4.png" size="32,16" offset="0">
@@ -529,6 +529,68 @@
 				<text contribution="{RAIL0322-8058-11D7-BB78-0090FE1AB959}" field="description" source="Ballast">バラスト</text>
 				<text contribution="{RAIL0323-8058-11D7-BB78-0090FE1AB959}" field="description" source="Ballast">バラスト</text>
 				<text contribution="{RAIL0324-8058-11D7-BB78-0090FE1AB959}" field="description" source="Ballast">バラスト</text>
+				<text field="title" source="Tunnel Portals / Level Crossings / Buffer Stops / Rock Sheds / Piers / Ballast">トンネル坑口 / 踏切 / 車止め / ロックシェッド / 橋脚 / バラスト</text>
+				<text contribution="{RAIL0100-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel entrance (single-A)">TN坑口(単線A)</text>
+				<text contribution="{RAIL0105-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel entrance (single-B)">TN坑口(単線B)</text>
+				<text contribution="{RAIL0110-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel Portal (Single-Track Ca)">TN坑口(単線Ca)</text>
+				<text contribution="{RAIL0111-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel Portal (Single-Track Cb)">TN坑口(単線Cb)</text>
+				<text contribution="{RAIL0101-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel entrance (double-A, left)">TN坑口(複線A左)</text>
+				<text contribution="{RAIL0102-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel entrance (double-A, right)">TN坑口(複線A右)</text>
+				<text contribution="{RAIL0103-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel entrance (double-B, left)">TN坑口(複線B左)</text>
+				<text contribution="{RAIL0104-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel entrance (double-B, right)">TN坑口(複線B右)</text>
+				<text contribution="{RAIL5000-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel Portal Hood (Single-Track)">TN緩衝工(単線)</text>
+				<text contribution="{RAIL5001-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel Portal Hood (Double-Track Left)">TN緩衝工(複線左)</text>
+				<text contribution="{RAIL5002-8058-11D7-BB78-0090FE1AB959}" field="name" source="Tunnel Portal Hood (Double-Track Right)">TN緩衝工(複線右)</text>
+				<text contribution="{RAIL0401-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing">門型踏切</text>
+				<text contribution="{RAIL0402-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Left">門型踏切/左</text>
+				<text contribution="{RAIL0403-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Right">門型踏切/右</text>
+				<text contribution="{RAIL0404-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Center">門型踏切/中</text>
+				<text contribution="{RAIL0411-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Back">門型踏切/奥</text>
+				<text contribution="{RAIL0412-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Front">門型踏切/前</text>
+				<text contribution="{RAIL0413-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Left-Back">門型踏切/左奥</text>
+				<text contribution="{RAIL0414-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Left-Front">門型踏切/左前</text>
+				<text contribution="{RAIL0415-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Right-Back">門型踏切/右奥</text>
+				<text contribution="{RAIL0416-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Right-Front">門型踏切/右前</text>
+				<text contribution="{RAIL0417-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Center-Back">門型踏切/中奥</text>
+				<text contribution="{RAIL0418-8058-11D7-BB78-0090FE1AB959}" field="name" source="Gantry Level Crossing / Center-Front">門型踏切/中前</text>
+				<text contribution="{RAIL0511-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / A / Front">車止め/A/前</text>
+				<text contribution="{RAIL0512-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / A / Back">車止め/A/奥</text>
+				<text contribution="{RAIL0521-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / B / Front">車止め/B/前</text>
+				<text contribution="{RAIL0522-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / B / Back">車止め/B/奥</text>
+				<text contribution="{RAIL0531-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / C / Front">車止め/C/前</text>
+				<text contribution="{RAIL0532-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / C / Back">車止め/C/奥</text>
+				<text contribution="{RAIL0533-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / C+A / Front">車止め/C+A/前</text>
+				<text contribution="{RAIL0534-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / C+A / Back">車止め/C+A/奥</text>
+				<text contribution="{RAIL0535-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / C+B / Front">車止め/C+B/前</text>
+				<text contribution="{RAIL0536-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / C+B / Back">車止め/C+B/奥</text>
+				<text contribution="{RAIL0541-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / D / Front">車止め/D/前</text>
+				<text contribution="{RAIL0542-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / D / Back">車止め/D/奥</text>
+				<text contribution="{RAIL0543-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / D+A / Front">車止め/D+A/前</text>
+				<text contribution="{RAIL0544-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / D+A / Back">車止め/D+A/奥</text>
+				<text contribution="{RAIL0545-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / D+B / Front">車止め/D+B/前</text>
+				<text contribution="{RAIL0546-8058-11D7-BB78-0090FE1AB959}" field="name" source="Buffer Stop / D+B / Back">車止め/D+B/奥</text>
+				<text contribution="{RAIL0200-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rock shed A1">ロックシェッドA1</text>
+				<text contribution="{RAIL0201-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rock shed A1c">ロックシェッドA1c</text>
+				<text contribution="{RAIL0202-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rock shed A2">ロックシェッドA2</text>
+				<text contribution="{RAIL0203-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rock shed A2c">ロックシェッドA2c</text>
+				<text contribution="{RAIL0204-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rock shed Ax">ロックシェッドAx</text>
+				<text contribution="{RAIL0205-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rock shed Ay">ロックシェッドAy</text>
+				<text contribution="{RAIL0251-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rigid-Frame Pier A1">ラーメン橋脚A1</text>
+				<text contribution="{RAIL0252-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rigid-Frame Pier A2">ラーメン橋脚A2</text>
+				<text contribution="{RAIL0253-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rigid-Frame Pier A3">ラーメン橋脚A3</text>
+				<text contribution="{RAIL0254-8058-11D7-BB78-0090FE1AB959}" field="name" source="Rigid-Frame Pier A4">ラーメン橋脚A4</text>
+				<text contribution="{RAIL0301-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Gravel / [X]a">バラスト/砂利/[ Ｘ ]a</text>
+				<text contribution="{RAIL0302-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Gravel / [X]b">バラスト/砂利/[ Ｘ ]b</text>
+				<text contribution="{RAIL0303-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Gravel / [+] Single">バラスト/砂利/[＋]単</text>
+				<text contribution="{RAIL0304-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Gravel / [+] Double">バラスト/砂利/[＋]複</text>
+				<text contribution="{RAIL0311-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Grassland / [X]a">バラスト/草原/[ Ｘ ]a</text>
+				<text contribution="{RAIL0312-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Grassland / [X]b">バラスト/草原/[ Ｘ ]b</text>
+				<text contribution="{RAIL0313-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Grassland / [+] Single">バラスト/草原/[＋]単</text>
+				<text contribution="{RAIL0314-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Grassland / [+] Double">バラスト/草原/[＋]複</text>
+				<text contribution="{RAIL0321-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Mountainside / [X]a">バラスト/山肌/[ Ｘ ]a</text>
+				<text contribution="{RAIL0322-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Mountainside / [X]b">バラスト/山肌/[ Ｘ ]b</text>
+				<text contribution="{RAIL0323-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Mountainside / [+] Single">バラスト/山肌/[＋]単</text>
+				<text contribution="{RAIL0324-8058-11D7-BB78-0090FE1AB959}" field="name" source="Ballast / Mountainside / [+] Double">バラスト/山肌/[＋]複</text>
 			</locale>
 		</localizations>
 	</plug-in>

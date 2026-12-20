@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>愛環線車両詰め合わせ</title>
+    <title>Aichi Loop Line Rolling Stock Assortment</title>
     <author>Hermes</author>
     <homepage>nothing</homepage>
     <!-- 2100 -->
@@ -61,11 +61,10 @@
     <contribution type="train" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD12200}">
       <company>Aichi Loop Railway</company>
       <type>2000 series</type>
-      <name>愛知環状鉄道線</name>
-      <author>Shirakawa-gō no Hito</author>
-      <description>愛知環状鉄道線、通称「愛環」に2003年から導入された新型車両です。
-JR東海313系をベースに製造されました。
-         </description>
+      <name>Aichi Loop Railway Line</name>
+      <author>Shirakawago no Hito</author>
+      <description>A new train introduced in 2003 for the Aichi Loop Railway Line, commonly known as the "Aikan" Line.
+It was built based on the JR Central 313 series.</description>
       <fare>500</fare>
       <price>35000000</price>
       <triprange>middle</triprange>
@@ -82,11 +81,10 @@ JR東海313系をベースに製造されました。
     <contribution type="train" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD10100}">
       <company>Aichi Loop Railway</company>
       <type>100 series</type>
-      <name>愛知環状鉄道線</name>
-      <author>Shirakawa-gō no Hito</author>
-      <description>愛知環状鉄道線、通称「愛環」に1988年の開業から導入された車両です。
-2005年の愛・地球博開催と同時に引退しました。
-         </description>
+      <name>Aichi Loop Railway Line</name>
+      <author>Shirakawago no Hito</author>
+      <description>A train introduced for the Aichi Loop Railway Line, commonly known as the "Aikan" Line, upon its opening in 1988.
+It was retired at the time of Expo 2005 Aichi.</description>
       <fare>500</fare>
       <price>30000000</price>
       <triprange>middle</triprange>
@@ -107,10 +105,17 @@ JR東海313系をベースに製造されました。
       <locale lang="ja">
         <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD12200}" field="company" source="Aichi Loop Railway">愛知環状鉄道</text>
         <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD12200}" field="type" source="2000 series">2000系</text>
-        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD12200}" field="author" source="Shirakawa-gō no Hito">白川郷の人</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD12200}" field="author" source="Shirakawago no Hito">白川郷の人</text>
         <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD10100}" field="company" source="Aichi Loop Railway">愛知環状鉄道</text>
         <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD10100}" field="type" source="100 series">100系</text>
-        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD10100}" field="author" source="Shirakawa-gō no Hito">白川郷の人</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD10100}" field="author" source="Shirakawago no Hito">白川郷の人</text>
+        <text field="title" source="Aichi Loop Line Rolling Stock Assortment">愛環線車両詰め合わせ</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD12200}" field="name" source="Aichi Loop Railway Line">愛知環状鉄道線</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD12200}" field="description" source='A new train introduced in 2003 for the Aichi Loop Railway Line, commonly known as the "Aikan" Line.&#10;It was built based on the JR Central 313 series.'>愛知環状鉄道線、通称「愛環」に2003年から導入された新型車両です。
+JR東海313系をベースに製造されました。</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD10100}" field="name" source="Aichi Loop Railway Line">愛知環状鉄道線</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD10100}" field="description" source='A train introduced for the Aichi Loop Railway Line, commonly known as the "Aikan" Line, upon its opening in 1988.&#10;It was retired at the time of Expo 2005 Aichi.'>愛知環状鉄道線、通称「愛環」に1988年の開業から導入された車両です。
+2005年の愛・地球博開催と同時に引退しました。</text>
       </locale>
     </localizations>
   </plug-in>

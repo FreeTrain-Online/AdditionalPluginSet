@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>建物(公共)</title>
+		<title>Buildings (Public Facilities)</title>
 		<!-- 神社 -->
 		<!-- 神社(3x3) -->
 		<contribution type="picture" id="{FreeTrain-Shika-picture-structure-shrine-shinto-shintoshrine-01}">
@@ -16,7 +16,7 @@
 		<!-- 神社(3x3) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine01}">
 			<group>Religious Institutions</group>
-			<name>神社(3x3)</name>
+			<name>Shinto shrine (3×3)</name>
 			<structure>
 				<category byid="7050" />
 			</structure>
@@ -34,7 +34,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>神社</design>
+			<design>Shinto shrine</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="222,87,57" />
 			</spriteType>
@@ -64,7 +64,7 @@
 		<!-- 神社(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine02a}">
 			<group>Religious Institutions</group>
-			<name>神社(1x1)</name>
+			<name>Shinto shrine (1×1)</name>
 			<structure>
 				<category byid="7050" />
 			</structure>
@@ -82,7 +82,7 @@
 					<base>1</base>
 				</population>
 			</population>
-			<design>神社(朱塗り)</design>
+			<design>Shinto shrine (vermilion)</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-shrine-shinto-shintoshrine-02}" />
 			</sprite>
@@ -100,7 +100,7 @@
 		<!-- 神社(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine02b}">
 			<group>Religious Institutions</group>
-			<name>神社(1x1)</name>
+			<name>Shinto shrine (1×1)</name>
 			<structure>
 				<category byid="7050" />
 			</structure>
@@ -118,7 +118,7 @@
 					<base>1</base>
 				</population>
 			</population>
-			<design>神社(木造)</design>
+			<design>Shinto shrine (wooden)</design>
 			<sprite origin="0,32" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-shrine-shinto-shintoshrine-02}" />
 			</sprite>
@@ -142,8 +142,8 @@
 		</contribution>
 		<!-- 郵便局(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicfacilities-postoffice01a}">
-			<group>Post offices</group>
-			<name>郵便局(1x1)</name>
+			<group>Post Offices</group>
+			<name>Post office (1×1)</name>
 			<structure>
 				<category byid="7065" />
 			</structure>
@@ -161,7 +161,7 @@
 					<base>60</base>
 				</population>
 			</population>
-			<design>郵便局(2階)A</design>
+			<design>Post office (2-story) A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="198,195,164" />
 			</spriteType>
@@ -196,8 +196,8 @@
 		</contribution>
 		<!-- 郵便局(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicfacilities-postoffice01b}">
-			<group>Post offices</group>
-			<name>郵便局(1x1)</name>
+			<group>Post Offices</group>
+			<name>Post office (1×1)</name>
 			<structure>
 				<category byid="7065" />
 			</structure>
@@ -215,7 +215,7 @@
 					<base>60</base>
 				</population>
 			</population>
-			<design>郵便局(2階)B</design>
+			<design>Post office (2-story) B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="198,195,164" />
 			</spriteType>
@@ -250,8 +250,8 @@
 		</contribution>
 		<!-- 郵便局(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicfacilities-postoffice01c}">
-			<group>Post offices</group>
-			<name>郵便局(1x1)</name>
+			<group>Post Offices</group>
+			<name>Post office (1×1)</name>
 			<structure>
 				<category byid="7065" />
 			</structure>
@@ -269,7 +269,7 @@
 					<base>60</base>
 				</population>
 			</population>
-			<design>郵便局(3階)A</design>
+			<design>Post office (3-story) A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="198,195,164" />
 			</spriteType>
@@ -304,8 +304,8 @@
 		</contribution>
 		<!-- 郵便局(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicfacilities-postoffice01d}">
-			<group>Post offices</group>
-			<name>郵便局(1x1)</name>
+			<group>Post Offices</group>
+			<name>Post office (1×1)</name>
 			<structure>
 				<category byid="7065" />
 			</structure>
@@ -323,7 +323,7 @@
 					<base>60</base>
 				</population>
 			</population>
-			<design>郵便局(3階)B</design>
+			<design>Post office (3-story) B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="198,195,164" />
 			</spriteType>
@@ -366,7 +366,7 @@
 		<!-- 村役場(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-villageoffice01a}">
 			<group>Public Offices</group>
-			<name>村役場(1x1)</name>
+			<name>Village Office (1×1)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -385,7 +385,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>村役場(木造1階)A</design>
+			<design>Village office (wooden, 1-story) A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="148,114,80" />
 			</spriteType>
@@ -420,7 +420,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-villageoffice01b}">
 			<group>Public Offices</group>
-			<name>村役場(1x1)</name>
+			<name>Village Office (1×1)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -439,7 +439,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>村役場(木造1階)B</design>
+			<design>Village office (wooden, 1-story) B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="148,114,80" />
 			</spriteType>
@@ -474,7 +474,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-villageoffice01c}">
 			<group>Public Offices</group>
-			<name>村役場(1x1)</name>
+			<name>Village Office (1×1)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -493,7 +493,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>村役場(鉄筋2階)A</design>
+			<design>Village office (reinforced concrete, 2-story) A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="244,201,178" />
 			</spriteType>
@@ -528,7 +528,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-villageoffice01d}">
 			<group>Public Offices</group>
-			<name>村役場(1x1)</name>
+			<name>Village Office (1×1)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -547,7 +547,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>村役場(鉄筋2階)B</design>
+			<design>Village office (reinforced concrete, 2-story) B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="170,104,78" />
 			</spriteType>
@@ -589,7 +589,7 @@
 		<!-- 町役場(1x2) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-townoffice01a}">
 			<group>Public Offices</group>
-			<name>町役場(1x2)</name>
+			<name>Town hall (1×2)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -608,7 +608,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>町役場A</design>
+			<design>Town hall A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="212,165,147" />
 			</spriteType>
@@ -643,7 +643,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-townoffice01b}">
 			<group>Public Offices</group>
-			<name>町役場(1x2)</name>
+			<name>Town hall (1×2)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -662,7 +662,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>町役場B</design>
+			<design>Town hall B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="233,240,255" />
 			</spriteType>
@@ -704,7 +704,7 @@
 		<!-- 市役所(2x2) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-cityoffice01a}">
 			<group>Public Offices</group>
-			<name>市役所(2x2)</name>
+			<name>City hall (2×2)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -723,7 +723,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>市役所A</design>
+			<design>City hall A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="244,234,218" />
 			</spriteType>
@@ -758,7 +758,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-cityoffice01b}">
 			<group>Public Offices</group>
-			<name>市役所(2x2)</name>
+			<name>City hall (2×2)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -777,7 +777,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>市役所B</design>
+			<design>City hall B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="183,185,193" />
 			</spriteType>
@@ -824,7 +824,7 @@
 		<!-- 都道府県庁(7x3) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-prefecturaloffice01}">
 			<group>Public Offices</group>
-			<name>都道府県庁(3x7)</name>
+			<name>Prefectural government office (3×7)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -843,7 +843,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>都庁第一本庁舎</design>
+			<design>Tokyo government office, 1st building</design>
 			<sprite origin="0,0" offset="288">
 				<picture ref="{FreeTrain-Shika-picture-structure-publicoffice-prefecturaloffice-01}" />
 			</sprite>
@@ -860,7 +860,7 @@
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-publicoffice-prefecturaloffice02}">
 			<group>Public Offices</group>
-			<name>都道府県庁(3x7)</name>
+			<name>Prefectural government office (3×7)</name>
 			<structure>
 				<category byid="7060" />
 			</structure>
@@ -879,7 +879,7 @@
 				</population>
 			</population>
 			<computerCannotBuild />
-			<design>都庁第二庁舎</design>
+			<design>Tokyo government office, 2nd building</design>
 			<sprite origin="0,0" offset="176">
 				<picture ref="{FreeTrain-Shika-picture-structure-publicoffice-prefecturaloffice-02}" />
 			</sprite>
@@ -900,10 +900,10 @@
 				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine01}" field="group" source="Religious Institutions">宗教施設</text>
 				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine02a}" field="group" source="Religious Institutions">宗教施設</text>
 				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine02b}" field="group" source="Religious Institutions">宗教施設</text>
-				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01a}" field="group" source="Post offices">郵便局</text>
-				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01b}" field="group" source="Post offices">郵便局</text>
-				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01c}" field="group" source="Post offices">郵便局</text>
-				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01d}" field="group" source="Post offices">郵便局</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01a}" field="group" source="Post Offices">郵便局</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01b}" field="group" source="Post Offices">郵便局</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01c}" field="group" source="Post Offices">郵便局</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01d}" field="group" source="Post Offices">郵便局</text>
 				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01a}" field="group" source="Public Offices">役所</text>
 				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01b}" field="group" source="Public Offices">役所</text>
 				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01c}" field="group" source="Public Offices">役所</text>
@@ -914,6 +914,41 @@
 				<text contribution="{FreeTrain-Shika-structure-publicoffice-cityoffice01b}" field="group" source="Public Offices">役所</text>
 				<text contribution="{FreeTrain-Shika-structure-publicoffice-prefecturaloffice01}" field="group" source="Public Offices">役所</text>
 				<text contribution="{FreeTrain-Shika-structure-publicoffice-prefecturaloffice02}" field="group" source="Public Offices">役所</text>
+				<text field="title" source="Buildings (Public Facilities)">建物(公共)</text>
+				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine01}" field="name" source="Shinto shrine (3×3)">神社(3x3)</text>
+				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine01}" field="design" source="Shinto shrine">神社</text>
+				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine02a}" field="name" source="Shinto shrine (1×1)">神社(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine02a}" field="design" source="Shinto shrine (vermilion)">神社(朱塗り)</text>
+				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine02b}" field="name" source="Shinto shrine (1×1)">神社(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-shrine-shinto-shintoshrine02b}" field="design" source="Shinto shrine (wooden)">神社(木造)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01a}" field="name" source="Post office (1×1)">郵便局(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01a}" field="design" source="Post office (2-story) A">郵便局(2階)A</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01b}" field="name" source="Post office (1×1)">郵便局(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01b}" field="design" source="Post office (2-story) B">郵便局(2階)B</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01c}" field="name" source="Post office (1×1)">郵便局(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01c}" field="design" source="Post office (3-story) A">郵便局(3階)A</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01d}" field="name" source="Post office (1×1)">郵便局(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicfacilities-postoffice01d}" field="design" source="Post office (3-story) B">郵便局(3階)B</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01a}" field="name" source="Village Office (1×1)">村役場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01a}" field="design" source="Village office (wooden, 1-story) A">村役場(木造1階)A</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01b}" field="name" source="Village Office (1×1)">村役場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01b}" field="design" source="Village office (wooden, 1-story) B">村役場(木造1階)B</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01c}" field="name" source="Village Office (1×1)">村役場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01c}" field="design" source="Village office (reinforced concrete, 2-story) A">村役場(鉄筋2階)A</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01d}" field="name" source="Village Office (1×1)">村役場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-villageoffice01d}" field="design" source="Village office (reinforced concrete, 2-story) B">村役場(鉄筋2階)B</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-townoffice01a}" field="name" source="Town hall (1×2)">町役場(1x2)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-townoffice01a}" field="design" source="Town hall A">町役場A</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-townoffice01b}" field="name" source="Town hall (1×2)">町役場(1x2)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-townoffice01b}" field="design" source="Town hall B">町役場B</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-cityoffice01a}" field="name" source="City hall (2×2)">市役所(2x2)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-cityoffice01a}" field="design" source="City hall A">市役所A</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-cityoffice01b}" field="name" source="City hall (2×2)">市役所(2x2)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-cityoffice01b}" field="design" source="City hall B">市役所B</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-prefecturaloffice01}" field="name" source="Prefectural government office (3×7)">都道府県庁(3x7)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-prefecturaloffice01}" field="design" source="Tokyo government office, 1st building">都庁第一本庁舎</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-prefecturaloffice02}" field="name" source="Prefectural government office (3×7)">都道府県庁(3x7)</text>
+				<text contribution="{FreeTrain-Shika-structure-publicoffice-prefecturaloffice02}" field="design" source="Tokyo government office, 2nd building">都庁第二庁舎</text>
 			</locale>
 		</localizations>
 	</plug-in>

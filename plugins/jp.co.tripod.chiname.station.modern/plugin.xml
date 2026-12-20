@@ -11,7 +11,7 @@
 		</contribution>
 		<!--khaki-->
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l0">
-			<group>モダン駅舎(土色:左)</group>
+			<group>Modern station (khaki, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -25,7 +25,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l1">
-			<group>モダン駅舎(土色:左)</group>
+			<group>Modern station (khaki, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -39,7 +39,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l2">
-			<group>モダン駅舎(土色:左)</group>
+			<group>Modern station (khaki, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -53,7 +53,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l3">
-			<group>モダン駅舎(土色:左)</group>
+			<group>Modern station (khaki, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -67,7 +67,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l4">
-			<group>モダン駅舎(土色:左)</group>
+			<group>Modern station (khaki, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -81,7 +81,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l5">
-			<group>モダン駅舎(土色:左)</group>
+			<group>Modern station (khaki, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -95,7 +95,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r0">
-			<group>モダン駅舎(土色:右)</group>
+			<group>Modern station (khaki, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -109,7 +109,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r1">
-			<group>モダン駅舎(土色:右)</group>
+			<group>Modern station (khaki, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -123,7 +123,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r2">
-			<group>モダン駅舎(土色:右)</group>
+			<group>Modern station (khaki, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -137,7 +137,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r3">
-			<group>モダン駅舎(土色:右)</group>
+			<group>Modern station (khaki, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -151,7 +151,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r4">
-			<group>モダン駅舎(土色:右)</group>
+			<group>Modern station (khaki, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -165,7 +165,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r5">
-			<group>モダン駅舎(土色:右)</group>
+			<group>Modern station (khaki, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -179,7 +179,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b0">
-			<group>モダン駅舎(土色:裏)</group>
+			<group>Modern station (khaki, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -193,7 +193,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b1">
-			<group>モダン駅舎(土色:裏)</group>
+			<group>Modern station (khaki, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -207,7 +207,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b2">
-			<group>モダン駅舎(土色:裏)</group>
+			<group>Modern station (khaki, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -221,7 +221,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b3">
-			<group>モダン駅舎(土色:裏)</group>
+			<group>Modern station (khaki, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -235,7 +235,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b4">
-			<group>モダン駅舎(土色:裏)</group>
+			<group>Modern station (khaki, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -249,7 +249,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b5">
-			<group>モダン駅舎(土色:裏)</group>
+			<group>Modern station (khaki, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -264,7 +264,7 @@
 		</contribution>
 		<!--brown-->
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l0">
-			<group>モダン駅舎(赤茶:左)</group>
+			<group>Modern station (brown, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -278,7 +278,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l1">
-			<group>モダン駅舎(赤茶:左)</group>
+			<group>Modern station (brown, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -292,7 +292,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l2">
-			<group>モダン駅舎(赤茶:左)</group>
+			<group>Modern station (brown, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -306,7 +306,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l3">
-			<group>モダン駅舎(赤茶:左)</group>
+			<group>Modern station (brown, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -320,7 +320,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l4">
-			<group>モダン駅舎(赤茶:左)</group>
+			<group>Modern station (brown, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -334,7 +334,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l5">
-			<group>モダン駅舎(赤茶:左)</group>
+			<group>Modern station (brown, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -348,7 +348,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r0">
-			<group>モダン駅舎(赤茶:右)</group>
+			<group>Modern station (brown, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -362,7 +362,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r1">
-			<group>モダン駅舎(赤茶:右)</group>
+			<group>Modern station (brown, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -376,7 +376,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r2">
-			<group>モダン駅舎(赤茶:右)</group>
+			<group>Modern station (brown, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -390,7 +390,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r3">
-			<group>モダン駅舎(赤茶:右)</group>
+			<group>Modern station (brown, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -404,7 +404,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r4">
-			<group>モダン駅舎(赤茶:右)</group>
+			<group>Modern station (brown, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -418,7 +418,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r5">
-			<group>モダン駅舎(赤茶:右)</group>
+			<group>Modern station (brown, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -432,7 +432,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b0">
-			<group>モダン駅舎(赤茶:裏)</group>
+			<group>Modern station (brown, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -446,7 +446,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b1">
-			<group>モダン駅舎(赤茶:裏)</group>
+			<group>Modern station (brown, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -460,7 +460,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b2">
-			<group>モダン駅舎(赤茶:裏)</group>
+			<group>Modern station (brown, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -474,7 +474,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b3">
-			<group>モダン駅舎(赤茶:裏)</group>
+			<group>Modern station (brown, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -488,7 +488,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b4">
-			<group>モダン駅舎(赤茶:裏)</group>
+			<group>Modern station (brown, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -502,7 +502,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b5">
-			<group>モダン駅舎(赤茶:裏)</group>
+			<group>Modern station (brown, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -517,7 +517,7 @@
 		</contribution>
 		<!--steelBlue-->
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l0">
-			<group>モダン駅舎(灰青:左)</group>
+			<group>Modern station (gray-blue, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -531,7 +531,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l1">
-			<group>モダン駅舎(灰青:左)</group>
+			<group>Modern station (gray-blue, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -545,7 +545,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l2">
-			<group>モダン駅舎(灰青:左)</group>
+			<group>Modern station (gray-blue, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -559,7 +559,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l3">
-			<group>モダン駅舎(灰青:左)</group>
+			<group>Modern station (gray-blue, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -573,7 +573,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l4">
-			<group>モダン駅舎(灰青:左)</group>
+			<group>Modern station (gray-blue, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -587,7 +587,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l5">
-			<group>モダン駅舎(灰青:左)</group>
+			<group>Modern station (gray-blue, left)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -601,7 +601,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r0">
-			<group>モダン駅舎(灰青:右)</group>
+			<group>Modern station (gray-blue, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -615,7 +615,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r1">
-			<group>モダン駅舎(灰青:右)</group>
+			<group>Modern station (gray-blue, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -629,7 +629,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r2">
-			<group>モダン駅舎(灰青:右)</group>
+			<group>Modern station (gray-blue, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -643,7 +643,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r3">
-			<group>モダン駅舎(灰青:右)</group>
+			<group>Modern station (gray-blue, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -657,7 +657,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r4">
-			<group>モダン駅舎(灰青:右)</group>
+			<group>Modern station (gray-blue, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -671,7 +671,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r5">
-			<group>モダン駅舎(灰青:右)</group>
+			<group>Modern station (gray-blue, right)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -685,7 +685,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b0">
-			<group>モダン駅舎(灰青:裏)</group>
+			<group>Modern station (gray-blue, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -699,7 +699,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b1">
-			<group>モダン駅舎(灰青:裏)</group>
+			<group>Modern station (gray-blue, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -713,7 +713,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b2">
-			<group>モダン駅舎(灰青:裏)</group>
+			<group>Modern station (gray-blue, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -727,7 +727,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b3">
-			<group>モダン駅舎(灰青:裏)</group>
+			<group>Modern station (gray-blue, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -741,7 +741,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b4">
-			<group>モダン駅舎(灰青:裏)</group>
+			<group>Modern station (gray-blue, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -755,7 +755,7 @@
 			<category byid="80" />
 		</contribution>
 		<contribution type="station" id="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b5">
-			<group>モダン駅舎(灰青:裏)</group>
+			<group>Modern station (gray-blue, rear)</group>
 			<size>1,1</size>
 			<price>40000000</price>
 			<height>1</height>
@@ -772,6 +772,60 @@
 			<locale lang="ja">
 				<text field="title" source="Red-brick station building">赤煉瓦の駅舎</text>
 				<text field="author" source="C477@2-ryome">C477@2両目</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l0" field="group" source="Modern station (khaki, left)">モダン駅舎(土色:左)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l1" field="group" source="Modern station (khaki, left)">モダン駅舎(土色:左)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l2" field="group" source="Modern station (khaki, left)">モダン駅舎(土色:左)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l3" field="group" source="Modern station (khaki, left)">モダン駅舎(土色:左)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l4" field="group" source="Modern station (khaki, left)">モダン駅舎(土色:左)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-l5" field="group" source="Modern station (khaki, left)">モダン駅舎(土色:左)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r0" field="group" source="Modern station (khaki, right)">モダン駅舎(土色:右)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r1" field="group" source="Modern station (khaki, right)">モダン駅舎(土色:右)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r2" field="group" source="Modern station (khaki, right)">モダン駅舎(土色:右)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r3" field="group" source="Modern station (khaki, right)">モダン駅舎(土色:右)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r4" field="group" source="Modern station (khaki, right)">モダン駅舎(土色:右)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-r5" field="group" source="Modern station (khaki, right)">モダン駅舎(土色:右)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b0" field="group" source="Modern station (khaki, rear)">モダン駅舎(土色:裏)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b1" field="group" source="Modern station (khaki, rear)">モダン駅舎(土色:裏)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b2" field="group" source="Modern station (khaki, rear)">モダン駅舎(土色:裏)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b3" field="group" source="Modern station (khaki, rear)">モダン駅舎(土色:裏)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b4" field="group" source="Modern station (khaki, rear)">モダン駅舎(土色:裏)</text>
+				<text contribution="{A2F61D15-C6F6-4C0D-C477-3D4D9321FC39}-b5" field="group" source="Modern station (khaki, rear)">モダン駅舎(土色:裏)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l0" field="group" source="Modern station (brown, left)">モダン駅舎(赤茶:左)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l1" field="group" source="Modern station (brown, left)">モダン駅舎(赤茶:左)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l2" field="group" source="Modern station (brown, left)">モダン駅舎(赤茶:左)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l3" field="group" source="Modern station (brown, left)">モダン駅舎(赤茶:左)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l4" field="group" source="Modern station (brown, left)">モダン駅舎(赤茶:左)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-l5" field="group" source="Modern station (brown, left)">モダン駅舎(赤茶:左)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r0" field="group" source="Modern station (brown, right)">モダン駅舎(赤茶:右)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r1" field="group" source="Modern station (brown, right)">モダン駅舎(赤茶:右)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r2" field="group" source="Modern station (brown, right)">モダン駅舎(赤茶:右)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r3" field="group" source="Modern station (brown, right)">モダン駅舎(赤茶:右)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r4" field="group" source="Modern station (brown, right)">モダン駅舎(赤茶:右)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-r5" field="group" source="Modern station (brown, right)">モダン駅舎(赤茶:右)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b0" field="group" source="Modern station (brown, rear)">モダン駅舎(赤茶:裏)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b1" field="group" source="Modern station (brown, rear)">モダン駅舎(赤茶:裏)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b2" field="group" source="Modern station (brown, rear)">モダン駅舎(赤茶:裏)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b3" field="group" source="Modern station (brown, rear)">モダン駅舎(赤茶:裏)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b4" field="group" source="Modern station (brown, rear)">モダン駅舎(赤茶:裏)</text>
+				<text contribution="{9DE34974-5F2B-4D5F-C477-A04A6736D625}-b5" field="group" source="Modern station (brown, rear)">モダン駅舎(赤茶:裏)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l0" field="group" source="Modern station (gray-blue, left)">モダン駅舎(灰青:左)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l1" field="group" source="Modern station (gray-blue, left)">モダン駅舎(灰青:左)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l2" field="group" source="Modern station (gray-blue, left)">モダン駅舎(灰青:左)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l3" field="group" source="Modern station (gray-blue, left)">モダン駅舎(灰青:左)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l4" field="group" source="Modern station (gray-blue, left)">モダン駅舎(灰青:左)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-l5" field="group" source="Modern station (gray-blue, left)">モダン駅舎(灰青:左)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r0" field="group" source="Modern station (gray-blue, right)">モダン駅舎(灰青:右)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r1" field="group" source="Modern station (gray-blue, right)">モダン駅舎(灰青:右)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r2" field="group" source="Modern station (gray-blue, right)">モダン駅舎(灰青:右)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r3" field="group" source="Modern station (gray-blue, right)">モダン駅舎(灰青:右)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r4" field="group" source="Modern station (gray-blue, right)">モダン駅舎(灰青:右)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-r5" field="group" source="Modern station (gray-blue, right)">モダン駅舎(灰青:右)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b0" field="group" source="Modern station (gray-blue, rear)">モダン駅舎(灰青:裏)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b1" field="group" source="Modern station (gray-blue, rear)">モダン駅舎(灰青:裏)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b2" field="group" source="Modern station (gray-blue, rear)">モダン駅舎(灰青:裏)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b3" field="group" source="Modern station (gray-blue, rear)">モダン駅舎(灰青:裏)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b4" field="group" source="Modern station (gray-blue, rear)">モダン駅舎(灰青:裏)</text>
+				<text contribution="{38DCCBC7-F86F-4881-C477-7DBB6A369059}-b5" field="group" source="Modern station (gray-blue, rear)">モダン駅舎(灰青:裏)</text>
 			</locale>
 		</localizations>
 	</plug-in>

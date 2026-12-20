@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>水</title>
+		<title>Water</title>
 		<author>Tomonori Takeuchi</author>
 		<homepage>http://t-tomonori.hp.infoseek.co.jp</homepage>
 		<contribution type="land" id="{tomonori-water-land-8D86-7FD3B9B26994}">
-			<group>水</group>
-			<name>水</name>
+			<group>Water</group>
+			<name>Water</name>
 			<price>10</price>
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<sprite origin="0,0" offset="16" size="32,32">
@@ -13,22 +13,27 @@
 			</picture>
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="8520" />
 		</contribution>
 		<contribution type="land" id="{tomonori-asfa-land-8D86-7FD3B9B26994}">
-			<group>アスファルト</group>
-			<name>アスファルト</name>
+			<group>Asphalt road</group>
+			<name>Asphalt road</name>
 			<price>10000</price>
 			<class name="freetrain.contributions.land.StaticLandBuilder" />
 			<sprite origin="0,0" offset="16" size="32,32">
 				<picture src="asfa.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="81" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Tomonori Takeuchi">竹内 智紀</text>
+				<text field="title" source="Water">水</text>
+				<text contribution="{tomonori-water-land-8D86-7FD3B9B26994}" field="name" source="Water">水</text>
+				<text contribution="{tomonori-water-land-8D86-7FD3B9B26994}" field="group" source="Water">水</text>
+				<text contribution="{tomonori-asfa-land-8D86-7FD3B9B26994}" field="name" source="Asphalt road">アスファルト</text>
+				<text contribution="{tomonori-asfa-land-8D86-7FD3B9B26994}" field="group" source="Asphalt road">アスファルト</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>門司港駅</title>
+		<title>Mojiko Station</title>
 		<author>Hermes</author>
 		<homepage>nothing</homepage>
 		<contribution type="picture" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1F001}">
@@ -10,7 +10,7 @@
 			<price>30000000</price>
 			<height>2</height>
 			<operationCost>600000</operationCost>
-			<group>門司港駅</group>
+			<group>Mojiko Station</group>
 			<size>1,4</size>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1F001}" />
@@ -21,11 +21,18 @@
 			<price>30000000</price>
 			<height>2</height>
 			<operationCost>600000</operationCost>
-			<group>門司港駅</group>
+			<group>Mojiko Station</group>
 			<size>4,1</size>
 			<sprite origin="80,0" offset="48">
 				<picture ref="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1F001}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Mojiko Station">門司港駅</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1F000}-0" field="group" source="Mojiko Station">門司港駅</text>
+				<text contribution="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1F000}-1" field="group" source="Mojiko Station">門司港駅</text>
+			</locale>
+		</localizations>
 	</plug-in>

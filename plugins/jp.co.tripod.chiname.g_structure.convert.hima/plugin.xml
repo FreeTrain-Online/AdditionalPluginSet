@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>一戸建てセット</title>
+		<title>Detached House Set</title>
 		<author>Hima</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.hima" />
@@ -79,6 +79,7 @@
 				<text contribution="{8B0106A0-64A4-4680-B258-232B1A5E0B0E}-gs" field="group" source="Detached house">一戸建て</text>
 				<text contribution="{982E924F-BA22-4ace-A71C-4523719A8444}-gs" field="group" source="Detached house">一戸建て</text>
 				<text contribution="{F193C000-DFEB-4588-B658-D11CD80C39D5}-gs" field="group" source="Detached house">一戸建て</text>
+				<text field="title" source="Detached House Set">一戸建てセット</text>
 			</locale>
 		</localizations>
 	</plug-in>

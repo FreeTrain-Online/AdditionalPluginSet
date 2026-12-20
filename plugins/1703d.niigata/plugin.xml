@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Niigata Rolling Stock Set</title>
-		<author>Ichii</author>
+		<author>Itchy</author>
 		<homepage />
 		<!-- 115系新潟色 先頭車-->
 		<contribution type="trainCar" id="{CyberExpress1703d-115niigataold}-h">
@@ -203,9 +203,9 @@
 		<contribution type="train" id="{CyberExpress1703d-kiha40n}">
 			<company>JR East</company>
 			<type>KiHa 40</type>
-			<name>新潟色</name>
-			<author>Ichii</author>
-			<description>磐越西線や羽越本線、米坂線を走るキハ40系列です。</description>
+			<name>Niigata Livery</name>
+			<author>Itchy</author>
+			<description>KiHa 40 family diesel railcars operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>100</amenity>
@@ -218,9 +218,9 @@
 		<contribution type="train" id="{CyberExpress1703d-kiha40n2}">
 			<company>JR East</company>
 			<type>KiHa 40</type>
-			<name>新 新潟色</name>
-			<author>Ichii</author>
-			<description>磐越西線や羽越本線、米坂線を走るキハ40系列です。</description>
+			<name>New Niigata Livery</name>
+			<author>Itchy</author>
+			<description>KiHa 40 family diesel railcars operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -233,9 +233,9 @@
 		<contribution type="train" id="{CyberExpress1703d-kiha52n}">
 			<company>JR East</company>
 			<type>KiHa 52</type>
-			<name>新潟色</name>
-			<author>Ichii</author>
-			<description>磐越西線や羽越本線、米坂線を走るキハ52形です。</description>
+			<name>Niigata Livery</name>
+			<author>Itchy</author>
+			<description>KiHa 52 diesel railcars operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -248,9 +248,9 @@
 		<contribution type="train" id="{CyberExpress1703d-kiha52k}">
 			<company>JR East</company>
 			<type>KiHa 52</type>
-			<name>国鉄色</name>
-			<author>Ichii</author>
-			<description>磐越西線や羽越本線、米坂線を走るキハ52形です。</description>
+			<name>JNR Livery</name>
+			<author>Itchy</author>
+			<description>KiHa 52 diesel railcars operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -262,10 +262,10 @@
 		</contribution>
 		<contribution type="train" id="{CyberExpress1703d-niigata-kiha}">
 			<company>JR East</company>
-			<type>キハ40形・キハ52形</type>
-			<name>新潟色混結</name>
-			<author>Ichii</author>
-			<description>5両まで可能。磐越西線や羽越本線、米坂線を走る車両です。雑多な混結が日常的に行われています。</description>
+			<type>KiHa 40 / KiHa 52</type>
+			<name>Niigata Livery Mixed Formation</name>
+			<author>Itchy</author>
+			<description>Up to 5 cars. Rolling stock operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line, where varied mixed formations are operated daily.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -287,9 +287,9 @@
 		<contribution type="train" id="{CyberExpress1703d-banetu}">
 			<company>JR East</company>
 			<type>C57</type>
-			<name>SLばんえつ物語号</name>
-			<author>Ichii</author>
-			<description>10両まで可能。機関車はしかしか氏のものを流用させて頂きました。</description>
+			<name>SL Ban'etsu Monogatari</name>
+			<author>Itchy</author>
+			<description>Up to 10 cars. Locomotive graphics reused with permission from Shikashika.</description>
 			<fare>550</fare>
 			<price>40000000</price>
 			<triprange>long</triprange>
@@ -317,9 +317,9 @@
 		<contribution type="train" id="{CyberExpress1703d-banetu2}">
 			<company>JR East</company>
 			<type>C57</type>
-			<name>SLばんえつ物語号(旧塗装)</name>
-			<author>Ichii</author>
-			<description>10両まで可能。機関車はしかしか氏のものを流用させて頂きました。</description>
+			<name>SL Ban'etsu Monogatari (Old Livery)</name>
+			<author>Itchy</author>
+			<description>Up to 10 cars. Locomotive graphics reused with permission from Shikashika.</description>
 			<fare>550</fare>
 			<price>40000000</price>
 			<amenity>150</amenity>
@@ -347,9 +347,9 @@
 		<contribution type="train" id="{CyberExpress1703d-115niigataold}">
 			<company>JR East</company>
 			<type>115 series</type>
-			<name>新潟色</name>
-			<author>Ichii</author>
-			<description>新潟県内で走っている115系です。</description>
+			<name>Niigata Livery</name>
+			<author>Itchy</author>
+			<description>115 series operating in Niigata Prefecture.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -364,9 +364,9 @@
 		<contribution type="train" id="{CyberExpress1703d-115niigatanew}">
 			<company>JR East</company>
 			<type>115 series</type>
-			<name>新 新潟色</name>
-			<author>Ichii</author>
-			<description>数年前に色を塗り替えられて新潟県内で走っている115系です。</description>
+			<name>New Niigata Livery</name>
+			<author>Itchy</author>
+			<description>115 series operating in Niigata Prefecture, repainted into a new livery several years ago.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
@@ -379,16 +379,16 @@
 			</composition>
 		</contribution>
 		<contribution type="train" id="{CyberExpress1703d-115niigata}">
-			<name>115系新潟色混結</name>
+			<name>115 series Niigata Livery Mixed Formation</name>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
 			<triprange>middle</triprange>
 			<speed>medium</speed>
-			<author>Ichii</author>
+			<author>Itchy</author>
 			<type>115 series</type>
 			<company>JR East</company>
-			<description>新潟色混結。7両まで編成可能。</description>
+			<description>Niigata livery mixed formation. Up to 7 cars.</description>
 			<class name="freetrain.contributions.train.PatternTrainImpl" />
 			<config>
 				<car char="A" ref="{CyberExpress1703d-115niigatanew}-h" />
@@ -409,34 +409,55 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="title" source="Niigata Rolling Stock Set">新潟車両セット</text>
-				<text field="author" source="Ichii">いっちー</text>
+				<text field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-kiha40n}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{CyberExpress1703d-kiha40n}" field="type" source="KiHa 40">キハ40形</text>
-				<text contribution="{CyberExpress1703d-kiha40n}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-kiha40n}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-kiha40n2}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{CyberExpress1703d-kiha40n2}" field="type" source="KiHa 40">キハ40形</text>
-				<text contribution="{CyberExpress1703d-kiha40n2}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-kiha40n2}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-kiha52n}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{CyberExpress1703d-kiha52n}" field="type" source="KiHa 52">キハ52形</text>
-				<text contribution="{CyberExpress1703d-kiha52n}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-kiha52n}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-kiha52k}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{CyberExpress1703d-kiha52k}" field="type" source="KiHa 52">キハ52形</text>
-				<text contribution="{CyberExpress1703d-kiha52k}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-kiha52k}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-niigata-kiha}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{CyberExpress1703d-niigata-kiha}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-niigata-kiha}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-banetu}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{CyberExpress1703d-banetu}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-banetu}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-banetu2}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{CyberExpress1703d-banetu2}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-banetu2}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-115niigataold}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{CyberExpress1703d-115niigataold}" field="type" source="115 series">115系</text>
-				<text contribution="{CyberExpress1703d-115niigataold}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-115niigataold}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-115niigatanew}" field="company" source="JR East">JR東日本</text>
 				<text contribution="{CyberExpress1703d-115niigatanew}" field="type" source="115 series">115系</text>
-				<text contribution="{CyberExpress1703d-115niigatanew}" field="author" source="Ichii">いっちー</text>
-				<text contribution="{CyberExpress1703d-115niigata}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{CyberExpress1703d-115niigatanew}" field="author" source="Itchy">いっちー</text>
+				<text contribution="{CyberExpress1703d-115niigata}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{CyberExpress1703d-115niigata}" field="type" source="115 series">115系</text>
 				<text contribution="{CyberExpress1703d-115niigata}" field="company" source="JR East">JR東日本</text>
+				<text contribution="{CyberExpress1703d-kiha40n}" field="name" source="Niigata Livery">新潟色</text>
+				<text contribution="{CyberExpress1703d-kiha40n}" field="description" source="KiHa 40 family diesel railcars operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line.">磐越西線や羽越本線、米坂線を走るキハ40系列です。</text>
+				<text contribution="{CyberExpress1703d-kiha52n}" field="name" source="Niigata Livery">新潟色</text>
+				<text contribution="{CyberExpress1703d-kiha52n}" field="description" source="KiHa 52 diesel railcars operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line.">磐越西線や羽越本線、米坂線を走るキハ52形です。</text>
+				<text contribution="{CyberExpress1703d-115niigataold}" field="name" source="Niigata Livery">新潟色</text>
+				<text contribution="{CyberExpress1703d-115niigataold}" field="description" source="115 series operating in Niigata Prefecture.">新潟県内で走っている115系です。</text>
+				<text contribution="{CyberExpress1703d-kiha40n2}" field="description" source="KiHa 40 family diesel railcars operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line.">磐越西線や羽越本線、米坂線を走るキハ40系列です。</text>
+				<text contribution="{CyberExpress1703d-kiha40n2}" field="name" source="New Niigata Livery">新 新潟色</text>
+				<text contribution="{CyberExpress1703d-115niigatanew}" field="name" source="New Niigata Livery">新 新潟色</text>
+				<text contribution="{CyberExpress1703d-115niigatanew}" field="description" source="115 series operating in Niigata Prefecture, repainted into a new livery several years ago.">数年前に色を塗り替えられて新潟県内で走っている115系です。</text>
+				<text contribution="{CyberExpress1703d-kiha52k}" field="description" source="KiHa 52 diesel railcars operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line.">磐越西線や羽越本線、米坂線を走るキハ52形です。</text>
+				<text contribution="{CyberExpress1703d-kiha52k}" field="name" source="JNR Livery">国鉄色</text>
+				<text contribution="{CyberExpress1703d-niigata-kiha}" field="name" source="Niigata Livery Mixed Formation">新潟色混結</text>
+				<text contribution="{CyberExpress1703d-niigata-kiha}" field="description" source="Up to 5 cars. Rolling stock operating on the Ban'etsu West Line, Uetsu Main Line, and Yonesaka Line, where varied mixed formations are operated daily.">5両まで可能。磐越西線や羽越本線、米坂線を走る車両です。雑多な混結が日常的に行われています。</text>
+				<text contribution="{CyberExpress1703d-niigata-kiha}" field="type" source="KiHa 40 / KiHa 52">キハ40形・キハ52形</text>
+				<text contribution="{CyberExpress1703d-banetu}" field="name" source="SL Ban'etsu Monogatari">SLばんえつ物語号</text>
+				<text contribution="{CyberExpress1703d-banetu}" field="description" source="Up to 10 cars. Locomotive graphics reused with permission from Shikashika.">10両まで可能。機関車はしかしか氏のものを流用させて頂きました。</text>
+				<text contribution="{CyberExpress1703d-banetu2}" field="description" source="Up to 10 cars. Locomotive graphics reused with permission from Shikashika.">10両まで可能。機関車はしかしか氏のものを流用させて頂きました。</text>
+				<text contribution="{CyberExpress1703d-banetu2}" field="name" source="SL Ban'etsu Monogatari (Old Livery)">SLばんえつ物語号(旧塗装)</text>
+				<text contribution="{CyberExpress1703d-115niigata}" field="name" source="115 series Niigata Livery Mixed Formation">115系新潟色混結</text>
+				<text contribution="{CyberExpress1703d-115niigata}" field="description" source="Niigata livery mixed formation. Up to 7 cars.">新潟色混結。7両まで編成可能。</text>
 			</locale>
 		</localizations>
 	</plug-in>

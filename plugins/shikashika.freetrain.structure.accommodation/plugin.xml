@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>建物(宿泊)</title>
+		<title>Buildings (Lodging)</title>
 		<!-- キャンプ場 -->
 		<contribution type="picture" id="{FreeTrain-Shika-picture-structure-camp-campsite-001}">
 			<picture src="campsite_001.png">
@@ -21,8 +21,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-tent1-001}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -37,7 +37,7 @@
 					<base>4</base>
 				</population>
 			</population>
-			<design>テント1</design>
+			<design>Tent 1</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="230,220,30" />
 			</spriteType>
@@ -65,8 +65,8 @@
 			<category byid="4120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-tent2-001}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -81,7 +81,7 @@
 					<base>8</base>
 				</population>
 			</population>
-			<design>テント2</design>
+			<design>Tent 2</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="230,220,30" />
 			</spriteType>
@@ -109,8 +109,8 @@
 			<category byid="4120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-bungalow-001}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -125,7 +125,7 @@
 					<base>12</base>
 				</population>
 			</population>
-			<design>バンガロー</design>
+			<design>Bungalow</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="94,65,41" />
 			</spriteType>
@@ -153,8 +153,8 @@
 			<category byid="4120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-cabin-001}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -169,7 +169,7 @@
 					<base>30</base>
 				</population>
 			</population>
-			<design>ケビン</design>
+			<design>Cabin</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="94,65,41" />
 			</spriteType>
@@ -213,8 +213,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-publicbathhouse-002}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -233,7 +233,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>共同浴場</design>
+			<design>Public bathhouse</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -267,8 +267,8 @@
 			<category byid="4120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-cookhouse-002}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -283,7 +283,7 @@
 					<base>20</base>
 				</population>
 			</population>
-			<design>炊事棟</design>
+			<design>Cookhouse</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -317,8 +317,8 @@
 			<category byid="4120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-campfire-002}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -333,7 +333,7 @@
 					<base>40</base>
 				</population>
 			</population>
-			<design>ファイア場</design>
+			<design>Campfire</design>
 			<sprite origin="0,64" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-camp-campsite-002}" />
 			</sprite>
@@ -349,8 +349,8 @@
 			<category byid="4120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-informationoffice-002}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -369,7 +369,7 @@
 					<base>5</base>
 				</population>
 			</population>
-			<design>管理棟</design>
+			<design>Information office</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -419,8 +419,8 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-firtree-003}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -435,7 +435,7 @@
 					<base>20</base>
 				</population>
 			</population>
-			<design>樅</design>
+			<design>Fir tree</design>
 			<sprite origin="0,0" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-camp-campsite-003}" />
 			</sprite>
@@ -451,8 +451,8 @@
 			<category byid="4120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-camp-pond-003}">
-			<group>Accommodation</group>
-			<name>Campground (1×1)</name>
+			<group>Lodging</group>
+			<name>Camp site (1×1)</name>
 			<structure>
 				<category byid="4120" />
 			</structure>
@@ -467,7 +467,7 @@
 					<base>20</base>
 				</population>
 			</population>
-			<design>池</design>
+			<design>Pond</design>
 			<sprite origin="0,32" offset="16">
 				<picture ref="{FreeTrain-Shika-picture-structure-camp-campsite-003}" />
 			</sprite>
@@ -505,8 +505,8 @@
 		</contribution>
 		<!-- 旅館(1x1) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-a}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -524,7 +524,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館A</design>
+			<design>Inn A</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -558,8 +558,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-b}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -577,7 +577,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館B</design>
+			<design>Inn B</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -611,8 +611,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-c}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -630,7 +630,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館C</design>
+			<design>Inn C</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -664,8 +664,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-d}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -683,7 +683,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館D</design>
+			<design>Inn D</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="217,197,173" />
 			</spriteType>
@@ -717,8 +717,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-a}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -736,7 +736,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館A(瓦屋根)</design>
+			<design>Inn A (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -770,8 +770,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-b}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -789,7 +789,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館B(瓦屋根)</design>
+			<design>Inn B (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -823,8 +823,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-c}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -842,7 +842,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館C(瓦屋根)</design>
+			<design>Inn C (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -876,8 +876,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-d}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -895,7 +895,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館D(瓦屋根)</design>
+			<design>Inn D (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -929,8 +929,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-e}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -948,7 +948,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館E(瓦屋根)</design>
+			<design>Inn E (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="244,234,218" />
 			</spriteType>
@@ -982,8 +982,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-f}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -1001,7 +1001,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館F(瓦屋根)</design>
+			<design>Inn F (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="244,234,218" />
 			</spriteType>
@@ -1035,8 +1035,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-g}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -1054,7 +1054,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館G(瓦屋根)</design>
+			<design>Inn G (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -1088,8 +1088,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-h}">
-			<group>Accommodation</group>
-			<name>Ryokan inn (1×1)</name>
+			<group>Lodging</group>
+			<name>Inn (1×1)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -1107,7 +1107,7 @@
 					<base>10</base>
 				</population>
 			</population>
-			<design>旅館H(瓦屋根)</design>
+			<design>Inn H (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -1142,8 +1142,8 @@
 		</contribution>
 		<!-- 旅館(2x2) -->
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-a}">
-			<group>Accommodation</group>
-			<name>旅館(2x2)</name>
+			<group>Lodging</group>
+			<name>Inn (2×2)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -1161,7 +1161,7 @@
 					<base>20</base>
 				</population>
 			</population>
-			<design>旅館A(瓦屋根)</design>
+			<design>Inn A (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -1195,8 +1195,8 @@
 			<category byid="410120" />
 		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-b}">
-			<group>Accommodation</group>
-			<name>旅館(2x2)</name>
+			<group>Lodging</group>
+			<name>Inn (2×2)</name>
 			<structure>
 				<category byid="410120" />
 			</structure>
@@ -1214,7 +1214,7 @@
 					<base>20</base>
 				</population>
 			</population>
-			<design>旅館B(瓦屋根)</design>
+			<design>Inn B (tile roof)</design>
 			<spriteType name="hueTransform">
 				<map from="*,0,0" to="204,150,97" />
 			</spriteType>
@@ -1250,52 +1250,79 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shikashika">しかしか</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-tent1-001}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-tent1-001}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-tent2-001}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-tent2-001}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-bungalow-001}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-bungalow-001}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-cabin-001}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-cabin-001}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-publicbathhouse-002}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-publicbathhouse-002}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-cookhouse-002}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-cookhouse-002}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-campfire-002}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-campfire-002}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-informationoffice-002}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-informationoffice-002}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-firtree-003}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-firtree-003}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-pond-003}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-camp-pond-003}" field="name" source="Campground (1×1)">キャンプ場(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-a}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-a}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-b}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-b}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-c}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-c}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-d}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-d}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-a}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-a}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-b}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-b}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-c}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-c}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-d}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-d}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-e}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-e}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-f}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-f}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-g}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-g}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-h}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-h}" field="name" source="Ryokan inn (1×1)">旅館(1x1)</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-a}" field="group" source="Accommodation">宿泊</text>
-				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-b}" field="group" source="Accommodation">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-tent1-001}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-tent1-001}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-tent1-001}" field="design" source="Tent 1">テント1</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-tent2-001}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-tent2-001}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-tent2-001}" field="design" source="Tent 2">テント2</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-bungalow-001}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-bungalow-001}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-bungalow-001}" field="design" source="Bungalow">バンガロー</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-cabin-001}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-cabin-001}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-cabin-001}" field="design" source="Cabin">ケビン</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-publicbathhouse-002}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-publicbathhouse-002}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-publicbathhouse-002}" field="design" source="Public bathhouse">共同浴場</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-cookhouse-002}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-cookhouse-002}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-cookhouse-002}" field="design" source="Cookhouse">炊事棟</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-campfire-002}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-campfire-002}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-campfire-002}" field="design" source="Campfire">ファイア場</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-informationoffice-002}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-informationoffice-002}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-informationoffice-002}" field="design" source="Information office">管理棟</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-firtree-003}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-firtree-003}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-firtree-003}" field="design" source="Fir tree">樅</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-pond-003}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-pond-003}" field="name" source="Camp site (1×1)">キャンプ場(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-camp-pond-003}" field="design" source="Pond">池</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-a}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-a}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-a}" field="design" source="Inn A">旅館A</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-b}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-b}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-b}" field="design" source="Inn B">旅館B</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-c}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-c}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-c}" field="design" source="Inn C">旅館C</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-d}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-d}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-001-d}" field="design" source="Inn D">旅館D</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-a}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-a}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-a}" field="design" source="Inn A (tile roof)">旅館A(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-b}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-b}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-b}" field="design" source="Inn B (tile roof)">旅館B(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-c}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-c}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-c}" field="design" source="Inn C (tile roof)">旅館C(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-d}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-d}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-002-d}" field="design" source="Inn D (tile roof)">旅館D(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-e}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-e}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-e}" field="design" source="Inn E (tile roof)">旅館E(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-f}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-f}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-f}" field="design" source="Inn F (tile roof)">旅館F(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-g}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-g}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-g}" field="design" source="Inn G (tile roof)">旅館G(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-h}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-h}" field="name" source="Inn (1×1)">旅館(1x1)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-003-h}" field="design" source="Inn H (tile roof)">旅館H(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-a}" field="group" source="Lodging">宿泊</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-b}" field="group" source="Lodging">宿泊</text>
+				<text field="title" source="Buildings (Lodging)">建物(宿泊)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-a}" field="name" source="Inn (2×2)">旅館(2x2)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-a}" field="design" source="Inn A (tile roof)">旅館A(瓦屋根)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-b}" field="name" source="Inn (2×2)">旅館(2x2)</text>
+				<text contribution="{FreeTrain-Shika-structure-structure-hotel-ryokan-004-b}" field="design" source="Inn B (tile roof)">旅館B(瓦屋根)</text>
 			</locale>
 		</localizations>
 	</plug-in>

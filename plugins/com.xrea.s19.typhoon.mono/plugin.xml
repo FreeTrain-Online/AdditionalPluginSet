@@ -6,8 +6,8 @@
 		<contribution type="road" id="{TYPHOON-MONO-ROAD-7567171D3CEF}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<style name="railballast" />
-			<name>モノレール用レール</name>
-			<description>モノレール用レール</description>
+			<name>Monorail tracks</name>
+			<description>Monorail tracks</description>
 			<picture src="road_mono.png" size="32,32" offset="16">
 		</picture>
 			<category byid="81" />
@@ -36,11 +36,11 @@
 			<base carRef="{TYPHOON-TAMATOSHI-1000-7567171D3CEF}-h" />
 		</contribution>
 		<contribution type="train" id="{TYPHOON-TAMATOSHI-1000-HENSEI-7567171D3CEF}">
-			<company>多摩都市モノレール</company>
-			<type>1000 series</type>
+			<company>Tama Toshi Monorail</company>
+			<type>1000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>多摩センターから北上し立川を超えて上北台までを結んでいる多摩都市モノレールで使用されている車両です。14編成が存在します。</description>
+			<description>Rolling stock operated on the Tama Toshi Monorail, running north from Tama-Center past Tachikawa to Kamikitadai. 14 trainsets exist.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -55,8 +55,12 @@
 			<locale lang="ja">
 				<text field="title" source="Monorail Set">モノレールせっと</text>
 				<text field="author" source="Typhoon">たいふ～ん</text>
-				<text contribution="{TYPHOON-TAMATOSHI-1000-HENSEI-7567171D3CEF}" field="type" source="1000 series">1000系</text>
+				<text contribution="{TYPHOON-TAMATOSHI-1000-HENSEI-7567171D3CEF}" field="type" source="1000 Series">1000系</text>
 				<text contribution="{TYPHOON-TAMATOSHI-1000-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
+				<text contribution="{TYPHOON-MONO-ROAD-7567171D3CEF}" field="name" source="Monorail tracks">モノレール用レール</text>
+				<text contribution="{TYPHOON-MONO-ROAD-7567171D3CEF}" field="description" source="Monorail tracks">モノレール用レール</text>
+				<text contribution="{TYPHOON-TAMATOSHI-1000-HENSEI-7567171D3CEF}" field="description" source="Rolling stock operated on the Tama Toshi Monorail, running north from Tama-Center past Tachikawa to Kamikitadai. 14 trainsets exist.">多摩センターから北上し立川を超えて上北台までを結んでいる多摩都市モノレールで使用されている車両です。14編成が存在します。</text>
+				<text contribution="{TYPHOON-TAMATOSHI-1000-HENSEI-7567171D3CEF}" field="company" source="Tama Toshi Monorail">多摩都市モノレール</text>
 			</locale>
 		</localizations>
 	</plug-in>

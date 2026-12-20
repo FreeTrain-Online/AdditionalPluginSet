@@ -13,11 +13,10 @@
 		</contribution>
 		<contribution type="train" id="{kiha200-kyushu-ibusuki-kashii-200309301100}">
 			<company>JR Kyushu</company>
-			<type>KiHa 200 series</type>
-			<name>香椎線/指宿枕崎線</name>
+			<type>KiHa 200 Series</type>
+			<name>Kashii Line / Ibusuki-Makurazaki Line</name>
 			<author>iwasaki</author>
-			<description>九州で走っている、気動車です。
-		</description>
+			<description>Diesel railcar operating in Kyushu.</description>
 			<fare>500</fare>
 			<triprange>middle</triprange>
 			<price>35000000</price>
@@ -54,12 +53,10 @@
 		</contribution>
 		<contribution type="train" id="{4E5FD73B-4F93-49f4-9FE8-9E8AE5FE2127}">
 			<company>JR Kyushu</company>
-			<type>485 series</type>
-			<name>前面ボンネット無・みどり、かもめ等</name>
+			<type>485 Series</type>
+			<name>No Front Bonnet; Midori, Kamome, etc.</name>
 			<author>Hima</author>
-			<description>
-昭和43年に登場した交直両用特急電車。登場以来数々の特急の代名詞となった。赤くなってみたり緑になってみたりしている。
-		</description>
+			<description>Dual-voltage (AC/DC) limited express electric train introduced in 1968. Became synonymous with numerous limited express services since its debut. Has been painted red, green, and other colors.</description>
 			<triprange>long</triprange>
 			<fare>750</fare>
 			<price>50000000</price>
@@ -96,15 +93,15 @@
 		</contribution>
 		<contribution type="train" id="{7E0F257B-57AF-4eda-8E9A-FE51C3734BCF}">
 			<company>JR Kyushu</company>
-			<type>415 series</type>
-			<name>標準色</name>
+			<type>415 Series</type>
+			<name>Standard Colors</name>
 			<author>Min</author>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>95</amenity>
 			<triprange>middle</triprange>
 			<speed>medium</speed>
-			<description>主に鹿児島本線を走る電車。交直流区間を走ることができるので、下関方面乗り入れに使われる。</description>
+			<description>Electric train operating mainly on the Kagoshima Main Line. Capable of running on both AC and DC sections, it is used for through services toward Shimonoseki.</description>
 			<speed>medium</speed>
 			<composition>
 				<head carRef="{7E0F257B-57AF-4eda-8E9A-FE51C3734BCF}-h" />
@@ -137,11 +134,11 @@
 		</contribution>
 		<contribution type="train" id="{23CAB2B9-D540-456f-B02F-671BC2ED03A5}">
 			<company>JR Kyushu</company>
-			<type>811 series</type>
-			<name>基本色</name>
+			<type>811 Series</type>
+			<name>Base Colors</name>
 			<author>Min</author>
 			<speed>medium</speed>
-			<description>主に福岡地区で活躍する通勤電車。４両で構成される。</description>
+			<description>Commuter train operating mainly in the Fukuoka area. Operates in 4-car formations.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -178,11 +175,11 @@
 		</contribution>
 		<contribution type="train" id="{B8FF8145-9108-4165-BBD5-46B647D75E2B}">
 			<company>JR Kyushu</company>
-			<type>813 series</type>
-			<name>基本色</name>
+			<type>813 Series</type>
+			<name>Base Colors</name>
 			<author>Min</author>
 			<speed>medium</speed>
-			<description>主に福岡・大分・長崎地区で活躍する通勤電車。2両若しくは3両で構成される。</description>
+			<description>Commuter train operating mainly in the Fukuoka, Oita, and Nagasaki areas. Operates in 2- or 3-car formations.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -219,12 +216,12 @@
 		</contribution>
 		<contribution type="train" id="{973A230D-8289-440d-800C-81464AB0FE2A}">
 			<company>JR Kyushu</company>
-			<type>キハ　71系</type>
-			<name>ゆふいんの森</name>
+			<type>KiHa 71 Series</type>
+			<name>Yufuin-no-Mori</name>
 			<author>Kigami</author>
 			<speed>medium</speed>
-			<description>博多～由布院～別府を結ぶ観光特急。４両編成１日２往復。
-ほぼ毎日運行されているのに季節列車扱いで、車内には鉄道車両としては珍しく木材が使われている暖かみのある車両です。</description>
+			<description>Sightseeing limited express linking Hakata, Yufuin, and Beppu, running two round trips daily in a 4-car formation.
+Although it runs nearly every day, it is classified as a seasonal train, and features a warm interior unusually finished with wood for a railway car.</description>
 			<fare>800</fare>
 			<price>55000000</price>
 			<amenity>130</amenity>
@@ -238,22 +235,36 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{kiha200-kyushu-ibusuki-kashii-200309301100}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{kiha200-kyushu-ibusuki-kashii-200309301100}" field="type" source="KiHa 200 series">キハ200系</text>
+				<text contribution="{kiha200-kyushu-ibusuki-kashii-200309301100}" field="type" source="KiHa 200 Series">キハ200系</text>
 				<text contribution="{kiha200-kyushu-ibusuki-kashii-200309301100}" field="author" source="iwasaki">iwasakiさん</text>
 				<text contribution="{4E5FD73B-4F93-49f4-9FE8-9E8AE5FE2127}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{4E5FD73B-4F93-49f4-9FE8-9E8AE5FE2127}" field="type" source="485 series">485系</text>
+				<text contribution="{4E5FD73B-4F93-49f4-9FE8-9E8AE5FE2127}" field="type" source="485 Series">485系</text>
 				<text contribution="{4E5FD73B-4F93-49f4-9FE8-9E8AE5FE2127}" field="author" source="Hima">暇</text>
 				<text contribution="{7E0F257B-57AF-4eda-8E9A-FE51C3734BCF}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{7E0F257B-57AF-4eda-8E9A-FE51C3734BCF}" field="type" source="415 series">415系</text>
+				<text contribution="{7E0F257B-57AF-4eda-8E9A-FE51C3734BCF}" field="type" source="415 Series">415系</text>
 				<text contribution="{7E0F257B-57AF-4eda-8E9A-FE51C3734BCF}" field="author" source="Min">Minさん</text>
 				<text contribution="{23CAB2B9-D540-456f-B02F-671BC2ED03A5}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{23CAB2B9-D540-456f-B02F-671BC2ED03A5}" field="type" source="811 series">811系</text>
+				<text contribution="{23CAB2B9-D540-456f-B02F-671BC2ED03A5}" field="type" source="811 Series">811系</text>
 				<text contribution="{23CAB2B9-D540-456f-B02F-671BC2ED03A5}" field="author" source="Min">Minさん</text>
 				<text contribution="{B8FF8145-9108-4165-BBD5-46B647D75E2B}" field="company" source="JR Kyushu">JR九州</text>
-				<text contribution="{B8FF8145-9108-4165-BBD5-46B647D75E2B}" field="type" source="813 series">813系</text>
+				<text contribution="{B8FF8145-9108-4165-BBD5-46B647D75E2B}" field="type" source="813 Series">813系</text>
 				<text contribution="{B8FF8145-9108-4165-BBD5-46B647D75E2B}" field="author" source="Min">Minさん</text>
 				<text contribution="{973A230D-8289-440d-800C-81464AB0FE2A}" field="company" source="JR Kyushu">JR九州</text>
 				<text contribution="{973A230D-8289-440d-800C-81464AB0FE2A}" field="author" source="Kigami">きがみさん</text>
+				<text contribution="{7E0F257B-57AF-4eda-8E9A-FE51C3734BCF}" field="name" source="Standard Colors">標準色</text>
+				<text contribution="{7E0F257B-57AF-4eda-8E9A-FE51C3734BCF}" field="description" source="Electric train operating mainly on the Kagoshima Main Line. Capable of running on both AC and DC sections, it is used for through services toward Shimonoseki.">主に鹿児島本線を走る電車。交直流区間を走ることができるので、下関方面乗り入れに使われる。</text>
+				<text contribution="{kiha200-kyushu-ibusuki-kashii-200309301100}" field="name" source="Kashii Line / Ibusuki-Makurazaki Line">香椎線/指宿枕崎線</text>
+				<text contribution="{kiha200-kyushu-ibusuki-kashii-200309301100}" field="description" source="Diesel railcar operating in Kyushu.">九州で走っている、気動車です。</text>
+				<text contribution="{4E5FD73B-4F93-49f4-9FE8-9E8AE5FE2127}" field="name" source="No Front Bonnet; Midori, Kamome, etc.">前面ボンネット無・みどり、かもめ等</text>
+				<text contribution="{4E5FD73B-4F93-49f4-9FE8-9E8AE5FE2127}" field="description" source="Dual-voltage (AC/DC) limited express electric train introduced in 1968. Became synonymous with numerous limited express services since its debut. Has been painted red, green, and other colors.">昭和43年に登場した交直両用特急電車。登場以来数々の特急の代名詞となった。赤くなってみたり緑になってみたりしている。</text>
+				<text contribution="{23CAB2B9-D540-456f-B02F-671BC2ED03A5}" field="name" source="Base Colors">基本色</text>
+				<text contribution="{23CAB2B9-D540-456f-B02F-671BC2ED03A5}" field="description" source="Commuter train operating mainly in the Fukuoka area. Operates in 4-car formations.">主に福岡地区で活躍する通勤電車。４両で構成される。</text>
+				<text contribution="{B8FF8145-9108-4165-BBD5-46B647D75E2B}" field="name" source="Base Colors">基本色</text>
+				<text contribution="{B8FF8145-9108-4165-BBD5-46B647D75E2B}" field="description" source="Commuter train operating mainly in the Fukuoka, Oita, and Nagasaki areas. Operates in 2- or 3-car formations.">主に福岡・大分・長崎地区で活躍する通勤電車。2両若しくは3両で構成される。</text>
+				<text contribution="{973A230D-8289-440d-800C-81464AB0FE2A}" field="name" source="Yufuin-no-Mori">ゆふいんの森</text>
+				<text contribution="{973A230D-8289-440d-800C-81464AB0FE2A}" field="description" source="Sightseeing limited express linking Hakata, Yufuin, and Beppu, running two round trips daily in a 4-car formation.&#10;Although it runs nearly every day, it is classified as a seasonal train, and features a warm interior unusually finished with wood for a railway car.">博多～由布院～別府を結ぶ観光特急。４両編成１日２往復。
+ほぼ毎日運行されているのに季節列車扱いで、車内には鉄道車両としては珍しく木材が使われている暖かみのある車両です。</text>
+				<text contribution="{973A230D-8289-440d-800C-81464AB0FE2A}" field="type" source="KiHa 71 Series">キハ　71系</text>
 			</locale>
 		</localizations>
 	</plug-in>

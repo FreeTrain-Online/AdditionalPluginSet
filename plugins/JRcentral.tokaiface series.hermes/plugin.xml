@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>JR東海車両セット</title>
+    <title>JR Central Rolling Stock Set</title>
     <author>Hermes</author>
     <homepage>nothing</homepage>
     <!-- kumoha313 -->
@@ -211,10 +211,9 @@
     <contribution type="train" id="{1CDCD81D-8368-4CBC-HERM-0B1FD3131600}">
       <company>JR Central</company>
       <type>313-1600 series</type>
-      <name>東海色</name>
+      <name>Tokai Livery</name>
       <author>Hermes</author>
-      <description>JR東海によって1998年から投入が開始された近郊型車両です。
-        </description>
+      <description>A suburban train introduced by JR Central starting in 1998.</description>
       <speed>medium</speed>
       <triprange>middle</triprange>
       <fare>500</fare>
@@ -237,10 +236,9 @@
     <contribution type="train" id="{1CDCD81D-8368-4CBC-HERM-0B1FD3138000}">
       <company>JR Central</company>
       <type>313-8000 series</type>
-      <name>東海色</name>
+      <name>Tokai Livery</name>
       <author>Hermes</author>
-      <description>JR東海によって1999年から投入が開始された近郊型車両です。
-        </description>
+      <description>A suburban train introduced by JR Central starting in 1999.</description>
       <speed>medium</speed>
       <triprange>middle</triprange>
       <fare>550</fare>
@@ -262,8 +260,7 @@
       <type>373 series</type>
       <name />
       <author>Hermes</author>
-      <description>JR東海によって1995年から投入が開始された特急型車両です。
-        </description>
+      <description>A limited express train introduced by JR Central starting in 1995.</description>
       <speed>medium</speed>
       <triprange>long</triprange>
       <fare>700</fare>
@@ -284,8 +281,7 @@
       <type>383 series</type>
       <name />
       <author>Hermes</author>
-      <description>JR東海によって1996年から投入が開始された特急型車両です。
-        </description>
+      <description>A limited express train introduced by JR Central starting in 1996.</description>
       <speed>medium</speed>
       <fare>800</fare>
       <triprange>long</triprange>
@@ -310,10 +306,9 @@
     <contribution type="train" id="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC48}">
       <company>JR Central</company>
       <type>KiHa 48</type>
-      <name>東海色</name>
+      <name>Tokai Livery</name>
       <author>hermes</author>
-      <description>JR東海の非電化区間で力走するキハ48形です。
-　　　　</description>
+      <description>The KiHa 48 running strongly on JR Central's non-electrified lines.</description>
       <speed>slow</speed>
       <fare>500</fare>
       <price>35000000</price>
@@ -333,10 +328,9 @@
     <contribution type="train" id="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC65}">
       <company>JR Central</company>
       <type>KiHa 65</type>
-      <name>東海色</name>
+      <name>Tokai Livery</name>
       <author>hermes</author>
-      <description>JR東海の非電化区間で走行するキハ65形です。
-　　　　</description>
+      <description>The KiHa 65 operating on JR Central's non-electrified lines.</description>
       <speed>slow</speed>
       <triprange>middle</triprange>
       <fare>500</fare>
@@ -367,6 +361,17 @@
         <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC48}" field="type" source="KiHa 48">キハ48形</text>
         <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC65}" field="company" source="JR Central">JR東海</text>
         <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC65}" field="type" source="KiHa 65">キハ65形</text>
+        <text field="title" source="JR Central Rolling Stock Set">JR東海車両セット</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0B1FD3131600}" field="name" source="Tokai Livery">東海色</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0B1FD3131600}" field="description" source="A suburban train introduced by JR Central starting in 1998.">JR東海によって1998年から投入が開始された近郊型車両です。</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0B1FD3138000}" field="name" source="Tokai Livery">東海色</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0B1FD3138000}" field="description" source="A suburban train introduced by JR Central starting in 1999.">JR東海によって1999年から投入が開始された近郊型車両です。</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC48}" field="name" source="Tokai Livery">東海色</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC48}" field="description" source="The KiHa 48 running strongly on JR Central's non-electrified lines.">JR東海の非電化区間で力走するキハ48形です。</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC65}" field="name" source="Tokai Livery">東海色</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0F1BD000DC65}" field="description" source="The KiHa 65 operating on JR Central's non-electrified lines.">JR東海の非電化区間で走行するキハ65形です。</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0B1FD3730000}" field="description" source="A limited express train introduced by JR Central starting in 1995.">JR東海によって1995年から投入が開始された特急型車両です。</text>
+        <text contribution="{1CDCD81D-8368-4CBC-HERM-0B1FD3830000}" field="description" source="A limited express train introduced by JR Central starting in 1996.">JR東海によって1996年から投入が開始された特急型車両です。</text>
       </locale>
     </localizations>
   </plug-in>

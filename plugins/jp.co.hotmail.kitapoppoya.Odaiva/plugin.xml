@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>お台場行きパック+おまけ</title>
+    <title>Bound for Odaiba Pack + Bonus</title>
     <author>Kita no Kisha-ya</author>
     <homepage />
     <!-- 70-000系先頭車 -->
@@ -73,12 +73,11 @@
       <seatedcapacity>58</seatedcapacity>
     </contribution>
     <contribution type="train" id="{757F660D-9BC9-48E4-9E1F-9-TWR70000-W}">
-      <company>東京臨海高速鉄道</company>
-      <type>70-000系</type>
-      <name>りんかい線</name>
+      <company>Tokyo Waterfront Area Rapid Transit</company>
+      <type>70-000 series</type>
+      <name>Rinkai Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>大崎と新木場を結ぶりんかい線の車両。209系ベースで、2003年度より埼京線への乗り入れを行っている。
-</description>
+      <description>Rolling stock for the Rinkai Line linking Osaki and Shin-Kiba. Based on the 209 series, it has operated through services onto the Saikyo Line since FY2003.</description>
       <fare>400</fare>
       <price>28000000</price>
       <amenity>100</amenity>
@@ -91,11 +90,11 @@
       </composition>
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-YURI7000}">
-      <company>東京臨海新交通</company>
+      <company>Tokyo Waterfront New Transit</company>
       <type>7000 series</type>
-      <name>臨海線</name>
+      <name>Waterfront Line</name>
       <author>Kita no Kisha-ya</author>
-      <description>ゆりかもめの愛称でおなじみの新交通システム。半ボクセル車両なので実車同様の編成にするなら3両となります。</description>
+      <description>Automated guideway transit system familiarly nicknamed "Yurikamome." Because these are half-tile cars, a 3-car formation matches the real-life train length.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -107,11 +106,11 @@
       </composition>
     </contribution>
     <contribution type="train" id="{57644AE6-7FFA-A231-8FE0-75-TONERI300}">
-      <company>新交通日暮里・舎人線</company>
+      <company>New Transit Nippori-Toneri Line</company>
       <type>300 series</type>
-      <name>日暮里・舎人ライナー</name>
+      <name>Nippori-Toneri Liner</name>
       <author>Kita no Kisha-ya</author>
-      <description>東京都北部の新しい新交通システム路線の車両。ちなみに実車が奇数両編成なのに対し偶数両しか再現不可なのは仕様ですｗ</description>
+      <description>Rolling stock for the new automated guideway transit line in northern Tokyo. By the way, only even-numbered car formations can be recreated even though the real train has an odd number of cars—that's by design, haha.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -130,6 +129,17 @@
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-YURI7000}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TONERI300}" field="type" source="300 series">300系</text>
         <text contribution="{57644AE6-7FFA-A231-8FE0-75-TONERI300}" field="author" source="Kita no Kisha-ya">北の汽車屋</text>
+        <text field="title" source="Bound for Odaiba Pack + Bonus">お台場行きパック+おまけ</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TWR70000-W}" field="name" source="Rinkai Line">りんかい線</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TWR70000-W}" field="description" source="Rolling stock for the Rinkai Line linking Osaki and Shin-Kiba. Based on the 209 series, it has operated through services onto the Saikyo Line since FY2003.">大崎と新木場を結ぶりんかい線の車両。209系ベースで、2003年度より埼京線への乗り入れを行っている。</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TWR70000-W}" field="company" source="Tokyo Waterfront Area Rapid Transit">東京臨海高速鉄道</text>
+        <text contribution="{757F660D-9BC9-48E4-9E1F-9-TWR70000-W}" field="type" source="70-000 series">70-000系</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-YURI7000}" field="name" source="Waterfront Line">臨海線</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-YURI7000}" field="description" source='Automated guideway transit system familiarly nicknamed "Yurikamome." Because these are half-tile cars, a 3-car formation matches the real-life train length.'>ゆりかもめの愛称でおなじみの新交通システム。半ボクセル車両なので実車同様の編成にするなら3両となります。</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-YURI7000}" field="company" source="Tokyo Waterfront New Transit">東京臨海新交通</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TONERI300}" field="name" source="Nippori-Toneri Liner">日暮里・舎人ライナー</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TONERI300}" field="description" source="Rolling stock for the new automated guideway transit line in northern Tokyo. By the way, only even-numbered car formations can be recreated even though the real train has an odd number of cars—that's by design, haha.">東京都北部の新しい新交通システム路線の車両。ちなみに実車が奇数両編成なのに対し偶数両しか再現不可なのは仕様ですｗ</text>
+        <text contribution="{57644AE6-7FFA-A231-8FE0-75-TONERI300}" field="company" source="New Transit Nippori-Toneri Line">新交通日暮里・舎人線</text>
       </locale>
     </localizations>
   </plug-in>

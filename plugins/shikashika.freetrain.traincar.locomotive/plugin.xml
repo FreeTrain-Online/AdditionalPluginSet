@@ -2,7 +2,7 @@
 <plug-in>
 		<author>Shikashika</author>
 		<homepage>http://shikashika.hp.infoseek.co.jp/</homepage>
-		<title>車輌(機関車:旧国鉄及びJR各社) / 蒸気機関車 / 電気機関車 / 旧形電機 / 直流用電気機関車 / 交流用電気機関車 / 交流･交直両用電気機関車 / ディーゼル機関車</title>
+		<title>Rolling Stock (Locomotives: Former JNR &amp; JR Companies) / Steam Locomotives / Electric Locomotives / Classic Electric Locomotives / DC Electric Locomotives / AC Electric Locomotives / AC &amp; Dual-Voltage Electric Locomotives / Diesel Locomotives</title>
 		<!-- 蒸気機関車 C57機関車 -->
 		<!-- イメージ画像定義 -->
 		<contribution type="picture" id="{FreeTrain-Shika-SteamLocomotive-picture-C571}">
@@ -3540,6 +3540,7 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shikashika">しかしか</text>
+				<text field="title" source="Rolling Stock (Locomotives: Former JNR &amp; JR Companies) / Steam Locomotives / Electric Locomotives / Classic Electric Locomotives / DC Electric Locomotives / AC Electric Locomotives / AC &amp; Dual-Voltage Electric Locomotives / Diesel Locomotives">車輌(機関車:旧国鉄及びJR各社) / 蒸気機関車 / 電気機関車 / 旧形電機 / 直流用電気機関車 / 交流用電気機関車 / 交流･交直両用電気機関車 / ディーゼル機関車</text>
 			</locale>
 		</localizations>
 	</plug-in>

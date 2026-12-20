@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>相模鉄道プラグイン</title>
+		<title>Sagami Railway Plugin</title>
 		<author>Mumei no Hito</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<!-- 10000系 -->
@@ -12,10 +12,10 @@
 		</contribution>
 		<contribution type="train" id="{0405302000}ljkyl5xldjgul32">
 			<company>Sagami Railway</company>
-			<type>10000 series</type>
-			<name>10000 series</name>
-			<author>相鉄</author>
-			<description>相模鉄道の最新型車輌JR東日本のE231を基本にして作られた   </description>
+			<type>10000 Series</type>
+			<name>10000 Series</name>
+			<author>Sotetsu</author>
+			<description>Sagami Railway's latest train, based on JR East's E231 series.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -33,10 +33,10 @@
 		</contribution>
 		<contribution type="train" id="{0406022228}lja8953jgul32">
 			<company>Sagami Railway</company>
-			<type>5000 series</type>
-			<name>5000 series</name>
-			<author>ホリデー快速相鉄線</author>
-			<description>相模鉄道初の新造車。VVVFインバーター制御に改造された</description>
+			<type>5000 Series</type>
+			<name>5000 Series</name>
+			<author>Holiday Rapid Sotetsu Line</author>
+			<description>Sagami Railway's first newly built train. Later converted to VVVF inverter control.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -49,11 +49,16 @@
 			<locale lang="ja">
 				<text field="author" source="Mumei no Hito">無名の人</text>
 				<text contribution="{0405302000}ljkyl5xldjgul32" field="company" source="Sagami Railway">相模鉄道</text>
-				<text contribution="{0405302000}ljkyl5xldjgul32" field="type" source="10000 series">10000系</text>
-				<text contribution="{0405302000}ljkyl5xldjgul32" field="name" source="10000 series">10000系</text>
+				<text contribution="{0405302000}ljkyl5xldjgul32" field="type" source="10000 Series">10000系</text>
+				<text contribution="{0405302000}ljkyl5xldjgul32" field="name" source="10000 Series">10000系</text>
 				<text contribution="{0406022228}lja8953jgul32" field="company" source="Sagami Railway">相模鉄道</text>
-				<text contribution="{0406022228}lja8953jgul32" field="type" source="5000 series">5000系</text>
-				<text contribution="{0406022228}lja8953jgul32" field="name" source="5000 series">5000系</text>
+				<text contribution="{0406022228}lja8953jgul32" field="type" source="5000 Series">5000系</text>
+				<text contribution="{0406022228}lja8953jgul32" field="name" source="5000 Series">5000系</text>
+				<text field="title" source="Sagami Railway Plugin">相模鉄道プラグイン</text>
+				<text contribution="{0405302000}ljkyl5xldjgul32" field="description" source="Sagami Railway's latest train, based on JR East's E231 series.">相模鉄道の最新型車輌JR東日本のE231を基本にして作られた</text>
+				<text contribution="{0405302000}ljkyl5xldjgul32" field="author" source="Sotetsu">相鉄</text>
+				<text contribution="{0406022228}lja8953jgul32" field="description" source="Sagami Railway's first newly built train. Later converted to VVVF inverter control.">相模鉄道初の新造車。VVVFインバーター制御に改造された</text>
+				<text contribution="{0406022228}lja8953jgul32" field="author" source="Holiday Rapid Sotetsu Line">ホリデー快速相鉄線</text>
 			</locale>
 		</localizations>
 	</plug-in>

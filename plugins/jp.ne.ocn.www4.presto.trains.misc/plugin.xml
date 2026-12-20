@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両プラグイン by HITNO その他</title>
+		<title>Train Plugin by Hinoto, misc</title>
 		<homepage>http://www4.ocn.ne.jp/~presto/ft/</homepage>
 		<author>Hinoto</author>
 		<!-- 帝都高速交通営団　改め　東京地下鉄 -->
@@ -30,8 +30,8 @@
 		</contribution>
 		<contribution type="train" id="{E34523C0-5447-11D8-968B-444553540000-titech-eidan9000}">
 			<company>Teito Rapid Transit Authority</company>
-			<type>9000 series</type>
-			<name>南北線</name>
+			<type>9000 Series</type>
+			<name>Namboku Line</name>
 			<author>Hinoto</author>
 			<description />
 			<fare>400</fare>
@@ -70,8 +70,8 @@
 		</contribution>
 		<contribution type="train" id="{E34523C0-5447-11D8-968B-444553540001-titech-eidan08}">
 			<company>Teito Rapid Transit Authority</company>
-			<type>08 series</type>
-			<name>半蔵門線</name>
+			<type>08 Series</type>
+			<name>Hanzomon Line</name>
 			<author>Hinoto</author>
 			<description />
 			<fare>400</fare>
@@ -110,8 +110,8 @@
 		</contribution>
 		<contribution type="train" id="{E34523C0-5447-11D8-968B-444553540002-titech-eidan05n}">
 			<company>Teito Rapid Transit Authority</company>
-			<type>05 series</type>
-			<name>東西線</name>
+			<type>05 Series</type>
+			<name>Tozai Line</name>
 			<author>Hinoto</author>
 			<description />
 			<fare>400</fare>
@@ -141,13 +141,11 @@
 			<base carRef="{E34523C0-5447-11D8-968B-444553540003-titech-mlrv1000}-h" />
 		</contribution>
 		<contribution type="train" id="{E34523C0-5447-11D8-968B-444553540003-titech-mlrv1000}">
-			<company>万葉線</company>
+			<company>Manyosen</company>
 			<type>MLRV1000</type>
 			<name />
 			<author>Hinoto</author>
-			<description>加越能鉄道を引き継いだ第三セクター万葉線のMLRV1000形は2003年12月に登場した超低床電車です。
-			基本的な部分は岡山電軌のMOMOと共通ですが、真っ赤な車体が印象的です。
-			ちなみにデザインは工業デザイナーの佐藤康三氏によるものです。</description>
+			<description>The MLRV1000 series of Manyosen, a third-sector railway that took over from Kaetsuno Railway, is an ultra-low-floor tram introduced in December 2003. While its basic structure is shared with Okayama Electric Tramway's MOMO, its vivid red body leaves a strong impression. Incidentally, it was designed by industrial designer Kozo Sato.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>110</amenity>
@@ -178,8 +176,8 @@
 			<seatedcapacity>56</seatedcapacity>
 		</contribution>
 		<contribution type="train" id="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha300}">
-			<company>Kantō Railway</company>
-			<type>キハ300</type>
+			<company>Kanto Railway</company>
+			<type>KiHa 300</type>
 			<name />
 			<author>Hinoto</author>
 			<description />
@@ -193,9 +191,9 @@
 			</composition>
 		</contribution>
 		<contribution type="train" id="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha100-jt}">
-			<company>Kantō Railway</company>
-			<type>キハ100</type>
-			<name>常総筑波鉄道色</name>
+			<company>Kanto Railway</company>
+			<type>KiHa 100</type>
+			<name>Joso Tsukuba Railway Colors</name>
 			<author>Hinoto</author>
 			<description />
 			<fare>400</fare>
@@ -210,13 +208,24 @@
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{E34523C0-5447-11D8-968B-444553540000-titech-eidan9000}" field="company" source="Teito Rapid Transit Authority">帝都高速度交通営団</text>
-				<text contribution="{E34523C0-5447-11D8-968B-444553540000-titech-eidan9000}" field="type" source="9000 series">9000系</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540000-titech-eidan9000}" field="type" source="9000 Series">9000系</text>
 				<text contribution="{E34523C0-5447-11D8-968B-444553540001-titech-eidan08}" field="company" source="Teito Rapid Transit Authority">帝都高速度交通営団</text>
-				<text contribution="{E34523C0-5447-11D8-968B-444553540001-titech-eidan08}" field="type" source="08 series">08系</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540001-titech-eidan08}" field="type" source="08 Series">08系</text>
 				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-eidan05n}" field="company" source="Teito Rapid Transit Authority">帝都高速度交通営団</text>
-				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-eidan05n}" field="type" source="05 series">05系</text>
-				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha300}" field="company" source="Kantō Railway">関東鉄道</text>
-				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha100-jt}" field="company" source="Kantō Railway">関東鉄道</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-eidan05n}" field="type" source="05 Series">05系</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha300}" field="company" source="Kanto Railway">関東鉄道</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha100-jt}" field="company" source="Kanto Railway">関東鉄道</text>
+				<text field="title" source="Train Plugin by Hinoto, misc">車両プラグイン by HITNO その他</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540000-titech-eidan9000}" field="name" source="Namboku Line">南北線</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540001-titech-eidan08}" field="name" source="Hanzomon Line">半蔵門線</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-eidan05n}" field="name" source="Tozai Line">東西線</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540003-titech-mlrv1000}" field="description" source="The MLRV1000 series of Manyosen, a third-sector railway that took over from Kaetsuno Railway, is an ultra-low-floor tram introduced in December 2003. While its basic structure is shared with Okayama Electric Tramway's MOMO, its vivid red body leaves a strong impression. Incidentally, it was designed by industrial designer Kozo Sato.">加越能鉄道を引き継いだ第三セクター万葉線のMLRV1000形は2003年12月に登場した超低床電車です。
+			基本的な部分は岡山電軌のMOMOと共通ですが、真っ赤な車体が印象的です。
+			ちなみにデザインは工業デザイナーの佐藤康三氏によるものです。</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540003-titech-mlrv1000}" field="company" source="Manyosen">万葉線</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha300}" field="type" source="KiHa 300">キハ300</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha100-jt}" field="name" source="Joso Tsukuba Railway Colors">常総筑波鉄道色</text>
+				<text contribution="{E34523C0-5447-11D8-968B-444553540002-titech-kantetsu-kiha100-jt}" field="type" source="KiHa 100">キハ100</text>
 			</locale>
 		</localizations>
 	</plug-in>

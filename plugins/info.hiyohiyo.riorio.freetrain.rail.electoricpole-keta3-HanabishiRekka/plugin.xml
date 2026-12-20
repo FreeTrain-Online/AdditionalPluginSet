@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>架線柱タイプガーター橋</title>
-		<author>Riorio (repaint) ← Rekka Hanabishi</author>
+		<title>Overhead-Line Pole Type Girder Bridge</title>
+		<author>Riorio (repaint) ← HanabishiRekka</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<depends on="org.kohsuke.freetrain.rail.electricPole" />
 		<contribution type="picture" id="{riorio-ep-2000-9C5A-D0EA1049D28D}">
@@ -26,49 +26,49 @@
 			<picture src="keta06.png" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-3000-9C5A-D0EA1049D28D}">
-			<name>ガター橋・緑(桁)</name>
+			<name>Girder Bridge - Green (Girder)</name>
 			<sprite>
 				<picture ref="{riorio-ep-2000-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-3001-9C5A-D0EA1049D28D}">
-			<name>ガター橋・緑(中)</name>
+			<name>Girder Bridge - Green (Middle)</name>
 			<sprite>
 				<picture ref="{riorio-ep-2001-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-3002-9C5A-D0EA1049D28D}">
-			<name>ガター橋・緑(終A)</name>
+			<name>Girder Bridge - Green (End A)</name>
 			<sprite>
 				<picture ref="{riorio-ep-2002-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-3003-9C5A-D0EA1049D28D}">
-			<name>ガター橋・緑(終B)</name>
+			<name>Girder Bridge - Green (End B)</name>
 			<sprite>
 				<picture ref="{riorio-ep-2003-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-3004-9C5A-D0EA1049D28D}">
-			<name>ガター橋・緑(架線台・左)</name>
+			<name>Girder Bridge - Green (Overhead-Line Mount, Left)</name>
 			<sprite>
 				<picture ref="{riorio-ep-2004-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-3005-9C5A-D0EA1049D28D}">
-			<name>ガター橋・緑(架線台・右)</name>
+			<name>Girder Bridge - Green (Overhead-Line Mount, Right)</name>
 			<sprite>
 				<picture ref="{riorio-ep-2005-9C5A-D0EA1049D28D}" />
 			</sprite>
 			<category byid="80" />
 		</contribution>
 		<contribution type="electricPole" id="{riorio-ep-3006-9C5A-D0EA1049D28D}">
-			<name>ガター橋・緑(架線台・左右)</name>
+			<name>Girder Bridge - Green (Overhead-Line Mount, Both Sides)</name>
 			<sprite>
 				<picture ref="{riorio-ep-2006-9C5A-D0EA1049D28D}" />
 			</sprite>
@@ -76,7 +76,15 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio (repaint) ← Rekka Hanabishi">りおりお色替え←花菱烈火</text>
+				<text field="author" source="Riorio (repaint) ← HanabishiRekka">りおりお色替え←花菱烈火</text>
+				<text field="title" source="Overhead-Line Pole Type Girder Bridge">架線柱タイプガーター橋</text>
+				<text contribution="{riorio-ep-3000-9C5A-D0EA1049D28D}" field="name" source="Girder Bridge - Green (Girder)">ガター橋・緑(桁)</text>
+				<text contribution="{riorio-ep-3001-9C5A-D0EA1049D28D}" field="name" source="Girder Bridge - Green (Middle)">ガター橋・緑(中)</text>
+				<text contribution="{riorio-ep-3002-9C5A-D0EA1049D28D}" field="name" source="Girder Bridge - Green (End A)">ガター橋・緑(終A)</text>
+				<text contribution="{riorio-ep-3003-9C5A-D0EA1049D28D}" field="name" source="Girder Bridge - Green (End B)">ガター橋・緑(終B)</text>
+				<text contribution="{riorio-ep-3004-9C5A-D0EA1049D28D}" field="name" source="Girder Bridge - Green (Overhead-Line Mount, Left)">ガター橋・緑(架線台・左)</text>
+				<text contribution="{riorio-ep-3005-9C5A-D0EA1049D28D}" field="name" source="Girder Bridge - Green (Overhead-Line Mount, Right)">ガター橋・緑(架線台・右)</text>
+				<text contribution="{riorio-ep-3006-9C5A-D0EA1049D28D}" field="name" source="Girder Bridge - Green (Overhead-Line Mount, Both Sides)">ガター橋・緑(架線台・左右)</text>
 			</locale>
 		</localizations>
 	</plug-in>

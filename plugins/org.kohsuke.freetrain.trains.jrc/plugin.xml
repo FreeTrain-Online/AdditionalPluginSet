@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>JR東海 車両キット</title>
+		<title>JR Central Train Kit</title>
 		<author>Unknown</author>
 		<homepage>http://www.kohsuke.org/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.trains.trainshare" />
@@ -13,11 +13,10 @@
 		</contribution>
 		<contribution type="train" id="{311-tokai-200309291050}">
 			<company>JR Central</company>
-			<type>311 series</type>
-			<name>東海道本線快速</name>
+			<type>311 Series</type>
+			<name>Tokaido Main Line Rapid</name>
 			<author>iwasaki</author>
-			<description>東海道本線などに使われている快速電車です。
-		</description>
+			<description>Rapid train used on the Tokaido Main Line and other routes.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<triprange>middle</triprange>
@@ -38,11 +37,11 @@
 		</contribution>
 		<contribution type="train" id="{7E7B6658-46A4-4e05-AFC3-8F24BE41100A}">
 			<company>JR Central</company>
-			<type>165 series</type>
-			<name>Shōnan livery</name>
+			<type>165 Series</type>
+			<name>Shonan Colors</name>
 			<author>Min</author>
 			<speed>medium</speed>
-			<description>急行型電車。現在この色での定期運用はないはず。</description>
+			<description>Express-type electric train. Likely no longer in regular service in this livery.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<triprange>middle</triprange>
@@ -79,12 +78,10 @@
 		</contribution>
 		<contribution type="train" id="{222426E9-EFD9-4318-8291-2B3EBCA8AAC2}">
 			<company>JR Central</company>
-			<type>313-8000 series</type>
-			<name>セントラルライナー</name>
+			<type>313 Series 8000 Subseries</type>
+			<name>Central Liner</name>
 			<author>Hima</author>
-			<description>
-座席定員制の快速列車「セントラルライナー」用の車両。最高時速は120km/hだが、130km/hでも走行できる性能を持つ。間合いで各駅停車などに使用されることがある。3両編成または6両編成。
-		</description>
+			<description>Rolling stock for the seat-capacity-limited Rapid service "Central Liner." Its maximum operating speed is 120 km/h, though it is capable of running at 130 km/h. Occasionally used on local services between liner runs. Operates in 3- or 6-car formations.</description>
 			<fare>550</fare>
 			<price>38500000</price>
 			<triprange>middle</triprange>
@@ -121,16 +118,14 @@
 		</contribution>
 		<contribution type="train" id="{1E8B6EF2-78D6-496d-99B2-E761056C4EF2}">
 			<company>JR Central</company>
-			<type>500 series</type>
-			<name>500系のぞみ</name>
+			<type>500 Series</type>
+			<name>500 Series Nozomi</name>
 			<author>Kigami</author>
-			<description>
-1997年山陽新幹線でデビューし当時のフランス・TGVと並ぶ世界最高の300㎞／hでの営業運転を開始した
-先頭形状が従来新幹線より超ロングノーズになり、１５／２７ｍもの長さに達する。
-車体断面もよりチューブ化が進み、航空機を思わせる車体形状をしている。
-「グッドデザイン賞」、「1998年ブルーリボン賞」「1998年ブルネル賞奨励賞」を受賞。
-16両編成。
-		</description>
+			<description>Debuted on the Sanyo Shinkansen in 1997, entering commercial service at 300 km/h - tied with the French TGV as the fastest in the world at the time.
+Features an ultra-long nose measuring 15 m out of the 27 m lead car length, far longer than earlier Shinkansen trains.
+Its more tubular cross-section gives the body an aircraft-like profile.
+Winner of the Good Design Award, the 1998 Blue Ribbon Award, and a 1998 Brunel Award Commendation.
+16-car formation.</description>
 			<fare>1000</fare>
 			<price>100000000</price>
 			<triprange>long</triprange>
@@ -167,12 +162,10 @@
 		</contribution>
 		<contribution type="train" id="{05CB9ED5-D61A-4151-93DA-4E8964438AC2}">
 			<company>JR Central</company>
-			<type>500 series</type>
-			<name>のぞみ</name>
+			<type>500 Series</type>
+			<name>Nozomi</name>
 			<author>1500v</author>
-			<description>
-山陽区間では最高速度300km/hで運転される、まさに超高速な列車。
-		</description>
+			<description>A truly ultra-high-speed train operating at up to 300 km/h on the Sanyo section.</description>
 			<fare>1000</fare>
 			<price>100000000</price>
 			<amenity>130</amenity>
@@ -211,12 +204,10 @@
 		</contribution>
 		<contribution type="train" id="{846EE27C-1B58-46b0-BBEB-D96F153DC750}">
 			<company>JR Central</company>
-			<type>700 series</type>
-			<name>のぞみ</name>
+			<type>700 Series</type>
+			<name>Nozomi</name>
 			<author>qra_ra</author>
-			<description>
-JR東海とJR西日本の共同開発による東海道・山陽新幹線用車両。
-		</description>
+			<description>Tokaido and Sanyo Shinkansen rolling stock jointly developed by JR Central and JR West.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>130</amenity>
@@ -262,10 +253,10 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{8106BB92-BC09-4279-A4A8-BEABE1070F6A}">
 			<company>JR Central</company>
-			<type>922 series</type>
+			<type>922 Series</type>
 			<name>Dr.Yellow</name>
-			<author>きがみさん(車両：綾瀬さん)</author>
-			<description>東海道・山陽新幹線用のDr.Yellow</description>
+			<author>Kigami (rolling stock: Ayase)</author>
+			<description>Doctor Yellow inspection train for the Tokaido and Sanyo Shinkansen.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<amenity>100</amenity>
@@ -314,10 +305,10 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{BAD1975C-42B0-4225-ACF2-800B433CD1C1}">
 			<company>JR Central</company>
-			<type>0 series</type>
-			<name>ひかり、こだま</name>
-			<author>きがみさん(車両：綾瀬さん)</author>
-			<description>新幹線最初の東海道・山陽新幹線用車両</description>
+			<type>0 Series</type>
+			<name>Hikari / Kodama</name>
+			<author>Kigami (rolling stock: Ayase)</author>
+			<description>The original Shinkansen rolling stock for the Tokaido and Sanyo Shinkansen.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<triprange>long</triprange>
@@ -406,13 +397,13 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		</contribution>
 		<contribution type="train" id="{2003-0211-KIGAMI-TrainImg-100}">
 			<company>JR Central</company>
-			<type>100 series</type>
-			<name>X編成 ひかり・こだま</name>
+			<type>100 Series</type>
+			<name>X Formation Hikari / Kodama</name>
 			<author>Kigami</author>
-			<description>東海道・山陽新幹線用車両。
-当時0系のみだった新幹線に衝撃を与えた車両。
-16両編成では2階建て車両があり、そこからの景色は格別
-このX編成は食堂車を連結しています。</description>
+			<description>Tokaido and Sanyo Shinkansen rolling stock.
+Made a major impact when only the 0 series was running on the Shinkansen.
+The 16-car formation includes double-decker cars offering exceptional views.
+This X formation includes a dining car.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<triprange>long</triprange>
@@ -436,12 +427,12 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		<contribution type="train" id="{2003-0211-KIGAMI-TrainImg-100-G}">
 			<company>JR Central</company>
 			<type>100 series</type>
-			<name>G編成 ひかり・こだま</name>
+			<name>G Formation Hikari / Kodama</name>
 			<author>Kigami</author>
-			<description>東海道・山陽新幹線用車両。
-当時0系のみだった新幹線に衝撃を与えた車両。
-16両編成では2階建て車両があり、そこからの景色は格別
-このG編成は主に東海道区間の運用につき、2階建てグリーン車を2両連結しています。</description>
+			<description>Tokaido and Sanyo Shinkansen rolling stock.
+Made a major impact when only the 0 series was running on the Shinkansen.
+The 16-car formation includes double-decker cars offering exceptional views.
+This G formation primarily serves the Tokaido section and includes two double-decker Green Cars.</description>
 			<fare>1000</fare>
 			<price>70000000</price>
 			<triprange>long</triprange>
@@ -465,34 +456,65 @@ JR東海とJR西日本の共同開発による東海道・山陽新幹線用車�
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text contribution="{311-tokai-200309291050}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{311-tokai-200309291050}" field="type" source="311 series">311系</text>
+				<text contribution="{311-tokai-200309291050}" field="type" source="311 Series">311系</text>
 				<text contribution="{311-tokai-200309291050}" field="author" source="iwasaki">iwasakiさん</text>
 				<text contribution="{7E7B6658-46A4-4e05-AFC3-8F24BE41100A}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{7E7B6658-46A4-4e05-AFC3-8F24BE41100A}" field="type" source="165 series">165系</text>
-				<text contribution="{7E7B6658-46A4-4e05-AFC3-8F24BE41100A}" field="name" source="Shōnan livery">湘南色</text>
+				<text contribution="{7E7B6658-46A4-4e05-AFC3-8F24BE41100A}" field="type" source="165 Series">165系</text>
+				<text contribution="{7E7B6658-46A4-4e05-AFC3-8F24BE41100A}" field="name" source="Shonan Colors">湘南色</text>
 				<text contribution="{7E7B6658-46A4-4e05-AFC3-8F24BE41100A}" field="author" source="Min">Minさん</text>
 				<text contribution="{222426E9-EFD9-4318-8291-2B3EBCA8AAC2}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{222426E9-EFD9-4318-8291-2B3EBCA8AAC2}" field="type" source="313-8000 series">313系8000番台</text>
+				<text contribution="{222426E9-EFD9-4318-8291-2B3EBCA8AAC2}" field="type" source="313 Series 8000 Subseries">313系8000番台</text>
 				<text contribution="{222426E9-EFD9-4318-8291-2B3EBCA8AAC2}" field="author" source="Hima">暇</text>
 				<text contribution="{1E8B6EF2-78D6-496d-99B2-E761056C4EF2}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{1E8B6EF2-78D6-496d-99B2-E761056C4EF2}" field="type" source="500 series">500系</text>
+				<text contribution="{1E8B6EF2-78D6-496d-99B2-E761056C4EF2}" field="type" source="500 Series">500系</text>
 				<text contribution="{1E8B6EF2-78D6-496d-99B2-E761056C4EF2}" field="author" source="Kigami">きがみさん</text>
 				<text contribution="{05CB9ED5-D61A-4151-93DA-4E8964438AC2}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{05CB9ED5-D61A-4151-93DA-4E8964438AC2}" field="type" source="500 series">500系</text>
+				<text contribution="{05CB9ED5-D61A-4151-93DA-4E8964438AC2}" field="type" source="500 Series">500系</text>
 				<text contribution="{05CB9ED5-D61A-4151-93DA-4E8964438AC2}" field="author" source="1500v">1500vさん</text>
 				<text contribution="{846EE27C-1B58-46b0-BBEB-D96F153DC750}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{846EE27C-1B58-46b0-BBEB-D96F153DC750}" field="type" source="700 series">700系</text>
+				<text contribution="{846EE27C-1B58-46b0-BBEB-D96F153DC750}" field="type" source="700 Series">700系</text>
 				<text contribution="{846EE27C-1B58-46b0-BBEB-D96F153DC750}" field="author" source="qra_ra">qｒa_ｒaさん</text>
 				<text contribution="{8106BB92-BC09-4279-A4A8-BEABE1070F6A}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{8106BB92-BC09-4279-A4A8-BEABE1070F6A}" field="type" source="922 series">922系</text>
+				<text contribution="{8106BB92-BC09-4279-A4A8-BEABE1070F6A}" field="type" source="922 Series">922系</text>
 				<text contribution="{BAD1975C-42B0-4225-ACF2-800B433CD1C1}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{BAD1975C-42B0-4225-ACF2-800B433CD1C1}" field="type" source="0 series">0系</text>
+				<text contribution="{BAD1975C-42B0-4225-ACF2-800B433CD1C1}" field="type" source="0 Series">0系</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100}" field="company" source="JR Central">JR東海</text>
-				<text contribution="{2003-0211-KIGAMI-TrainImg-100}" field="type" source="100 series">100系</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100}" field="type" source="100 Series">100系</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100}" field="author" source="Kigami">きがみ</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100-G}" field="company" source="JR Central">JR東海</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100-G}" field="type" source="100 series">100系</text>
 				<text contribution="{2003-0211-KIGAMI-TrainImg-100-G}" field="author" source="Kigami">きがみ</text>
+				<text field="title" source="JR Central Train Kit">JR東海 車両キット</text>
+				<text contribution="{311-tokai-200309291050}" field="name" source="Tokaido Main Line Rapid">東海道本線快速</text>
+				<text contribution="{311-tokai-200309291050}" field="description" source="Rapid train used on the Tokaido Main Line and other routes.">東海道本線などに使われている快速電車です。</text>
+				<text contribution="{7E7B6658-46A4-4e05-AFC3-8F24BE41100A}" field="description" source="Express-type electric train. Likely no longer in regular service in this livery.">急行型電車。現在この色での定期運用はないはず。</text>
+				<text contribution="{222426E9-EFD9-4318-8291-2B3EBCA8AAC2}" field="name" source="Central Liner">セントラルライナー</text>
+				<text contribution="{222426E9-EFD9-4318-8291-2B3EBCA8AAC2}" field="description" source='Rolling stock for the seat-capacity-limited Rapid service "Central Liner." Its maximum operating speed is 120 km/h, though it is capable of running at 130 km/h. Occasionally used on local services between liner runs. Operates in 3- or 6-car formations.'>座席定員制の快速列車「セントラルライナー」用の車両。最高時速は120km/hだが、130km/hでも走行できる性能を持つ。間合いで各駅停車などに使用されることがある。3両編成または6両編成。</text>
+				<text contribution="{1E8B6EF2-78D6-496d-99B2-E761056C4EF2}" field="name" source="500 Series Nozomi">500系のぞみ</text>
+				<text contribution="{1E8B6EF2-78D6-496d-99B2-E761056C4EF2}" field="description" source="Debuted on the Sanyo Shinkansen in 1997, entering commercial service at 300 km/h - tied with the French TGV as the fastest in the world at the time.&#10;Features an ultra-long nose measuring 15 m out of the 27 m lead car length, far longer than earlier Shinkansen trains.&#10;Its more tubular cross-section gives the body an aircraft-like profile.&#10;Winner of the Good Design Award, the 1998 Blue Ribbon Award, and a 1998 Brunel Award Commendation.&#10;16-car formation.">1997年山陽新幹線でデビューし当時のフランス・TGVと並ぶ世界最高の300㎞／hでの営業運転を開始した
+先頭形状が従来新幹線より超ロングノーズになり、１５／２７ｍもの長さに達する。
+車体断面もよりチューブ化が進み、航空機を思わせる車体形状をしている。
+「グッドデザイン賞」、「1998年ブルーリボン賞」「1998年ブルネル賞奨励賞」を受賞。
+16両編成。</text>
+				<text contribution="{05CB9ED5-D61A-4151-93DA-4E8964438AC2}" field="name" source="Nozomi">のぞみ</text>
+				<text contribution="{05CB9ED5-D61A-4151-93DA-4E8964438AC2}" field="description" source="A truly ultra-high-speed train operating at up to 300 km/h on the Sanyo section.">山陽区間では最高速度300km/hで運転される、まさに超高速な列車。</text>
+				<text contribution="{846EE27C-1B58-46b0-BBEB-D96F153DC750}" field="name" source="Nozomi">のぞみ</text>
+				<text contribution="{846EE27C-1B58-46b0-BBEB-D96F153DC750}" field="description" source="Tokaido and Sanyo Shinkansen rolling stock jointly developed by JR Central and JR West.">JR東海とJR西日本の共同開発による東海道・山陽新幹線用車両。</text>
+				<text contribution="{8106BB92-BC09-4279-A4A8-BEABE1070F6A}" field="description" source="Doctor Yellow inspection train for the Tokaido and Sanyo Shinkansen.">東海道・山陽新幹線用のDr.Yellow</text>
+				<text contribution="{8106BB92-BC09-4279-A4A8-BEABE1070F6A}" field="author" source="Kigami (rolling stock: Ayase)">きがみさん(車両：綾瀬さん)</text>
+				<text contribution="{BAD1975C-42B0-4225-ACF2-800B433CD1C1}" field="author" source="Kigami (rolling stock: Ayase)">きがみさん(車両：綾瀬さん)</text>
+				<text contribution="{BAD1975C-42B0-4225-ACF2-800B433CD1C1}" field="name" source="Hikari / Kodama">ひかり、こだま</text>
+				<text contribution="{BAD1975C-42B0-4225-ACF2-800B433CD1C1}" field="description" source="The original Shinkansen rolling stock for the Tokaido and Sanyo Shinkansen.">新幹線最初の東海道・山陽新幹線用車両</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100}" field="name" source="X Formation Hikari / Kodama">X編成 ひかり・こだま</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100}" field="description" source="Tokaido and Sanyo Shinkansen rolling stock.&#10;Made a major impact when only the 0 series was running on the Shinkansen.&#10;The 16-car formation includes double-decker cars offering exceptional views.&#10;This X formation includes a dining car.">東海道・山陽新幹線用車両。
+当時0系のみだった新幹線に衝撃を与えた車両。
+16両編成では2階建て車両があり、そこからの景色は格別
+このX編成は食堂車を連結しています。</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100-G}" field="name" source="G Formation Hikari / Kodama">G編成 ひかり・こだま</text>
+				<text contribution="{2003-0211-KIGAMI-TrainImg-100-G}" field="description" source="Tokaido and Sanyo Shinkansen rolling stock.&#10;Made a major impact when only the 0 series was running on the Shinkansen.&#10;The 16-car formation includes double-decker cars offering exceptional views.&#10;This G formation primarily serves the Tokaido section and includes two double-decker Green Cars.">東海道・山陽新幹線用車両。
+当時0系のみだった新幹線に衝撃を与えた車両。
+16両編成では2階建て車両があり、そこからの景色は格別
+このG編成は主に東海道区間の運用につき、2階建てグリーン車を2両連結しています。</text>
 			</locale>
 		</localizations>
 	</plug-in>

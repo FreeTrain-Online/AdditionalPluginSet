@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>三田線 6300形</title>
+		<title>Mita Line 6300 series</title>
 		<homepage />
 		<author>Noz</author>
 		<!-- 都営三田線 -->
@@ -39,9 +39,9 @@
 		<contribution type="train" id="{1D0D0131-DD35-4FE5-9F7E-9CBDA44CE22F}">
 			<company>Tokyo Metropolitan Bureau of Transportation</company>
 			<type>6300 type</type>
-			<name>三田線</name>
+			<name>Mita Line</name>
 			<author>Noz</author>
-			<description>1993年に6000形を置き換える事目的に登場した車両。6両編成のみです。</description>
+			<description>Introduced in 1993 to replace the 6000 series. Available in a 6-car formation only.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -59,6 +59,9 @@
 			<locale lang="ja">
 				<text contribution="{1D0D0131-DD35-4FE5-9F7E-9CBDA44CE22F}" field="company" source="Tokyo Metropolitan Bureau of Transportation">東京都交通局</text>
 				<text contribution="{1D0D0131-DD35-4FE5-9F7E-9CBDA44CE22F}" field="type" source="6300 type">6300形</text>
+				<text field="title" source="Mita Line 6300 series">三田線 6300形</text>
+				<text contribution="{1D0D0131-DD35-4FE5-9F7E-9CBDA44CE22F}" field="name" source="Mita Line">三田線</text>
+				<text contribution="{1D0D0131-DD35-4FE5-9F7E-9CBDA44CE22F}" field="description" source="Introduced in 1993 to replace the 6000 series. Available in a 6-car formation only.">1993年に6000形を置き換える事目的に登場した車両。6両編成のみです。</text>
 			</locale>
 		</localizations>
 	</plug-in>

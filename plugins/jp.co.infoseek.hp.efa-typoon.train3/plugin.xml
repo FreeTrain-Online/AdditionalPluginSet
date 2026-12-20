@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>車両セット　3号車 / 209系ベース / キハ283系ベース</title>
+		<title>Rolling Stock Set No. 3 / 209 series Base / KiHa 283 series Base</title>
 		<homepage>http://typhoon.s19.xrea.com/ft/index.html</homepage>
 		<author>Typhoon</author>
 		<contribution type="picture" id="{57644AE6-7FFA-A209-8FE0-7567171D3CEF}">
@@ -54,10 +54,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-B209-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>209 series</type>
-			<name>京浜東北線</name>
+			<type>209 Series</type>
+			<name>Keihin-Tohoku Line</name>
 			<author>Typhoon</author>
-			<description>水色ラインの京浜東北線用209系。</description>
+			<description>209 series with light blue stripes for the Keihin-Tohoku Line.</description>
 			<fare>400</fare>
 			<price>25000000</price>
 			<amenity>100</amenity>
@@ -109,10 +109,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-C209-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>209 series</type>
-			<name>八高線</name>
+			<type>209 Series</type>
+			<name>Hachiko Line</name>
 			<author>Typhoon</author>
-			<description>緑とオレンジのラインの八高線用209系。</description>
+			<description>209 series with green and orange stripes for the Hachiko Line.</description>
 			<fare>400</fare>
 			<price>25000000</price>
 			<amenity>100</amenity>
@@ -166,10 +166,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-D209-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>209 series</type>
-			<name>南武線</name>
+			<type>209 Series</type>
+			<name>Nambu Line</name>
 			<author>Typhoon</author>
-			<description>黄色とオレンジのラインの南武線用209系。</description>
+			<description>209 series with yellow and orange stripes for the Nambu Line.</description>
 			<fare>400</fare>
 			<price>25000000</price>
 			<amenity>100</amenity>
@@ -223,10 +223,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-A501-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>E501 series</type>
-			<name>常磐線</name>
+			<type>E501 Series</type>
+			<name>Joban Line</name>
 			<author>Typhoon</author>
-			<description>　常磐線取手以遠にも投入できるように、209系をベースに交直両用、最高速度120kmとして制作された。</description>
+			<description>Built based on the 209 series with dual-voltage (AC/DC) capability and a top speed of 120 km/h so it can operate beyond Toride on the Joban Line.</description>
 			<fare>400</fare>
 			<price>30000000</price>
 			<amenity>100</amenity>
@@ -280,10 +280,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-A231-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>E231 series</type>
-			<name>中央・総武線（緩行）</name>
+			<type>E231 Series</type>
+			<name>Chuo / Sobu Line (Local)</name>
 			<author>Typhoon</author>
-			<description>黄色のラインの中央・総武線（緩行）用E231系。</description>
+			<description>E231 series with yellow stripes for the Chuo-Sobu Local Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -336,10 +336,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-B231-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>E231 series</type>
-			<name>山手線</name>
+			<type>E231 Series</type>
+			<name>Yamanote Line</name>
 			<author>Typhoon</author>
-			<description>黄緑色のラインのE231系。</description>
+			<description>E231 series with yellow-green stripes.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -393,10 +393,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-C231-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>E231 series</type>
-			<name>東北・高崎線</name>
+			<type>E231 Series</type>
+			<name>Tohoku / Takasaki Line</name>
 			<author>Typhoon</author>
-			<description>緑とオレンジの近郊型のE231系。</description>
+			<description>Suburban E231 series in green and orange.</description>
 			<fare>500</fare>
 			<price>35000000</price>
 			<amenity>110</amenity>
@@ -450,10 +450,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-D231-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>E231 series</type>
-			<name>常磐線　</name>
+			<type>E231 Series</type>
+			<name>Joban Line</name>
 			<author>Typhoon</author>
-			<description>青緑と緑のE231系。</description>
+			<description>E231 series in blue-green and green.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -495,10 +495,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-E231-8FE0-7567171D3CEF}">
 			<company>JR East</company>
-			<type>E231 series</type>
-			<name>800番台</name>
+			<type>E231 Series</type>
+			<name>800 Subseries</name>
 			<author>Typhoon</author>
-			<description>地下鉄東西線に直通する301系、103系1200番台の置き換えとして用として投入された車両。</description>
+			<description>Introduced to replace the 301 series and 103 series 1200 subseries on through services to the Tozai Subway Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -544,10 +544,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-K283-8FE0-7567171D3CEF}">
 			<company>JR Hokkaido</company>
-			<type>KiHa 283 series</type>
-			<name>スーパーおおぞら、スーパーとかち など</name>
+			<type>KiHa 283 Series</type>
+			<name>Super Ozora, Super Tokachi, etc.</name>
 			<author>Typhoon</author>
-			<description>石勝線、根室本線を高速化するために開発された。キハ281系をベースとした振り子車である。</description>
+			<description>A tilting train based on the KiHa 281 series, developed to speed up services on the Sekisho Line and Nemuro Main Line.</description>
 			<fare>800</fare>
 			<price>60000000</price>
 			<amenity>125</amenity>
@@ -594,10 +594,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-K261-8FE0-7567171D3CEF}">
 			<company>JR Hokkaido</company>
-			<type>KiHa 261 series</type>
-			<name>スーパー宗谷 など</name>
+			<type>KiHa 261 Series</type>
+			<name>Super Soya, etc.</name>
 			<author>Typhoon</author>
-			<description>宗谷本線旭川～名寄間を高速化するために開発された。外見はキハ281系、キハ283系によく似ている。</description>
+			<description>Developed to speed up the Asahikawa–Nayoro section of the Soya Main Line. Its exterior closely resembles the KiHa 281 and KiHa 283 series.</description>
 			<fare>800</fare>
 			<price>58000000</price>
 			<amenity>125</amenity>
@@ -676,10 +676,10 @@
 		</contribution>
 		<contribution type="train" id="{cyber-express-1703d-040105-ec789}">
 			<company>JR Hokkaido</company>
-			<type>789 series</type>
-			<name>スーパー白鳥 </name>
-			<author>Ichii</author>
-			<description>青函トンネル用車両。</description>
+			<type>789 Series</type>
+			<name>Super Hakucho</name>
+			<author>Itchy</author>
+			<description>Train built for the Seikan Tunnel.</description>
 			<fare>800</fare>
 			<price>57000000</price>
 			<amenity>125</amenity>
@@ -731,8 +731,8 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-80KH-8FE0-7567171D3CEF}">
 			<company>Teito Rapid Transit Authority</company>
-			<type>8000 series</type>
-			<name>半蔵門線</name>
+			<type>8000 Series</type>
+			<name>Hanzomon Line</name>
 			<author>Typhoon</author>
 			<description />
 			<fare>400</fare>
@@ -770,10 +770,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-9KTK-8FE0-7567171D3CEF}">
 			<company>Tokyu Corporation</company>
-			<type>9000 series</type>
+			<type>9000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>東急東横線などで使われている9000系です。</description>
+			<description>9000 series used on the Tokyu Toyoko Line and other lines.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -809,10 +809,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-2KTK-8FE0-7567171D3CEF}">
 			<company>Tokyu Corporation</company>
-			<type>2000 series</type>
+			<type>2000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>東急田園都市線で使われている2000系です。3編成しかないので結構レア？</description>
+			<description>2000 series used on the Tokyu Den-en-toshi Line. With only 3 trainsets built, it might be quite rare?</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -848,10 +848,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-1KTK-8FE0-7567171D3CEF}">
 			<company>Tokyu Corporation</company>
-			<type>1000 series</type>
+			<type>1000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>東急東横線、池上線などで使われている1000系です。東横線では地下鉄乗り入れ用に、池上線ではワンマン運転用に使われています。9000系との外見の大きな違いはドアとエアコンの室外機が3つなこと。</description>
+			<description>1000 series used on the Tokyu Toyoko Line, Ikegami Line, and other lines. It operates subway through services on the Toyoko Line and driver-only services on the Ikegami Line. The main exterior difference from the 9000 series is having 3 doors per side and 3 roof-mounted air-conditioning units.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -895,10 +895,10 @@
 		</contribution>
 		<contribution type="train" id="{57644AE6-7FFA-5KTK-8FE0-7567171D3CEF}">
 			<company>Tokyu Corporation</company>
-			<type>5000 series</type>
+			<type>5000 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>東急田園都市線で使われている5000系です。</description>
+			<description>5000 series used on the Tokyu Den-en-toshi Line.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -946,10 +946,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-109-5050-HENSEI-7567171D3CEF}">
 			<company>Tokyu Corporation</company>
-			<type>5050 series</type>
+			<type>5050 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>5000系がベースの東横線用5050系です。</description>
+			<description>5050 series for the Toyoko Line, based on the 5000 series.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -997,10 +997,10 @@
 		</contribution>
 		<contribution type="train" id="{TYPHOON-109-5080-HENSEI-7567171D3CEF}">
 			<company>Tokyu Corporation</company>
-			<type>5080 series</type>
+			<type>5080 Series</type>
 			<name />
 			<author>Typhoon</author>
-			<description>5000系がベースの目黒線用5080系です。</description>
+			<description>5080 series for the Meguro Line, based on the 5000 series.</description>
 			<fare>400</fare>
 			<price>28000000</price>
 			<amenity>100</amenity>
@@ -1015,62 +1015,94 @@
 			<locale lang="ja">
 				<text field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-B209-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-B209-8FE0-7567171D3CEF}" field="type" source="209 series">209系</text>
+				<text contribution="{57644AE6-7FFA-B209-8FE0-7567171D3CEF}" field="type" source="209 Series">209系</text>
 				<text contribution="{57644AE6-7FFA-B209-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-C209-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-C209-8FE0-7567171D3CEF}" field="type" source="209 series">209系</text>
+				<text contribution="{57644AE6-7FFA-C209-8FE0-7567171D3CEF}" field="type" source="209 Series">209系</text>
 				<text contribution="{57644AE6-7FFA-C209-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-D209-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-D209-8FE0-7567171D3CEF}" field="type" source="209 series">209系</text>
+				<text contribution="{57644AE6-7FFA-D209-8FE0-7567171D3CEF}" field="type" source="209 Series">209系</text>
 				<text contribution="{57644AE6-7FFA-D209-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-A501-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-A501-8FE0-7567171D3CEF}" field="type" source="E501 series">E501系</text>
+				<text contribution="{57644AE6-7FFA-A501-8FE0-7567171D3CEF}" field="type" source="E501 Series">E501系</text>
 				<text contribution="{57644AE6-7FFA-A501-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-A231-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-A231-8FE0-7567171D3CEF}" field="type" source="E231 series">E231系</text>
+				<text contribution="{57644AE6-7FFA-A231-8FE0-7567171D3CEF}" field="type" source="E231 Series">E231系</text>
 				<text contribution="{57644AE6-7FFA-A231-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-B231-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-B231-8FE0-7567171D3CEF}" field="type" source="E231 series">E231系</text>
+				<text contribution="{57644AE6-7FFA-B231-8FE0-7567171D3CEF}" field="type" source="E231 Series">E231系</text>
 				<text contribution="{57644AE6-7FFA-B231-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-C231-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-C231-8FE0-7567171D3CEF}" field="type" source="E231 series">E231系</text>
+				<text contribution="{57644AE6-7FFA-C231-8FE0-7567171D3CEF}" field="type" source="E231 Series">E231系</text>
 				<text contribution="{57644AE6-7FFA-C231-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-D231-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-D231-8FE0-7567171D3CEF}" field="type" source="E231 series">E231系</text>
+				<text contribution="{57644AE6-7FFA-D231-8FE0-7567171D3CEF}" field="type" source="E231 Series">E231系</text>
 				<text contribution="{57644AE6-7FFA-D231-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-E231-8FE0-7567171D3CEF}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{57644AE6-7FFA-E231-8FE0-7567171D3CEF}" field="type" source="E231 series">E231系</text>
+				<text contribution="{57644AE6-7FFA-E231-8FE0-7567171D3CEF}" field="type" source="E231 Series">E231系</text>
 				<text contribution="{57644AE6-7FFA-E231-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-K283-8FE0-7567171D3CEF}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{57644AE6-7FFA-K283-8FE0-7567171D3CEF}" field="type" source="KiHa 283 series">キハ283系</text>
+				<text contribution="{57644AE6-7FFA-K283-8FE0-7567171D3CEF}" field="type" source="KiHa 283 Series">キハ283系</text>
 				<text contribution="{57644AE6-7FFA-K283-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-K261-8FE0-7567171D3CEF}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{57644AE6-7FFA-K261-8FE0-7567171D3CEF}" field="type" source="KiHa 261 series">キハ261系</text>
+				<text contribution="{57644AE6-7FFA-K261-8FE0-7567171D3CEF}" field="type" source="KiHa 261 Series">キハ261系</text>
 				<text contribution="{57644AE6-7FFA-K261-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{cyber-express-1703d-040105-ec789}" field="company" source="JR Hokkaido">JR北海道</text>
-				<text contribution="{cyber-express-1703d-040105-ec789}" field="type" source="789 series">789系</text>
-				<text contribution="{cyber-express-1703d-040105-ec789}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{cyber-express-1703d-040105-ec789}" field="type" source="789 Series">789系</text>
+				<text contribution="{cyber-express-1703d-040105-ec789}" field="author" source="Itchy">いっちー</text>
 				<text contribution="{57644AE6-7FFA-80KH-8FE0-7567171D3CEF}" field="company" source="Teito Rapid Transit Authority">帝都高速度交通営団</text>
-				<text contribution="{57644AE6-7FFA-80KH-8FE0-7567171D3CEF}" field="type" source="8000 series">8000系</text>
+				<text contribution="{57644AE6-7FFA-80KH-8FE0-7567171D3CEF}" field="type" source="8000 Series">8000系</text>
 				<text contribution="{57644AE6-7FFA-80KH-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-9KTK-8FE0-7567171D3CEF}" field="company" source="Tokyu Corporation">東京急行電鉄</text>
-				<text contribution="{57644AE6-7FFA-9KTK-8FE0-7567171D3CEF}" field="type" source="9000 series">9000系</text>
+				<text contribution="{57644AE6-7FFA-9KTK-8FE0-7567171D3CEF}" field="type" source="9000 Series">9000系</text>
 				<text contribution="{57644AE6-7FFA-9KTK-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-2KTK-8FE0-7567171D3CEF}" field="company" source="Tokyu Corporation">東京急行電鉄</text>
-				<text contribution="{57644AE6-7FFA-2KTK-8FE0-7567171D3CEF}" field="type" source="2000 series">2000系</text>
+				<text contribution="{57644AE6-7FFA-2KTK-8FE0-7567171D3CEF}" field="type" source="2000 Series">2000系</text>
 				<text contribution="{57644AE6-7FFA-2KTK-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-1KTK-8FE0-7567171D3CEF}" field="company" source="Tokyu Corporation">東京急行電鉄</text>
-				<text contribution="{57644AE6-7FFA-1KTK-8FE0-7567171D3CEF}" field="type" source="1000 series">1000系</text>
+				<text contribution="{57644AE6-7FFA-1KTK-8FE0-7567171D3CEF}" field="type" source="1000 Series">1000系</text>
 				<text contribution="{57644AE6-7FFA-1KTK-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{57644AE6-7FFA-5KTK-8FE0-7567171D3CEF}" field="company" source="Tokyu Corporation">東京急行電鉄</text>
-				<text contribution="{57644AE6-7FFA-5KTK-8FE0-7567171D3CEF}" field="type" source="5000 series">5000系</text>
+				<text contribution="{57644AE6-7FFA-5KTK-8FE0-7567171D3CEF}" field="type" source="5000 Series">5000系</text>
 				<text contribution="{57644AE6-7FFA-5KTK-8FE0-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-109-5050-HENSEI-7567171D3CEF}" field="company" source="Tokyu Corporation">東京急行電鉄</text>
-				<text contribution="{TYPHOON-109-5050-HENSEI-7567171D3CEF}" field="type" source="5050 series">5050系</text>
+				<text contribution="{TYPHOON-109-5050-HENSEI-7567171D3CEF}" field="type" source="5050 Series">5050系</text>
 				<text contribution="{TYPHOON-109-5050-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
 				<text contribution="{TYPHOON-109-5080-HENSEI-7567171D3CEF}" field="company" source="Tokyu Corporation">東京急行電鉄</text>
-				<text contribution="{TYPHOON-109-5080-HENSEI-7567171D3CEF}" field="type" source="5080 series">5080系</text>
+				<text contribution="{TYPHOON-109-5080-HENSEI-7567171D3CEF}" field="type" source="5080 Series">5080系</text>
 				<text contribution="{TYPHOON-109-5080-HENSEI-7567171D3CEF}" field="author" source="Typhoon">たいふ～ん</text>
+				<text field="title" source="Rolling Stock Set No. 3 / 209 series Base / KiHa 283 series Base">車両セット　3号車 / 209系ベース / キハ283系ベース</text>
+				<text contribution="{57644AE6-7FFA-B209-8FE0-7567171D3CEF}" field="name" source="Keihin-Tohoku Line">京浜東北線</text>
+				<text contribution="{57644AE6-7FFA-B209-8FE0-7567171D3CEF}" field="description" source="209 series with light blue stripes for the Keihin-Tohoku Line.">水色ラインの京浜東北線用209系。</text>
+				<text contribution="{57644AE6-7FFA-C209-8FE0-7567171D3CEF}" field="name" source="Hachiko Line">八高線</text>
+				<text contribution="{57644AE6-7FFA-C209-8FE0-7567171D3CEF}" field="description" source="209 series with green and orange stripes for the Hachiko Line.">緑とオレンジのラインの八高線用209系。</text>
+				<text contribution="{57644AE6-7FFA-D209-8FE0-7567171D3CEF}" field="name" source="Nambu Line">南武線</text>
+				<text contribution="{57644AE6-7FFA-D209-8FE0-7567171D3CEF}" field="description" source="209 series with yellow and orange stripes for the Nambu Line.">黄色とオレンジのラインの南武線用209系。</text>
+				<text contribution="{57644AE6-7FFA-A501-8FE0-7567171D3CEF}" field="name" source="Joban Line">常磐線</text>
+				<text contribution="{57644AE6-7FFA-A501-8FE0-7567171D3CEF}" field="description" source="Built based on the 209 series with dual-voltage (AC/DC) capability and a top speed of 120 km/h so it can operate beyond Toride on the Joban Line.">常磐線取手以遠にも投入できるように、209系をベースに交直両用、最高速度120kmとして制作された。</text>
+				<text contribution="{57644AE6-7FFA-D231-8FE0-7567171D3CEF}" field="name" source="Joban Line">常磐線</text>
+				<text contribution="{57644AE6-7FFA-D231-8FE0-7567171D3CEF}" field="description" source="E231 series in blue-green and green.">青緑と緑のE231系。</text>
+				<text contribution="{57644AE6-7FFA-A231-8FE0-7567171D3CEF}" field="name" source="Chuo / Sobu Line (Local)">中央・総武線（緩行）</text>
+				<text contribution="{57644AE6-7FFA-A231-8FE0-7567171D3CEF}" field="description" source="E231 series with yellow stripes for the Chuo-Sobu Local Line.">黄色のラインの中央・総武線（緩行）用E231系。</text>
+				<text contribution="{57644AE6-7FFA-B231-8FE0-7567171D3CEF}" field="name" source="Yamanote Line">山手線</text>
+				<text contribution="{57644AE6-7FFA-B231-8FE0-7567171D3CEF}" field="description" source="E231 series with yellow-green stripes.">黄緑色のラインのE231系。</text>
+				<text contribution="{57644AE6-7FFA-C231-8FE0-7567171D3CEF}" field="name" source="Tohoku / Takasaki Line">東北・高崎線</text>
+				<text contribution="{57644AE6-7FFA-C231-8FE0-7567171D3CEF}" field="description" source="Suburban E231 series in green and orange.">緑とオレンジの近郊型のE231系。</text>
+				<text contribution="{57644AE6-7FFA-E231-8FE0-7567171D3CEF}" field="name" source="800 Subseries">800番台</text>
+				<text contribution="{57644AE6-7FFA-E231-8FE0-7567171D3CEF}" field="description" source="Introduced to replace the 301 series and 103 series 1200 subseries on through services to the Tozai Subway Line.">地下鉄東西線に直通する301系、103系1200番台の置き換えとして用として投入された車両。</text>
+				<text contribution="{57644AE6-7FFA-K283-8FE0-7567171D3CEF}" field="name" source="Super Ozora, Super Tokachi, etc.">スーパーおおぞら、スーパーとかち など</text>
+				<text contribution="{57644AE6-7FFA-K283-8FE0-7567171D3CEF}" field="description" source="A tilting train based on the KiHa 281 series, developed to speed up services on the Sekisho Line and Nemuro Main Line.">石勝線、根室本線を高速化するために開発された。キハ281系をベースとした振り子車である。</text>
+				<text contribution="{57644AE6-7FFA-K261-8FE0-7567171D3CEF}" field="name" source="Super Soya, etc.">スーパー宗谷 など</text>
+				<text contribution="{57644AE6-7FFA-K261-8FE0-7567171D3CEF}" field="description" source="Developed to speed up the Asahikawa–Nayoro section of the Soya Main Line. Its exterior closely resembles the KiHa 281 and KiHa 283 series.">宗谷本線旭川～名寄間を高速化するために開発された。外見はキハ281系、キハ283系によく似ている。</text>
+				<text contribution="{cyber-express-1703d-040105-ec789}" field="name" source="Super Hakucho">スーパー白鳥</text>
+				<text contribution="{cyber-express-1703d-040105-ec789}" field="description" source="Train built for the Seikan Tunnel.">青函トンネル用車両。</text>
+				<text contribution="{57644AE6-7FFA-80KH-8FE0-7567171D3CEF}" field="name" source="Hanzomon Line">半蔵門線</text>
+				<text contribution="{57644AE6-7FFA-9KTK-8FE0-7567171D3CEF}" field="description" source="9000 series used on the Tokyu Toyoko Line and other lines.">東急東横線などで使われている9000系です。</text>
+				<text contribution="{57644AE6-7FFA-2KTK-8FE0-7567171D3CEF}" field="description" source="2000 series used on the Tokyu Den-en-toshi Line. With only 3 trainsets built, it might be quite rare?">東急田園都市線で使われている2000系です。3編成しかないので結構レア？</text>
+				<text contribution="{57644AE6-7FFA-1KTK-8FE0-7567171D3CEF}" field="description" source="1000 series used on the Tokyu Toyoko Line, Ikegami Line, and other lines. It operates subway through services on the Toyoko Line and driver-only services on the Ikegami Line. The main exterior difference from the 9000 series is having 3 doors per side and 3 roof-mounted air-conditioning units.">東急東横線、池上線などで使われている1000系です。東横線では地下鉄乗り入れ用に、池上線ではワンマン運転用に使われています。9000系との外見の大きな違いはドアとエアコンの室外機が3つなこと。</text>
+				<text contribution="{57644AE6-7FFA-5KTK-8FE0-7567171D3CEF}" field="description" source="5000 series used on the Tokyu Den-en-toshi Line.">東急田園都市線で使われている5000系です。</text>
+				<text contribution="{TYPHOON-109-5050-HENSEI-7567171D3CEF}" field="description" source="5050 series for the Toyoko Line, based on the 5000 series.">5000系がベースの東横線用5050系です。</text>
+				<text contribution="{TYPHOON-109-5080-HENSEI-7567171D3CEF}" field="description" source="5080 series for the Meguro Line, based on the 5000 series.">5000系がベースの目黒線用5080系です。</text>
 			</locale>
 		</localizations>
 	</plug-in>

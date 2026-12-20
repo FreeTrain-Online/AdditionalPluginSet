@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>キハ30久留里線</title>
-		<author>Ichii</author>
+		<title>KiHa 30 Kururi Line</title>
+		<author>Itchy</author>
 		<homepage />
 		<!-- キハ30久留里線 -->
 		<contribution type="trainCar" id="{09D6B15A-6DAD-47DF-B8E1-4F413CC19942}">
@@ -14,14 +14,12 @@
 		</contribution>
 		<contribution type="train" id="{09D6B15A-6DAD-47DF-B8E1-kiha30-kururi}">
 			<company>JR East</company>
-			<type>KiHa 30 series</type>
-			<name>キハ30久留里線</name>
-			<author>Ichii</author>
-			<description>
-木更津～上総亀山を走る日本有数の(？)ローカル線、久留里線の車両です。
-数年前に現在の、沿線自治体をイメージした塗装に変更されました。
-通常２～4両編成で運行します。
-		</description>
+			<type>KiHa 30 Series</type>
+			<name>KiHa 30 Kururi Line</name>
+			<author>Itchy</author>
+			<description>Rolling stock of the Kururi Line, one of Japan's foremost(?) local lines, running between Kisarazu and Kazusa-Kameyama.
+Several years ago, it was repainted in its current livery inspired by the municipalities along the line.
+Usually operated in 2- to 4-car formations.</description>
 			<speed>slow</speed>
 			<fare>400</fare>
 			<triprange>middle</triprange>
@@ -33,10 +31,15 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Ichii">いっちー</text>
+				<text field="author" source="Itchy">いっちー</text>
 				<text contribution="{09D6B15A-6DAD-47DF-B8E1-kiha30-kururi}" field="company" source="JR East">JR東日本</text>
-				<text contribution="{09D6B15A-6DAD-47DF-B8E1-kiha30-kururi}" field="type" source="KiHa 30 series">キハ30系</text>
-				<text contribution="{09D6B15A-6DAD-47DF-B8E1-kiha30-kururi}" field="author" source="Ichii">いっちー</text>
+				<text contribution="{09D6B15A-6DAD-47DF-B8E1-kiha30-kururi}" field="type" source="KiHa 30 Series">キハ30系</text>
+				<text contribution="{09D6B15A-6DAD-47DF-B8E1-kiha30-kururi}" field="author" source="Itchy">いっちー</text>
+				<text field="title" source="KiHa 30 Kururi Line">キハ30久留里線</text>
+				<text contribution="{09D6B15A-6DAD-47DF-B8E1-kiha30-kururi}" field="name" source="KiHa 30 Kururi Line">キハ30久留里線</text>
+				<text contribution="{09D6B15A-6DAD-47DF-B8E1-kiha30-kururi}" field="description" source="Rolling stock of the Kururi Line, one of Japan's foremost(?) local lines, running between Kisarazu and Kazusa-Kameyama.&#10;Several years ago, it was repainted in its current livery inspired by the municipalities along the line.&#10;Usually operated in 2- to 4-car formations.">木更津～上総亀山を走る日本有数の(？)ローカル線、久留里線の車両です。
+数年前に現在の、沿線自治体をイメージした塗装に変更されました。
+通常２～4両編成で運行します。</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -6,7 +6,7 @@
 		<depend on="org.kohsuke.freetrain.structure.osakaCastle" />
 		<contribution type="GenericStructure" id="{12CA8CE9-7D92-44CA-BB96-47C4A60A8316}-gs">
 			<group>Osaka Castle</group>
-			<design>天守閣</design>
+			<design>Castle keep</design>
 			<structure>
 				<category byid="590111" />
 			</structure>
@@ -27,6 +27,7 @@
 				<text field="title" source="Osaka Castle">大阪城</text>
 				<text field="author" source="477@2-ryome">477@２両目</text>
 				<text contribution="{12CA8CE9-7D92-44CA-BB96-47C4A60A8316}-gs" field="group" source="Osaka Castle">大阪城</text>
+				<text contribution="{12CA8CE9-7D92-44CA-BB96-47C4A60A8316}-gs" field="design" source="Castle keep">天守閣</text>
 			</locale>
 		</localizations>
 	</plug-in>

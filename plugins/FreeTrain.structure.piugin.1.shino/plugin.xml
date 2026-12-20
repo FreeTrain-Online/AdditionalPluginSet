@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>国際展示場</title>
+		<title>International exhibition hall</title>
 		<author>Shino</author>
 		<homepage />
 		<contribution type="commercial" id="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}">
-			<group>国際展示場</group>
+			<group>International exhibition hall</group>
 			<price>50000000</price>
 			<size>4,7</size>
 			<height>2</height>
@@ -12,11 +12,13 @@
 				<picture src="kokusai.png" />
 			</sprite>
 			<computerCannotBuild />
-			<category byid="00" />
+			<category byid="1070" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
 				<text field="author" source="Shino">しの</text>
+				<text field="title" source="International exhibition hall">国際展示場</text>
+				<text contribution="{S5776500-E8E5-4D5E-B30A-A0036A6ECDEB}" field="group" source="International exhibition hall">国際展示場</text>
 			</locale>
 		</localizations>
 	</plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-    <title>東京モノレール700形・1000形</title>
+    <title>Tokyo Monorail 700 &amp; 1000 Series</title>
     <author>Riorio</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
     <!-- 東京モノレール700形 先頭車-->
@@ -31,7 +31,7 @@
       <type>700 type</type>
       <name> </name>
       <author>Riorio</author>
-      <description>1982年から製造された15ｍ級アルミ車体のモノレール車両。東京モノレール・浜松町～羽田空港間で運転された。後継の1000形・2000形の増備により、1998年に全車廃車となった。</description>
+      <description>15-meter-class aluminum-body monorail trains built from 1982. Operated on the Tokyo Monorail between Hamamatsucho and Haneda Airport. All cars were retired in 1998 following the introduction of additional successor 1000 and 2000 series trains.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -68,9 +68,9 @@
     <contribution type="train" id="{riorio-train-tokyomonorail-1000-4C69-6F2A830DD954}">
       <company>Tokyo Monorail</company>
       <type>1000 series</type>
-      <name>グリーンガム</name>
+      <name>Green Gum</name>
       <author>Riorio</author>
-      <description>1989年から使用されている、現在の主力車両。ロッテの全面広告車となった編成があり、うち1編成はグリーンガムのパッケージカラーにペイントされている。</description>
+      <description>The current mainstay trains, in service since 1989. Some sets received full-body Lotte advertising wraps, including one set painted in Green Gum package colors.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -107,9 +107,9 @@
     <contribution type="train" id="{riorio-train-tokyomonorail-1000-BC00-BB48C20F18B8}">
       <company>Tokyo Monorail</company>
       <type>1000 series</type>
-      <name>クールミントガム</name>
+      <name>Cool Mint Gum</name>
       <author>Riorio</author>
-      <description>1989年から使用されている、現在の主力車両。ロッテの全面広告車となった編成があり、うち1編成はクールミントガムのパッケージカラーにペイントされている。</description>
+      <description>The current mainstay trains, in service since 1989. Some sets received full-body Lotte advertising wraps, including one set painted in Cool Mint Gum package colors.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -146,9 +146,9 @@
     <contribution type="train" id="{riorio-train-tokyomonorail-1000-9525-13507227E2DD}">
       <company>Tokyo Monorail</company>
       <type>1000 series</type>
-      <name>復刻塗装</name>
+      <name>Revival Livery</name>
       <author>Riorio</author>
-      <description>1989年から使用されている、現在の主力車両。うち1編成は、東京モノレール開業時に走っていた100形の復刻カラーにペイントされている。</description>
+      <description>The current mainstay trains, in service since 1989. One set is painted in a revival livery reproducing the 100 series that ran when the Tokyo Monorail first opened.</description>
       <fare>500</fare>
       <price>35000000</price>
       <amenity>100</amenity>
@@ -174,6 +174,14 @@
         <text contribution="{riorio-train-tokyomonorail-1000-9525-13507227E2DD}" field="company" source="Tokyo Monorail">東京モノレール</text>
         <text contribution="{riorio-train-tokyomonorail-1000-9525-13507227E2DD}" field="type" source="1000 series">1000系</text>
         <text contribution="{riorio-train-tokyomonorail-1000-9525-13507227E2DD}" field="author" source="Riorio">りおりお</text>
+        <text field="title" source="Tokyo Monorail 700 &amp; 1000 Series">東京モノレール700形・1000形</text>
+        <text contribution="{riorio-train-tokyomonorail-0700-8AF2-087BD82FFB9C}" field="description" source="15-meter-class aluminum-body monorail trains built from 1982. Operated on the Tokyo Monorail between Hamamatsucho and Haneda Airport. All cars were retired in 1998 following the introduction of additional successor 1000 and 2000 series trains.">1982年から製造された15ｍ級アルミ車体のモノレール車両。東京モノレール・浜松町～羽田空港間で運転された。後継の1000形・2000形の増備により、1998年に全車廃車となった。</text>
+        <text contribution="{riorio-train-tokyomonorail-1000-4C69-6F2A830DD954}" field="name" source="Green Gum">グリーンガム</text>
+        <text contribution="{riorio-train-tokyomonorail-1000-4C69-6F2A830DD954}" field="description" source="The current mainstay trains, in service since 1989. Some sets received full-body Lotte advertising wraps, including one set painted in Green Gum package colors.">1989年から使用されている、現在の主力車両。ロッテの全面広告車となった編成があり、うち1編成はグリーンガムのパッケージカラーにペイントされている。</text>
+        <text contribution="{riorio-train-tokyomonorail-1000-BC00-BB48C20F18B8}" field="name" source="Cool Mint Gum">クールミントガム</text>
+        <text contribution="{riorio-train-tokyomonorail-1000-BC00-BB48C20F18B8}" field="description" source="The current mainstay trains, in service since 1989. Some sets received full-body Lotte advertising wraps, including one set painted in Cool Mint Gum package colors.">1989年から使用されている、現在の主力車両。ロッテの全面広告車となった編成があり、うち1編成はクールミントガムのパッケージカラーにペイントされている。</text>
+        <text contribution="{riorio-train-tokyomonorail-1000-9525-13507227E2DD}" field="name" source="Revival Livery">復刻塗装</text>
+        <text contribution="{riorio-train-tokyomonorail-1000-9525-13507227E2DD}" field="description" source="The current mainstay trains, in service since 1989. One set is painted in a revival livery reproducing the 100 series that ran when the Tokyo Monorail first opened.">1989年から使用されている、現在の主力車両。うち1編成は、東京モノレール開業時に走っていた100形の復刻カラーにペイントされている。</text>
       </locale>
     </localizations>
   </plug-in>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<title>町ビルC</title>
+		<title>Town Building C</title>
 		<author>toaru</author>
 		<homepage>http://monatomachi-ft.jpn.org/</homepage>
 		<contribution type="picture" id="{704D7DCE-04BB-4DF2-8309-7531A1E43A36}">
@@ -9,7 +9,7 @@
 			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{DB92672A-6A4E-4D89-833B-1DB58720B897}">
-			<name>町ビルC</name>
+			<name>Town Building C</name>
 			<price>9000000</price>
 			<size>1,1</size>
 			<structure>
@@ -29,7 +29,7 @@
 			<category byid="5091" />
 		</contribution>
 		<contribution type="GenericStructure" id="{E0205615-A94C-4393-9FBB-1F44341F724E}">
-			<name>町ビルC</name>
+			<name>Town Building C</name>
 			<price>9000000</price>
 			<size>1,1</size>
 			<structure>
@@ -49,7 +49,7 @@
 			<category byid="5091" />
 		</contribution>
 		<contribution type="GenericStructure" id="{9EC44EC3-080D-453F-A57A-C605064EA80C}">
-			<name>町ビルC</name>
+			<name>Town Building C</name>
 			<price>9000000</price>
 			<size>1,1</size>
 			<structure>
@@ -69,7 +69,7 @@
 			<category byid="5091" />
 		</contribution>
 		<contribution type="GenericStructure" id="{EE55A5B4-48C6-4D15-957F-9746C1729F7F}">
-			<name>町ビルC</name>
+			<name>Town Building C</name>
 			<price>9000000</price>
 			<size>1,1</size>
 			<structure>
@@ -88,4 +88,13 @@
 			</sprite>
 			<category byid="5091" />
 		</contribution>
+		<localizations schemaVersion="1" sourceLocale="en">
+			<locale lang="ja">
+				<text field="title" source="Town Building C">町ビルC</text>
+				<text contribution="{DB92672A-6A4E-4D89-833B-1DB58720B897}" field="name" source="Town Building C">町ビルC</text>
+				<text contribution="{E0205615-A94C-4393-9FBB-1F44341F724E}" field="name" source="Town Building C">町ビルC</text>
+				<text contribution="{9EC44EC3-080D-453F-A57A-C605064EA80C}" field="name" source="Town Building C">町ビルC</text>
+				<text contribution="{EE55A5B4-48C6-4D15-957F-9746C1729F7F}" field="name" source="Town Building C">町ビルC</text>
+			</locale>
+		</localizations>
 	</plug-in>
