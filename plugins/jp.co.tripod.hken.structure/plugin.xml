@@ -6,9 +6,11 @@
 		<contribution type="picture" id="{E6D105DA-77E2-41F0-9459-0FF29D5B81C6}">
 			<picture src="gs1.png" />
 		</contribution>
+		<!-- unreferenced vestigial picture declaration; gs2n.bmp was never shipped in any archived pack, and gs2.png already uses embedded night-light marker pixels
 		<contribution type="picture" id="{AD89EA02-301A-4B5F-A835-8F3385BDF006}">
 			<picture src="gs2n.png" />
 		</contribution>
+		-->
 		<contribution type="picture" id="{5AAB6C26-8C58-4C8C-8B46-94478B392AE7}">
 			<picture src="yubin1.png" />
 		</contribution>
