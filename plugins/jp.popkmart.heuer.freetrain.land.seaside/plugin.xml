@@ -293,7 +293,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="64,176" offset="0">
+			<sprite origin="64,176" offset="0" size="32,16">
 				<picture ref="{LAND0001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852010" />
@@ -368,7 +368,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="96,176" offset="0">
+			<sprite origin="96,176" offset="0" size="32,16">
 				<picture ref="{LAND0001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852010" />
@@ -638,7 +638,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="0,176" offset="0">
+			<sprite origin="0,176" offset="0" size="32,16">
 				<picture ref="{LAND0001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="8210" />
@@ -713,7 +713,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="32,176" offset="0">
+			<sprite origin="32,176" offset="0" size="32,16">
 				<picture ref="{LAND0001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="8210" />
@@ -983,7 +983,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="32,80" offset="0">
+			<sprite origin="32,80" offset="0" size="32,16">
 				<picture ref="{LAND0002-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1058,7 +1058,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="64,80" offset="0">
+			<sprite origin="64,80" offset="0" size="32,16">
 				<picture ref="{LAND0002-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1073,7 +1073,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="0,80" offset="0">
+			<sprite origin="0,80" offset="0" size="32,16">
 				<picture ref="{LAND0002-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1358,7 +1358,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="0,80" offset="0">
+			<sprite origin="0,80" offset="0" size="32,16">
 				<picture ref="{LAND0004-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1373,7 +1373,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="32,80" offset="0">
+			<sprite origin="32,80" offset="0" size="32,16">
 				<picture ref="{LAND0004-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1388,7 +1388,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="64,80" offset="0">
+			<sprite origin="64,80" offset="0" size="32,16">
 				<picture ref="{LAND0004-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1403,7 +1403,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="96,80" offset="0">
+			<sprite origin="96,80" offset="0" size="32,16">
 				<picture ref="{LAND0004-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1658,7 +1658,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="32,80" offset="0">
+			<sprite origin="32,80" offset="0" size="32,16">
 				<picture ref="{LAND0003-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1733,7 +1733,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="64,80" offset="0">
+			<sprite origin="64,80" offset="0" size="32,16">
 				<picture ref="{LAND0003-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -1748,7 +1748,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="0,80" offset="0">
+			<sprite origin="0,80" offset="0" size="32,16">
 				<picture ref="{LAND0003-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2033,7 +2033,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="0,80" offset="0">
+			<sprite origin="0,80" offset="0" size="32,16">
 				<picture ref="{LAND0005-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2048,7 +2048,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="32,80" offset="0">
+			<sprite origin="32,80" offset="0" size="32,16">
 				<picture ref="{LAND0005-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2063,7 +2063,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="64,80" offset="0">
+			<sprite origin="64,80" offset="0" size="32,16">
 				<picture ref="{LAND0005-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2078,7 +2078,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="96,80" offset="0">
+			<sprite origin="96,80" offset="0" size="32,16">
 				<picture ref="{LAND0005-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2333,7 +2333,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="32,80" offset="0">
+			<sprite origin="32,80" offset="0" size="32,16">
 				<picture ref="{LAND0007-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2408,7 +2408,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="64,80" offset="0">
+			<sprite origin="64,80" offset="0" size="32,16">
 				<picture ref="{LAND0007-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2423,7 +2423,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="0,80" offset="0">
+			<sprite origin="0,80" offset="0" size="32,16">
 				<picture ref="{LAND0007-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2708,7 +2708,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="0,80" offset="0">
+			<sprite origin="0,80" offset="0" size="32,16">
 				<picture ref="{LAND0006-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2723,7 +2723,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="32,80" offset="0">
+			<sprite origin="32,80" offset="0" size="32,16">
 				<picture ref="{LAND0006-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2738,7 +2738,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="64,80" offset="0">
+			<sprite origin="64,80" offset="0" size="32,16">
 				<picture ref="{LAND0006-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
@@ -2753,7 +2753,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="96,80" offset="0">
+			<sprite origin="96,80" offset="0" size="32,16">
 				<picture ref="{LAND0006-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />

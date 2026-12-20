@@ -828,7 +828,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin=" 0, 48" offset="0">
+			<sprite origin=" 0, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -843,7 +843,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="32, 48" offset="0">
+			<sprite origin="32, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -858,7 +858,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="64, 48" offset="0">
+			<sprite origin="64, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -873,7 +873,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="96, 48" offset="0">
+			<sprite origin="96, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -888,7 +888,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="128, 48" offset="0">
+			<sprite origin="128, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -903,7 +903,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="160, 48" offset="0">
+			<sprite origin="160, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -918,7 +918,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="192, 48" offset="0">
+			<sprite origin="192, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -933,7 +933,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="224, 48" offset="0">
+			<sprite origin="224, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -948,7 +948,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="256, 48" offset="0">
+			<sprite origin="256, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -963,7 +963,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="288, 48" offset="0">
+			<sprite origin="288, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -978,7 +978,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="320, 48" offset="0">
+			<sprite origin="320, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -993,7 +993,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="352, 48" offset="0">
+			<sprite origin="352, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -1008,7 +1008,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="384, 48" offset="0">
+			<sprite origin="384, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -1023,7 +1023,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="416, 48" offset="0">
+			<sprite origin="416, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -1038,7 +1038,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="448, 48" offset="0">
+			<sprite origin="448, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -1053,7 +1053,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="480, 48" offset="0">
+			<sprite origin="480, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -1068,7 +1068,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="512, 48" offset="0">
+			<sprite origin="512, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />
@@ -1083,7 +1083,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="544, 48" offset="0">
+			<sprite origin="544, 48" offset="0" size="32,16">
 				<picture ref="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}" />
 			</sprite>
 			<category byid="8101" />

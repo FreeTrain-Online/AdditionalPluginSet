@@ -244,7 +244,7 @@
 				<base>1</base>
 			</population>
 			<computerCannotBuild />
-			<sprite origin="0,80" offset="0">
+			<sprite origin="0,80" offset="0" size="32,16">
 				<picture ref="{LAND1001-8058-11D7-BB78-0090FE1AB959}" />
 			</sprite>
 			<category byid="852020" />
