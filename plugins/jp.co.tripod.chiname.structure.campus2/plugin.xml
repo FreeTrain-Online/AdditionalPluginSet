@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Campus Set</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{3999A8F3-9134-489B-C477-B0195147860E}-01">
 			<picture src="bldg_campus01.png">
 				<override when="night" src="bldg_campus01n.png" />

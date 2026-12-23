@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Boxcar recycled station</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{1F2DD8BC-F9C7-4AD0-C477-89777F7B02F1}">
 			<picture src="station_cargo01.png">
 				<override when="night" src="station_cargo01_n.png" />

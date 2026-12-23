@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Pedestrian crossing</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<depend on="org.kohsuke.freetrain.structure.c477" />
 		<contribution type="roadAccessory" id="{ADE1AB2E-4700-4806-C477-20A730AE2026}">
 			<name>Pedestrian crossing</name>

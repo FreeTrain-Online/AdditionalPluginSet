@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Small bridge station</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{85119700-2E3C-48BC-C477-07D5B247AB96}">
 			<picture src="station03.png">
 				<override when="night" src="station03_n.png" />

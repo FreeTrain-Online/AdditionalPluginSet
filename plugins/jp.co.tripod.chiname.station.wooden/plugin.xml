@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Wooden station in the countryside</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{E27467BE-9531-40DC-C477-2B976663A77F}">
 			<picture src="station05series.png">
 				<override when="night" src="station05series_n.png" />

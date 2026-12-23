@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Parking Area</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{63521C29-62C4-4F1A-C477-4E5C5CFEB36F}">
 			<picture src="parking_l.png">
 				<override when="night" src="parking_l_n.png" />

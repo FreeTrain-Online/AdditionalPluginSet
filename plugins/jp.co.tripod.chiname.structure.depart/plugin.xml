@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Department Store</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{4383FF24-42A2-4534-C477-61DA0E9B62CB}">
 			<picture src="station_sapporo03.png">
 				<override when="night" src="station_sapporo03_n.png" />

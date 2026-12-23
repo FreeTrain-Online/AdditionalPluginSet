@@ -2,7 +2,7 @@
 <plug-in>
 		<title>European wooden station</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{FC522DC0-8CB6-4106-C477-E2FCA3848D1E}">
 			<picture src="station04.png">
 				<override when="night" src="station04_n.png" />

@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Plant Pipeline</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="road" id="{3B7AC01D-FB25-453B-C477-7FBD850FE893}">
 			<class name="freetrain.contributions.road.StandardRoadContribution" />
 			<name>Pipeline (blue)</name>

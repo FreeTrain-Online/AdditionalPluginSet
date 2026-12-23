@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Apartments</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{51C14811-A4AD-4251-C477-EA063A504AAD}">
 			<picture src="bldg_apart01b.png">
 				<override when="night" src="bldg_apart01b_n.png" />

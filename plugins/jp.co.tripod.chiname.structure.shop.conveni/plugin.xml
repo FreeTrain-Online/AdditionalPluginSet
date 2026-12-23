@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Convenience Stores</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{C1661A11-F8F4-4C9A-C477-A7AD0CEFC0D1}">
 			<picture src="conveni_s01.png">
 				<override when="night" src="conveni_s01_n.png" />

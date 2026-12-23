@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Red-brick station</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<!--<depend on="org.kohsuke.freetrain.rail.electricPole"/>-->
 		<contribution type="picture" id="{7E7C5BE8-1FE6-48DF-C477-8978CB28F75F}">
 			<picture src="stationRB.png">

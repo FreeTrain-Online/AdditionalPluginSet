@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Condominium</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{C8357183-5899-4B14-C477-F7CB5E4DCD21}">
 			<picture src="mansnVH_m03.png">
 				<override when="night" src="mansnVH_m03_n.png" />

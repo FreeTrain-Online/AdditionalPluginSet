@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Suburban station building</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{F90AB629-60A4-4E04-C477-E443434EB3B3}">
 			<picture src="station_shop.png">
 				<override when="night" src="station_shop_n.png" />

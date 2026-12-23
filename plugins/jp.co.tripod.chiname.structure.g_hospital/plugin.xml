@@ -2,7 +2,7 @@
 <plug-in>
 		<title>General hospital</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{C1E8C47D-219F-4FAC-C477-7BCC21E2999A}">
 			<picture src="gene_hospitalA.png">
 				<override when="night" src="gene_hospitalA_n.png" />

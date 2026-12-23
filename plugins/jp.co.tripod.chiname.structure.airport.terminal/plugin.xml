@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Airport terminal A</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{DBCD7B5E-CCFE-478F-C477-F69C7B1E1FE2}-01">
 			<picture src="terminal_domeA.png">
 				<override when="night" src="terminal_domeA_n.png" />

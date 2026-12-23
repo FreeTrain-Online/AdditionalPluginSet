@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Bushes</title>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<author>477@2-ryome</author>
 		<depend on="org.kohsuke.freetrain.land.forest" />
 		<!--contribution type="picture" id="{FBD0CD06-016A-4037-AB15-02040218CBAA}-G"-->

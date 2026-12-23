@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Sapporo Station</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{59FAA85F-6A5C-4503-C477-6340DC0F460B}">
 			<picture src="station_sapporo01.png">
 				<override when="night" src="station_sapporo01_n.png" />

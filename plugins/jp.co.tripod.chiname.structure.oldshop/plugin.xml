@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Downtown shopping district</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{77B6A74F-49BB-4B41-C477-0C93DFA1D890}">
 			<picture src="oldshops01s.png">
 				<override when="night" src="oldshops01s_n.png" />

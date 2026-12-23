@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Plant Distillation tower</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{D6D7F90F-1923-4B30-C477-91146BFC0BFD}">
 			<picture src="plant_distill.png">
 				<override when="night" src="plant_distill.n.png" />

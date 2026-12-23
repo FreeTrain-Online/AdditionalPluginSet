@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Osaka Castle</title>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<author>477@2-ryome</author>
 		<depend on="org.kohsuke.freetrain.structure.osakaCastle" />
 		<contribution type="GenericStructure" id="{12CA8CE9-7D92-44CA-BB96-47C4A60A8316}-gs">

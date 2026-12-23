@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Amusement Park set 2</title>
 		<author>C477@2-ryome</author>
-		<homepage>http://www.rocket.ne.jp/~nao/</homepage>
+		<homepage>https://www7b.biglobe.ne.jp/~nao8140/freetrain/</homepage>
 		<contribution type="picture" id="{EECD562F-03C5-4256-C477-D1F6B7912F24}">
 			<picture src="ampark_shop.png">
 				<override when="night" src="ampark_shop_n.png" />
