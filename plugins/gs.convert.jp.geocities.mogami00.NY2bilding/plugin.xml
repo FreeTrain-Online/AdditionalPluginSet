@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
     <title>Generic Structure Conversion: Mogami</title>
-    <author>Riorio</author>
+    <author>Riorio ← Mogami</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-    <depend on="jp.geocities.mogami00.NY2bilding" />
+    <contribution type="picture" id="{1A457D7C-E7EB-47F6-843B-6ECCE3FEEE23}">
+      <picture src="shared/jp.geocities.mogami00.NY2bilding/NY2bilding.png" />
+    </contribution>
     <contribution type="GenericStructure" id="{39A2426B-3B43-4B0F-9BFD-F6850EE9476A}-gs">
       <group>NY-Style High-Rise Condominium 2</group>
       <price>60000000</price>
@@ -24,7 +26,7 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="author" source="Riorio">りおりお</text>
+        <text field="author" source="Riorio ← Mogami">りおりお←モガミ</text>
         <text field="title" source="Generic Structure Conversion: Mogami">建物総合コンバート　モガミ</text>
         <text contribution="{39A2426B-3B43-4B0F-9BFD-F6850EE9476A}-gs" field="group" source="NY-Style High-Rise Condominium 2">NY風高層分譲マンション2</text>
       </locale>

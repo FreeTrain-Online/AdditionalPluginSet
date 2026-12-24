@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Shino</title>
-		<author>Riorio</author>
+		<author>Riorio ← Shino</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="FreeTrain.structure.piugin.8.shino" />
+		<contribution type="picture" id="{2B552B52-4AB9-4E44-92CF-87920A931CC7}">
+			<picture src="shared/FreeTrain.structure.piugin.8.shino/3x3buil 003.png" />
+		</contribution>
+		<contribution type="picture" id="{AEF3D47B-76EC-4663-9117-FB67B985C1D4}">
+			<picture src="shared/FreeTrain.structure.piugin.8.shino/3x3buil 004.png" />
+		</contribution>
+		<contribution type="picture" id="{33B7AD4B-CA85-4CB6-91F3-30B83FFEB7B3}">
+			<picture src="shared/FreeTrain.structure.piugin.8.shino/3x3buil 005.png" />
+		</contribution>
 		<contribution type="picture" id="{E28FF253-365D-49A8-9905-86701E25A1C8}-pict">
 			<picture src="shared/FreeTrain.structure.piugin.8.shino/departo 001.png" />
 		</contribution>
@@ -212,7 +220,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Shino">りおりお←しの</text>
 				<text contribution="{E28FF253-365D-49A8-9905-86701E25A1C8}-gs" field="group" source="Large department stores">大型デパート</text>
 				<text contribution="{9350804F-6BF4-41B1-8DBE-2DF5F209D433}-gs" field="group" source="Office building (3×3)">貸しビル(3x3)</text>
 				<text contribution="{8922C35A-6A7C-4335-9A41-1B163E5C963F}-gs" field="group" source="Office building (3×3)">貸しビル(3x3)</text>

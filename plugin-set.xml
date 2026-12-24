@@ -11,7 +11,7 @@
       <text>FreeTrain EX A-version AdditionalPluginSetV2 2.1.0.10から派生した追加プラグインセット</text>
     </locale>
   </credits>
-  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.osakaCastle" reason="Osaka Castle is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.osakaCastle" reason="This GenericStructure conversion is included in the bundled plugins." />
   <exclude plugin="gs.convert.org.kohsuke.freetrain.land.477" reason="This GenericStructure conversion is included in the bundled plugins." />
   <exclude plugin="gs.convert.org.kohsuke.freetrain.structure.ayase" reason="This GenericStructure conversion is included in the bundled plugins." />
   <exclude plugin="jp.co.tripod.chiname.g_structure.convert.c477" reason="This GenericStructure conversion is included in the bundled plugins." />
@@ -26,6 +26,36 @@
   <exclude plugin="jp.co.tripod.chiname.g_structure.convert.pcb" reason="This GenericStructure conversion is included in the bundled plugins." />
   <exclude plugin="jp.co.tripod.chiname.g_structure.convert.ryokounotomo" reason="This GenericStructure conversion is included in the bundled plugins." />
   <exclude plugin="jp.co.tripod.chiname.g_structure.convert.syousei" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="BluePhoenix.B690FE5A.TennisCourt" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="FreeTrain.org.name.fujiTV" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="FreeTrain.structure.piugin.1.shino" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="FreeTrain.structure.piugin.2.shino" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="FreeTrain.structure.piugin.8.shino" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="com.wakwak.bast.freetrain.underpath" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.big.ayase.freetrain.road_slope" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.big.ayase.freetrain.road_station" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.big.ayase.freetrain.structure.ganpeki" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.big.ayase.freetrain.structure.plants" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.big.ayase.freetrain.structure.roadbridge" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.big.ayase.freetrain.structure_patlabor" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.co.medias.namote.structure" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.co.tripod.hken.structure" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.geocities.mogami00.NY2bilding" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.geocities.mogami00.high_apart1" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.geocities.mogami00.house001" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.geocities.mogami00.kamikaze" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.geocities.mogami00.tank" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.geocities.mogami00.tawer36" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.zaq.pant012.structure.baseballstadium" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="jp.zaq.pant012.structure.ctowers" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="noriwaku" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="org.daihukyou.freetrain.structure.shibayama" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="org.kohsuke.freetrain.structure.tebou" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="org.kohsuke.freetrain.structure.teha" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="org.kohsuke.freetrain.sturucture.shopping-center" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="rk-minato" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="yualove.freetrain.structure.2k" reason="The GenericStructure conversion of this plugin is included in this set." />
+  <exclude plugin="gs.convert.jp.co.infoseek.hp.efa-typoon.built" reason="The original plugin is included in this set, because it has content that is not in the conversion." />
   <notice path="changelog.txt" />
   <notice path="plugins/FreeTrain.mono.roed.plgin.shino/メッセージ.txt" />
   <notice path="plugins/FreeTrain.structure.piugin.1.shino/メッセージ.txt" />

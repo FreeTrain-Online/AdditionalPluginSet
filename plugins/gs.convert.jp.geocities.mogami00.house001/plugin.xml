@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
     <title>Generic Structure Conversion: Mogami</title>
-    <author>Riorio</author>
+    <author>Riorio ← Mogami</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-    <depend on="jp.geocities.mogami00.house001" />
+    <contribution type="picture" id="{A1E2E312-7B44-42C9-B399-57673AEB809C}">
+      <picture src="shared/jp.geocities.mogami00.house001/house001.png" />
+    </contribution>
     <contribution type="GenericStructure" id="{23BCFE49-F037-47DF-8D24-9D89749762B7}-gs">
       <group>Detached house</group>
       <price>1000000</price>
@@ -159,7 +161,7 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="author" source="Riorio">りおりお</text>
+        <text field="author" source="Riorio ← Mogami">りおりお←モガミ</text>
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-gs" field="group" source="Detached house">一戸建て</text>
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-0gs" field="group" source="Detached house">一戸建て</text>
         <text contribution="{23BCFE49-F037-47DF-8D24-9D89749762B7}-1gs" field="group" source="Detached house">一戸建て</text>

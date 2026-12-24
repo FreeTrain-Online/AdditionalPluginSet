@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<depend on="FreeTrain.structure.piugin.2.shino" />
 		<title>Generic Structure Conversion: Shino</title>
-		<author>Riorio</author>
+		<author>Riorio ← Shino</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{AE49208E-BEB2-4319-8477-F20E0BF1F1BB}-pict">
 			<picture src="shared/FreeTrain.structure.piugin.2.shino/koujyou1.png" />
@@ -23,7 +22,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Shino">りおりお←しの</text>
 				<text field="title" source="Generic Structure Conversion: Shino">建物総合コンバート　しの</text>
 				<text contribution="{AE49208E-BEB2-4319-8477-F20E0BF1F1BB}-gs" field="group" source="Factory (Large)">工場(大)</text>
 			</locale>

@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Yua Construction</title>
-		<author>Riorio</author>
+		<author>Riorio ← Yua Construction</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="yualove.freetrain.structure.2k" />
 		<contribution type="picture" id="{riorio-gs-convert-yua-picture-firestation}">
 			<picture src="shared/yualove.freetrain.structure.2k/903.fire station.png" />
 		</contribution>
@@ -22,7 +21,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Yua Construction">りおりお←ゆうあ建設</text>
 				<text contribution="{D50BA778-25F4-465B-8A73-4C15F8772362}-gs" field="name" source="Fire station">消防署</text>
 				<text field="title" source="Generic Structure Conversion: Yua Construction">建物総合コンバート　ゆうあ建設</text>
 			</locale>

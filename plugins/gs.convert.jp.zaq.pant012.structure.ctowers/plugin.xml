@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Teha</title>
-		<author>Riorio</author>
+		<author>Riorio ← Teha</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="jp.zaq.pant012.structure.ctowers" />
 		<contribution type="picture" id="{riorio-gs-convert-teha-picture-ctowers}">
 			<picture src="shared/jp.zaq.pant012.structure.ctowers/ctowers.png" />
 		</contribution>
@@ -27,7 +26,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Teha">りおりお←ては</text>
 				<text field="title" source="Generic Structure Conversion: Teha">建物総合コンバート　ては</text>
 				<text contribution="{F5776500-E8E5-4D5E-B30A-A0036A6ECDEB}-gs" field="group" source="Central Towers">セントラルタワーズ</text>
 			</locale>

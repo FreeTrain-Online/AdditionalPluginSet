@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
     <title>Generic Structure Conversion: Mogami</title>
-    <author>Riorio</author>
+    <author>Riorio ← Mogami</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-    <depend on="jp.geocities.mogami00.tank" />
+    <contribution type="picture" id="{7A1D7E15-8345-43EB-8D31-F9D26ECCBFBB}">
+      <picture src="shared/jp.geocities.mogami00.tank/tank.png" />
+    </contribution>
     <contribution type="GenericStructure" id="{FE61055B-ACE7-4E6D-B10F-C73DDA698A2B}-gs">
       <group>Tank</group>
       <price>10000000</price>
@@ -19,7 +21,7 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="author" source="Riorio">りおりお</text>
+        <text field="author" source="Riorio ← Mogami">りおりお←モガミ</text>
         <text field="title" source="Generic Structure Conversion: Mogami">建物総合コンバート　モガミ</text>
         <text contribution="{FE61055B-ACE7-4E6D-B10F-C73DDA698A2B}-gs" field="group" source="Tank">戦車</text>
       </locale>

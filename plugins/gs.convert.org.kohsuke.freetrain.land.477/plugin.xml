@@ -2,7 +2,7 @@
 <plug-in>
 		<title>Generic Structure Conversion: C477 - Farmhouses</title>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<author>Riorio</author>
+		<author>Riorio ← 477@2-ryome</author>
 		<depend on="org.kohsuke.freetrain.land.477" />
 		<contribution type="GenericStructure" id="{7775E0B1-AF3E-46A4-A0E6-06AF87989A7E}-gs">
 			<name>Farmhouse</name>
@@ -102,7 +102,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← 477@2-ryome">りおりお←477@２両目</text>
 				<text field="title" source="Generic Structure Conversion: C477 - Farmhouses">GenericStructureコンバート c477さん農家</text>
 				<text contribution="{7775E0B1-AF3E-46A4-A0E6-06AF87989A7E}-gs" field="name" source="Farmhouse">農家</text>
 				<text contribution="{7775E0B1-AF3E-46A4-A0E6-06AF87989A7E}-gs" field="design" source="Large A">(大)A</text>

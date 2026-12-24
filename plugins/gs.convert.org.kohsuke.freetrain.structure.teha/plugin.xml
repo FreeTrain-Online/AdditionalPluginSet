@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Teha</title>
-		<author>Riorio</author>
+		<author>Riorio ← Teha</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="org.kohsuke.freetrain.structure.teha" />
+		<contribution type="picture" id="{4C272624-9CE6-4210-BB72-58B2D4046E15}">
+			<picture src="shared/org.kohsuke.freetrain.structure.teha/ganpeki.png" />
+		</contribution>
 		<contribution type="picture" id="{riorio-gs-convert-teha-picture-ferry1}">
 			<picture src="shared/org.kohsuke.freetrain.structure.teha/ferry1.png" />
 		</contribution>
@@ -542,7 +544,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Teha">りおりお←ては</text>
 				<text contribution="{DFE65244-99FE-48B4-A8A7-C3AE17178798}-gs" field="group" source="Factory">工場</text>
 				<text contribution="{2679B42F-D747-488A-B327-6CF0CD2577DC}-gs" field="group" source="Factory">工場</text>
 				<text contribution="{947753DE-3568-440D-9D66-02D405001C32}-0gs" field="group" source="Quays">岸壁</text>

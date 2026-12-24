@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Teha</title>
-		<author>Riorio</author>
+		<author>Riorio ← Teha</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="jp.zaq.pant012.structure.baseballstadium" />
 		<contribution type="picture" id="{riorio-gs-convert-teha-picture-baseballstadium}">
 			<picture src="shared/jp.zaq.pant012.structure.baseballstadium/baseballstadium.png" />
 		</contribution>
 		<contribution type="picture" id="{riorio-gs-convert-teha-picture-ground}">
-			<picture src="shared/jp.zaq.pant012.structure.baseballstadium/ground1.png" />
-			<override when="summer" src="shared/jp.zaq.pant012.structure.baseballstadium/ground2.png" />
+			<picture src="shared/jp.zaq.pant012.structure.baseballstadium/ground1.png">
+				<override when="summer" src="shared/jp.zaq.pant012.structure.baseballstadium/ground2.png" />
+			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{hanshin-yuusyou-mezasite-gangare}-gs">
 			<group>Baseball stadium</group>
@@ -41,7 +41,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Teha">りおりお←ては</text>
 				<text contribution="{hanshin-yuusyou-mezasite-gangare}-gs" field="group" source="Baseball stadium">野球場</text>
 				<text field="title" source="Generic Structure Conversion: Teha">建物総合コンバート　ては</text>
 				<text contribution="{nekoneko-nyanyanya-ground-overridtest}-gs" field="name" source="Multipurpose Sports Ground">多目的グラウンド</text>

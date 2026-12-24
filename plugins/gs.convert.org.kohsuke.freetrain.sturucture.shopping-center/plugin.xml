@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: TAKUROU</title>
-		<author>Riorio</author>
+		<author>Riorio ← TAKUROU</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="org.kohsuke.freetrain.sturucture.shopping-center" />
 		<!-- ばんかれさんの画像を拝借しました  -->
+		<contribution type="picture" id="{88FE76FA-7343-11D7-A4B7-A959391A9B37}">
+			<picture src="shared/org.kohsuke.freetrain.sturucture.shopping-center/drug.png" origin="0,0" offset="16" />
+		</contribution>
+		<contribution type="picture" id="{88FE7701-7343-11D7-A4B7-A959391A9B37}">
+			<picture src="shared/org.kohsuke.freetrain.sturucture.shopping-center/supermarket2.png" origin="0,0" offset="16" />
+		</contribution>
 		<contribution type="GenericStructure" id="{88FE76FB-7343-11D7-A4B7-A959391A9B37}-gs">
 			<group>Drugstores</group>
 			<price>10000000</price>
@@ -97,7 +102,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← TAKUROU">りおりお←TAKUROU</text>
 				<text contribution="{88FE76FB-7343-11D7-A4B7-A959391A9B37}-gs" field="group" source="Drugstores">ドラッグストアー</text>
 				<text contribution="{88FE76FF-7343-11D7-A4B7-A959391A9B37}-gs" field="group" source="Drugstores">ドラッグストアー</text>
 				<text field="title" source="Generic Structure Conversion: TAKUROU">建物総合コンバート　TAKUROU</text>

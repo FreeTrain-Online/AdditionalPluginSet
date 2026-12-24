@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: HanabishiRekka - Fishing Port</title>
-		<author>Riorio</author>
+		<author>Riorio ← HanabishiRekka</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-gsconvert-rekka-picture-minato-0001}">
 			<picture src="shared/rk-minato/minato001.png" />
@@ -111,7 +111,7 @@ opposite="true"&gt;
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← HanabishiRekka">りおりお←花菱烈火</text>
 				<text field="title" source="Generic Structure Conversion: HanabishiRekka - Fishing Port">建物総合コンバート　花菱烈火　漁港</text>
 				<text contribution="{rk-minato-n001}-gs" field="group" source="Port">港</text>
 				<text contribution="{rk-minato-n003}-gs" field="group" source="Port">港</text>

@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Teha - Underpass</title>
-		<author>Riorio</author>
+		<author>Riorio ← Teha</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="com.wakwak.bast.freetrain.underpath" />
 		<contribution type="picture" id="{riorio-gs-convert-picture-underpath-1}">
 			<picture src="shared/com.wakwak.bast.freetrain.underpath/underpath.png" />
 		</contribution>
@@ -57,7 +56,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Teha">りおりお←ては</text>
 				<text contribution="{nekoneko-nyanyanya-underpath-1}-gs" field="group" source="Underpasses">アンダーパス</text>
 				<text contribution="{nekoneko-nyanyanya-underpath-1}-gs" field="design" source="2-lane road">2車線道路</text>
 				<text contribution="{nekoneko-nyanyanya-underpath-5}-gs" field="group" source="Underpasses">アンダーパス</text>

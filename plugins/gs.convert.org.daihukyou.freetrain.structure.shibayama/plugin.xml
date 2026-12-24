@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Shibayama Oyakata</title>
-		<author>Riorio</author>
+		<author>Riorio ← Shibayama Oyakata</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="org.daihukyou.freetrain.structure.shibayama" />
+		<contribution type="picture" id="{9FAB85B3-1232-4DAE-B833-BD2E5ADBDDD2}">
+			<picture src="shared/org.daihukyou.freetrain.structure.shibayama/image01.png" />
+		</contribution>
 		<contribution type="GenericStructure" id="{1EBA4A26-C35D-4209-9C71-AA9B1237C14C}-gs">
 			<group>Techno Garden Building</group>
 			<price>100000000</price>
@@ -35,7 +37,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Shibayama Oyakata">りおりお←柴山親方</text>
 				<text field="title" source="Generic Structure Conversion: Shibayama Oyakata">建物総合コンバート　柴山親方</text>
 				<text contribution="{1EBA4A26-C35D-4209-9C71-AA9B1237C14C}-gs" field="group" source="Techno Garden Building">テクノガーデンビル</text>
 			</locale>

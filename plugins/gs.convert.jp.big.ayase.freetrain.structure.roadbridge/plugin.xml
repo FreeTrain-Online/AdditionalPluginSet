@@ -1,9 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Hiro Ayase</title>
-		<author>Riorio</author>
+		<author>Riorio ← Hiro Ayase</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="jp.big.ayase.freetrain.structure.roadbridge" />
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImage-hashi-01}">
+			<picture src="shared/jp.big.ayase.freetrain.structure.roadbridge/bridge1.png" />
+		</contribution>
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImage-hashi-02}">
+			<picture src="shared/jp.big.ayase.freetrain.structure.roadbridge/bridge2.png" />
+		</contribution>
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImage-hashi-03}">
+			<picture src="shared/jp.big.ayase.freetrain.structure.roadbridge/bridge3.png" />
+		</contribution>
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImage-hashi-04}">
+			<picture src="shared/jp.big.ayase.freetrain.structure.roadbridge/bridge4.png" />
+		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01a}-gs">
 			<group>Road bridges</group>
 			<price>1000000</price>
@@ -74,7 +85,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Hiro Ayase">りおりお←綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-01a}-gs" field="group" source="Road bridges">道路橋</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-02a}-gs" field="group" source="Road bridges">道路橋</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-hashi-03a}-gs" field="group" source="Road bridges">道路橋</text>

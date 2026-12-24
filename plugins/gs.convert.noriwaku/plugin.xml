@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: HanabishiRekka - Slope Cribwork</title>
-		<author>Riorio</author>
+		<author>Riorio ← HanabishiRekka</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{riorio-gsconvert-rekka-picture-0001}">
 			<picture src="shared/noriwaku/noriwaku01.png" />
@@ -149,7 +149,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← HanabishiRekka">りおりお←花菱烈火</text>
 				<text field="title" source="Generic Structure Conversion: HanabishiRekka - Slope Cribwork">建物総合コンバート　花菱烈火　法枠</text>
 				<text contribution="{rk-0003-A0036A6ECDEB}-gs" field="group" source="Precast Concrete Slope Cribwork">法枠(PC)</text>
 				<text contribution="{rk-0003-A0036A6ECDEB}-gs" field="design" source="Straight">直線</text>

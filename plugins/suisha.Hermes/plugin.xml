@@ -4,8 +4,9 @@
 		<author>Hermes</author>
 		<homepage>nothing</homepage>
 		<contribution type="picture" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E997}">
-			<picture src="suishaA.png" />
-			<override when="winter" src="suishaAWIN.png" />
+			<picture src="suishaA.png">
+				<override when="winter" src="suishaAWIN.png" />
+			</picture>
 		</contribution>
 		<contribution type="GenericStructure" id="{1CDCD81D-8368-4CBC-HERM-0F1FDBD1E998}">
 			<group>Watermill</group>

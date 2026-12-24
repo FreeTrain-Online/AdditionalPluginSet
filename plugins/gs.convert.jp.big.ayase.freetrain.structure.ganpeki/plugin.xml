@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Hiro Ayase</title>
-		<author>Riorio</author>
+		<author>Riorio ← Hiro Ayase</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="jp.big.ayase.freetrain.structure.ganpeki" />
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImage-ganpeki-01}">
+			<picture src="shared/jp.big.ayase.freetrain.structure.ganpeki/ganpeki.png" />
+		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-ganpeki-01}-gs">
 			<group>Quays</group>
 			<price>1000000</price>
@@ -118,7 +120,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Hiro Ayase">りおりお←綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-ganpeki-01}-gs" field="group" source="Quays">岸壁</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-ganpeki-02}-gs" field="group" source="Quays">岸壁</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-ganpeki-03}-gs" field="group" source="Quays">岸壁</text>

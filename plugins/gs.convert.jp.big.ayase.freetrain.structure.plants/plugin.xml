@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Hiro Ayase</title>
-		<author>Riorio</author>
+		<author>Riorio ← Hiro Ayase</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="jp.big.ayase.freetrain.structure.plants" />
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImage-Plants-01}">
+			<picture src="shared/jp.big.ayase.freetrain.structure.plants/plants.png">
+				<override when="night" src="shared/jp.big.ayase.freetrain.structure.plants/plants_n.png" />
+			</picture>
+		</contribution>
+		<contribution type="picture" id="{FreeTrain-AYASE-Hiro-StructureImage-Plants-02}">
+			<picture src="shared/jp.big.ayase.freetrain.structure.plants/plants2.png">
+				<override when="night" src="shared/jp.big.ayase.freetrain.structure.plants/plants2_n.png" />
+			</picture>
+		</contribution>
 		<contribution type="GenericStructure" id="{FreeTrain-AYASE-Hiro-StructureImpl-Plants-01a}-gs">
 			<group>Factory (Small)</group>
 			<price>20000000</price>
@@ -40,7 +49,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Hiro Ayase">りおりお←綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-Plants-02a}-gs" field="group" source="Warehouse">倉庫</text>
 				<text field="title" source="Generic Structure Conversion: Hiro Ayase">建物総合コンバート　綾瀬ヒロ</text>
 				<text contribution="{FreeTrain-AYASE-Hiro-StructureImpl-Plants-01a}-gs" field="group" source="Factory (Small)">工場(小)</text>

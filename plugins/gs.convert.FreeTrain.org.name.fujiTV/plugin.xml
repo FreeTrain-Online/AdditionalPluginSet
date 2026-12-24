@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-		<depend on="FreeTrain.org.name.fujiTV" />
 		<title>Generic Structure Conversion: Shu</title>
-		<author>Riorio</author>
+		<author>Riorio ← Shu</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 		<contribution type="picture" id="{AACA403C-56ED-418C-8444-ED4CB868234C}-pict">
 			<picture src="shared/FreeTrain.org.name.fujiTV/fuji.png" />
@@ -29,7 +28,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Shu">りおりお←周</text>
 				<text field="title" source="Generic Structure Conversion: Shu">建物総合コンバート　周</text>
 				<text contribution="{AACA403C-56ED-418C-8444-ED4CB868234C}-gs" field="name" source="Fuji TV">フジテレビ</text>
 			</locale>

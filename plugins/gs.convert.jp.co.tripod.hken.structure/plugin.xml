@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Ken</title>
-		<author>Riorio</author>
+		<author>Riorio ← Ken</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="jp.co.tripod.hken.structure" />
+		<contribution type="picture" id="{E6D105DA-77E2-41F0-9459-0FF29D5B81C6}">
+			<picture src="shared/jp.co.tripod.hken.structure/gs1.png" />
+		</contribution>
+		<contribution type="picture" id="{5AAB6C26-8C58-4C8C-8B46-94478B392AE7}">
+			<picture src="shared/jp.co.tripod.hken.structure/yubin1.png" />
+		</contribution>
 		<contribution type="picture" id="{riorio-gs-convert-ken-picture-gs2}">
 			<picture src="shared/jp.co.tripod.hken.structure/gs2.png" />
 		</contribution>
@@ -559,7 +564,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Ken">りおりお←Ken</text>
 				<text contribution="{3AAB6C26-8C58-4C8C-GSS1-94478B392AE7}-Ags" field="group" source="Gas stations">ガソリンスタンド</text>
 				<text contribution="{3AAB6C26-8C58-4C8C-GSS1-94478B392AE7}-Ags" field="design" source="Nippon Oil SS">新日本石油 SS</text>
 				<text contribution="{AE1549EB-F7F9-433F-GSS2-1E2A913013FF}-Ags" field="group" source="Gas stations">ガソリンスタンド</text>

@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: HanabishiRekka</title>
-		<author>Riorio</author>
+		<author>Riorio ← HanabishiRekka</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="org.kohsuke.freetrain.structure.tebou" />
 		<contribution type="picture" id="{riorio-gs-convert-hanabishirekka-picture-teibou}">
 			<picture src="shared/org.kohsuke.freetrain.structure.tebou/teibou_haru.png">
 				<override when="summer" src="shared/org.kohsuke.freetrain.structure.tebou/teibou_natu.png" />
@@ -221,7 +220,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← HanabishiRekka">りおりお←花菱烈火</text>
 				<text contribution="{S5776500-11118-hana-C300-A0036A6ECDEB}-gs" field="group" source="Floodgates">水門</text>
 				<text contribution="{S5776500-11118-hana-C302-A0036A6ECDEB}-gs" field="group" source="Floodgates">水門</text>
 				<text contribution="{S5776500-11118-hana-C304-A0036A6ECDEB}-gs" field="group" source="Floodgates">水門</text>

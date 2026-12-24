@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
     <title>Generic Structure Conversion: Mogami</title>
-    <author>Riorio</author>
+    <author>Riorio ← Mogami</author>
     <homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-    <depend on="jp.geocities.mogami00.kamikaze" />
+    <contribution type="picture" id="{0EA559E2-57A4-4D7F-BCFF-27CE13BAF090}">
+      <picture src="shared/jp.geocities.mogami00.kamikaze/kamikaze.png" />
+    </contribution>
     <contribution type="GenericStructure" id="{8753CB0B-6B55-4508-8A01-14763E0C38D5}-gs">
       <group>Kamikaze Zaibatsu Building</group>
       <price>550000000</price>
@@ -23,7 +25,7 @@
     </contribution>
     <localizations schemaVersion="1" sourceLocale="en">
       <locale lang="ja">
-        <text field="author" source="Riorio">りおりお</text>
+        <text field="author" source="Riorio ← Mogami">りおりお←モガミ</text>
         <text field="title" source="Generic Structure Conversion: Mogami">建物総合コンバート　モガミ</text>
         <text contribution="{8753CB0B-6B55-4508-8A01-14763E0C38D5}-gs" field="group" source="Kamikaze Zaibatsu Building">神風財閥ビル</text>
       </locale>

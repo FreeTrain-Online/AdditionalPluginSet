@@ -1,9 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: Namo</title>
-		<author>Riorio</author>
+		<author>Riorio ← Namo</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="jp.co.medias.namote.structure" />
+		<contribution type="picture" id="{A5BD857C-F2A1-4218-936C-C61EA4D28084}">
+			<picture src="shared/jp.co.medias.namote.structure/sa-k.png" />
+		</contribution>
+		<contribution type="picture" id="{A5BD857C-F2A1-4218-936C-C61EA4D28085}">
+			<picture src="shared/jp.co.medias.namote.structure/mifuzi.png">
+				<override when="night" src="shared/jp.co.medias.namote.structure/mifuzi_n.png" />
+			</picture>
+		</contribution>
+		<contribution type="picture" id="{FD978351-73CE-442E-8816-76DBA52E8875}">
+			<picture src="shared/jp.co.medias.namote.structure/shop_s.png">
+				<override when="night" src="shared/jp.co.medias.namote.structure/shop_s_n.png" />
+			</picture>
+		</contribution>
+		<contribution type="picture" id="{FD978351-73CE-442E-8816-76DBA52E8877}">
+			<picture src="shared/jp.co.medias.namote.structure/shop_m.png">
+				<override when="night" src="shared/jp.co.medias.namote.structure/shop_m_n.png" />
+			</picture>
+		</contribution>
 		<contribution type="GenericStructure" id="{A5BD857C-F2A1-4218-936C-C61EA4D28084-1}-gs">
 			<group>Circle K</group>
 			<price>1000000</price>
@@ -142,7 +159,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← Namo">りおりお←なもー</text>
 				<text contribution="{FD978351-73CE-442E-8816-76DBA52E8875-1}-gs" field="group" source="Small shopping centers">小型ショッピングセンター</text>
 				<text contribution="{FD978351-73CE-442E-8816-76DBA52E8875-3}-gs" field="group" source="Small shopping centers">小型ショッピングセンター</text>
 				<text contribution="{FD978351-73CE-442E-8816-76DBA52E8875-5}-gs" field="group" source="Small shopping centers">小型ショッピングセンター</text>

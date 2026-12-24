@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plug-in>
 		<title>Generic Structure Conversion: RougetsuRouya</title>
-		<author>Riorio</author>
+		<author>Riorio ← RougetsuRouya</author>
 		<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
-		<depend on="BluePhoenix.B690FE5A.TennisCourt" />
+		<contribution type="picture" id="{TennisCourt-picture-C000-0000-B690FE5A-狼月}">
+			<picture src="shared/BluePhoenix.B690FE5A.TennisCourt/TennisCourt.png" />
+		</contribution>
 		<contribution type="GenericStructure" id="{TennisCourt-commercial-C000-000a-B690FE5A-狼月}-gs">
 			<name>Tennis courts</name>
 			<group>Tennis courts</group>
@@ -69,7 +71,7 @@
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
-				<text field="author" source="Riorio">りおりお</text>
+				<text field="author" source="Riorio ← RougetsuRouya">りおりお←狼月楼夜さん</text>
 				<text contribution="{TennisCourt-commercial-C000-000a-B690FE5A-狼月}-gs" field="name" source="Tennis courts">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000a-B690FE5A-狼月}-gs" field="group" source="Tennis courts">テニスコート</text>
 				<text contribution="{TennisCourt-commercial-C000-000c-B690FE5A-狼月}-gs" field="name" source="Tennis courts">テニスコート</text>
