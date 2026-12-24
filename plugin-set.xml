@@ -11,6 +11,21 @@
       <text>FreeTrain EX A-version AdditionalPluginSetV2 2.1.0.10から派生した追加プラグインセット</text>
     </locale>
   </credits>
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.osakaCastle" reason="Osaka Castle is included in the bundled plugins." />
+  <exclude plugin="gs.convert.org.kohsuke.freetrain.land.477" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="gs.convert.org.kohsuke.freetrain.structure.ayase" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.c477" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.c915" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.cozy" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.eshi" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.hima" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.ima" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.miha" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.nokto" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.others" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.pcb" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.ryokounotomo" reason="This GenericStructure conversion is included in the bundled plugins." />
+  <exclude plugin="jp.co.tripod.chiname.g_structure.convert.syousei" reason="This GenericStructure conversion is included in the bundled plugins." />
   <notice path="changelog.txt" />
   <notice path="plugins/FreeTrain.mono.roed.plgin.shino/メッセージ.txt" />
   <notice path="plugins/FreeTrain.structure.piugin.1.shino/メッセージ.txt" />
