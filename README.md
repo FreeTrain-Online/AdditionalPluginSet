@@ -21,7 +21,8 @@ All modifications are intended to make the plugins compatible with FreeTrain Onl
 - The two facings of Mogami's NY-Style High-Rise Building (`jp.geocities.mogami00.NY1bilding`) are now variants of a single building instead of two separate entries. Both cost 800,000,000; the second facing was previously priced at 8,000.
 - Misplaced seasonal overrides were corrected, so the multipurpose sports ground has its summer artwork and the watermill its winter artwork.
 - The baseball stadium (`hinisu.baseballstadium`) now uses automatic night shading, so the whole building darkens and its floodlights light up. Its original night image, which darkened only the surrounding ground, is still in the package but unused.
-- The advertising billboard fences (`rk-kanban`) are now listed under Public Works in the building catalog, like other fences. They previously had no category. All of them now cost 10,000; one lawn billboard was previously priced at 100,000.
+- Fences and walls in `finito-web.freetrain.land`, `rk-suihei-kabe`, and `rk-kanban` are now listed in the building catalog under **Public Works › Fences and Walls** (category `8220`).
+- All advertising billboard fences (`rk-kanban`) now cost 10,000; one lawn billboard was previously priced at 100,000.
 - Haru's two MIDI tracks were rendered with FluidSynth for looping browser playback. **VALLEY TRAIN** uses the MuseScore General soundfont, and **Skyscrapers (摩天楼)** uses FluidR3 GM. The original `.mid` files are included, and the music manifest points to the Opus recordings and their loop metadata. [Recording notes](plugins/jp.ne.seikyou.Go-Ro.BGM/README.md)
 
 ## Included plugins and credits

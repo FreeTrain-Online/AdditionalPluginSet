@@ -237,7 +237,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1002}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -251,7 +251,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1003}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -265,7 +265,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1004}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -279,7 +279,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1101}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -293,7 +293,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1102}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -307,7 +307,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1103}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -321,7 +321,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1104}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -335,7 +335,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1201}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -349,7 +349,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1202}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -363,7 +363,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1203}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -377,7 +377,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1204}">
 			<group>Fences (Advertising, Wooden)</group>
@@ -391,7 +391,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1011}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -405,7 +405,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1012}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -419,7 +419,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1013}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -433,7 +433,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1014}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -447,7 +447,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1111}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -461,7 +461,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1112}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -475,7 +475,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1113}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -489,7 +489,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1114}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -503,7 +503,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1211}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -517,7 +517,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1212}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -531,7 +531,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1213}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -545,7 +545,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1214}">
 			<group>Fences (Advertising, Wire Mesh)</group>
@@ -559,7 +559,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1021}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -573,7 +573,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1022}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -587,7 +587,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1023}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -601,7 +601,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1024}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -615,7 +615,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc01-1001}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -629,7 +629,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc01-1002}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -643,7 +643,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc01-1003}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -657,7 +657,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc01-1004}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -671,7 +671,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc01-1005}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -685,7 +685,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc01-1006}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -699,7 +699,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc01-1007}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -713,7 +713,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc01-1008}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -727,7 +727,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1031}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -741,7 +741,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1032}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -755,7 +755,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1033}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -769,7 +769,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1034}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -783,7 +783,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc02-1001}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -797,7 +797,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc02-1002}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -811,7 +811,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc02-1003}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -825,7 +825,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc02-1004}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -839,7 +839,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc02-1005}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -853,7 +853,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc02-1006}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -867,7 +867,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc02-1007}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -881,7 +881,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-pc02-1008}">
 			<group>Fences (Advertising, Precast Concrete)</group>
@@ -895,7 +895,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1041}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -909,7 +909,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1042}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -923,7 +923,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1043}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -937,7 +937,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1044}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -951,7 +951,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1001}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -965,7 +965,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1002}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -979,7 +979,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1003}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -993,7 +993,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1004}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -1007,7 +1007,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1005}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -1021,7 +1021,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1006}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -1035,7 +1035,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1007}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -1049,7 +1049,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-si01-1008}">
 			<group>Fences (Advertising, Lawn)</group>
@@ -1063,7 +1063,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1051}">
 			<group>Fences (Advertising)</group>
@@ -1077,7 +1077,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1052}">
 			<group>Fences (Advertising)</group>
@@ -1091,7 +1091,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1053}">
 			<group>Fences (Advertising)</group>
@@ -1105,7 +1105,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-1054}">
 			<group>Fences (Advertising)</group>
@@ -1119,7 +1119,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1001}">
 			<group>Fences (Advertising)</group>
@@ -1133,7 +1133,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1002}">
 			<group>Fences (Advertising)</group>
@@ -1147,7 +1147,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1003}">
 			<group>Fences (Advertising)</group>
@@ -1161,7 +1161,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1004}">
 			<group>Fences (Advertising)</group>
@@ -1175,7 +1175,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1005}">
 			<group>Fences (Advertising)</group>
@@ -1189,7 +1189,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1006}">
 			<group>Fences (Advertising)</group>
@@ -1203,7 +1203,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1007}">
 			<group>Fences (Advertising)</group>
@@ -1217,7 +1217,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-kn01-1008}">
 			<group>Fences (Advertising)</group>
@@ -1231,7 +1231,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-ur01-1001}">
 			<group>Fences (Advertising, Back)</group>
@@ -1245,7 +1245,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<contribution type="land" id="{rk-ken0001-kannban-ur01-1002}">
 			<group>Fences (Advertising, Back)</group>
@@ -1259,7 +1259,7 @@
 				<right_back>96,0</right_back>
 			</picture>
 			<price>10000</price>
-			<category byid="82" />
+			<category byid="8220" />
 		</contribution>
 		<localizations schemaVersion="1" sourceLocale="en">
 			<locale lang="ja">
