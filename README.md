@@ -20,6 +20,7 @@ All modifications are intended to make the plugins compatible with FreeTrain Onl
 - The conversions in use now include their own copies of the images they need, and `gs.convert.*` manifests credit the original author as `Riorio ← …`.
 - The two facings of Mogami's NY-Style High-Rise Building (`jp.geocities.mogami00.NY1bilding`) are now variants of a single building instead of two separate entries. Both cost 800,000,000; the second facing was previously priced at 8,000.
 - Misplaced seasonal overrides were corrected, so the multipurpose sports ground has its summer artwork and the watermill its winter artwork.
+- The baseball stadium (`hinisu.baseballstadium`) now uses automatic night shading, so the whole building darkens and its floodlights light up. Its original night image, which darkened only the surrounding ground, is still in the package but unused.
 - Haru's two MIDI tracks were rendered with FluidSynth for looping browser playback. **VALLEY TRAIN** uses the MuseScore General soundfont, and **Skyscrapers (摩天楼)** uses FluidR3 GM. The original `.mid` files are included, and the music manifest points to the Opus recordings and their loop metadata. [Recording notes](plugins/jp.ne.seikyou.Go-Ro.BGM/README.md)
 
 ## Included plugins and credits

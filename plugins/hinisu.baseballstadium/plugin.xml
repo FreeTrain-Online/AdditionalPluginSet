@@ -4,9 +4,7 @@
 		<author />
 		<homepage />
 		<contribution type="picture" id="{hinisu-build-baseballstadium-1-126BC68B908B}">
-			<picture src="baseballstadium.png">
-				<override when="night" src="baseballstadium_n.png" />
-			</picture>
+			<picture src="baseballstadium.png" />
 		</contribution>
 		<contribution type="GenericStructure" id="{hinisu-build-baseballstadium-1-126BC73B58B}">
 			<name>Baseball stadium</name>
