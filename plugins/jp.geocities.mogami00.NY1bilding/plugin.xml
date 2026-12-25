@@ -23,21 +23,6 @@
       <sprite origin="0,0" offset="156">
         <picture ref="{06D01A7D-1D38-4E31-AD3C-A4D4C9BE934A}" />
       </sprite>
-      <category byid="010401" />
-    </contribution>
-    <contribution type="GenericStructure" id="{D5810FA5-8DF4-4235-8D5A-C5BEA7828962}-1">
-      <group>NY-Style High-Rise Building</group>
-      <structure>
-        <category byid="010401" />
-      </structure>
-      <size>2,2</size>
-      <price>8000</price>
-      <computerCannotBuild />
-      <height>9</height>
-      <population>
-        <class name="freetrain.contributions.population.OfficePopulation" />
-        <base>1000</base>
-      </population>
       <sprite origin="64,0" offset="156">
         <picture ref="{06D01A7D-1D38-4E31-AD3C-A4D4C9BE934A}" />
       </sprite>
@@ -48,7 +33,6 @@
         <text field="author" source="Mogami">モガミ</text>
         <text field="title" source="NY-Style High-Rise Building">NY風高層ビル</text>
         <text contribution="{D5810FA5-8DF4-4235-8D5A-C5BEA7828962}-0" field="group" source="NY-Style High-Rise Building">NY風高層ビル</text>
-        <text contribution="{D5810FA5-8DF4-4235-8D5A-C5BEA7828962}-1" field="group" source="NY-Style High-Rise Building">NY風高層ビル</text>
       </locale>
     </localizations>
   </plug-in>
